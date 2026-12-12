@@ -78,6 +78,7 @@ PAGE*/
 - `desc` de 110 a 160 caracteres: qué calcula, para quién y un beneficio ("gratis", "con la ley de {año}").
 - Al menos 400 palabras entre `intro`, `art` y `faq`; `art` con 2–4 apartados + "Ejemplo práctico".
 - `faq`: 3–6 preguntas reales que la gente hace sobre el tema (las de "Otras preguntas de los usuarios" de Google y las de Search Console), con respuestas cortas y exactas.
+- **Antes de escribir, mirar la competencia:** buscar con WebSearch la búsqueda principal en el país (por ejemplo "calculadora aguinaldo México") y revisar los primeros resultados: qué datos piden, qué preguntas responden y qué variantes de la búsqueda aparecen. La página tiene que cubrir todo eso y algo más (un caso práctico, una tabla, una pregunta que ellos no responden), sin copiar textos.
 - Vocabulario del país en títulos y textos (aguinaldo/paga extra, sueldo/salario, IGV/ITBIS…).
 - El formulario y el resultado salen ya en el HTML (`tools/prerender.js`): no hay que hacer nada, pero `run` no puede usar el DOM.
 
@@ -88,7 +89,8 @@ Con Search Console de los últimos 28 días:
 1. **CTR bajo con buena posición** (posición 3–15 y CTR por debajo del 2 %): reescribir `title` y `desc` para que coincidan con la búsqueda que más impresiones trae y hagan más apetecible el clic.
 2. **Posición 8–20 con muchas impresiones**: ampliar el texto con lo que esa búsqueda pide (un apartado o 2 preguntas frecuentes nuevas) y añadir enlaces desde las guías o calculadoras relacionadas.
 3. **Búsquedas que traen tráfico a una página que no las responde bien**: nueva calculadora o guía específica (va a la cola).
-4. Anotar en el informe qué se cambió y por qué, y revisar la evolución en la tanda de 4 semanas después.
+4. **Calculadoras generales sin preguntas frecuentes** (entradas de `PAGES` en `src/build.py` sin `"faq"`): mejorar 2 por ejecución hasta completarlas todas, con el mismo nivel que `interes-compuesto` (más apartados con cifras calculadas, 4–6 preguntas frecuentes, título con las variantes que la gente busca). No cuentan para el límite de 10 calculadoras nuevas.
+5. Anotar en el informe qué se cambió y por qué, y revisar la evolución en la tanda de 4 semanas después.
 
 ## 4. Verificación (obligatoria)
 
