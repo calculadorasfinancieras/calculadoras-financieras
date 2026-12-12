@@ -43,6 +43,10 @@ Estados: `pendiente`, `hecha` (con fecha), `bloqueada` (sin fuente oficial verif
 2. **Búsquedas con impresiones y sin página propia** (Search Console, posición > 10 o página que no responde a esa búsqueda).
 3. **Temas por país con demanda conocida**, por orden: sueldo neto/salario líquido, aguinaldo y pagas extra, IVA/IGV/ITBIS, liquidación/finiquito/indemnización por despido, vacaciones, horas extra, impuesto sobre la renta anual, pensión/jubilación pública, crédito hipotecario con instrumentos del país (UF, UVA, UVR, INFONAVIT), cuota de préstamo con tasa máxima legal, inflación con el índice oficial del país.
 4. Prioridad: demanda vista en datos (alta) > éxito de lo parecido (media) > lista de temas (baja). Penalizar lo que cambia cada año (más mantenimiento).
+5. **Valor de cada visita (ingresos).** Una visita no vale lo mismo en todos los países ni en todos los temas. Ajuste a la prioridad:
+   - País: España y Estados Unidos +15; México, Chile, Puerto Rico +5; resto 0.
+   - Tema: hipoteca, préstamo, crédito, seguros, inversión, impuestos sobre la renta y sueldo neto +10 (los anunciantes pagan más); IVA, aguinaldo y prestaciones laborales 0 (mucho volumen, pago bajo).
+   - Volumen: temas que la gente busca cada mes o cada año (sueldo neto, IVA, aguinaldo, finiquito) +5.
 
 ## 3. Cómo se añade una calculadora de país
 
@@ -50,9 +54,10 @@ Un archivo por calculadora: `src/calcs/<id>.js` (id en minúsculas con guiones, 
 
 ```
 /*PAGE
-{ "pais": "co", "title": "≤ 70 car. con la búsqueda principal", "desc": "≤ 160 car.",
+{ "pais": "co", "tema": "iva", "title": "≤ 65 car.: Calculadora de … (País) {año}", "desc": "110–160 car.",
   "h1": "Calculadora de … (País)", "intro": "…",
   "art": [["Pregunta 1", "texto"], ["Pregunta 2", "texto"], ["Ejemplo práctico", "cifras sacadas de ejecutar run con los valores de ejemplo"]],
+  "faq": [["Pregunta frecuente", "respuesta corta"], …3 a 6…],
   "fuentes": [["Nombre de la norma o del organismo", "https://…oficial…"]],
   "vigente": "mes y año de la revisión" }
 PAGE*/
@@ -65,6 +70,25 @@ PAGE*/
 - Textos en español neutro con el vocabulario del país (sueldo/salario, impuesto/tributo, tasa/tipo).
 - No hace falta tocar `build.py`: la página, el menú del país, la página `/pais/<país>/`, el sitemap y los enlaces se generan solos. Si el país no está en `PAISES`, se añade allí (nombre, moneda ISO, slug).
 - Calculadoras generales (sin país) siguen yendo en el array `C` de `src/template.html` y `PAGES` de `src/build.py`; guías en `src/guias.py`.
+
+### Lista SEO de cada página (la comprueba `check_calcs.js`)
+
+- `tema`: palabra corta común a todas las versiones del mismo cálculo (`iva`, `aguinaldo`, `sueldo-neto`…). Con ella la web enlaza sola "Esta calculadora en otros países".
+- `title` ≤ 65 caracteres: empieza por la búsqueda principal tal como la escribe la gente ("Calculadora de …", "Cuánto …"), con el país y `{año}` si la cifra depende del año (se sustituye solo al generar). Usar las palabras de las búsquedas reales de Search Console cuando las haya.
+- `desc` de 110 a 160 caracteres: qué calcula, para quién y un beneficio ("gratis", "con la ley de {año}").
+- Al menos 400 palabras entre `intro`, `art` y `faq`; `art` con 2–4 apartados + "Ejemplo práctico".
+- `faq`: 3–6 preguntas reales que la gente hace sobre el tema (las de "Otras preguntas de los usuarios" de Google y las de Search Console), con respuestas cortas y exactas.
+- Vocabulario del país en títulos y textos (aguinaldo/paga extra, sueldo/salario, IGV/ITBIS…).
+- El formulario y el resultado salen ya en el HTML (`tools/prerender.js`): no hay que hacer nada, pero `run` no puede usar el DOM.
+
+## 3b. Mejorar las páginas que ya existen (cada tanda, hasta 5)
+
+Con Search Console de los últimos 28 días:
+
+1. **CTR bajo con buena posición** (posición 3–15 y CTR por debajo del 2 %): reescribir `title` y `desc` para que coincidan con la búsqueda que más impresiones trae y hagan más apetecible el clic.
+2. **Posición 8–20 con muchas impresiones**: ampliar el texto con lo que esa búsqueda pide (un apartado o 2 preguntas frecuentes nuevas) y añadir enlaces desde las guías o calculadoras relacionadas.
+3. **Búsquedas que traen tráfico a una página que no las responde bien**: nueva calculadora o guía específica (va a la cola).
+4. Anotar en el informe qué se cambió y por qué, y revisar la evolución en la tanda de 4 semanas después.
 
 ## 4. Verificación (obligatoria)
 
@@ -88,5 +112,6 @@ Notificación corta al dueño y registro en el panel (store `data/fabrica/rondas
 
 - Qué se ha publicado (URL) y por qué (datos que lo motivaron).
 - Qué se ha bloqueado o descartado y por qué.
+- Páginas existentes mejoradas y por qué.
 - Visitas de Google de los últimos 7 días frente a los 7 anteriores, páginas que más suben, ingresos si los hay.
 - Pendientes en la cola.

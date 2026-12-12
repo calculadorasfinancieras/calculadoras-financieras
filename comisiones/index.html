@@ -27,10 +27,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta name="robots" content="index, follow">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:Inter;src:url(/fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url(/fonts/space-grotesk.woff2) format("woff2");font-weight:300 700;font-display:swap}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#000,#f2f2f2);--mute:light-dark(#555,#a6a6a6);--line:light-dark(#e2e2e2,#262626);--field:light-dark(#b8f5d0,#0e1411);--fink:light-dark(#000,#b8f5d0);--a:light-dark(#000,#5d6661);--b:#b8f5d0;--in:light-dark(#fff,#000)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -114,7 +115,7 @@ footer a{color:inherit}
 .doc .cta{background:var(--field);color:var(--fink);border-radius:12px;padding:16px 20px;margin:28px 0}
 .doc .cta p{margin:0 0 6px}
 .glist{list-style:none;padding:0}.glist li{border-top:1px solid var(--line);padding:14px 0}.glist span{color:var(--mute);font-size:15px}
-.art ul{padding-left:20px}.art a{color:inherit}
+.art ul{padding-left:20px}.art details{border-top:1px solid var(--line);padding:12px 0}.art summary{cursor:pointer;font-weight:600}.art details p{margin:8px 0 0}.art a{color:inherit}
 @media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
@@ -139,18 +140,18 @@ footer a{color:inherit}
 
 <section class="calc" id="calc" aria-live="polite">
  <div class="side">
-  <h2 id="t"></h2>
-  <p class="d" id="d"></p>
-  <p class="big" id="big"></p>
-  <p class="bigl" id="bigl"></p>
-  <form id="form" autocomplete="off"></form>
+  <h2 id="t">Coste de las comisiones</h2>
+  <p class="d" id="d">Cuánto patrimonio se llevan las comisiones de gestión de un fondo o plan a largo plazo.</p>
+  <p class="big" id="big">150.490 €</p>
+  <p class="bigl" id="bigl">Lo que te cuestan las comisiones en 30 años</p>
+  <form id="form" autocomplete="off"><label>Capital inicial<div class="f"><input id="in-comisiones-p" name="p" type="number" inputmode="decimal" step="any" value="20000"><span>€</span></div></label><label>Aportación mensual<div class="f"><input id="in-comisiones-c" name="c" type="number" inputmode="decimal" step="any" value="300"><span>€</span></div></label><label>Rentabilidad bruta anual<div class="f"><input id="in-comisiones-r" name="r" type="number" inputmode="decimal" step="any" value="7"><span>%</span></div></label><label>Comisión anual total<div class="f"><input id="in-comisiones-f" name="f" type="number" inputmode="decimal" step="any" value="1.5"><span>%</span></div></label><label>Plazo<div class="f"><input id="in-comisiones-n" name="n" type="number" inputmode="decimal" step="any" value="30"><span>años</span></div></label></form>
   <div class="acts"><button type="button" id="copy">Copiar resumen</button><button type="button" id="reset">Valores de ejemplo</button></div>
  </div>
  <div class="main">
-  <div class="stats" id="stats"></div>
+  <div class="stats" id="stats"><div><small>Saldo sin comisiones</small><b>528.321 €</b></div><div><small>Saldo con comisiones</small><b>377.831 €</b></div><div><small>Parte del resultado perdida</small><b>28,5 %</b></div></div>
   <div><svg id="chart" role="img" aria-label="Evolución por año"></svg><p id="info">Pasa el cursor o toca una barra para ver el detalle del año.</p></div>
-  <div class="tbl"><table id="tbl"></table></div>
-  <p class="note" id="note"></p>
+  <div class="tbl"><table id="tbl"><thead><tr><th>Año</th><th>Con comisiones</th><th>Coste acumulado</th><th>Sin comisiones</th></tr></thead><tbody><tr><td>1</td><td>24.820 €</td><td>343 €</td><td>25.164 €</td></tr><tr><td>2</td><td>29.913 €</td><td>788 €</td><td>30.700 €</td></tr><tr><td>3</td><td>35.292 €</td><td>1346 €</td><td>36.638 €</td></tr><tr><td>4</td><td>40.975 €</td><td>2029 €</td><td>43.004 €</td></tr><tr><td>5</td><td>46.978 €</td><td>2852 €</td><td>49.830 €</td></tr><tr><td>6</td><td>53.320 €</td><td>3830 €</td><td>57.150 €</td></tr><tr><td>7</td><td>60.020 €</td><td>4979 €</td><td>65.000 €</td></tr><tr><td>8</td><td>67.098 €</td><td>6318 €</td><td>73.416 €</td></tr><tr><td>9</td><td>74.575 €</td><td>7866 €</td><td>82.441 €</td></tr><tr><td>10</td><td>82.474 €</td><td>9645 €</td><td>92.119 €</td></tr><tr><td>11</td><td>90.818 €</td><td>11.678 €</td><td>102.496 €</td></tr><tr><td>12</td><td>99.633 €</td><td>13.990 €</td><td>113.623 €</td></tr><tr><td>13</td><td>108.945 €</td><td>16.609 €</td><td>125.554 €</td></tr><tr><td>14</td><td>118.783 €</td><td>19.566 €</td><td>138.349 €</td></tr><tr><td>15</td><td>129.175 €</td><td>22.892 €</td><td>152.068 €</td></tr><tr><td>16</td><td>140.154 €</td><td>26.624 €</td><td>166.778 €</td></tr><tr><td>17</td><td>151.752 €</td><td>30.801 €</td><td>182.553 €</td></tr><tr><td>18</td><td>164.004 €</td><td>35.463 €</td><td>199.467 €</td></tr><tr><td>19</td><td>176.947 €</td><td>40.657 €</td><td>217.604 €</td></tr><tr><td>20</td><td>190.621 €</td><td>46.432 €</td><td>237.053 €</td></tr><tr><td>21</td><td>205.065 €</td><td>52.842 €</td><td>257.907 €</td></tr><tr><td>22</td><td>220.325 €</td><td>59.944 €</td><td>280.269 €</td></tr><tr><td>23</td><td>236.445 €</td><td>67.802 €</td><td>304.247 €</td></tr><tr><td>24</td><td>253.475 €</td><td>76.485 €</td><td>329.959 €</td></tr><tr><td>25</td><td>271.465 €</td><td>86.065 €</td><td>357.530 €</td></tr><tr><td>26</td><td>290.470 €</td><td>96.624 €</td><td>387.094 €</td></tr><tr><td>27</td><td>310.546 €</td><td>108.248 €</td><td>418.794 €</td></tr><tr><td>28</td><td>331.756 €</td><td>121.031 €</td><td>452.787 €</td></tr><tr><td>29</td><td>354.162 €</td><td>135.075 €</td><td>489.237 €</td></tr><tr><td>30</td><td>377.831 €</td><td>150.490 €</td><td>528.321 €</td></tr></tbody></table></div>
+  <p class="note" id="note">Compara la comisión de un fondo indexado (0,1–0,5 %) con la de un fondo de gestión activa (1,5–2 %): la diferencia es enorme a 30 años.</p>
  </div>
 </section>
 

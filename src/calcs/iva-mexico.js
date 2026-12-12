@@ -1,18 +1,56 @@
 /*PAGE
 {
  "pais": "mx",
- "title": "Calculadora de IVA México: agregar o quitar el 16 %",
+ "tema": "iva",
+ "title": "Calculadora de IVA México {año}: agregar o quitar el 16 %",
  "desc": "Calcula el IVA en México: agrega el 16 % a un precio o desglosa el IVA incluido. Con tasa del 8 % y del 0 % para comparar.",
  "h1": "Calculadora de IVA (México)",
  "intro": "Escribe un importe y la tasa: verás el IVA que hay que agregar y, si el precio ya lo incluye, cuánto es base y cuánto impuesto.",
  "art": [
-  ["¿Cuál es la tasa del IVA en México?", "La tasa general del Impuesto al Valor Agregado es del 16 %, según el artículo 1 de la Ley del IVA. Algunos productos, como la mayoría de alimentos y las medicinas de patente, tributan al 0 % (artículo 2-A). En la región fronteriza existe un estímulo fiscal que permite aplicar el 8 % a los contribuyentes que cumplen sus requisitos."],
-  ["¿Cómo se agrega el IVA a un precio?", "Multiplica el importe sin impuesto por 1,16. Por ejemplo, 1000 pesos más IVA son 1160 pesos: 1000 de base y 160 de impuesto."],
-  ["¿Cómo se quita el IVA de un precio que ya lo incluye?", "Divide el precio entre 1,16 para obtener la base; la diferencia es el IVA. No sirve restar el 16 % del total, porque el impuesto se calcula sobre la base y no sobre el precio final."],
-  ["Ejemplo práctico", "Con un importe de 10.000 pesos al 16 %: si el importe no incluye IVA, el impuesto es de 1600 pesos y el total, 11.600. Si ya lo incluye, la base es de 8620,69 pesos y el IVA, 1379,31."]
+  [
+   "¿Cuál es la tasa del IVA en México?",
+   "La tasa general del Impuesto al Valor Agregado es del 16 %, según el artículo 1 de la Ley del IVA. Algunos productos, como la mayoría de alimentos y las medicinas de patente, tributan al 0 % (artículo 2-A). En la región fronteriza existe un estímulo fiscal que permite aplicar el 8 % a los contribuyentes que cumplen sus requisitos. La tabla de la calculadora compara las tres tasas con el mismo importe."
+  ],
+  [
+   "¿Cómo se agrega el IVA a un precio?",
+   "Multiplica el importe sin impuesto por 1,16. Por ejemplo, 1000 pesos más IVA son 1160 pesos: 1000 de base y 160 de impuesto. Es lo que hay que hacer al preparar una cotización o una factura a partir de un precio neto."
+  ],
+  [
+   "¿Cómo se quita el IVA de un precio que ya lo incluye?",
+   "Divide el precio entre 1,16 para obtener la base; la diferencia es el IVA. No sirve restar el 16 % del total, porque el impuesto se calcula sobre la base y no sobre el precio final: restar el 16 % de 1160 daría 974,40 en lugar de 1000."
+  ],
+  [
+   "Ejemplo práctico",
+   "Con un importe de 10.000 pesos al 16 %: si el importe no incluye IVA, el impuesto es de 1600 pesos y el total, 11.600. Si ya lo incluye, la base es de 8620,69 pesos y el IVA, 1379,31."
+  ]
+ ],
+ "faq": [
+  [
+   "¿Cómo calculo el 16 % de IVA rápido?",
+   "Multiplica el importe por 0,16 para obtener el impuesto y por 1,16 para obtener el total con IVA."
+  ],
+  [
+   "¿Cómo saco el IVA de un total?",
+   "Divide el total entre 1,16 para obtener el precio sin IVA; resta ese resultado del total y tendrás el IVA incluido."
+  ],
+  [
+   "¿Qué diferencia hay entre tasa 0 % y exento?",
+   "En la tasa 0 % la operación causa IVA a una tasa de cero y quien vende puede acreditar el IVA de sus compras. En las operaciones exentas no se causa el impuesto y tampoco se puede acreditar el IVA pagado en las compras relacionadas."
+  ],
+  [
+   "¿Qué es el IVA trasladado y el IVA acreditable?",
+   "El trasladado es el IVA que cobras a tus clientes en tus ventas; el acreditable, el que te trasladaron tus proveedores y puedes restar del que cobraste. La diferencia es lo que se paga al SAT."
+  ],
+  [
+   "¿Qué productos tienen IVA al 0 %?",
+   "Entre otros, la mayoría de alimentos y las medicinas de patente, con las excepciones que señala el artículo 2-A de la Ley del IVA."
+  ]
  ],
  "fuentes": [
-  ["Ley del Impuesto al Valor Agregado, artículos 1 y 2-A (Cámara de Diputados)", "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIVA.pdf"]
+  [
+   "Ley del Impuesto al Valor Agregado, artículos 1 y 2-A (Cámara de Diputados)",
+   "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIVA.pdf"
+  ]
  ],
  "vigente": "diciembre de 2026"
 }

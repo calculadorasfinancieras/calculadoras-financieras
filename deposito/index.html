@@ -27,10 +27,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta name="robots" content="index, follow">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:Inter;src:url(/fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url(/fonts/space-grotesk.woff2) format("woff2");font-weight:300 700;font-display:swap}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#000,#f2f2f2);--mute:light-dark(#555,#a6a6a6);--line:light-dark(#e2e2e2,#262626);--field:light-dark(#b8f5d0,#0e1411);--fink:light-dark(#000,#b8f5d0);--a:light-dark(#000,#5d6661);--b:#b8f5d0;--in:light-dark(#fff,#000)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -114,7 +115,7 @@ footer a{color:inherit}
 .doc .cta{background:var(--field);color:var(--fink);border-radius:12px;padding:16px 20px;margin:28px 0}
 .doc .cta p{margin:0 0 6px}
 .glist{list-style:none;padding:0}.glist li{border-top:1px solid var(--line);padding:14px 0}.glist span{color:var(--mute);font-size:15px}
-.art ul{padding-left:20px}.art a{color:inherit}
+.art ul{padding-left:20px}.art details{border-top:1px solid var(--line);padding:12px 0}.art summary{cursor:pointer;font-weight:600}.art details p{margin:8px 0 0}.art a{color:inherit}
 @media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
@@ -139,18 +140,18 @@ footer a{color:inherit}
 
 <section class="calc" id="calc" aria-live="polite">
  <div class="side">
-  <h2 id="t"></h2>
-  <p class="d" id="d"></p>
-  <p class="big" id="big"></p>
-  <p class="bigl" id="bigl"></p>
-  <form id="form" autocomplete="off"></form>
+  <h2 id="t">Depósito y TAE</h2>
+  <p class="d" id="d">Intereses de un depósito a plazo fijo o cuenta remunerada, TAE y retención fiscal.</p>
+  <p class="big" id="big">202,50 €</p>
+  <p class="bigl" id="bigl">Intereses netos en 12 meses</p>
+  <form id="form" autocomplete="off"><label>Capital<div class="f"><input id="in-deposito-P" name="P" type="number" inputmode="decimal" step="any" value="10000"><span>€</span></div></label><label>Tipo nominal (TIN)<div class="f"><input id="in-deposito-tin" name="tin" type="number" inputmode="decimal" step="any" value="2.5"><span>%</span></div></label><label>Plazo<div class="f"><input id="in-deposito-m" name="m" type="number" inputmode="decimal" step="any" value="12"><span>meses</span></div></label><label>Pagos de intereses al año<div class="f"><input id="in-deposito-k" name="k" type="number" inputmode="decimal" step="any" value="1"><span>veces</span></div></label><label>Retención fiscal<div class="f"><input id="in-deposito-ret" name="ret" type="number" inputmode="decimal" step="any" value="19"><span>%</span></div></label></form>
   <div class="acts"><button type="button" id="copy">Copiar resumen</button><button type="button" id="reset">Valores de ejemplo</button></div>
  </div>
  <div class="main">
-  <div class="stats" id="stats"></div>
+  <div class="stats" id="stats"><div><small>TAE</small><b>2,5 %</b></div><div><small>Intereses brutos</small><b>250,00 €</b></div><div><small>Retención</small><b>47,50 €</b></div></div>
   <div><svg id="chart" role="img" aria-label="Evolución por año"></svg><p id="info">Pasa el cursor o toca una barra para ver el detalle del año.</p></div>
-  <div class="tbl"><table id="tbl"></table></div>
-  <p class="note" id="note"></p>
+  <div class="tbl"><table id="tbl"><thead><tr><th>Mes</th><th>Capital</th><th>Intereses brutos</th><th>Total</th></tr></thead><tbody><tr><td>1</td><td>10.000 €</td><td>21 €</td><td>10.021 €</td></tr><tr><td>2</td><td>10.000 €</td><td>42 €</td><td>10.042 €</td></tr><tr><td>3</td><td>10.000 €</td><td>63 €</td><td>10.063 €</td></tr><tr><td>4</td><td>10.000 €</td><td>83 €</td><td>10.083 €</td></tr><tr><td>5</td><td>10.000 €</td><td>104 €</td><td>10.104 €</td></tr><tr><td>6</td><td>10.000 €</td><td>125 €</td><td>10.125 €</td></tr><tr><td>7</td><td>10.000 €</td><td>146 €</td><td>10.146 €</td></tr><tr><td>8</td><td>10.000 €</td><td>167 €</td><td>10.167 €</td></tr><tr><td>9</td><td>10.000 €</td><td>188 €</td><td>10.188 €</td></tr><tr><td>10</td><td>10.000 €</td><td>208 €</td><td>10.208 €</td></tr><tr><td>11</td><td>10.000 €</td><td>229 €</td><td>10.229 €</td></tr><tr><td>12</td><td>10.000 €</td><td>250 €</td><td>10.250 €</td></tr></tbody></table></div>
+  <p class="note" id="note">En España los intereses tributan en la base del ahorro y el banco retiene un 19 % a cuenta; en otros países cambia el porcentaje. La TAE supone que reinviertes los intereses que te pagan durante el año.</p>
  </div>
 </section>
 

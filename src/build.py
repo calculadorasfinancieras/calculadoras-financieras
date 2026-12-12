@@ -4,7 +4,7 @@
 Uso: python3 build.py DESTINO
 Edita los textos de PAGES y vuelve a ejecutar.
 """
-import glob, html, json, os, re, sys, datetime
+import glob, html, json, os, re, subprocess, sys, datetime
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from guias import GUIDES  # noqa: E402
@@ -62,6 +62,9 @@ def load_extras():
         cid = re.match(r"\{id:'([^']+)',name:'([^']+)',desc:'([^']+)'", js)
         if not cid or cid.group(1) != os.path.basename(f)[:-3]:
             raise SystemExit(f"{f}: el objeto debe empezar por {{id:'<nombre del archivo>',name:'…',desc:'…'")
+        year = str(datetime.date.today().year)
+        for k in ("title", "desc", "h1", "intro"):
+            meta[k] = meta.get(k, "").replace("{año}", year)
         meta.update(id=cid.group(1), name=cid.group(2), cdesc=cid.group(3), js=js, calc="")
         meta["art"] = [tuple(a) for a in meta["art"]]
         out[meta["id"]] = meta
@@ -69,6 +72,17 @@ def load_extras():
 
 
 EXTRAS = load_extras()
+
+
+PRE = {}
+
+
+def prerender(ids_cur):
+    """Contenido inicial de cada calculadora calculado con node (tools/prerender.js)."""
+    here = os.path.dirname(os.path.abspath(__file__))
+    out = subprocess.run(["node", os.path.join(here, "..", "tools", "prerender.js"), json.dumps(ids_cur)],
+                         capture_output=True, text=True, check=True).stdout
+    PRE.update(json.loads(out))
 
 
 def pais_calcs(code):
@@ -301,7 +315,7 @@ DOCS = {
 <p>Los cálculos se hacen en tu navegador. Los importes, plazos y demás valores que introduces no se envían a ningún servidor. Para que no tengas que volver a escribirlos, la web guarda tus valores y la moneda elegida en el almacenamiento local de tu navegador; puedes borrarlos en cualquier momento con el botón «Valores de ejemplo» o borrando los datos del sitio en tu navegador.</p>
 <h2>Datos que sí se tratan</h2>
 <ul>
-<li><strong>Datos técnicos de la visita.</strong> La web está alojada en GitHub Pages (GitHub, Inc.), que puede registrar tu dirección IP para servir la página y por motivos de seguridad. Las tipografías se cargan desde Google Fonts (Google), que recibe tu dirección IP al descargarlas. Base jurídica: interés legítimo en mostrar la web de forma segura y correcta (art. 6.1.f RGPD).</li>
+<li><strong>Datos técnicos de la visita.</strong> La web está alojada en GitHub Pages (GitHub, Inc.), que puede registrar tu dirección IP para servir la página y por motivos de seguridad. Base jurídica: interés legítimo en mostrar la web de forma segura y correcta (art. 6.1.f RGPD).</li>
 <li><strong>Correos que nos envías.</strong> Si nos escribes, usaremos tu dirección y tu mensaje solo para responderte, y los conservaremos el tiempo necesario para atender tu consulta. Base jurídica: tu consentimiento al escribirnos (art. 6.1.a RGPD).</li>
 <li><strong>Estadísticas de uso.</strong> Usamos Google Analytics para saber cuántas personas visitan la web, qué páginas y calculadoras usan, desde qué país aproximado y con qué tipo de dispositivo. No enviamos a Google los importes que escribes en las calculadoras, solo qué calculadora se ha usado. En el Espacio Económico Europeo, el Reino Unido y Suiza, Analytics solo usa cookies si lo aceptas en el mensaje de consentimiento. Base jurídica: tu consentimiento (art. 6.1.a RGPD).</li>
 <li><strong>Publicidad.</strong> La web muestra o puede mostrar anuncios de Google AdSense. Google y sus socios pueden usar cookies e identificadores para mostrar anuncios, medir su rendimiento y, si lo aceptas, personalizarlos. Para los usuarios del Espacio Económico Europeo y el Reino Unido se pide el consentimiento mediante un mensaje de consentimiento antes de usar cookies no necesarias. Base jurídica: tu consentimiento (art. 6.1.a RGPD), que puedes retirar en cualquier momento. Más información en <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">cómo usa Google los datos de los sitios que usan sus servicios</a>.</li>
@@ -449,7 +463,18 @@ def render(tpl, key, p, root):
     url = BASE + ("" if key is None else key + "/")
     art = "".join(f"<{'h2' if i == 0 else 'h3'}>{esc(h)}</{'h2' if i == 0 else 'h3'}><p>{esc(t)}</p>" for i, (h, t) in enumerate(p["art"]))
     ex = EXTRAS.get(key)
+    if ex and ex.get("faq"):
+        art += "<h3>Preguntas frecuentes</h3>" + "".join(
+            f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in ex["faq"])
     if ex:
+        otros = [e for e in EXTRAS.values() if e.get("tema") == ex.get("tema") and e["id"] != key]
+        if otros:
+            art += ("<h3>Esta calculadora en otros países</h3><ul>" +
+                    "".join(f'<li><a href="{root}{e["id"]}/">{esc(e["h1"])}</a></li>' for e in otros) + "</ul>")
+        mas = [e for e in pais_calcs(ex["pais"]) if e["id"] != key][:6]
+        if mas:
+            art += (f"<h3>Más calculadoras para {esc(PAISES[ex['pais']][0])}</h3><ul>" +
+                    "".join(f'<li><a href="{root}{e["id"]}/">{esc(e["h1"])}</a></li>' for e in mas) + "</ul>")
         art += ("<h3>Fuentes oficiales</h3><ul>" +
                 "".join(f'<li><a href="{esc(u)}" rel="noopener" target="_blank">{esc(n)}</a></li>' for n, u in ex["fuentes"]) +
                 f"</ul><p>Cifras revisadas: {esc(ex['vigente'])}. Si la norma cambia, actualizamos la calculadora.</p>")
@@ -472,11 +497,17 @@ def render(tpl, key, p, root):
             items.append({"@type": "ListItem", "position": 2, "name": PAISES[ex["pais"]][0], "item": BASE + "pais/" + PAISES[ex["pais"]][2] + "/"})
         items.append({"@type": "ListItem", "position": len(items) + 1, "name": p.get("h1") or p["title"], "item": url})
         ld = [ld, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items}]
+        if ex and ex.get("faq"):
+            ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in ex["faq"]]})
     rep = {"{{TITLE}}": esc(p["title"]), "{{DESC}}": esc(p["desc"]), "{{URL}}": url, "{{VERIFY}}": VERIFY, "{{ADS}}": ads_tag(), "{{BASE}}": BASE,
            "{{NAV}}": nav_html(tpl, key or p.get("calc"), root), "{{ALL}}": all_html(tpl, root),
            "{{LD}}": json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), "{{CALC}}": key or p["calc"],
            "{{ROOT}}": root, "{{H1}}": esc(p["h1"]), "{{INTRO}}": esc(p["intro"]), "{{ARTICLE}}": art,
            "{{CUR}}": PAISES[ex["pais"]][1] if ex else ""}
+    pre = PRE.get(key or p.get("calc"), {})
+    for k in ("t", "d", "big", "bigl", "form", "stats", "tbl", "note"):
+        rep["{{P_" + k.upper() + "}}"] = pre.get(k, "")
     for a, b in rep.items():
         tpl = tpl.replace(a, b)
     return tpl.replace("/*{{EXTRA}}*/", "," + ex["js"] if ex else "")
@@ -486,6 +517,7 @@ def main(out):
     here = os.path.dirname(os.path.abspath(__file__))
     tpl = open(os.path.join(here, "template.html"), encoding="utf-8").read()
     os.makedirs(out, exist_ok=True)
+    prerender({**{k: "EUR" for k in PAGES}, **{k: PAISES[e["pais"]][1] for k, e in EXTRAS.items()}})
     open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(render(tpl, None, HOME, "./"))
     for k, p in {**PAGES, **EXTRAS}.items():
         os.makedirs(os.path.join(out, k), exist_ok=True)

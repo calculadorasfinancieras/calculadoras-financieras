@@ -27,10 +27,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta name="robots" content="index, follow">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:Inter;src:url(/fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url(/fonts/space-grotesk.woff2) format("woff2");font-weight:300 700;font-display:swap}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#000,#f2f2f2);--mute:light-dark(#555,#a6a6a6);--line:light-dark(#e2e2e2,#262626);--field:light-dark(#b8f5d0,#0e1411);--fink:light-dark(#000,#b8f5d0);--a:light-dark(#000,#5d6661);--b:#b8f5d0;--in:light-dark(#fff,#000)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -114,7 +115,7 @@ footer a{color:inherit}
 .doc .cta{background:var(--field);color:var(--fink);border-radius:12px;padding:16px 20px;margin:28px 0}
 .doc .cta p{margin:0 0 6px}
 .glist{list-style:none;padding:0}.glist li{border-top:1px solid var(--line);padding:14px 0}.glist span{color:var(--mute);font-size:15px}
-.art ul{padding-left:20px}.art a{color:inherit}
+.art ul{padding-left:20px}.art details{border-top:1px solid var(--line);padding:12px 0}.art summary{cursor:pointer;font-weight:600}.art details p{margin:8px 0 0}.art a{color:inherit}
 @media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
@@ -139,18 +140,18 @@ footer a{color:inherit}
 
 <section class="calc" id="calc" aria-live="polite">
  <div class="side">
-  <h2 id="t"></h2>
-  <p class="d" id="d"></p>
-  <p class="big" id="big"></p>
-  <p class="bigl" id="bigl"></p>
-  <form id="form" autocomplete="off"></form>
+  <h2 id="t">Salir de deudas</h2>
+  <p class="d" id="d">Plan para pagar tarjetas y préstamos con el método avalancha: primero la deuda más cara.</p>
+  <p class="big" id="big">2 años y 8 meses</p>
+  <p class="bigl" id="bigl">Hasta quedar libre de deudas</p>
+  <form id="form" autocomplete="off"><label>Deuda 1: saldo<div class="f"><input id="in-deudas-s1" name="s1" type="number" inputmode="decimal" step="any" value="3000"><span>€</span></div></label><label>Deuda 1: interés anual<div class="f"><input id="in-deudas-r1" name="r1" type="number" inputmode="decimal" step="any" value="22"><span>%</span></div></label><label>Deuda 1: pago mínimo<div class="f"><input id="in-deudas-c1" name="c1" type="number" inputmode="decimal" step="any" value="90"><span>€</span></div></label><label>Deuda 2: saldo<div class="f"><input id="in-deudas-s2" name="s2" type="number" inputmode="decimal" step="any" value="8000"><span>€</span></div></label><label>Deuda 2: interés anual<div class="f"><input id="in-deudas-r2" name="r2" type="number" inputmode="decimal" step="any" value="9"><span>%</span></div></label><label>Deuda 2: pago mínimo<div class="f"><input id="in-deudas-c2" name="c2" type="number" inputmode="decimal" step="any" value="180"><span>€</span></div></label><label>Deuda 3: saldo<div class="f"><input id="in-deudas-s3" name="s3" type="number" inputmode="decimal" step="any" value="1500"><span>€</span></div></label><label>Deuda 3: interés anual<div class="f"><input id="in-deudas-r3" name="r3" type="number" inputmode="decimal" step="any" value="26"><span>%</span></div></label><label>Deuda 3: pago mínimo<div class="f"><input id="in-deudas-c3" name="c3" type="number" inputmode="decimal" step="any" value="50"><span>€</span></div></label><label>Pago extra mensual<div class="f"><input id="in-deudas-x" name="x" type="number" inputmode="decimal" step="any" value="150"><span>€</span></div></label></form>
   <div class="acts"><button type="button" id="copy">Copiar resumen</button><button type="button" id="reset">Valores de ejemplo</button></div>
  </div>
  <div class="main">
-  <div class="stats" id="stats"></div>
+  <div class="stats" id="stats"><div><small>Intereses que pagarás</small><b>2126 €</b></div><div><small>Solo con los pagos mínimos</small><b>4 años y 5 meses</b></div><div><small>Te ahorras en intereses</small><b>2264 €</b></div></div>
   <div><svg id="chart" role="img" aria-label="Evolución por año"></svg><p id="info">Pasa el cursor o toca una barra para ver el detalle del año.</p></div>
-  <div class="tbl"><table id="tbl"></table></div>
-  <p class="note" id="note"></p>
+  <div class="tbl"><table id="tbl"><thead><tr><th>Año</th><th>Capital pagado</th><th>Intereses</th><th>Deuda pendiente</th></tr></thead><tbody><tr><td>1</td><td>4230 €</td><td>1410 €</td><td>8270 €</td></tr><tr><td>2</td><td>5024 €</td><td>616 €</td><td>3246 €</td></tr><tr><td>3</td><td>3246 €</td><td>100 €</td><td>0 €</td></tr></tbody></table></div>
+  <p class="note" id="note">Método avalancha: pagas el mínimo de todas y destinas el extra a la deuda con el interés más alto. Cuando liquidas una, su pago mínimo se suma al extra. Deja a cero el saldo de las deudas que no tengas.</p>
  </div>
 </section>
 

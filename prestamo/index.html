@@ -27,10 +27,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta name="robots" content="index, follow">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:Inter;src:url(/fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url(/fonts/space-grotesk.woff2) format("woff2");font-weight:300 700;font-display:swap}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#000,#f2f2f2);--mute:light-dark(#555,#a6a6a6);--line:light-dark(#e2e2e2,#262626);--field:light-dark(#b8f5d0,#0e1411);--fink:light-dark(#000,#b8f5d0);--a:light-dark(#000,#5d6661);--b:#b8f5d0;--in:light-dark(#fff,#000)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -114,7 +115,7 @@ footer a{color:inherit}
 .doc .cta{background:var(--field);color:var(--fink);border-radius:12px;padding:16px 20px;margin:28px 0}
 .doc .cta p{margin:0 0 6px}
 .glist{list-style:none;padding:0}.glist li{border-top:1px solid var(--line);padding:14px 0}.glist span{color:var(--mute);font-size:15px}
-.art ul{padding-left:20px}.art a{color:inherit}
+.art ul{padding-left:20px}.art details{border-top:1px solid var(--line);padding:12px 0}.art summary{cursor:pointer;font-weight:600}.art details p{margin:8px 0 0}.art a{color:inherit}
 @media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
@@ -139,18 +140,18 @@ footer a{color:inherit}
 
 <section class="calc" id="calc" aria-live="polite">
  <div class="side">
-  <h2 id="t"></h2>
-  <p class="d" id="d"></p>
-  <p class="big" id="big"></p>
-  <p class="bigl" id="bigl"></p>
-  <form id="form" autocomplete="off"></form>
+  <h2 id="t">Préstamo e hipoteca</h2>
+  <p class="d" id="d">Cuota mensual, intereses totales y cuadro de amortización por el sistema francés.</p>
+  <p class="big" id="big">872,42 €</p>
+  <p class="bigl" id="bigl">Cuota mensual</p>
+  <form id="form" autocomplete="off"><label>Importe del préstamo<div class="f"><input id="in-prestamo-L" name="L" type="number" inputmode="decimal" step="any" value="180000"><span>€</span></div></label><label>Tipo de interés (TIN)<div class="f"><input id="in-prestamo-r" name="r" type="number" inputmode="decimal" step="any" value="3.2"><span>%</span></div></label><label>Plazo<div class="f"><input id="in-prestamo-n" name="n" type="number" inputmode="decimal" step="any" value="25"><span>años</span></div></label><label>Amortización anticipada anual<div class="f"><input id="in-prestamo-x" name="x" type="number" inputmode="decimal" step="any" value="0"><span>€</span></div></label></form>
   <div class="acts"><button type="button" id="copy">Copiar resumen</button><button type="button" id="reset">Valores de ejemplo</button></div>
  </div>
  <div class="main">
-  <div class="stats" id="stats"></div>
+  <div class="stats" id="stats"><div><small>Total pagado</small><b>261.727 €</b></div><div><small>Intereses totales</small><b>81.727 €</b></div><div><small>Préstamo liquidado en</small><b>25 años</b></div></div>
   <div><svg id="chart" role="img" aria-label="Evolución por año"></svg><p id="info">Pasa el cursor o toca una barra para ver el detalle del año.</p></div>
-  <div class="tbl"><table id="tbl"></table></div>
-  <p class="note" id="note"></p>
+  <div class="tbl"><table id="tbl"><thead><tr><th>Año</th><th>Capital amortizado</th><th>Intereses</th><th>Pendiente</th></tr></thead><tbody><tr><td>1</td><td>4779 €</td><td>5690 €</td><td>175.221 €</td></tr><tr><td>2</td><td>4934 €</td><td>5535 €</td><td>170.287 €</td></tr><tr><td>3</td><td>5094 €</td><td>5375 €</td><td>165.193 €</td></tr><tr><td>4</td><td>5260 €</td><td>5209 €</td><td>159.934 €</td></tr><tr><td>5</td><td>5430 €</td><td>5039 €</td><td>154.503 €</td></tr><tr><td>6</td><td>5607 €</td><td>4862 €</td><td>148.896 €</td></tr><tr><td>7</td><td>5789 €</td><td>4680 €</td><td>143.108 €</td></tr><tr><td>8</td><td>5977 €</td><td>4492 €</td><td>137.131 €</td></tr><tr><td>9</td><td>6171 €</td><td>4298 €</td><td>130.960 €</td></tr><tr><td>10</td><td>6371 €</td><td>4098 €</td><td>124.589 €</td></tr><tr><td>11</td><td>6578 €</td><td>3891 €</td><td>118.011 €</td></tr><tr><td>12</td><td>6792 €</td><td>3677 €</td><td>111.219 €</td></tr><tr><td>13</td><td>7012 €</td><td>3457 €</td><td>104.207 €</td></tr><tr><td>14</td><td>7240 €</td><td>3229 €</td><td>96.967 €</td></tr><tr><td>15</td><td>7475 €</td><td>2994 €</td><td>89.491 €</td></tr><tr><td>16</td><td>7718 €</td><td>2751 €</td><td>81.774 €</td></tr><tr><td>17</td><td>7969 €</td><td>2501 €</td><td>73.805 €</td></tr><tr><td>18</td><td>8227 €</td><td>2242 €</td><td>65.578 €</td></tr><tr><td>19</td><td>8494 €</td><td>1975 €</td><td>57.083 €</td></tr><tr><td>20</td><td>8770 €</td><td>1699 €</td><td>48.313 €</td></tr><tr><td>21</td><td>9055 €</td><td>1414 €</td><td>39.258 €</td></tr><tr><td>22</td><td>9349 €</td><td>1120 €</td><td>29.909 €</td></tr><tr><td>23</td><td>9653 €</td><td>816 €</td><td>20.256 €</td></tr><tr><td>24</td><td>9966 €</td><td>503 €</td><td>10.290 €</td></tr><tr><td>25</td><td>10.290 €</td><td>179 €</td><td>0 €</td></tr></tbody></table></div>
+  <p class="note" id="note">Por cada 100 € prestados devuelves 145,40 €. Prueba a añadir una amortización anticipada anual para ver cuánto ahorras.</p>
  </div>
 </section>
 

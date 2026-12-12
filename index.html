@@ -27,10 +27,11 @@
 <link rel="icon" href="./favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
 <meta name="robots" content="index, follow">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:Inter;src:url(/fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url(/fonts/space-grotesk.woff2) format("woff2");font-weight:300 700;font-display:swap}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#000,#f2f2f2);--mute:light-dark(#555,#a6a6a6);--line:light-dark(#e2e2e2,#262626);--field:light-dark(#b8f5d0,#0e1411);--fink:light-dark(#000,#b8f5d0);--a:light-dark(#000,#5d6661);--b:#b8f5d0;--in:light-dark(#fff,#000)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -114,7 +115,7 @@ footer a{color:inherit}
 .doc .cta{background:var(--field);color:var(--fink);border-radius:12px;padding:16px 20px;margin:28px 0}
 .doc .cta p{margin:0 0 6px}
 .glist{list-style:none;padding:0}.glist li{border-top:1px solid var(--line);padding:14px 0}.glist span{color:var(--mute);font-size:15px}
-.art ul{padding-left:20px}.art a{color:inherit}
+.art ul{padding-left:20px}.art details{border-top:1px solid var(--line);padding:12px 0}.art summary{cursor:pointer;font-weight:600}.art details p{margin:8px 0 0}.art a{color:inherit}
 @media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
@@ -139,18 +140,18 @@ footer a{color:inherit}
 
 <section class="calc" id="calc" aria-live="polite">
  <div class="side">
-  <h2 id="t"></h2>
-  <p class="d" id="d"></p>
-  <p class="big" id="big"></p>
-  <p class="bigl" id="bigl"></p>
-  <form id="form" autocomplete="off"></form>
+  <h2 id="t">Interés compuesto</h2>
+  <p class="d" id="d">Cuánto crece tu dinero con aportaciones periódicas y reinversión de los intereses.</p>
+  <p class="big" id="big">219.269 €</p>
+  <p class="bigl" id="bigl">Saldo final dentro de 25 años</p>
+  <form id="form" autocomplete="off"><label>Capital inicial<div class="f"><input id="in-interes-compuesto-p" name="p" type="number" inputmode="decimal" step="any" value="10000"><span>€</span></div></label><label>Aportación mensual<div class="f"><input id="in-interes-compuesto-c" name="c" type="number" inputmode="decimal" step="any" value="200"><span>€</span></div></label><label>Rentabilidad anual<div class="f"><input id="in-interes-compuesto-r" name="r" type="number" inputmode="decimal" step="any" value="7"><span>%</span></div></label><label>Plazo<div class="f"><input id="in-interes-compuesto-n" name="n" type="number" inputmode="decimal" step="any" value="25"><span>años</span></div></label><label>Subida anual de la aportación<div class="f"><input id="in-interes-compuesto-g" name="g" type="number" inputmode="decimal" step="any" value="0"><span>%</span></div></label><label>Inflación estimada<div class="f"><input id="in-interes-compuesto-inf" name="inf" type="number" inputmode="decimal" step="any" value="2.5"><span>%</span></div></label></form>
   <div class="acts"><button type="button" id="copy">Copiar resumen</button><button type="button" id="reset">Valores de ejemplo</button></div>
  </div>
  <div class="main">
-  <div class="stats" id="stats"></div>
+  <div class="stats" id="stats"><div><small>Total aportado</small><b>70.000 €</b></div><div><small>Intereses generados</small><b>149.269 €</b></div><div><small>En dinero de hoy</small><b>118.271 €</b></div></div>
   <div><svg id="chart" role="img" aria-label="Evolución por año"></svg><p id="info">Pasa el cursor o toca una barra para ver el detalle del año.</p></div>
-  <div class="tbl"><table id="tbl"></table></div>
-  <p class="note" id="note"></p>
+  <div class="tbl"><table id="tbl"><thead><tr><th>Año</th><th>Aportado</th><th>Intereses</th><th>Saldo</th></tr></thead><tbody><tr><td>1</td><td>12.400 €</td><td>801 €</td><td>13.201 €</td></tr><tr><td>2</td><td>14.800 €</td><td>1834 €</td><td>16.634 €</td></tr><tr><td>3</td><td>17.200 €</td><td>3115 €</td><td>20.315 €</td></tr><tr><td>4</td><td>19.600 €</td><td>4662 €</td><td>24.262 €</td></tr><tr><td>5</td><td>22.000 €</td><td>6495 €</td><td>28.495 €</td></tr><tr><td>6</td><td>24.400 €</td><td>8633 €</td><td>33.033 €</td></tr><tr><td>7</td><td>26.800 €</td><td>11.100 €</td><td>37.900 €</td></tr><tr><td>8</td><td>29.200 €</td><td>13.918 €</td><td>43.118 €</td></tr><tr><td>9</td><td>31.600 €</td><td>17.114 €</td><td>48.714 €</td></tr><tr><td>10</td><td>34.000 €</td><td>20.714 €</td><td>54.714 €</td></tr><tr><td>11</td><td>36.400 €</td><td>24.747 €</td><td>61.147 €</td></tr><tr><td>12</td><td>38.800 €</td><td>29.246 €</td><td>68.046 €</td></tr><tr><td>13</td><td>41.200 €</td><td>34.244 €</td><td>75.444 €</td></tr><tr><td>14</td><td>43.600 €</td><td>39.776 €</td><td>83.376 €</td></tr><tr><td>15</td><td>46.000 €</td><td>45.882 €</td><td>91.882 €</td></tr><tr><td>16</td><td>48.400 €</td><td>52.603 €</td><td>101.003 €</td></tr><tr><td>17</td><td>50.800 €</td><td>59.983 €</td><td>110.783 €</td></tr><tr><td>18</td><td>53.200 €</td><td>68.070 €</td><td>121.270 €</td></tr><tr><td>19</td><td>55.600 €</td><td>76.915 €</td><td>132.515 €</td></tr><tr><td>20</td><td>58.000 €</td><td>86.573 €</td><td>144.573 €</td></tr><tr><td>21</td><td>60.400 €</td><td>97.102 €</td><td>157.502 €</td></tr><tr><td>22</td><td>62.800 €</td><td>108.567 €</td><td>171.367 €</td></tr><tr><td>23</td><td>65.200 €</td><td>121.033 €</td><td>186.233 €</td></tr><tr><td>24</td><td>67.600 €</td><td>134.575 €</td><td>202.175 €</td></tr><tr><td>25</td><td>70.000 €</td><td>149.269 €</td><td>219.269 €</td></tr></tbody></table></div>
+  <p class="note" id="note">Los intereses suponen el 68 % del saldo final. El valor en dinero de hoy descuenta una inflación del 2,5 % anual.</p>
  </div>
 </section>
 

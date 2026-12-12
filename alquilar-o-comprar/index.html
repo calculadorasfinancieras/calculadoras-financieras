@@ -27,10 +27,11 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta name="robots" content="index, follow">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:Inter;src:url(/fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url(/fonts/space-grotesk.woff2) format("woff2");font-weight:300 700;font-display:swap}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#000,#f2f2f2);--mute:light-dark(#555,#a6a6a6);--line:light-dark(#e2e2e2,#262626);--field:light-dark(#b8f5d0,#0e1411);--fink:light-dark(#000,#b8f5d0);--a:light-dark(#000,#5d6661);--b:#b8f5d0;--in:light-dark(#fff,#000)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -114,7 +115,7 @@ footer a{color:inherit}
 .doc .cta{background:var(--field);color:var(--fink);border-radius:12px;padding:16px 20px;margin:28px 0}
 .doc .cta p{margin:0 0 6px}
 .glist{list-style:none;padding:0}.glist li{border-top:1px solid var(--line);padding:14px 0}.glist span{color:var(--mute);font-size:15px}
-.art ul{padding-left:20px}.art a{color:inherit}
+.art ul{padding-left:20px}.art details{border-top:1px solid var(--line);padding:12px 0}.art summary{cursor:pointer;font-weight:600}.art details p{margin:8px 0 0}.art a{color:inherit}
 @media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
@@ -139,18 +140,18 @@ footer a{color:inherit}
 
 <section class="calc" id="calc" aria-live="polite">
  <div class="side">
-  <h2 id="t"></h2>
-  <p class="d" id="d"></p>
-  <p class="big" id="big"></p>
-  <p class="bigl" id="bigl"></p>
-  <form id="form" autocomplete="off"></form>
+  <h2 id="t">Alquilar o comprar</h2>
+  <p class="d" id="d">Compara tu patrimonio a largo plazo si compras una vivienda o si alquilas e inviertes la diferencia.</p>
+  <p class="big" id="big">Comprar</p>
+  <p class="bigl" id="bigl">Sale mejor a 20 años, por 133.127 €</p>
+  <form id="form" autocomplete="off"><label>Precio de la vivienda<div class="f"><input id="in-alquilar-o-comprar-P" name="P" type="number" inputmode="decimal" step="any" value="250000"><span>€</span></div></label><label>Alquiler mensual equivalente<div class="f"><input id="in-alquilar-o-comprar-alq" name="alq" type="number" inputmode="decimal" step="any" value="950"><span>€</span></div></label><label>Subida anual del alquiler<div class="f"><input id="in-alquilar-o-comprar-sa" name="sa" type="number" inputmode="decimal" step="any" value="3"><span>%</span></div></label><label>Revalorización anual de la vivienda<div class="f"><input id="in-alquilar-o-comprar-rev" name="rev" type="number" inputmode="decimal" step="any" value="2"><span>%</span></div></label><label>Entrada<div class="f"><input id="in-alquilar-o-comprar-ent" name="ent" type="number" inputmode="decimal" step="any" value="20"><span>%</span></div></label><label>Impuestos y gastos de compra<div class="f"><input id="in-alquilar-o-comprar-gc" name="gc" type="number" inputmode="decimal" step="any" value="10"><span>%</span></div></label><label>Interés de la hipoteca<div class="f"><input id="in-alquilar-o-comprar-r" name="r" type="number" inputmode="decimal" step="any" value="3"><span>%</span></div></label><label>Plazo de la hipoteca<div class="f"><input id="in-alquilar-o-comprar-plz" name="plz" type="number" inputmode="decimal" step="any" value="30"><span>años</span></div></label><label>Gastos anuales del propietario<div class="f"><input id="in-alquilar-o-comprar-gp" name="gp" type="number" inputmode="decimal" step="any" value="1"><span>%</span></div></label><label>Rentabilidad de invertir<div class="f"><input id="in-alquilar-o-comprar-inv" name="inv" type="number" inputmode="decimal" step="any" value="5"><span>%</span></div></label><label>Años a comparar<div class="f"><input id="in-alquilar-o-comprar-n" name="n" type="number" inputmode="decimal" step="any" value="20"><span>años</span></div></label></form>
   <div class="acts"><button type="button" id="copy">Copiar resumen</button><button type="button" id="reset">Valores de ejemplo</button></div>
  </div>
  <div class="main">
-  <div class="stats" id="stats"></div>
+  <div class="stats" id="stats"><div><small>Patrimonio comprando</small><b>284.163 €</b></div><div><small>Patrimonio alquilando e invirtiendo</small><b>151.036 €</b></div><div><small>Cuota de la hipoteca</small><b>843,21 €</b></div></div>
   <div><svg id="chart" role="img" aria-label="Evolución por año"></svg><p id="info">Pasa el cursor o toca una barra para ver el detalle del año.</p></div>
-  <div class="tbl"><table id="tbl"></table></div>
-  <p class="note" id="note"></p>
+  <div class="tbl"><table id="tbl"><thead><tr><th>Año</th><th>Comprando</th><th>Alquilando</th><th>Diferencia</th></tr></thead><tbody><tr><td>1</td><td>59.176 €</td><td>80.084 €</td><td>-20.908 €</td></tr><tr><td>2</td><td>68.578 €</td><td>85.129 €</td><td>-16.551 €</td></tr><tr><td>3</td><td>78.214 €</td><td>90.124 €</td><td>-11.911 €</td></tr><tr><td>4</td><td>88.088 €</td><td>95.057 €</td><td>-6969 €</td></tr><tr><td>5</td><td>98.207 €</td><td>99.914 €</td><td>-1706 €</td></tr><tr><td>6</td><td>108.578 €</td><td>104.681 €</td><td>3897 €</td></tr><tr><td>7</td><td>119.207 €</td><td>109.343 €</td><td>9865 €</td></tr><tr><td>8</td><td>130.101 €</td><td>113.882 €</td><td>16.218 €</td></tr><tr><td>9</td><td>141.265 €</td><td>118.283 €</td><td>22.983 €</td></tr><tr><td>10</td><td>152.709 €</td><td>122.525 €</td><td>30.184 €</td></tr><tr><td>11</td><td>164.438 €</td><td>126.589 €</td><td>37.849 €</td></tr><tr><td>12</td><td>176.461 €</td><td>130.453 €</td><td>46.008 €</td></tr><tr><td>13</td><td>188.784 €</td><td>134.094 €</td><td>54.691 €</td></tr><tr><td>14</td><td>201.417 €</td><td>137.487 €</td><td>63.930 €</td></tr><tr><td>15</td><td>214.366 €</td><td>140.606 €</td><td>73.760 €</td></tr><tr><td>16</td><td>227.640 €</td><td>143.422 €</td><td>84.218 €</td></tr><tr><td>17</td><td>241.248 €</td><td>145.906 €</td><td>95.342 €</td></tr><tr><td>18</td><td>255.199 €</td><td>148.027 €</td><td>107.172 €</td></tr><tr><td>19</td><td>269.500 €</td><td>149.748 €</td><td>119.752 €</td></tr><tr><td>20</td><td>284.163 €</td><td>151.036 €</td><td>133.127 €</td></tr></tbody></table></div>
+  <p class="note" id="note">Comprando: valor de la vivienda menos la hipoteca pendiente. Alquilando: inviertes la entrada y los gastos de compra, y cada mes la diferencia entre lo que pagarías como propietario (cuota y gastos) y el alquiler. La barra verde muestra la ventaja de la opción que va por delante cada año.</p>
  </div>
 </section>
 
