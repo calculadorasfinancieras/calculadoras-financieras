@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /src/
 
-Sitemap: https://calculadorasfinancieras.github.io/calculadoras-financieras/sitemap.xml
+Sitemap: https://calculadoradefinanzas.com/sitemap.xml

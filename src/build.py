@@ -6,7 +6,7 @@ Edita los textos de PAGES y vuelve a ejecutar.
 """
 import html, json, os, sys, datetime
 
-BASE = "https://calculadorasfinancieras.github.io/calculadoras-financieras/"
+BASE = "https://calculadoradefinanzas.com/"
 VERIFY = '<meta name="google-site-verification" content="VNfVg-lLTxWsKZvLGAZRYpInCeOtVbYJbSjNbuJ-lYA">'
 SITE = "Calculadoras financieras"
 
