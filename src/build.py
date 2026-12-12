@@ -13,9 +13,9 @@ SITE = "Calculadoras financieras"
 HOME = {
  "calc": "interes-compuesto",
  "title": "Calculadoras financieras gratis: interés compuesto, hipoteca y ahorro",
- "desc": "Calculadoras financieras gratis y sin registro: interés compuesto, hipoteca y préstamos, objetivo de ahorro, jubilación, inflación, rentabilidad (CAGR) y comisiones. Con gráfico y tabla año a año.",
+ "desc": "Calculadoras financieras gratis y sin registro: interés compuesto, hipoteca, alquilar o comprar, depósitos y TAE, salir de deudas, ahorro, jubilación, inflación y rentabilidad. Con gráfico y tabla.",
  "h1": "Haz los números antes de decidir",
- "intro": "Siete calculadoras para ahorrar, invertir, pedir prestado y planificar tu jubilación. Cambia cualquier dato y el resultado, el gráfico y la tabla se actualizan al instante.",
+ "intro": "Calculadoras gratis para ahorrar, invertir, comprar vivienda, salir de deudas y planificar tu jubilación. Cambia cualquier dato y el resultado, el gráfico y la tabla se actualizan al instante.",
  "art": [
   ("Calculadoras financieras gratis y sin registro",
    "Aquí puedes calcular cuánto crecerán tus ahorros con el interés compuesto, qué cuota pagarás por una hipoteca, cuánto tienes que ahorrar al mes para una meta o cuántos años te faltan para la independencia financiera. Todo se calcula en tu navegador: no pedimos datos personales y no guardamos nada en ningún servidor."),
@@ -107,6 +107,58 @@ PAGES = {
     "La comisión de gestión se cobra cada año sobre todo tu patrimonio, no sobre las ganancias. Además, el dinero que pagas deja de generar rentabilidad compuesta, así que el coste crece con el tiempo."),
    ("¿Qué comisión es razonable?",
     "Los fondos indexados suelen cobrar entre un 0,1 % y un 0,5 % anual; muchos fondos de gestión activa y planes de pensiones, entre un 1,5 % y un 2 %. Busca en el folleto el gasto corriente o TER, que incluye todas las comisiones del fondo."),
+  ]},
+ "cuanta-hipoteca": {
+  "title": "¿Cuánta hipoteca puedo pagar? Calculadora según tu sueldo",
+  "desc": "Calcula el precio máximo de vivienda y la hipoteca que puedes pagar según tus ingresos, tus ahorros y el porcentaje que financia el banco.",
+  "h1": "¿Cuánta hipoteca puedo pagar?",
+  "intro": "Calcula qué precio de vivienda te puedes permitir con tus ingresos y tus ahorros, antes de ir al banco.",
+  "art": [
+   ("¿Cuánto me prestará el banco?",
+    "Los bancos suelen exigir que la cuota de todas tus deudas no supere entre el 30 % y el 35 % de tus ingresos netos, y en vivienda habitual financian como máximo el 80 % del precio de tasación. El resto, la entrada, lo tienes que poner tú."),
+   ("No te olvides de los gastos de compra",
+    "Además de la entrada hay que pagar impuestos (en España, el ITP en vivienda usada o el IVA y AJD en obra nueva), notaría, registro y gestoría. En España suelen sumar entre un 10 % y un 12 % del precio según la comunidad autónoma; en otros países el porcentaje cambia."),
+   ("Qué te limita: ingresos o ahorros",
+    "La calculadora calcula dos precios máximos: el que permite tu cuota y el que permiten tus ahorros para la entrada y los gastos. El precio que puedes pagar es el menor de los dos, y te dice cuál de ellos te está frenando."),
+  ]},
+ "alquilar-o-comprar": {
+  "title": "¿Alquilar o comprar vivienda? Calculadora comparativa",
+  "desc": "Compara si te sale mejor comprar una vivienda o alquilar e invertir la diferencia. Patrimonio año a año con revalorización, hipoteca y gastos.",
+  "h1": "¿Alquilar o comprar vivienda?",
+  "intro": "Compara tu patrimonio dentro de unos años si compras o si alquilas e inviertes el dinero que no gastas en la compra.",
+  "art": [
+   ("Cómo se hace la comparación",
+    "Si compras, tu patrimonio es el valor de la vivienda menos lo que te queda de hipoteca. Si alquilas, la comparación es justa solo si inviertes la entrada, los gastos de compra y la diferencia mensual entre lo que pagarías como propietario y el alquiler. Eso es lo que simula esta calculadora."),
+   ("Qué datos pesan más",
+    "La revalorización de la vivienda, la rentabilidad de tus inversiones y la subida del alquiler deciden casi siempre el resultado. Prueba escenarios prudentes y optimistas. Para plazos cortos, de menos de 5 a 7 años, los gastos de compra suelen hacer que alquilar salga mejor."),
+   ("Lo que no se mide en euros",
+    "Comprar da estabilidad y libertad para reformar; alquilar da flexibilidad para mudarte por trabajo o familia. Usa el resultado como una pieza más de la decisión."),
+  ]},
+ "deposito": {
+  "title": "Calculadora de depósitos a plazo fijo y TAE",
+  "desc": "Calcula los intereses de un depósito a plazo fijo o cuenta remunerada, la TAE a partir del TIN y los intereses netos después de la retención.",
+  "h1": "Calculadora de depósitos y TAE",
+  "intro": "Calcula cuánto te pagará un depósito o una cuenta remunerada, en bruto y en neto.",
+  "art": [
+   ("Diferencia entre TIN y TAE",
+    "El TIN es el tipo de interés que te paga el banco. La TAE tiene en cuenta cuántas veces al año te pagan los intereses y permite comparar productos: TAE = (1 + TIN/n)^n − 1, donde n es el número de pagos al año."),
+   ("¿Cuánto se paga a Hacienda?",
+    "En España los intereses son rendimientos del capital mobiliario. El banco retiene un 19 % al pagarlos y después, en la declaración de la renta, tributan en la base del ahorro: 19 % hasta 6.000 €, y más a partir de ahí. Ajusta la retención si vives en otro país."),
+   ("¿Están garantizados?",
+    "En la Unión Europea los depósitos están cubiertos por el fondo de garantía hasta 100.000 € por titular y entidad. Comprueba en qué país está registrado el banco."),
+  ]},
+ "deudas": {
+  "title": "Calculadora para salir de deudas: método avalancha",
+  "desc": "Crea un plan para pagar tarjetas de crédito y préstamos. Calcula cuándo quedarás libre de deudas y cuántos intereses ahorras pagando un extra cada mes.",
+  "h1": "Calculadora para salir de deudas",
+  "intro": "Introduce tus deudas y lo que puedes pagar de más cada mes, y descubre cuándo estarás libre de ellas.",
+  "art": [
+   ("Qué es el método avalancha",
+    "Pagas el mínimo de todas tus deudas y todo el dinero extra va a la que tiene el interés más alto. Cuando la liquidas, su pago mínimo se suma al extra para atacar la siguiente. Es el método con el que menos intereses pagas."),
+   ("¿Y el método bola de nieve?",
+    "La bola de nieve empieza por la deuda más pequeña, no por la más cara. Pagas algo más de intereses, pero ver desaparecer deudas pronto ayuda a mantener la motivación. Si te cuesta ser constante, puede ser buena opción."),
+   ("Cuidado con los pagos mínimos",
+    "Con tarjetas revolving o de pago aplazado, pagar solo el mínimo puede alargar la deuda durante años. Compara en la calculadora el plazo con y sin pago extra."),
   ]},
 }
 

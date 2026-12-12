@@ -94,7 +94,7 @@ footer p{margin:0 0 6px;max-width:80ch}
  <div class="wrap">
   <a class="brand" href="{{ROOT}}">Calculadoras financieras</a>
   <label class="cur">Moneda
-   <select id="cur"><option value="EUR">Euro (€)</option><option value="USD">Dólar (US$)</option><option value="MXN">Peso mexicano</option><option value="COP">Peso colombiano</option><option value="ARS">Peso argentino</option><option value="CLP">Peso chileno</option><option value="PEN">Sol peruano</option><option value="GBP">Libra (£)</option></select>
+   <select id="cur"><option value="EUR">Euro (€)</option><option value="USD">Dólar (US$)</option><option value="MXN">Peso mexicano</option><option value="COP">Peso colombiano</option><option value="ARS">Peso argentino</option><option value="CLP">Peso chileno</option><option value="PEN">Sol peruano</option><option value="UYU">Peso uruguayo</option><option value="DOP">Peso dominicano</option><option value="GTQ">Quetzal</option><option value="BOB">Boliviano</option><option value="PYG">Guaraní</option><option value="CRC">Colón costarricense</option><option value="GBP">Libra (£)</option></select>
   </label>
  </div>
 </header>
@@ -161,6 +161,7 @@ footer p{margin:0 0 6px;max-width:80ch}
 {
 const $=s=>document.querySelector(s);
 let cur='EUR',vals={};
+{const g=(navigator.language||'').split('-')[1]||'';cur={MX:'MXN',CO:'COP',AR:'ARS',CL:'CLP',PE:'PEN',US:'USD',GB:'GBP',UY:'UYU',DO:'DOP',GT:'GTQ',BO:'BOB',PY:'PYG',CR:'CRC'}[g.toUpperCase()]||'EUR'}
 try{const s=JSON.parse(localStorage.getItem('calcfin-v1')||'{}');cur=s.cur||cur;vals=s.vals||{}}catch(e){}
 const nf=(d)=>new Intl.NumberFormat('es-ES',{style:'currency',currency:cur,maximumFractionDigits:d,minimumFractionDigits:d});
 const fm=x=>nf(0).format(x), fm2=x=>nf(2).format(x);
@@ -184,7 +185,7 @@ const C=[
   return{big:fm(b),bigl:`Saldo final dentro de ${n} años`,
    stats:[['Total aportado',fm(ap)],['Intereses generados',fm(int)],['En dinero de hoy',fm(b/(1+v.inf/100)**n)]],
    chart:rowsChart(rows,'Aportado','Intereses'),head:['Año','Aportado','Intereses','Saldo'],rows,
-   note:`Los intereses suponen el ${pc(int/b,0)} del saldo final. El valor en dinero de hoy descuenta una inflación del ${v.inf} % anual.`}}},
+   note:`Los intereses suponen el ${pc(int/b,0)} del saldo final. El valor en dinero de hoy descuenta una inflación del ${String(v.inf).replace(".",",")} % anual.`}}},
 {id:'prestamo',name:'Préstamo e hipoteca',desc:'Cuota mensual, intereses totales y cuadro de amortización por el sistema francés.',
  f:[['L','Importe del préstamo',180000,'$'],['r','Tipo de interés (TIN)',3.2,'%'],['n','Plazo',25,'años'],['x','Amortización anticipada anual',0,'$']],
  run(v){const n=yrs(v.n),N=n*12,i=v.r/1200,q=i?v.L*i/(1-(1+i)**-N):v.L/N;let bal=v.L,rows=[],ti=0,tp=0,end=n;
@@ -215,9 +216,9 @@ const C=[
  f:[['x','Cantidad',1000,'$'],['pi','Inflación anual',3,'%'],['n','Plazo',20,'años']],
  run(v){const n=yrs(v.n),k=1+v.pi/100,rows=[];for(let y=1;y<=n;y++){const r=v.x/k**y;rows.push([y,r,v.x-r,v.x*k**y])}const [,real,,cost]=rows.at(-1);
   return{big:fm(real),bigl:`Lo que podrás comprar con ${fm(v.x)} dentro de ${n} años`,
-   stats:[['Pérdida de poder adquisitivo',pc(1-real/v.x,1)],['Para comprar lo mismo necesitarás',fm(cost)],['Rentabilidad mínima para no perder',`${v.pi} %`]],
+   stats:[['Pérdida de poder adquisitivo',pc(1-real/v.x,1)],['Para comprar lo mismo necesitarás',fm(cost)],['Rentabilidad mínima para no perder',`${String(v.pi).replace(".",",")} %`]],
    chart:rowsChart(rows,'Valor real','Pérdida'),head:['Año','Valor real','Pérdida','Coste equivalente'],rows,
-   note:`Con una inflación del ${v.pi} % los precios se duplican en unos ${(72/Math.max(.1,v.pi)).toFixed(0)} años (regla del 72).`}}},
+   note:`Con una inflación del ${String(v.pi).replace(".",",")} % los precios se duplican en unos ${(72/Math.max(.1,v.pi)).toFixed(0)} años (regla del 72).`}}},
 {id:'rentabilidad',name:'Rentabilidad y CAGR',desc:'Rentabilidad total y anual compuesta de una inversión que ya has hecho.',
  f:[['a','Inversión inicial',10000,'$'],['b','Valor actual o de venta',16500,'$'],['d','Dividendos o intereses cobrados',600,'$'],['n','Años invertido',5,'años']],
  run(v){const n=Math.max(.1,v.n),t=v.b+v.d,g=(t/v.a)**(1/n)-1,roi=(t-v.a)/v.a,rows=[];
@@ -232,7 +233,50 @@ const C=[
   return{big:fm(gap),bigl:`Lo que te cuestan las comisiones en ${n} años`,
    stats:[['Saldo sin comisiones',fm(gross)],['Saldo con comisiones',fm(net)],['Parte del resultado perdida',pc(gap/gross,1)]],
    chart:rowsChart(rows,'Tu saldo','Comisiones'),head:['Año','Con comisiones','Coste acumulado','Sin comisiones'],rows,
-   note:'Compara la comisión de un fondo indexado (0,1–0,5 %) con la de un fondo de gestión activa (1,5–2 %): la diferencia es enorme a 30 años.'}}}
+   note:'Compara la comisión de un fondo indexado (0,1–0,5 %) con la de un fondo de gestión activa (1,5–2 %): la diferencia es enorme a 30 años.'}}},
+{id:'cuanta-hipoteca',name:'¿Cuánta hipoteca puedo pagar?',desc:'El precio máximo de vivienda que puedes permitirte según tus ingresos y tus ahorros.',
+ f:[['ing','Ingresos netos mensuales del hogar',2800,'$'],['deu','Otras deudas mensuales',0,'$'],['esf','Esfuerzo máximo sobre ingresos',30,'%'],['ah','Ahorros disponibles',45000,'$'],['fin','Financiación máxima del banco',80,'%'],['gc','Impuestos y gastos de compra',10,'%'],['r','Tipo de interés',3,'%'],['n','Plazo',30,'años']],
+ run(v){const n=yrs(v.n),N=n*12,i=v.r/1200,q=Math.max(0,v.ing*v.esf/100-v.deu),L=i?q*(1-(1+i)**-N)/i:q*N,fin=Math.max(1,Math.min(100,v.fin))/100;
+  const pI=L/fin,pS=v.ah/Math.max(.01,1-fin+v.gc/100),price=Math.min(pI,pS),loan=price*fin,need=price*(1-fin+v.gc/100);
+  const qq=i?loan*i/(1-(1+i)**-N):loan/N;let bal=loan,rows=[];
+  for(let y=1;y<=n;y++){let ii=0,cc=0;for(let m=0;m<12;m++){const it=bal*i;ii+=it;cc+=qq-it;bal-=qq-it}rows.push([y,cc,ii,Math.max(0,bal)])}
+  return{big:fm(price),bigl:'Precio máximo de vivienda',
+   stats:[['Cuota mensual',fm2(qq)],['Hipoteca',fm(loan)],['Ahorro necesario (entrada y gastos)',fm(need)]],
+   chart:{L:rows.map(r=>r[0]),A:rows.map(r=>r[1]),B:rows.map(r=>r[2]),an:'Capital',bn:'Intereses'},head:['Año','Capital amortizado','Intereses','Pendiente'],rows,
+   note:pI<pS?`Te limitan los ingresos: con tus ahorros podrías aspirar a ${fm(pS)}, pero la cuota superaría el ${String(v.esf).replace(".",",")} % de tus ingresos.`:`Te limitan los ahorros: tus ingresos permitirían una vivienda de hasta ${fm(pI)}, pero necesitas la entrada y los gastos de compra en efectivo.`}}},
+{id:'alquilar-o-comprar',name:'Alquilar o comprar',desc:'Compara tu patrimonio a largo plazo si compras una vivienda o si alquilas e inviertes la diferencia.',
+ f:[['P','Precio de la vivienda',250000,'$'],['alq','Alquiler mensual equivalente',950,'$'],['sa','Subida anual del alquiler',3,'%'],['rev','Revalorización anual de la vivienda',2,'%'],['ent','Entrada',20,'%'],['gc','Impuestos y gastos de compra',10,'%'],['r','Interés de la hipoteca',3,'%'],['plz','Plazo de la hipoteca',30,'años'],['gp','Gastos anuales del propietario',1,'%'],['inv','Rentabilidad de invertir',5,'%'],['n','Años a comparar',20,'años']],
+ run(v){const n=yrs(v.n),N=yrs(v.plz)*12,i=v.r/1200,loan=v.P*(1-v.ent/100),q=i?loan*i/(1-(1+i)**-N):loan/N,ri=v.inv/1200;
+  let bal=loan,port=v.P*(v.ent+v.gc)/100,rent=v.alq,rows=[],m=0;
+  for(let y=1;y<=n;y++){const hv=v.P*(1+v.rev/100)**(y-1);for(let k=0;k<12;k++,m++){const pay=m<N?q:0;if(m<N){bal-=pay-bal*i}const own=pay+hv*v.gp/1200;port=port*(1+ri)+(own-rent)}
+   rent*=1+v.sa/100;const eq=v.P*(1+v.rev/100)**y-Math.max(0,bal);rows.push([y,eq,port,eq-port])}
+  const [,eq,pt,d]=rows.at(-1),buy=d>=0;
+  return{big:buy?'Comprar':'Alquilar',bigl:`Sale mejor a ${n} años, por ${fm(Math.abs(d))}`,
+   stats:[['Patrimonio comprando',fm(eq)],['Patrimonio alquilando e invirtiendo',fm(pt)],['Cuota de la hipoteca',fm2(q)]],
+   chart:{L:rows.map(r=>r[0]),A:rows.map(r=>Math.max(0,Math.min(r[1],r[2]))),B:rows.map(r=>Math.abs(r[3])),an:'Patrimonio',bn:'Diferencia'},head:['Año','Comprando','Alquilando','Diferencia'],rows,
+   note:'Comprando: valor de la vivienda menos la hipoteca pendiente. Alquilando: inviertes la entrada y los gastos de compra, y cada mes la diferencia entre lo que pagarías como propietario (cuota y gastos) y el alquiler. La barra verde muestra la ventaja de la opción que va por delante cada año.'}}},
+{id:'deposito',name:'Depósito y TAE',desc:'Intereses de un depósito a plazo fijo o cuenta remunerada, TAE y retención fiscal.',
+ f:[['P','Capital',10000,'$'],['tin','Tipo nominal (TIN)',2.5,'%'],['m','Plazo',12,'meses'],['k','Pagos de intereses al año',1,'veces'],['ret','Retención fiscal',19,'%']],
+ run(v){const M=Math.max(1,Math.min(120,Math.round(v.m))),k=Math.max(1,Math.min(12,Math.round(v.k))),tae=(1+v.tin/100/k)**k-1,rows=[];
+  for(let j=1;j<=M;j++){const b=v.P*v.tin/100*j/12;rows.push([j,v.P,b,v.P+b])}const br=rows.at(-1)[2],net=br*(1-v.ret/100);
+  return{big:fm2(net),bigl:`Intereses netos en ${M} meses`,
+   stats:[['TAE',pc(tae)],['Intereses brutos',fm2(br)],['Retención',fm2(br-net)]],
+   chart:{L:rows.map(r=>r[0]),A:rows.map(r=>r[1]),B:rows.map(r=>r[2]),an:'Capital',bn:'Intereses'},head:['Mes','Capital','Intereses brutos','Total'],rows,
+   note:'En España los intereses tributan en la base del ahorro y el banco retiene un 19 % a cuenta; en otros países cambia el porcentaje. La TAE supone que reinviertes los intereses que te pagan durante el año.'}}},
+{id:'deudas',name:'Salir de deudas',desc:'Plan para pagar tarjetas y préstamos con el método avalancha: primero la deuda más cara.',
+ f:[['s1','Deuda 1: saldo',3000,'$'],['r1','Deuda 1: interés anual',22,'%'],['c1','Deuda 1: pago mínimo',90,'$'],['s2','Deuda 2: saldo',8000,'$'],['r2','Deuda 2: interés anual',9,'%'],['c2','Deuda 2: pago mínimo',180,'$'],['s3','Deuda 3: saldo',1500,'$'],['r3','Deuda 3: interés anual',26,'%'],['c3','Deuda 3: pago mínimo',50,'$'],['x','Pago extra mensual',150,'$']],
+ run(v){const sim=extra=>{const d=[1,2,3].map(j=>({s:Math.max(0,v['s'+j]),r:v['r'+j]/1200,c:Math.max(0,v['c'+j])})).filter(o=>o.s>0);
+   const budget=d.reduce((a,o)=>a+o.c,0)+extra;let m=0,ti=0,rows=[],yi=0,yc=0;
+   while(d.some(o=>o.s>.005)&&m<600){m++;let pay=budget;for(const o of d)if(o.s>0){const it=o.s*o.r;o.s+=it;ti+=it;yi+=it}
+    for(const o of d){const p=Math.min(o.c,o.s,pay);o.s-=p;pay-=p;yc+=p}
+    for(const o of [...d].sort((a,b)=>b.r-a.r)){const p=Math.min(o.s,pay);o.s-=p;pay-=p;yc+=p}
+    if(m%12===0||!d.some(o=>o.s>.005)){rows.push([Math.ceil(m/12),yc-yi,yi,d.reduce((a,o)=>a+o.s,0)]);yi=0;yc=0}}
+   return{m,ti,rows,ok:!d.some(o=>o.s>.005)}};
+  const A=sim(v.x),B=sim(0),fmt=m=>m>=600?'más de 50 años':m<12?`${m} meses`:`${Math.floor(m/12)} años y ${m%12} meses`;
+  return{big:A.ok?fmt(A.m):'No se paga',bigl:'Hasta quedar libre de deudas',
+   stats:[['Intereses que pagarás',fm(A.ti)],['Solo con los pagos mínimos',B.ok?fmt(B.m):'nunca'],['Te ahorras en intereses',B.ok?fm(B.ti-A.ti):'—']],
+   chart:{L:A.rows.map(r=>r[0]),A:A.rows.map(r=>Math.max(0,r[1])),B:A.rows.map(r=>r[2]),an:'Capital',bn:'Intereses'},head:['Año','Capital pagado','Intereses','Deuda pendiente'],rows:A.rows,
+   note:A.ok?'Método avalancha: pagas el mínimo de todas y destinas el extra a la deuda con el interés más alto. Cuando liquidas una, su pago mínimo se suma al extra. Deja a cero el saldo de las deudas que no tengas.':'Los pagos no cubren los intereses: aumenta el pago extra o renegocia el tipo.'}}}
 ];
 
 let cal=C[0],res=null,hover=-1;
@@ -283,7 +327,7 @@ function draw(){
 function pick(e){
  const g=e.target.closest('g[data-k]');if(!g||!res)return;const k=+g.dataset.k,r=res.rows[k];if(!r)return;
  if(hover!==k){hover=k;draw()}
- $('#info').textContent=`Año ${r[0]} · `+res.head.slice(1).map((h,j)=>`${h}: ${fm(r[j+1])}`).join(' · ');
+ $('#info').textContent=`${res.head[0]} ${r[0]} · `+res.head.slice(1).map((h,j)=>`${h}: ${fm(r[j+1])}`).join(' · ');
 }
 $('#chart').addEventListener('pointermove',pick);$('#chart').addEventListener('click',pick);
 $('#form').addEventListener('input',e=>{const t=e.target;(vals[cal.id]??={})[t.name]=t.value;save();calc()});
