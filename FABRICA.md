@@ -5,7 +5,7 @@ Manual de la tanda diaria que amplía calculadorasdefinanzas.com, al estilo de l
 ## Reglas fijas
 
 - **Publicación automática solo si todo pasa las pruebas.** Si `check_calcs.js` o `smoke.py` fallan, la pieza no se publica: se arregla o se descarta y se anota en el informe. GitHub Actions vuelve a pasar las pruebas antes de desplegar, así que un fallo nunca llega a la web.
-- **Máximo 10 calculadoras por tanda** (y hasta 4 guías). Menos si no hay ideas que cumplan las reglas: nunca se rellena con páginas flojas o duplicadas.
+- **Máximo 10 calculadoras nuevas por ejecución, en total** (y hasta 4 guías). Una sola tanda por ejecución: aunque sobre tiempo, no se empieza una segunda. Menos si no hay ideas que cumplan las reglas: nunca se rellena con páginas flojas o duplicadas.
 - **Cifras legales y fiscales solo de fuentes oficiales** del país (boletín/diario oficial, ley consolidada, agencia tributaria, seguridad social, banco central, ministerio de trabajo). Cada calculadora de país cita sus fuentes con URL en el bloque `PAGE` y la fecha de revisión en `vigente`. Si una cifra no se puede verificar en una fuente oficial, esa calculadora no se hace y vuelve a la cola como "bloqueada".
 - **Cada página es distinta de verdad:** una variante por país solo existe si cambia algo real (ley, tasa, tramos, prestación, plazos). Copiar la misma calculadora cambiando solo el nombre del país está prohibido (Google lo trata como contenido duplicado y AdSense lo rechaza).
 - **Sin asesoramiento:** no se recomiendan productos ni entidades concretas.
