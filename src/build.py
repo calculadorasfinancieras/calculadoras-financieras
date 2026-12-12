@@ -6,6 +6,9 @@ Edita los textos de PAGES y vuelve a ejecutar.
 """
 import html, json, os, re, sys, datetime
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from guias import GUIDES  # noqa: E402
+
 DOMAIN = "calculadorasdefinanzas.com"
 BASE = f"https://{DOMAIN}/"
 # El dominio está verificado en Search Console por DNS (registro TXT en IONOS), no hace falta etiqueta.
@@ -316,6 +319,43 @@ def _adsense():
             f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={pub}" crossorigin="anonymous"></script>')
 
 
+def guides_for(calc):
+    return [g for g in GUIDES if g["calc"] == calc]
+
+
+def render_guide(tpl, g):
+    name = dict((i, n) for i, n, _ in calc_list(tpl)).get(g["calc"], "la calculadora")
+    others = [o for o in GUIDES if o["slug"] != g["slug"]][:4]
+    body = (g["body"] +
+            f'<div class="cta"><p><b>Haz tus propios números</b></p><p>Cambia los datos del ejemplo por los tuyos en la '
+            f'<a href="/{g["calc"]}/">calculadora de {esc(name.lower())}</a>: gratis y sin registro.</p></div>'
+            '<h2>Otras guías</h2><ul>' + "".join(f'<li><a href="/guias/{o["slug"]}/">{esc(o["h1"])}</a></li>' for o in others) + "</ul>")
+    out = render_doc(tpl, "guias/" + g["slug"], (g["title"], g["desc"], g["h1"], g["intro"], body))
+    out = out.replace('href="../', 'href="/')
+    url = BASE + "guias/" + g["slug"] + "/"
+    art = {"@context": "https://schema.org", "@type": "Article", "headline": g["h1"], "description": g["desc"],
+           "inLanguage": "es", "mainEntityOfPage": url, "datePublished": "2026-12-12",
+           "author": {"@type": "Person", "name": OWNER["name"]}, "publisher": {"@type": "Organization", "name": SITE, "url": BASE},
+           "image": BASE + "og.png"}
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": SITE, "item": BASE},
+        {"@type": "ListItem", "position": 2, "name": "Guías", "item": BASE + "guias/"},
+        {"@type": "ListItem", "position": 3, "name": g["h1"], "item": url}]}
+    out = re.sub(r'<script type="application/ld\+json">.*?</script>',
+                 lambda m: '<script type="application/ld+json">' + json.dumps([art, crumbs], ensure_ascii=False).replace("</", "<\\/") + "</script>",
+                 out, count=1, flags=re.S)
+    out = out.replace('<meta property="og:type" content="website">', '<meta property="og:type" content="article">')
+    return out
+
+
+def render_guides_index(tpl):
+    body = "<ul class=\"glist\">" + "".join(
+        f'<li><a href="{g["slug"]}/"><b>{esc(g["h1"])}</b></a><br><span>{esc(g["desc"])}</span></li>' for g in GUIDES) + "</ul>"
+    out = render_doc(tpl, "guias", ("Guías de finanzas personales", "Guías con ejemplos y cifras reales sobre hipotecas, ahorro, inversión, jubilación y deudas, cada una con su calculadora.",
+                                     "Guías de finanzas personales", "Respuestas claras, con ejemplos y números, a las dudas más habituales sobre tu dinero.", body))
+    return out
+
+
 def render_doc(tpl, key, d):
     """Página de texto: misma cabecera, estilos y pie que las calculadoras, sin calculadora."""
     title, desc, h1, intro, body = d
@@ -347,6 +387,10 @@ def all_html(tpl, root):
 def render(tpl, key, p, root):
     url = BASE + ("" if key is None else key + "/")
     art = "".join(f"<{'h2' if i == 0 else 'h3'}>{esc(h)}</{'h2' if i == 0 else 'h3'}><p>{esc(t)}</p>" for i, (h, t) in enumerate(p["art"]))
+    rel = guides_for(key) if key else GUIDES
+    if rel and p["art"]:
+        art += ("<h3>Guías relacionadas</h3><ul>" +
+                "".join(f'<li><a href="{root}guias/{g["slug"]}/">{esc(g["h1"])}</a></li>' for g in rel) + "</ul>")
     if p["art"]:
         ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": p["title"], "url": url,
               "description": p["desc"], "applicationCategory": "FinanceApplication", "operatingSystem": "Web",
@@ -380,6 +424,11 @@ def main(out):
     for k, d in DOCS.items():
         os.makedirs(os.path.join(out, k), exist_ok=True)
         open(os.path.join(out, k, "index.html"), "w", encoding="utf-8").write(render_doc(tpl, k, d))
+    os.makedirs(os.path.join(out, "guias"), exist_ok=True)
+    open(os.path.join(out, "guias", "index.html"), "w", encoding="utf-8").write(render_guides_index(tpl))
+    for g in GUIDES:
+        os.makedirs(os.path.join(out, "guias", g["slug"]), exist_ok=True)
+        open(os.path.join(out, "guias", g["slug"], "index.html"), "w", encoding="utf-8").write(render_guide(tpl, g))
     nf = ("Página no encontrada", "Esta página no existe.", "Página no encontrada",
           "La dirección que buscas no existe o ha cambiado.",
           '<h2>Prueba con una calculadora</h2><p>Vuelve al inicio o elige una calculadora:</p><p>' +
@@ -388,7 +437,8 @@ def main(out):
     page = re.sub(r'\s*<link rel="canonical"[^>]*>', "", page)
     open(os.path.join(out, "404.html"), "w", encoding="utf-8").write(page)
     today = datetime.date.today().isoformat()
-    urls = [BASE] + [BASE + k + "/" for k in PAGES] + [BASE + k + "/" for k in DOCS]
+    urls = ([BASE] + [BASE + k + "/" for k in PAGES] + [BASE + "guias/"] + [BASE + "guias/" + g["slug"] + "/" for g in GUIDES]
+            + [BASE + k + "/" for k in DOCS])
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     sm += "".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n"
     open(os.path.join(out, "sitemap.xml"), "w").write(sm)

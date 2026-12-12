@@ -1,0 +1,243 @@
+"""Guías: artículos que responden búsquedas concretas y enlazan a una calculadora.
+
+Las cifras de los ejemplos salen del mismo código que las calculadoras (src/template.html).
+Cada guía: slug, calc (calculadora relacionada), title, desc, h1, intro, body (HTML).
+"""
+
+GUIDES = [
+ {
+  "slug": "cuota-hipoteca-150000-euros",
+  "calc": "prestamo",
+  "title": "¿Cuánto se paga al mes por una hipoteca de 150.000 €? Tabla por plazo y tipo",
+  "desc": "Cuota mensual e intereses totales de una hipoteca de 150.000 € a 15, 20, 25 y 30 años con tipos del 2 % al 4 %. Tabla, ejemplos y cuándo conviene amortizar.",
+  "h1": "¿Cuánto se paga al mes por una hipoteca de 150.000 €?",
+  "intro": "La cuota depende de dos cosas: el plazo y el tipo de interés. Aquí tienes la tabla completa y lo que de verdad cuesta cada opción.",
+  "body": """
+<h2>Cuota mensual de una hipoteca de 150.000 €</h2>
+<p>Con el sistema francés, el habitual en España, la cuota es fija durante todo el préstamo. Esta tabla muestra la cuota mensual para cada combinación de plazo y tipo de interés (TIN):</p>
+<div class="tblw"><table>
+<thead><tr><th>Plazo</th><th>2 %</th><th>2,5 %</th><th>3 %</th><th>3,5 %</th><th>4 %</th></tr></thead>
+<tbody>
+<tr><td>15 años</td><td>965,26 €</td><td>1.000,18 €</td><td>1.035,87 €</td><td>1.072,32 €</td><td>1.109,53 €</td></tr>
+<tr><td>20 años</td><td>758,83 €</td><td>794,85 €</td><td>831,90 €</td><td>869,94 €</td><td>908,97 €</td></tr>
+<tr><td>25 años</td><td>635,78 €</td><td>672,93 €</td><td>711,32 €</td><td>750,94 €</td><td>791,76 €</td></tr>
+<tr><td>30 años</td><td>554,43 €</td><td>592,68 €</td><td>632,41 €</td><td>673,57 €</td><td>716,12 €</td></tr>
+</tbody></table></div>
+<h2>Lo que pagas en intereses</h2>
+<p>Alargar el plazo baja la cuota, pero encarece mucho el préstamo. Intereses totales que pagarías por los mismos 150.000 €:</p>
+<div class="tblw"><table>
+<thead><tr><th>Plazo</th><th>2 %</th><th>3 %</th><th>4 %</th></tr></thead>
+<tbody>
+<tr><td>15 años</td><td>23.747 €</td><td>36.457 €</td><td>49.716 €</td></tr>
+<tr><td>20 años</td><td>32.118 €</td><td>49.655 €</td><td>68.153 €</td></tr>
+<tr><td>25 años</td><td>40.734 €</td><td>63.395 €</td><td>87.527 €</td></tr>
+<tr><td>30 años</td><td>49.595 €</td><td>77.666 €</td><td>107.804 €</td></tr>
+</tbody></table></div>
+<p>Al 3 %, pasar de 25 a 30 años baja la cuota unos 79 € al mes, pero añade más de 14.000 € de intereses.</p>
+<h2>Cómo se calcula la cuota</h2>
+<p>La fórmula del sistema francés es <code>cuota = C·i / (1 − (1 + i)^−N)</code>, donde C es el importe (150.000 €), i el tipo mensual (TIN anual entre 12) y N el número de cuotas. Al 3 % y 25 años: i = 0,0025 y N = 300, lo que da 711,32 € al mes.</p>
+<h2>¿Y si amortizo un poco cada año?</h2>
+<p>En el mismo ejemplo (150.000 € al 3 % a 25 años), adelantar 3.000 € al año manteniendo la cuota liquida la hipoteca en unos 17 años en lugar de 25, y los intereses bajan de 63.395 € a unos 41.241 €. Antes de hacerlo, revisa si tu banco cobra comisión por amortización anticipada.</p>
+<h2>Lo que no incluye la cuota</h2>
+<p>A la cuota hay que sumar seguros (hogar y, a menudo, vida) si el banco los exige o bonifica el tipo, y en hipotecas variables la cuota cambia en cada revisión según el índice de referencia. Los gastos de compra (impuestos, notaría y registro) se pagan aparte, al firmar.</p>
+"""},
+ {
+  "slug": "diferencia-tin-tae",
+  "calc": "deposito",
+  "title": "Diferencia entre TIN y TAE explicada con ejemplos",
+  "desc": "Qué es el TIN, qué es la TAE y por qué no coinciden. Ejemplos con depósitos y préstamos, fórmula de la TAE y cuál mirar para comparar productos.",
+  "h1": "TIN y TAE: qué son y en qué se diferencian",
+  "intro": "Son los dos porcentajes que aparecen en cualquier depósito, cuenta o préstamo. Uno dice cuánto te pagan o cobran; el otro sirve para comparar.",
+  "body": """
+<h2>Qué es el TIN</h2>
+<p>El TIN (tipo de interés nominal) es el porcentaje que el banco aplica sobre tu dinero o tu deuda en un año, sin tener en cuenta cada cuánto te paga los intereses ni las comisiones. Es el tipo que se usa para calcular cada pago.</p>
+<h2>Qué es la TAE</h2>
+<p>La TAE (tasa anual equivalente) traduce ese tipo a una cifra anual comparable. Tiene en cuenta la frecuencia con que se pagan los intereses y, en los préstamos, también las comisiones y algunos gastos obligatorios. Por eso es la cifra que debes mirar para comparar dos productos.</p>
+<p>Sin comisiones, la fórmula es <code>TAE = (1 + TIN/n)^n − 1</code>, donde n es el número de pagos de intereses al año.</p>
+<h2>Ejemplo con un depósito</h2>
+<p>Un depósito de 10.000 € a 12 meses con un TIN del 3 %:</p>
+<ul>
+<li>Si paga los intereses una vez al año, la TAE es del 3 %.</li>
+<li>Si los paga cada mes, la TAE sube al 3,04 %, porque puedes reinvertir cada pago y generar intereses sobre intereses.</li>
+</ul>
+<p>En los dos casos cobras 300 € brutos en el año. En España el banco retiene un 19 % a cuenta del IRPF (57 €), así que recibes 243 € netos.</p>
+<h2>En un préstamo, la TAE suele ser mayor que el TIN</h2>
+<p>En hipotecas y préstamos personales la TAE incluye comisiones de apertura y otros costes obligatorios. Un préstamo con un TIN bajo pero una comisión de apertura alta puede tener una TAE peor que otro con un TIN algo más alto y sin comisiones. Por eso, para pedir dinero prestado, compara siempre la TAE.</p>
+<h2>Resumen rápido</h2>
+<ul>
+<li><strong>TIN:</strong> lo que se usa para calcular los intereses de cada pago.</li>
+<li><strong>TAE:</strong> el coste o rendimiento real anual, útil para comparar.</li>
+<li>Para ahorrar, busca la TAE más alta; para pedir prestado, la más baja.</li>
+</ul>
+"""},
+ {
+  "slug": "interes-compuesto-ejemplos",
+  "calc": "interes-compuesto",
+  "title": "Interés compuesto: cuánto ganas ahorrando 100, 200 o 500 € al mes",
+  "desc": "Ejemplos reales de interés compuesto con aportaciones mensuales de 100, 200 y 500 € a 10, 20 y 30 años. Cuánto aportas, cuánto ganas y qué valor tendrá con inflación.",
+  "h1": "Cuánto ganas con el interés compuesto: ejemplos mes a mes",
+  "intro": "El interés compuesto hace que tus ganancias generen nuevas ganancias. Con aportaciones pequeñas y tiempo suficiente, la diferencia es enorme.",
+  "body": """
+<h2>Qué es el interés compuesto</h2>
+<p>Cuando reinviertes los intereses, el año siguiente ganas intereses sobre una cantidad mayor. Cada año la base crece, y el crecimiento se acelera. La fórmula básica es <code>VF = P·(1 + r)^n</code>, y con aportaciones periódicas se calcula mes a mes.</p>
+<h2>Ejemplos con una rentabilidad del 6 % anual</h2>
+<p>Partiendo de cero, aportando cada mes y con una rentabilidad constante del 6 % anual:</p>
+<div class="tblw"><table>
+<thead><tr><th>Aportación</th><th>10 años</th><th>20 años</th><th>30 años</th></tr></thead>
+<tbody>
+<tr><td>100 € al mes</td><td>16.388 €</td><td>46.204 €</td><td>100.452 €</td></tr>
+<tr><td>200 € al mes</td><td>32.776 €</td><td>92.408 €</td><td>200.903 €</td></tr>
+<tr><td>500 € al mes</td><td>81.940 €</td><td>231.020 €</td><td>502.258 €</td></tr>
+</tbody></table></div>
+<p>Con 200 € al mes durante 30 años aportas 72.000 €; el resto, 128.903 €, lo ponen los intereses. Con 500 € al mes llegarías a algo más de medio millón habiendo aportado 180.000 €.</p>
+<h2>El tiempo pesa más que la cantidad</h2>
+<p>Fíjate en que pasar de 20 a 30 años más que duplica el resultado. 10.000 € invertidos una sola vez al 7 % anual se convierten en unos 81.165 € en 30 años sin aportar nada más: el 88 % del saldo final son intereses.</p>
+<h2>No te olvides de la inflación</h2>
+<p>Si los precios suben un 2 % al año, esos 200.903 € dentro de 30 años equivalen a unos 110.913 € de hoy. Siguen siendo muchos más que los 72.000 € aportados, pero conviene pensar en dinero de hoy.</p>
+<h2>Cosas a tener en cuenta</h2>
+<ul>
+<li>Las rentabilidades reales no son constantes: hay años buenos y malos.</li>
+<li>Los impuestos y las comisiones reducen el resultado; una comisión del 1,5 % anual puede llevarse más de una cuarta parte en 30 años.</li>
+<li>Las rentabilidades pasadas no garantizan las futuras.</li>
+</ul>
+"""},
+ {
+  "slug": "comisiones-fondos-inversion",
+  "calc": "comisiones",
+  "title": "Cuánto te quitan las comisiones de un fondo de inversión en 20 o 30 años",
+  "desc": "Compara un fondo indexado con comisión del 0,2 % frente a fondos del 1 % y 1,8 %. Ejemplo con 10.000 € y 200 € al mes: lo que pierdes a 20 y 30 años.",
+  "h1": "Cuánto cuestan de verdad las comisiones de un fondo",
+  "intro": "Un 1,8 % al año parece poco. Pero se cobra cada año sobre todo tu dinero, y a largo plazo puede llevarse casi un tercio del resultado.",
+  "body": """
+<h2>El ejemplo</h2>
+<p>Invertimos 10.000 € iniciales, aportamos 200 € al mes y suponemos una rentabilidad bruta del 6 % anual. Sin ninguna comisión tendríamos 125.510 € a 20 años y 261.129 € a 30 años. Esto es lo que se pierde según la comisión anual total:</p>
+<div class="tblw"><table>
+<thead><tr><th>Comisión anual</th><th>Coste a 20 años</th><th>Coste a 30 años</th><th>Parte perdida a 30 años</th></tr></thead>
+<tbody>
+<tr><td>0,2 % (fondo indexado barato)</td><td>3.450 €</td><td>11.007 €</td><td>4,2 %</td></tr>
+<tr><td>1 %</td><td>16.177 €</td><td>50.000 €</td><td>19,1 %</td></tr>
+<tr><td>1,8 % (gestión activa típica)</td><td>27.354 €</td><td>82.085 €</td><td>31,4 %</td></tr>
+</tbody></table></div>
+<h2>Por qué pesan tanto</h2>
+<p>La comisión de gestión no se cobra sobre lo que ganas, sino sobre todo tu patrimonio, cada año. Además, el dinero que se va en comisiones deja de generar rentabilidad compuesta. Por eso el coste crece mucho más que en proporción al tiempo.</p>
+<h2>Dónde ver la comisión real</h2>
+<p>Busca en el documento de datos fundamentales del fondo (DFI) los «gastos corrientes» o el TER. Incluye la comisión de gestión, la de depósito y otros gastos. Los fondos indexados suelen estar entre el 0,1 % y el 0,5 %; muchos fondos de gestión activa y planes de pensiones, entre el 1,5 % y el 2 %.</p>
+<h2>¿Merece la pena pagar más?</h2>
+<p>Solo si el fondo bate a su índice de referencia, después de comisiones, de forma sostenida. Muchos fondos de gestión activa no lo consiguen a largo plazo, así que conviene comparar su rentabilidad neta con la de un indexado equivalente antes de decidir. Esto no es una recomendación de inversión: compara con tus propios datos.</p>
+"""},
+ {
+  "slug": "cuanto-ahorrar-para-jubilarse",
+  "calc": "jubilacion",
+  "title": "¿Cuánto dinero necesito para jubilarme? La regla del 4 % con ejemplos",
+  "desc": "Cuánto patrimonio necesitas para vivir de tus inversiones según la regla del 4 %, cuántos años tardarás ahorrando 500 o 1.000 € al mes y qué tasa de retiro es prudente.",
+  "h1": "¿Cuánto dinero necesito para jubilarme?",
+  "intro": "La regla del 4 % da una respuesta sencilla: unas 25 veces lo que gastas al año. Veamos de dónde sale y cuánto se tarda en llegar.",
+  "body": """
+<h2>La regla del 4 %</h2>
+<p>Estudios históricos con carteras de acciones y bonos (Bengen en 1994 y el llamado estudio Trinity) encontraron que retirar cada año un 4 % del patrimonio inicial, ajustado por inflación, aguantó unos 30 años en casi todos los periodos analizados. De ahí sale el objetivo de ahorrar 25 veces tu gasto anual.</p>
+<div class="tblw"><table>
+<thead><tr><th>Gasto anual</th><th>Al mes</th><th>Patrimonio (4 %)</th><th>Más prudente (3,5 %)</th></tr></thead>
+<tbody>
+<tr><td>18.000 €</td><td>1.500 €</td><td>450.000 €</td><td>514.286 €</td></tr>
+<tr><td>24.000 €</td><td>2.000 €</td><td>600.000 €</td><td>685.714 €</td></tr>
+<tr><td>30.000 €</td><td>2.500 €</td><td>750.000 €</td><td>857.143 €</td></tr>
+</tbody></table></div>
+<h2>¿Cuánto se tarda en llegar?</h2>
+<p>Supongamos que quieres gastar 24.000 € al año (600.000 € de objetivo), ya tienes 20.000 € invertidos y consigues una rentabilidad real del 4 % anual (después de inflación):</p>
+<ul>
+<li>Ahorrando 500 € al mes, tardarías unos 37,3 años.</li>
+<li>Ahorrando 1.000 € al mes, unos 25,9 años.</li>
+</ul>
+<h2>Qué tener en cuenta</h2>
+<ul>
+<li>Usa rentabilidad <strong>real</strong> (ya descontada la inflación), así el gasto queda expresado en dinero de hoy.</li>
+<li>Si tu jubilación puede durar más de 30 años, una tasa del 3 al 3,5 % es más prudente.</li>
+<li>Si vas a cobrar una pensión pública, resta su importe anual del gasto: solo necesitas cubrir la diferencia.</li>
+<li>El cálculo no incluye impuestos.</li>
+</ul>
+"""},
+ {
+  "slug": "que-hipoteca-puedo-pagar-segun-sueldo",
+  "calc": "cuanta-hipoteca",
+  "title": "¿Qué hipoteca puedo pagar con mi sueldo? Ejemplos con 1.500, 2.000 y 3.000 €",
+  "desc": "Precio máximo de vivienda y cuota según tus ingresos netos, con la regla del 30 %, la financiación del 80 % y los gastos de compra. Ejemplos y el límite de los ahorros.",
+  "h1": "¿Qué hipoteca puedo pagar con mi sueldo?",
+  "intro": "Los bancos miran dos cosas: que la cuota no supere cierto porcentaje de tus ingresos y que tengas ahorros para la entrada y los gastos.",
+  "body": """
+<h2>La regla del 30–35 %</h2>
+<p>Los bancos suelen pedir que la cuota de todas tus deudas no supere entre el 30 % y el 35 % de tus ingresos netos. Además, en vivienda habitual financian como máximo el 80 % del precio de tasación: el 20 % restante y los gastos de compra los tienes que poner tú.</p>
+<h2>Precio máximo según tus ingresos</h2>
+<p>Con una cuota máxima del 30 % de los ingresos, hipoteca a 30 años al 3 %, financiación del 80 % y un 10 % de gastos de compra:</p>
+<div class="tblw"><table>
+<thead><tr><th>Ingresos netos al mes</th><th>Cuota máxima</th><th>Precio de vivienda</th><th>Hipoteca</th><th>Ahorro necesario</th></tr></thead>
+<tbody>
+<tr><td>1.500 €</td><td>450 €</td><td>133.419 €</td><td>106.735 €</td><td>40.026 €</td></tr>
+<tr><td>2.000 €</td><td>600 €</td><td>177.892 €</td><td>142.314 €</td><td>53.368 €</td></tr>
+<tr><td>2.500 €</td><td>750 €</td><td>222.365 €</td><td>177.892 €</td><td>66.710 €</td></tr>
+<tr><td>3.000 €</td><td>900 €</td><td>266.838 €</td><td>213.470 €</td><td>80.051 €</td></tr>
+</tbody></table></div>
+<p>El ahorro necesario es el 20 % de entrada más el 10 % de gastos: un 30 % del precio.</p>
+<h2>A menudo el límite son los ahorros</h2>
+<p>Con 2.000 € de ingresos podrías pagar la cuota de una vivienda de unos 177.892 €. Pero si solo tienes 30.000 € ahorrados, tu límite real es una vivienda de 100.000 €: con ese dinero cubres justo la entrada y los gastos. La calculadora te dice cuál de los dos límites te frena.</p>
+<h2>Gastos de compra</h2>
+<p>En España, además del precio, se pagan impuestos (ITP en vivienda usada; IVA y AJD en obra nueva), notaría, registro y gestoría. Suelen sumar entre un 10 % y un 12 % del precio según la comunidad autónoma.</p>
+"""},
+ {
+  "slug": "alquilar-o-comprar-que-sale-mejor",
+  "calc": "alquilar-o-comprar",
+  "title": "¿Alquilar o comprar vivienda? Qué sale mejor según los años",
+  "desc": "Comparamos el patrimonio a 5, 10 y 20 años comprando una vivienda o alquilando e invirtiendo la diferencia. Qué variables deciden el resultado.",
+  "h1": "¿Alquilar o comprar? Qué sale mejor según los años",
+  "intro": "No hay una respuesta única. Depende sobre todo de cuántos años vas a quedarte, de cuánto se revalorice la vivienda y de lo que rinda el dinero que no gastas en comprar.",
+  "body": """
+<h2>Cómo se compara de forma justa</h2>
+<p>Si compras, tu patrimonio es el valor de la vivienda menos la hipoteca que te queda. Si alquilas, la comparación solo es justa si inviertes la entrada, los gastos de compra y, cada mes, la diferencia entre lo que pagarías como propietario y el alquiler.</p>
+<h2>El ejemplo</h2>
+<p>Vivienda de 250.000 €, 20 % de entrada, 10 % de gastos de compra, hipoteca al 3 % a 30 años (cuota de 843,21 €), gastos anuales del propietario del 1 % y un alquiler equivalente de 950 € que sube un 3 % al año. Con una revalorización del 2 % anual y un 5 % de rentabilidad para lo invertido:</p>
+<div class="tblw"><table>
+<thead><tr><th>Años</th><th>Comprando</th><th>Alquilando e invirtiendo</th><th>Sale mejor</th></tr></thead>
+<tbody>
+<tr><td>5</td><td>98.207 €</td><td>99.914 €</td><td>Alquilar (por 1.706 €)</td></tr>
+<tr><td>10</td><td>152.709 €</td><td>122.525 €</td><td>Comprar (por 30.184 €)</td></tr>
+<tr><td>20</td><td>284.163 €</td><td>151.036 €</td><td>Comprar (por 133.127 €)</td></tr>
+</tbody></table></div>
+<h2>Las variables que lo cambian todo</h2>
+<p>Con el mismo ejemplo a 20 años, si la vivienda solo se revaloriza un 1 % anual y tus inversiones rinden un 7 %, sale mejor alquilar, por unos 19.723 €. Si la vivienda sube un 3 % y las inversiones rinden un 4 %, comprar gana por unos 239.710 €.</p>
+<ul>
+<li><strong>Plazo:</strong> a menos de 5–7 años, los gastos de compra suelen hacer que alquilar salga mejor.</li>
+<li><strong>Revalorización y rentabilidad:</strong> prueba escenarios prudentes y optimistas.</li>
+<li><strong>Disciplina:</strong> alquilar solo gana si de verdad inviertes la diferencia.</li>
+</ul>
+<h2>Lo que no se mide en euros</h2>
+<p>Comprar da estabilidad y libertad para reformar; alquilar da flexibilidad para mudarte por trabajo o familia. Usa los números como una pieza más de la decisión.</p>
+"""},
+ {
+  "slug": "metodo-avalancha-bola-de-nieve-deudas",
+  "calc": "deudas",
+  "title": "Método avalancha o bola de nieve: cómo pagar tus deudas antes",
+  "desc": "Cómo funcionan los métodos avalancha y bola de nieve para salir de deudas, con un ejemplo de tres deudas: cuánto tardas y cuántos intereses ahorras pagando un extra.",
+  "h1": "Método avalancha o bola de nieve para salir de deudas",
+  "intro": "Si tienes varias deudas, el orden en que las pagas cambia cuánto tardas y cuántos intereses pagas. Estos son los dos métodos más usados.",
+  "body": """
+<h2>Método avalancha</h2>
+<p>Pagas el mínimo de todas las deudas y todo el dinero extra va a la que tiene el interés más alto. Cuando la liquidas, su pago mínimo se suma al extra para atacar la siguiente más cara. Es el método con el que menos intereses pagas.</p>
+<h2>Método bola de nieve</h2>
+<p>Igual que el anterior, pero empiezas por la deuda más pequeña, no por la más cara. Pagas algo más de intereses, pero ver desaparecer deudas pronto ayuda a mantener la motivación.</p>
+<h2>Un ejemplo con tres deudas</h2>
+<ul>
+<li>Tarjeta: 3.000 € al 22 %, pago mínimo de 90 €.</li>
+<li>Préstamo: 8.000 € al 9 %, pago mínimo de 180 €.</li>
+<li>Tarjeta de pago aplazado: 1.500 € al 26 %, pago mínimo de 50 €.</li>
+</ul>
+<div class="tblw"><table>
+<thead><tr><th>Estrategia</th><th>Libre de deudas en</th><th>Intereses pagados</th></tr></thead>
+<tbody>
+<tr><td>Solo pagos mínimos</td><td>4 años y 5 meses</td><td>4.390 €</td></tr>
+<tr><td>Avalancha con 150 € extra al mes</td><td>2 años y 8 meses</td><td>2.126 €</td></tr>
+<tr><td>Avalancha con 300 € extra al mes</td><td>1 año y 11 meses</td><td>1.481 €</td></tr>
+</tbody></table></div>
+<p>Con 150 € extra al mes te ahorras unos 2.264 € de intereses y casi dos años de deuda.</p>
+<h2>Cuidado con las tarjetas revolving</h2>
+<p>Con tarjetas revolving o de pago aplazado, pagar solo el mínimo puede alargar la deuda durante años, porque una gran parte de cada pago se va en intereses. Si puedes, empieza por ellas.</p>
+"""},
+]
