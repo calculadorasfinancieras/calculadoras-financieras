@@ -27,8 +27,9 @@
    "tema": "IVA (21/10/4 %)",
    "prioridad": 110,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-12"
   },
   {
    "id": "indemnizacion-despido-espana",
@@ -36,8 +37,9 @@
    "tema": "Indemnización por despido",
    "prioridad": 105,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-12"
   },
   {
    "id": "sueldo-neto-espana",
@@ -45,8 +47,9 @@
    "tema": "Sueldo neto (IRPF + Seguridad Social)",
    "prioridad": 105,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-12"
   },
   {
    "id": "finiquito-mexico",
@@ -54,8 +57,9 @@
    "tema": "Finiquito",
    "prioridad": 100,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-12"
   },
   {
    "id": "gastos-compra-vivienda-espana",
@@ -63,8 +67,8 @@
    "tema": "Gastos e impuestos de comprar vivienda (ITP/IVA/AJD por comunidad)",
    "prioridad": 100,
    "motivo": "Tema de alto valor en España",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "bloqueada",
+   "nota": "12/12/2026: sin fuente oficial verificable para los tramos actuales del ITP de Asturias, el AJD de Bizkaia y el IGIC/IPSI de vivienda nueva en Canarias, Ceuta y Melilla. El resto está en Hacienda, Tributación Autonómica 2026, cap. I. Reintentar con esas fuentes."
   },
   {
    "id": "iva-chile",
@@ -72,8 +76,9 @@
    "tema": "IVA 19 %",
    "prioridad": 96,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-12"
   },
   {
    "id": "sueldo-neto-mexico",
@@ -81,8 +86,9 @@
    "tema": "Sueldo neto (ISR + IMSS)",
    "prioridad": 95,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-12"
   },
   {
    "id": "irpf-renta-espana",
@@ -91,7 +97,7 @@
    "prioridad": 95,
    "motivo": "Tema de alto valor en España",
    "estado": "pendiente",
-   "nota": ""
+   "nota": "Aplazada en la tanda del 12/12/2026 (tope de 10): necesita las escalas autonómicas de 2026 de las 15 comunidades de régimen común más el régimen foral."
   },
   {
    "id": "iva-colombia",
@@ -99,8 +105,9 @@
    "tema": "IVA (19/5 %)",
    "prioridad": 93,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-12"
   },
   {
    "id": "igv-peru",
@@ -108,8 +115,9 @@
    "tema": "IGV 18 %",
    "prioridad": 93,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-12"
   },
   {
    "id": "liquidacion-mexico",
@@ -117,8 +125,9 @@
    "tema": "Liquidación por despido",
    "prioridad": 93,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-12"
   },
   {
    "id": "iva-argentina",
@@ -126,8 +135,9 @@
    "tema": "IVA (21/10,5/27 %)",
    "prioridad": 92,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-12"
   },
   {
    "id": "pension-jubilacion-espana",
