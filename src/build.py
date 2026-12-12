@@ -4,11 +4,25 @@
 Uso: python3 build.py DESTINO
 Edita los textos de PAGES y vuelve a ejecutar.
 """
-import html, json, os, sys, datetime
+import html, json, os, re, sys, datetime
 
-BASE = "https://calculadoradefinanzas.com/"
+DOMAIN = "calculadorasdefinanzas.com"
+BASE = f"https://{DOMAIN}/"
 VERIFY = '<meta name="google-site-verification" content="VNfVg-lLTxWsKZvLGAZRYpInCeOtVbYJbSjNbuJ-lYA">'
 SITE = "Calculadoras financieras"
+
+# ID de editor de AdSense ("pub-" seguido de 16 cifras). Vacío = sin anuncios.
+# Al rellenarlo se añade el script de AdSense a todas las páginas y se genera ads.txt.
+ADSENSE = "pub-2653976190798275"
+
+# Titular de la web (aviso legal, LSSI-CE art. 10)
+OWNER = {
+ "name": "Ivan Estebanez Gonzalez",
+ "nif": "71532145Y",
+ "address": "Calle Real 31, Villanueva de Valdueza (León), España",
+ "email": os.environ.get("CONTACT_EMAIL", f"contacto@{DOMAIN}"),
+}
+UPDATED = "12 de diciembre de 2026"
 
 HOME = {
  "calc": "interes-compuesto",
@@ -37,6 +51,8 @@ PAGES = {
     "La calculadora simula mes a mes: al saldo se le suma el interés del mes (tipo anual dividido entre 12) y después la aportación. Puedes indicar una subida anual de la aportación para reflejar que ahorrarás más cuando suba tu sueldo."),
    ("¿Por qué importa la inflación?",
     "Un saldo de 200.000 € dentro de 25 años no comprará lo mismo que hoy. El dato «en dinero de hoy» divide el saldo final entre la inflación acumulada para mostrar su poder de compra real."),
+   ("Ejemplo práctico",
+    "Con 10.000 € iniciales, 200 € al mes y una rentabilidad del 7 % anual, en 25 años reunirías unos 219.269 €. Tú habrías aportado 70.000 €; los otros 149.269 € son intereses, casi el 68 % del total. Con una inflación del 2,5 %, ese saldo equivale a unos 118.271 € de hoy."),
   ]},
  "prestamo": {
   "title": "Calculadora de hipoteca y préstamos: cuota y cuadro de amortización",
@@ -50,6 +66,8 @@ PAGES = {
     "Los intereses de cada mes se calculan sobre la deuda pendiente. Al principio la deuda es máxima, así que la mayor parte de la cuota son intereses; con los años la parte de capital amortizado va creciendo. Lo verás en el gráfico de barras."),
    ("¿Merece la pena amortizar anticipadamente?",
     "Cada euro que adelantas deja de generar intereses el resto del plazo. Prueba a poner una amortización anticipada anual y compara los intereses totales y los años que tardas en liquidar el préstamo. Revisa antes si tu banco cobra comisión por amortizar."),
+   ("Ejemplo práctico",
+    "Una hipoteca de 180.000 € a 25 años con un TIN del 3,2 % tiene una cuota de 872,42 € al mes. En total devolverías unos 261.727 €, de los que 81.727 € son intereses: por cada 100 € prestados acabas pagando 145,40 €."),
   ]},
  "objetivo": {
   "title": "Calculadora de ahorro: cuánto ahorrar al mes para tu meta",
@@ -61,6 +79,8 @@ PAGES = {
     "Primero se calcula en cuánto se convertirá tu ahorro actual con la rentabilidad indicada. Lo que falte hasta la meta se reparte en aportaciones mensuales iguales que también generan rentabilidad, usando la fórmula de una renta periódica."),
    ("Ideas para cumplir tu objetivo",
     "Programa una transferencia automática el día que cobras, guarda el dinero en una cuenta separada y, si el plazo es superior a cinco años, valora productos con algo más de rentabilidad. Para plazos cortos prioriza la seguridad: una cuenta remunerada o un depósito."),
+   ("Ejemplo práctico",
+    "Si quieres reunir 50.000 € en 8 años, ya tienes 5.000 € ahorrados y esperas un 4 % anual, necesitas apartar 381,85 € al mes. Aportarás unos 41.658 € y la rentabilidad pondrá los 8.342 € restantes. Sin rentabilidad tendrías que ahorrar 468,75 € al mes."),
   ]},
  "jubilacion": {
   "title": "Calculadora de jubilación e independencia financiera (FIRE)",
@@ -74,6 +94,8 @@ PAGES = {
     "Usa la rentabilidad real, es decir, la esperada menos la inflación. Así el gasto anual que indicas está en dinero de hoy. Si tu jubilación puede durar más de 30 años, una tasa de retiro del 3 al 3,5 % es más prudente."),
    ("Qué no incluye",
     "El cálculo no incluye impuestos ni pensiones públicas. Si cuentas con una pensión, resta su importe anual del gasto deseado para estimar solo lo que deben cubrir tus inversiones."),
+   ("Ejemplo práctico",
+    "Para gastar 24.000 € al año con una tasa de retiro del 4 % necesitas 600.000 € invertidos. Si hoy tienes 30.000 € y aportas 800 € al mes con una rentabilidad real del 5 %, tardarías unos 25,5 años en llegar."),
   ]},
  "inflacion": {
   "title": "Calculadora de inflación: pérdida de poder adquisitivo",
@@ -85,6 +107,8 @@ PAGES = {
     "Si los precios suben un 3 % al año, con la misma cantidad comprarás cada año un poco menos. El valor real de una cantidad dentro de n años es X / (1 + π)^n, donde π es la inflación anual."),
    ("¿Cómo protegerme?",
     "Para no perder poder adquisitivo tu dinero necesita una rentabilidad, después de impuestos, al menos igual a la inflación. Mantén en efectivo solo tu fondo de emergencia y valora invertir a largo plazo el resto."),
+   ("Ejemplo práctico",
+    "Con una inflación del 3 % anual, 1.000 € de hoy solo comprarán lo que hoy cuestan 554 € dentro de 20 años: una pérdida de poder adquisitivo del 44,6 %. Para comprar lo mismo que hoy necesitarás unos 1.806 €."),
   ]},
  "rentabilidad": {
   "title": "Calculadora de rentabilidad y CAGR de una inversión",
@@ -96,6 +120,8 @@ PAGES = {
     "El ROI es la ganancia total dividida entre lo invertido. Un 71 % en 5 años suena muy bien, pero no se puede comparar con una inversión a 2 años. El CAGR lo convierte en un porcentaje anual compuesto: CAGR = (valor final / valor inicial)^(1/años) − 1."),
    ("¿Incluyo los dividendos?",
     "Sí. Suma los dividendos o intereses cobrados para medir la rentabilidad total. Si los reinvertiste, ya están dentro del valor actual y debes dejar el campo de dividendos a cero."),
+   ("Ejemplo práctico",
+    "Si invertiste 10.000 €, cobraste 600 € de dividendos y cinco años después la inversión vale 16.500 €, tu ganancia es de 7.100 €: un 71 % en total, que equivale a un 11,33 % anual compuesto. A ese ritmo el dinero se duplica en unos 6,5 años."),
   ]},
  "comisiones": {
   "title": "Calculadora de comisiones de fondos de inversión",
@@ -107,6 +133,8 @@ PAGES = {
     "La comisión de gestión se cobra cada año sobre todo tu patrimonio, no sobre las ganancias. Además, el dinero que pagas deja de generar rentabilidad compuesta, así que el coste crece con el tiempo."),
    ("¿Qué comisión es razonable?",
     "Los fondos indexados suelen cobrar entre un 0,1 % y un 0,5 % anual; muchos fondos de gestión activa y planes de pensiones, entre un 1,5 % y un 2 %. Busca en el folleto el gasto corriente o TER, que incluye todas las comisiones del fondo."),
+   ("Ejemplo práctico",
+    "Con 20.000 € iniciales, 300 € al mes y una rentabilidad bruta del 7 % durante 30 años, sin comisiones llegarías a unos 528.321 €. Con una comisión total del 1,5 % anual te quedarían 377.831 €: las comisiones se llevan unos 150.490 €, el 28,5 % del resultado."),
   ]},
  "cuanta-hipoteca": {
   "title": "¿Cuánta hipoteca puedo pagar? Calculadora según tu sueldo",
@@ -120,6 +148,8 @@ PAGES = {
     "Además de la entrada hay que pagar impuestos (en España, el ITP en vivienda usada o el IVA y AJD en obra nueva), notaría, registro y gestoría. En España suelen sumar entre un 10 % y un 12 % del precio según la comunidad autónoma; en otros países el porcentaje cambia."),
    ("Qué te limita: ingresos o ahorros",
     "La calculadora calcula dos precios máximos: el que permite tu cuota y el que permiten tus ahorros para la entrada y los gastos. El precio que puedes pagar es el menor de los dos, y te dice cuál de ellos te está frenando."),
+   ("Ejemplo práctico",
+    "Un hogar con 2.800 € netos al mes, 45.000 € ahorrados y un esfuerzo máximo del 30 % podría pagar la cuota de una vivienda de hasta unos 249.049 €. Pero, con una financiación del 80 % y un 10 % de gastos de compra, sus ahorros solo cubren la entrada y los gastos de una vivienda de 150.000 €. Ese es su límite real, con una hipoteca de 120.000 € y una cuota de 505,92 € a 30 años al 3 %."),
   ]},
  "alquilar-o-comprar": {
   "title": "¿Alquilar o comprar vivienda? Calculadora comparativa",
@@ -133,6 +163,8 @@ PAGES = {
     "La revalorización de la vivienda, la rentabilidad de tus inversiones y la subida del alquiler deciden casi siempre el resultado. Prueba escenarios prudentes y optimistas. Para plazos cortos, de menos de 5 a 7 años, los gastos de compra suelen hacer que alquilar salga mejor."),
    ("Lo que no se mide en euros",
     "Comprar da estabilidad y libertad para reformar; alquilar da flexibilidad para mudarte por trabajo o familia. Usa el resultado como una pieza más de la decisión."),
+   ("Ejemplo práctico",
+    "Con una vivienda de 250.000 €, un alquiler equivalente de 950 € que sube un 3 % al año, una revalorización del 2 % y un 5 % de rentabilidad si inviertes, a 20 años comprar sale mejor: unos 284.163 € de patrimonio frente a 151.036 € alquilando e invirtiendo. Cambia la revalorización o el plazo y verás que el resultado puede darse la vuelta."),
   ]},
  "deposito": {
   "title": "Calculadora de depósitos a plazo fijo y TAE",
@@ -146,6 +178,8 @@ PAGES = {
     "En España los intereses son rendimientos del capital mobiliario. El banco retiene un 19 % al pagarlos y después, en la declaración de la renta, tributan en la base del ahorro: 19 % hasta 6.000 €, y más a partir de ahí. Ajusta la retención si vives en otro país."),
    ("¿Están garantizados?",
     "En la Unión Europea los depósitos están cubiertos por el fondo de garantía hasta 100.000 € por titular y entidad. Comprueba en qué país está registrado el banco."),
+   ("Ejemplo práctico",
+    "Un depósito de 10.000 € a 12 meses con un TIN del 2,5 % y pago anual de intereses genera 250 € brutos. Tras la retención del 19 % (47,50 €) cobrarías 202,50 € netos. La TAE coincide con el TIN porque los intereses se pagan una sola vez al año."),
   ]},
  "deudas": {
   "title": "Calculadora para salir de deudas: método avalancha",
@@ -159,7 +193,89 @@ PAGES = {
     "La bola de nieve empieza por la deuda más pequeña, no por la más cara. Pagas algo más de intereses, pero ver desaparecer deudas pronto ayuda a mantener la motivación. Si te cuesta ser constante, puede ser buena opción."),
    ("Cuidado con los pagos mínimos",
     "Con tarjetas revolving o de pago aplazado, pagar solo el mínimo puede alargar la deuda durante años. Compara en la calculadora el plazo con y sin pago extra."),
+   ("Ejemplo práctico",
+    "Con tres deudas (3.000 € al 22 %, 8.000 € al 9 % y 1.500 € al 26 %) y 150 € extra al mes sobre los pagos mínimos, el método avalancha te deja libre de deudas en 2 años y 8 meses y pagas unos 2.126 € de intereses. Pagando solo los mínimos tardarías 4 años y 5 meses y pagarías 2.264 € más."),
   ]},
+}
+
+
+O = {k: html.escape(v) for k, v in OWNER.items()}
+MAIL = f'<a href="mailto:{O["email"]}">{O["email"]}</a>'
+
+# Páginas de texto: (título, descripción, h1, entradilla, cuerpo HTML)
+DOCS = {
+ "sobre-nosotros": ("Sobre esta web", "Quién hace Calculadoras financieras, cómo funcionan las calculadoras y por qué son gratis.",
+  "Sobre esta web", "Calculadoras financieras sencillas, gratis y sin registro, hechas para tomar mejores decisiones con tu dinero.", f"""
+<h2>Quién está detrás</h2>
+<p>Calculadoras financieras es un proyecto personal de {O["name"]}. Nació de una idea sencilla: antes de firmar una hipoteca, contratar un fondo o decidir cuánto ahorrar, conviene hacer los números con calma y entender de dónde sale cada cifra.</p>
+<h2>Cómo funcionan las calculadoras</h2>
+<p>Cada calculadora usa fórmulas financieras estándar (interés compuesto, sistema francés de amortización, TAE, CAGR, regla del 4 %…) que se explican en la propia página, junto con un ejemplo práctico. Los cálculos se hacen en tu navegador: no pedimos registro ni datos personales, y los valores que escribes no salen de tu dispositivo.</p>
+<h2>Qué no son</h2>
+<p>Los resultados son estimaciones con supuestos simplificados, como rentabilidades constantes o la ausencia de impuestos en la mayoría de los cálculos. Sirven para comparar escenarios y entender el efecto de cada variable, pero no sustituyen el asesoramiento de un profesional ni las condiciones concretas que te ofrezca tu banco o tu gestora.</p>
+<h2>Por qué son gratis</h2>
+<p>La web se mantiene con publicidad. Los anuncios no influyen en los cálculos ni en los textos, y no recomendamos productos financieros concretos.</p>
+<h2>Sugerencias y errores</h2>
+<p>Si encuentras un error o echas en falta una calculadora, escríbenos a {MAIL}. Cada mensaje se lee.</p>"""),
+ "contacto": ("Contacto", "Cómo ponerte en contacto con Calculadoras financieras.",
+  "Contacto", "¿Una duda, una sugerencia o un error en algún cálculo? Escríbenos.", f"""
+<h2>Correo electrónico</h2>
+<p>Puedes escribirnos a {MAIL}. Respondemos normalmente en unos pocos días laborables.</p>
+<p>Si nos avisas de un posible error, indica la calculadora y los valores que usaste para que podamos reproducirlo.</p>
+<h2>Lo que no podemos hacer</h2>
+<p>No ofrecemos asesoramiento financiero personalizado ni recomendamos productos concretos. Para una decisión importante, consulta con un asesor financiero o con tu entidad.</p>
+<h2>Datos del titular</h2>
+<p>{O["name"]} · NIF {O["nif"]} · {O["address"]}. Más información en el <a href="../aviso-legal/">aviso legal</a>.</p>"""),
+ "aviso-legal": ("Aviso legal", "Aviso legal y condiciones de uso de Calculadoras financieras.",
+  "Aviso legal", f"Última actualización: {UPDATED}.", f"""
+<h2>Datos identificativos</h2>
+<p>En cumplimiento del artículo 10 de la Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE), se informa de que este sitio web, {DOMAIN}, es titularidad de:</p>
+<ul><li>Titular: {O["name"]}</li><li>NIF: {O["nif"]}</li><li>Domicilio: {O["address"]}</li><li>Correo electrónico: {MAIL}</li></ul>
+<h2>Objeto y condiciones de uso</h2>
+<p>Este sitio ofrece calculadoras y contenidos informativos sobre finanzas personales de forma gratuita y sin necesidad de registro. El acceso y uso de la web atribuye la condición de usuario e implica la aceptación de este aviso legal. El usuario se compromete a hacer un uso adecuado de los contenidos, conforme a la ley y a la buena fe.</p>
+<h2>Carácter informativo y exclusión de responsabilidad</h2>
+<p>Los resultados de las calculadoras son estimaciones basadas en los datos introducidos por el usuario y en supuestos simplificados. Tienen carácter meramente informativo y orientativo y no constituyen asesoramiento financiero, fiscal ni legal, ni una oferta o recomendación de ningún producto. Las rentabilidades pasadas no garantizan rentabilidades futuras.</p>
+<p>El titular procura que los cálculos y contenidos sean correctos y estén actualizados, pero no garantiza la ausencia de errores y no se hace responsable de las decisiones que se tomen basándose en ellos. Antes de contratar cualquier producto financiero, consulta sus condiciones concretas y, si es necesario, a un profesional.</p>
+<h2>Propiedad intelectual</h2>
+<p>Los textos, el diseño y el código de esta web son propiedad del titular o se usan con licencia. Se permite enlazar a cualquier página y citar fragmentos breves indicando la fuente. No se permite su reproducción total con fines comerciales sin autorización.</p>
+<h2>Enlaces y publicidad</h2>
+<p>La web puede incluir enlaces a sitios de terceros y anuncios servidos por terceros. El titular no controla esos sitios ni el contenido de los anuncios, y no se responsabiliza de ellos.</p>
+<h2>Protección de datos y cookies</h2>
+<p>El tratamiento de datos personales se explica en la <a href="../privacidad/">política de privacidad</a> y el uso de cookies en la <a href="../cookies/">política de cookies</a>.</p>
+<h2>Legislación aplicable</h2>
+<p>Este aviso legal se rige por la legislación española. Para cualquier controversia, las partes se someten a los juzgados y tribunales que correspondan conforme a la normativa aplicable, y en el caso de consumidores, a los de su domicilio.</p>"""),
+ "privacidad": ("Política de privacidad", "Cómo trata Calculadoras financieras los datos personales de sus visitantes.",
+  "Política de privacidad", f"Última actualización: {UPDATED}.", f"""
+<h2>Responsable del tratamiento</h2>
+<p>{O["name"]}, NIF {O["nif"]}, con domicilio en {O["address"]}. Contacto: {MAIL}.</p>
+<h2>Las calculadoras no recogen tus datos</h2>
+<p>Los cálculos se hacen en tu navegador. Los importes, plazos y demás valores que introduces no se envían a ningún servidor. Para que no tengas que volver a escribirlos, la web guarda tus valores y la moneda elegida en el almacenamiento local de tu navegador; puedes borrarlos en cualquier momento con el botón «Valores de ejemplo» o borrando los datos del sitio en tu navegador.</p>
+<h2>Datos que sí se tratan</h2>
+<ul>
+<li><strong>Datos técnicos de la visita.</strong> La web está alojada en GitHub Pages (GitHub, Inc.), que puede registrar tu dirección IP para servir la página y por motivos de seguridad. Las tipografías se cargan desde Google Fonts (Google), que recibe tu dirección IP al descargarlas. Base jurídica: interés legítimo en mostrar la web de forma segura y correcta (art. 6.1.f RGPD).</li>
+<li><strong>Correos que nos envías.</strong> Si nos escribes, usaremos tu dirección y tu mensaje solo para responderte, y los conservaremos el tiempo necesario para atender tu consulta. Base jurídica: tu consentimiento al escribirnos (art. 6.1.a RGPD).</li>
+<li><strong>Publicidad.</strong> La web muestra o puede mostrar anuncios de Google AdSense. Google y sus socios pueden usar cookies e identificadores para mostrar anuncios, medir su rendimiento y, si lo aceptas, personalizarlos. Para los usuarios del Espacio Económico Europeo y el Reino Unido se pide el consentimiento mediante un mensaje de consentimiento antes de usar cookies no necesarias. Base jurídica: tu consentimiento (art. 6.1.a RGPD), que puedes retirar en cualquier momento. Más información en <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">cómo usa Google los datos de los sitios que usan sus servicios</a>.</li>
+</ul>
+<h2>Destinatarios y transferencias internacionales</h2>
+<p>No vendemos ni cedemos tus datos. Los proveedores citados (GitHub y Google) pueden tratar datos en Estados Unidos con las garantías previstas en el RGPD, como las cláusulas contractuales tipo de la Comisión Europea o el Marco de Privacidad de Datos UE-EE. UU.</p>
+<h2>Tus derechos</h2>
+<p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad escribiendo a {MAIL}. Si consideras que no hemos atendido correctamente tu solicitud, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).</p>
+<h2>Menores</h2>
+<p>La web no está dirigida a menores de 14 años y no recoge conscientemente sus datos.</p>
+<h2>Cambios en esta política</h2>
+<p>Si cambiamos la forma de tratar los datos, actualizaremos esta página y su fecha.</p>"""),
+ "cookies": ("Política de cookies", "Qué cookies y tecnologías similares usa Calculadoras financieras y cómo gestionarlas.",
+  "Política de cookies", f"Última actualización: {UPDATED}.", f"""
+<h2>Qué son las cookies</h2>
+<p>Las cookies y tecnologías similares (como el almacenamiento local) son pequeños archivos o datos que una web guarda en tu dispositivo para recordar información sobre tu visita.</p>
+<h2>Almacenamiento propio, técnico</h2>
+<p>La web guarda en el almacenamiento local de tu navegador los valores que introduces en las calculadoras y la moneda elegida, para conservarlos entre visitas. Es necesario para el servicio que pides, no se envía a ningún servidor y está exento de consentimiento (art. 22.2 LSSI-CE).</p>
+<h2>Cookies de terceros para publicidad</h2>
+<p>Cuando se muestran anuncios de Google AdSense, Google y sus socios publicitarios pueden instalar cookies para mostrar anuncios, limitar las veces que ves el mismo anuncio, medir resultados, prevenir el fraude y, si lo aceptas, personalizar los anuncios según tus intereses. Estas cookies solo se usan si das tu consentimiento en el mensaje que aparece al entrar en la web (salvo las estrictamente necesarias para servir el anuncio y prevenir el fraude, según la configuración de Google).</p>
+<p>La lista de cookies que usa Google y su finalidad está en <a href="https://policies.google.com/technologies/cookies" rel="noopener">la política de cookies de Google</a>. Puedes gestionar la personalización de anuncios en <a href="https://adssettings.google.com" rel="noopener">la configuración de anuncios de Google</a>.</p>
+<h2>Cómo cambiar o retirar tu consentimiento</h2>
+<p>Puedes cambiar tu elección en cualquier momento desde el enlace de privacidad del mensaje de consentimiento, o borrando las cookies de este sitio en tu navegador. También puedes bloquear las cookies desde la configuración de tu navegador; si lo haces, las calculadoras seguirán funcionando.</p>
+<h2>Más información</h2>
+<p>Para cualquier duda, escribe a {MAIL} o consulta la <a href="../privacidad/">política de privacidad</a>.</p>"""),
 }
 
 
@@ -167,13 +283,39 @@ def esc(s):
     return html.escape(s, quote=True)
 
 
+def ads_tag():
+    if not ADSENSE:
+        return ""
+    pub = ADSENSE if ADSENSE.startswith("ca-") else "ca-" + ADSENSE
+    return (f'<meta name="google-adsense-account" content="{pub}">\n'
+            f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={pub}" crossorigin="anonymous"></script>')
+
+
+def render_doc(tpl, key, d):
+    """Página de texto: misma cabecera, estilos y pie que las calculadoras, sin calculadora."""
+    title, desc, h1, intro, body = d
+    p = {"calc": "", "title": f"{title} | {SITE}", "desc": desc, "h1": h1, "intro": intro, "art": []}
+    out = render(tpl, key, p, "../")
+    out = re.sub(r'\s*<label class="cur">.*?</label>', "", out, flags=re.S)
+    start = out.index('<div class="band" style="padding-block:0 16px">')
+    end = out.index("<footer")
+    mid = f'<section class="band doc"><div class="wrap">{body}\n<a class="back" href="../">← Volver a las calculadoras</a></div></section>\n\n'
+    out = out[:start] + mid + out[end:]
+    out = re.sub(r"<script>\n\{.*?</script>\n", "", out, flags=re.S)
+    return out
+
+
 def render(tpl, key, p, root):
     url = BASE + ("" if key is None else key + "/")
     art = "".join(f"<{'h2' if i == 0 else 'h3'}>{esc(h)}</{'h2' if i == 0 else 'h3'}><p>{esc(t)}</p>" for i, (h, t) in enumerate(p["art"]))
-    ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": p["title"], "url": url,
-          "description": p["desc"], "applicationCategory": "FinanceApplication", "operatingSystem": "Web",
-          "inLanguage": "es", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}
-    rep = {"{{TITLE}}": esc(p["title"]), "{{DESC}}": esc(p["desc"]), "{{URL}}": url, "{{VERIFY}}": VERIFY,
+    if p["art"]:
+        ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": p["title"], "url": url,
+              "description": p["desc"], "applicationCategory": "FinanceApplication", "operatingSystem": "Web",
+              "inLanguage": "es", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}
+    else:
+        ld = {"@context": "https://schema.org", "@type": "WebPage", "name": p["title"], "url": url,
+              "description": p["desc"], "inLanguage": "es"}
+    rep = {"{{TITLE}}": esc(p["title"]), "{{DESC}}": esc(p["desc"]), "{{URL}}": url, "{{VERIFY}}": VERIFY, "{{ADS}}": ads_tag(),
            "{{LD}}": json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), "{{CALC}}": key or p["calc"],
            "{{ROOT}}": root, "{{H1}}": esc(p["h1"]), "{{INTRO}}": esc(p["intro"]), "{{ARTICLE}}": art}
     for a, b in rep.items():
@@ -189,13 +331,23 @@ def main(out):
     for k, p in PAGES.items():
         os.makedirs(os.path.join(out, k), exist_ok=True)
         open(os.path.join(out, k, "index.html"), "w", encoding="utf-8").write(render(tpl, k, p, "../"))
+    for k, d in DOCS.items():
+        os.makedirs(os.path.join(out, k), exist_ok=True)
+        open(os.path.join(out, k, "index.html"), "w", encoding="utf-8").write(render_doc(tpl, k, d))
     today = datetime.date.today().isoformat()
-    urls = [BASE] + [BASE + k + "/" for k in PAGES]
+    urls = [BASE] + [BASE + k + "/" for k in PAGES] + [BASE + k + "/" for k in DOCS]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     sm += "".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n"
     open(os.path.join(out, "sitemap.xml"), "w").write(sm)
     open(os.path.join(out, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /src/\n\nSitemap: {BASE}sitemap.xml\n")
     open(os.path.join(out, ".nojekyll"), "w").write("")
+    open(os.path.join(out, "CNAME"), "w").write(DOMAIN + "\n")
+    ads = os.path.join(out, "ads.txt")
+    if ADSENSE:
+        pub = ADSENSE.removeprefix("ca-")
+        open(ads, "w").write(f"google.com, {pub}, DIRECT, f08c47fec0942fa0\n")
+    elif os.path.exists(ads):
+        os.remove(ads)
 
 
 if __name__ == "__main__":
