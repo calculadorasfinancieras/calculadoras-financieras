@@ -7,7 +7,7 @@ Edita los textos de PAGES y vuelve a ejecutar.
 import html, json, os, sys, datetime
 
 BASE = "https://calculadorasfinancieras.github.io/calculadoras-financieras/"
-VERIFY = ""  # pega aquí la etiqueta <meta name="google-site-verification" ...> de Search Console
+VERIFY = '<meta name="google-site-verification" content="VNfVg-lLTxWsKZvLGAZRYpInCeOtVbYJbSjNbuJ-lYA">'
 SITE = "Calculadoras financieras"
 
 HOME = {
