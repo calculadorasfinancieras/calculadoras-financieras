@@ -8,7 +8,8 @@ import html, json, os, re, sys, datetime
 
 DOMAIN = "calculadorasdefinanzas.com"
 BASE = f"https://{DOMAIN}/"
-VERIFY = '<meta name="google-site-verification" content="VNfVg-lLTxWsKZvLGAZRYpInCeOtVbYJbSjNbuJ-lYA">'
+# El dominio está verificado en Search Console por DNS (registro TXT en IONOS), no hace falta etiqueta.
+VERIFY = ""
 SITE = "Calculadoras financieras"
 
 # ID de editor de AdSense ("pub-" seguido de 16 cifras). Vacío = sin anuncios.
@@ -329,6 +330,20 @@ def render_doc(tpl, key, d):
     return out
 
 
+def calc_list(tpl):
+    """(id, nombre, descripción) de cada calculadora, leídos del array C del script de la plantilla."""
+    return re.findall(r"\{id:'([^']+)',name:'([^']+)',desc:'([^']+)'", tpl)
+
+
+def nav_html(tpl, key, root):
+    return "".join(f'<a href="{root}{i}/" data-id="{i}"' + (' aria-current="page"' if i == key else "") + f">{esc(n)}</a>"
+                   for i, n, _ in calc_list(tpl))
+
+
+def all_html(tpl, root):
+    return "".join(f'<a href="{root}{i}/"><b>{esc(n)}</b><span>{esc(d)}</span></a>' for i, n, d in calc_list(tpl))
+
+
 def render(tpl, key, p, root):
     url = BASE + ("" if key is None else key + "/")
     art = "".join(f"<{'h2' if i == 0 else 'h3'}>{esc(h)}</{'h2' if i == 0 else 'h3'}><p>{esc(t)}</p>" for i, (h, t) in enumerate(p["art"]))
@@ -339,7 +354,14 @@ def render(tpl, key, p, root):
     else:
         ld = {"@context": "https://schema.org", "@type": "WebPage", "name": p["title"], "url": url,
               "description": p["desc"], "inLanguage": "es"}
-    rep = {"{{TITLE}}": esc(p["title"]), "{{DESC}}": esc(p["desc"]), "{{URL}}": url, "{{VERIFY}}": VERIFY, "{{ADS}}": ads_tag(),
+    if key is None:
+        ld = [ld, {"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": BASE, "inLanguage": "es"}]
+    else:
+        ld = [ld, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": SITE, "item": BASE},
+            {"@type": "ListItem", "position": 2, "name": p.get("h1") or p["title"], "item": url}]}]
+    rep = {"{{TITLE}}": esc(p["title"]), "{{DESC}}": esc(p["desc"]), "{{URL}}": url, "{{VERIFY}}": VERIFY, "{{ADS}}": ads_tag(), "{{BASE}}": BASE,
+           "{{NAV}}": nav_html(tpl, key or p.get("calc"), root), "{{ALL}}": all_html(tpl, root),
            "{{LD}}": json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), "{{CALC}}": key or p["calc"],
            "{{ROOT}}": root, "{{H1}}": esc(p["h1"]), "{{INTRO}}": esc(p["intro"]), "{{ARTICLE}}": art}
     for a, b in rep.items():
@@ -358,6 +380,13 @@ def main(out):
     for k, d in DOCS.items():
         os.makedirs(os.path.join(out, k), exist_ok=True)
         open(os.path.join(out, k, "index.html"), "w", encoding="utf-8").write(render_doc(tpl, k, d))
+    nf = ("Página no encontrada", "Esta página no existe.", "Página no encontrada",
+          "La dirección que buscas no existe o ha cambiado.",
+          '<h2>Prueba con una calculadora</h2><p>Vuelve al inicio o elige una calculadora:</p><p>' +
+          " · ".join(f'<a href="/{i}/">{esc(n)}</a>' for i, n, _ in calc_list(tpl)) + "</p>")
+    page = render_doc(tpl, "404", nf).replace('href="../', 'href="/').replace('<meta name="robots" content="index, follow">', '<meta name="robots" content="noindex">')
+    page = re.sub(r'\s*<link rel="canonical"[^>]*>', "", page)
+    open(os.path.join(out, "404.html"), "w", encoding="utf-8").write(page)
     today = datetime.date.today().isoformat()
     urls = [BASE] + [BASE + k + "/" for k in PAGES] + [BASE + k + "/" for k in DOCS]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
