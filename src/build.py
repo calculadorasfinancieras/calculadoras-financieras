@@ -6,7 +6,7 @@ Edita los textos de PAGES y vuelve a ejecutar.
 """
 import html, json, os, sys, datetime
 
-BASE = "https://estebanez9985-ship-it.github.io/calculadoras-financieras/"
+BASE = "https://calculadorasfinancieras.github.io/calculadoras-financieras/"
 VERIFY = ""  # pega aquí la etiqueta <meta name="google-site-verification" ...> de Search Console
 SITE = "Calculadoras financieras"
 
