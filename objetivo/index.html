@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de ahorro: cuánto ahorrar al mes para tu meta</title>
+<meta name="claude:search" content="Web de calculadoras financieras en español: interés compuesto, préstamo e hipoteca, objetivo de ahorro, jubilación e independencia financiera, inflación, rentabilidad anual (CAGR) y coste de las comisiones. Cada calculadora muestra el resultado grande, un gráfico de barras por año y la tabla de evolución. Diseño en blanco y negro con un campo verde menta, con una sección de conceptos clave como la regla del 72 y la regla del 4 %.">
+<meta name="description" content="Calcula cuánto tienes que ahorrar cada mes para alcanzar una cantidad en un plazo, teniendo en cuenta tu ahorro actual y la rentabilidad.">
+<link rel="canonical" href="https://estebanez9985-ship-it.github.io/calculadoras-financieras/objetivo/">
+<meta property="og:url" content="https://estebanez9985-ship-it.github.io/calculadoras-financieras/objetivo/">
+
+<meta property="og:title" content="Calculadora de ahorro: cuánto ahorrar al mes para tu meta">
+<meta property="og:description" content="Calcula cuánto tienes que ahorrar cada mes para alcanzar una cantidad en un plazo, teniendo en cuenta tu ahorro actual y la rentabilidad.">
+<meta property="og:locale" content="es_ES">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de ahorro: cuánto ahorrar al mes para tu meta", "url": "https://estebanez9985-ship-it.github.io/calculadoras-financieras/objetivo/", "description": "Calcula cuánto tienes que ahorrar cada mes para alcanzar una cantidad en un plazo, teniendo en cuenta tu ahorro actual y la rentabilidad.", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "inLanguage": "es", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<meta property="og:type" content="website">
+<meta name="robots" content="index, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#000,#f2f2f2);--mute:light-dark(#555,#a6a6a6);--line:light-dark(#e2e2e2,#262626);--field:light-dark(#b8f5d0,#0e1411);--fink:light-dark(#000,#b8f5d0);--a:light-dark(#000,#5d6661);--b:#b8f5d0;--in:light-dark(#fff,#000)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big,.brand{font-family:"Space Grotesk",Inter,system-ui,sans-serif;letter-spacing:-.01em}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+header{border-bottom:1px solid var(--line);padding-block:10px}
+header .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.brand{font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
+label.cur{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--mute)}
+select,input,button{font:inherit;font-size:16px;color:var(--ink)}
+select{min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+nav{display:flex;gap:6px;padding-bottom:4px}
+nav a{padding:10px 14px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;border:1px solid var(--line);white-space:nowrap}
+nav a[aria-current=page]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.top{padding-block:clamp(20px,3vw,40px) 14px}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 10px;font-weight:700}
+.top p{margin:0;max-width:62ch;color:var(--mute)}
+.calc{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border-block:1px solid var(--line)}
+.side{background:var(--field);color:var(--fink);padding:clamp(20px,3vw,40px)}
+.side h2{margin:0;font-size:22px}
+.side .d{margin:4px 0 20px;font-size:15px;opacity:.8}
+.big{font-size:clamp(40px,6vw,64px);font-weight:700;line-height:1.05;margin:0;overflow-wrap:anywhere}
+.bigl{margin:4px 0 24px;font-size:15px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+form label{display:grid;gap:4px;font-size:14px;font-weight:500}
+.f{display:flex;align-items:center;background:var(--in);border:1px solid color-mix(in srgb,var(--fink) 35%,transparent);border-radius:8px}
+.f:focus-within{outline:2px solid var(--fink);outline-offset:1px}
+.f input{flex:1;width:100%;min-height:44px;border:0;background:none;padding:0 10px;outline:none;color:var(--ink)}
+.f span{padding-right:10px;color:var(--mute);font-size:14px;white-space:nowrap}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+button{min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--fink);background:transparent;color:var(--fink);cursor:pointer;font-weight:500}
+button:focus-visible,nav a:focus-visible,select:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.main{padding:clamp(20px,3vw,40px);display:grid;gap:22px;align-content:start}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:16px}
+.stats div{border-top:2px solid var(--ink);padding-top:8px}
+.stats b{display:block;font:700 clamp(20px,2.4vw,26px)/1.15 "Space Grotesk",Inter,sans-serif;overflow-wrap:anywhere}
+.stats small{font-size:14px;color:var(--mute)}
+svg{display:block;width:100%;height:300px}
+svg text{font:12px Inter,sans-serif;fill:var(--mute)}
+svg .lab{font-weight:600;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+#info{font-size:14px;color:var(--mute);min-height:22px;margin:0}
+.tbl{max-height:340px;overflow:auto;border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 12px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{position:sticky;top:0;background:var(--bg);font-weight:600}
+.note{font-size:13px;color:var(--mute);margin:0}
+.art{border-bottom:1px solid var(--line)}
+.art .wrap{max-width:760px;margin:0}
+.art h2{font-size:clamp(26px,3vw,34px);line-height:1.1;margin:0 0 14px}
+.art h3{font-size:19px;margin:24px 0 6px}
+.art p{margin:0 0 12px}
+.learn h2,.all h2{font-size:clamp(28px,3.4vw,40px);line-height:1.05;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:28px 36px}
+.grid h3{margin:0 0 6px;font-size:20px}
+.grid p{margin:0 0 6px;font-size:16px}
+.grid code{font-size:14px;background:var(--field);color:var(--fink);padding:2px 6px;border-radius:4px;overflow-wrap:anywhere}
+.all{background:var(--ink);color:var(--bg)}
+.all a{color:inherit;text-decoration:none;display:block;border-top:1px solid color-mix(in srgb,var(--bg) 30%,transparent);padding:14px 0}
+.all a b{font:700 20px "Space Grotesk",Inter,sans-serif;display:block}
+.all a span{opacity:.75;font-size:15px}
+.all a:hover b{text-decoration:underline}
+footer{font-size:14px;color:var(--mute)}
+footer p{margin:0 0 6px;max-width:80ch}
+@media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body data-calc="objetivo" data-root="../">
+<header class="band">
+ <div class="wrap">
+  <a class="brand" href="../">Calculadoras financieras</a>
+  <label class="cur">Moneda
+   <select id="cur"><option value="EUR">Euro (€)</option><option value="USD">Dólar (US$)</option><option value="MXN">Peso mexicano</option><option value="COP">Peso colombiano</option><option value="ARS">Peso argentino</option><option value="CLP">Peso chileno</option><option value="PEN">Sol peruano</option><option value="GBP">Libra (£)</option></select>
+  </label>
+ </div>
+</header>
+
+<section class="band top">
+ <div class="wrap">
+  <h1>Calculadora de objetivo de ahorro</h1>
+  <p>Dinos cuánto quieres reunir y en cuánto tiempo, y te decimos cuánto apartar cada mes.</p>
+ </div>
+</section>
+
+<div class="band" style="padding-block:0 16px"><div class="wrap"><nav class="scroll" id="nav" aria-label="Calculadoras"></nav></div></div>
+
+<section class="calc" id="calc" aria-live="polite">
+ <div class="side">
+  <h2 id="t"></h2>
+  <p class="d" id="d"></p>
+  <p class="big" id="big"></p>
+  <p class="bigl" id="bigl"></p>
+  <form id="form" autocomplete="off"></form>
+  <div class="acts"><button type="button" id="copy">Copiar resumen</button><button type="button" id="reset">Valores de ejemplo</button></div>
+ </div>
+ <div class="main">
+  <div class="stats" id="stats"></div>
+  <div><svg id="chart" role="img" aria-label="Evolución por año"></svg><p id="info">Pasa el cursor o toca una barra para ver el detalle del año.</p></div>
+  <div class="tbl"><table id="tbl"></table></div>
+  <p class="note" id="note"></p>
+ </div>
+</section>
+
+<section class="band art"><div class="wrap"><h2>¿Cómo se calcula el ahorro mensual necesario?</h2><p>Primero se calcula en cuánto se convertirá tu ahorro actual con la rentabilidad indicada. Lo que falte hasta la meta se reparte en aportaciones mensuales iguales que también generan rentabilidad, usando la fórmula de una renta periódica.</p><h3>Ideas para cumplir tu objetivo</h3><p>Programa una transferencia automática el día que cobras, guarda el dinero en una cuenta separada y, si el plazo es superior a cinco años, valora productos con algo más de rentabilidad. Para plazos cortos prioriza la seguridad: una cuenta remunerada o un depósito.</p></div></section>
+
+<section class="band learn">
+ <div class="wrap">
+  <h2>Conceptos que conviene dominar</h2>
+  <div class="grid">
+   <div><h3>Interés compuesto</h3><p>Los intereses se reinvierten y generan a su vez intereses. El tiempo pesa más que la cantidad: empezar diez años antes suele valer más que aportar el doble.</p><p><code>VF = P·(1 + r/m)^(m·n)</code></p></div>
+   <div><h3>TIN y TAE</h3><p>El TIN es el tipo nominal pactado. La TAE añade la frecuencia de pago y las comisiones, por eso es la cifra para comparar productos entre sí.</p><p><code>TAE = (1 + TIN/m)^m − 1</code></p></div>
+   <div><h3>Regla del 72</h3><p>Divide 72 entre la rentabilidad anual para saber en cuántos años se duplica tu dinero: al 6 % tarda unos 12 años; al 9 %, unos 8.</p><p><code>años ≈ 72 / r(%)</code></p></div>
+   <div><h3>Rentabilidad real</h3><p>Lo que importa es cuánto crece tu poder de compra. Una cuenta al 3 % con inflación del 3 % te deja igual que estabas.</p><p><code>r real = (1 + r)/(1 + π) − 1</code></p></div>
+   <div><h3>Regla del 4 %</h3><p>Estudios históricos sobre carteras de bolsa y bonos (Bengen, 1994; estudio Trinity) sugieren que retirar un 4 % anual ajustado por inflación aguantó unos 30 años en casi todos los escenarios. Equivale a ahorrar 25 veces tu gasto anual.</p><p><code>objetivo = gasto anual / 0,04</code></p></div>
+   <div><h3>Sistema francés</h3><p>La cuota del préstamo es fija. Al principio casi todo es interés; con los años crece la parte que amortiza capital. Amortizar pronto ahorra más intereses.</p><p><code>cuota = C·i / (1 − (1 + i)^−N)</code></p></div>
+   <div><h3>CAGR</h3><p>La tasa de crecimiento anual compuesta resume una inversión de varios años en un único porcentaje anual comparable, sin dejarse engañar por la rentabilidad total.</p><p><code>CAGR = (VF / VI)^(1/n) − 1</code></p></div>
+   <div><h3>Comisiones</h3><p>Un 1,5 % anual parece poco, pero se cobra sobre todo el patrimonio cada año y también se compone. En 30 años puede llevarse más de una cuarta parte del resultado.</p><p><code>r neta ≈ r bruta − comisión</code></p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band all">
+ <div class="wrap">
+  <h2>Todas las calculadoras</h2>
+  <div class="grid" id="all" style="gap:0 36px"></div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <p>Los resultados son estimaciones con rentabilidades constantes y aportaciones a final de cada mes. No incluyen impuestos y no constituyen asesoramiento financiero: las rentabilidades pasadas no garantizan las futuras.</p>
+  <p>Tus datos se guardan solo en este navegador.</p>
+ </div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+let cur='EUR',vals={};
+try{const s=JSON.parse(localStorage.getItem('calcfin-v1')||'{}');cur=s.cur||cur;vals=s.vals||{}}catch(e){}
+const nf=(d)=>new Intl.NumberFormat('es-ES',{style:'currency',currency:cur,maximumFractionDigits:d,minimumFractionDigits:d});
+const fm=x=>nf(0).format(x), fm2=x=>nf(2).format(x);
+const fc=x=>new Intl.NumberFormat('es-ES',{style:'currency',currency:cur,notation:'compact',maximumFractionDigits:1}).format(x);
+const pc=(x,d=2)=>new Intl.NumberFormat('es-ES',{style:'percent',maximumFractionDigits:d}).format(x);
+const sym=()=>new Intl.NumberFormat('es-ES',{style:'currency',currency:cur}).formatToParts(0).find(p=>p.type==='currency').value;
+
+// simulación mensual genérica: devuelve filas anuales
+function grow(p,c,r,years,g=0){
+ const i=r/1200;let b=p,ap=p,rows=[];
+ for(let y=1;y<=years;y++){for(let m=0;m<12;m++){b=b*(1+i)+c;ap+=c}rows.push([y,ap,b-ap,b]);c*=1+g/100}
+ return rows;
+}
+const yrs=n=>Math.max(1,Math.min(100,Math.round(n)));
+const rowsChart=(rows,an,bn)=>({L:rows.map(r=>r[0]),A:rows.map(r=>r[1]),B:rows.map(r=>Math.max(0,r[2])),an,bn});
+
+const C=[
+{id:'interes-compuesto',name:'Interés compuesto',desc:'Cuánto crece tu dinero con aportaciones periódicas y reinversión de los intereses.',
+ f:[['p','Capital inicial',10000,'$'],['c','Aportación mensual',200,'$'],['r','Rentabilidad anual',7,'%'],['n','Plazo',25,'años'],['g','Subida anual de la aportación',0,'%'],['inf','Inflación estimada',2.5,'%']],
+ run(v){const n=yrs(v.n),rows=grow(v.p,v.c,v.r,n,v.g),[,ap,int,b]=rows.at(-1);
+  return{big:fm(b),bigl:`Saldo final dentro de ${n} años`,
+   stats:[['Total aportado',fm(ap)],['Intereses generados',fm(int)],['En dinero de hoy',fm(b/(1+v.inf/100)**n)]],
+   chart:rowsChart(rows,'Aportado','Intereses'),head:['Año','Aportado','Intereses','Saldo'],rows,
+   note:`Los intereses suponen el ${pc(int/b,0)} del saldo final. El valor en dinero de hoy descuenta una inflación del ${v.inf} % anual.`}}},
+{id:'prestamo',name:'Préstamo e hipoteca',desc:'Cuota mensual, intereses totales y cuadro de amortización por el sistema francés.',
+ f:[['L','Importe del préstamo',180000,'$'],['r','Tipo de interés (TIN)',3.2,'%'],['n','Plazo',25,'años'],['x','Amortización anticipada anual',0,'$']],
+ run(v){const n=yrs(v.n),N=n*12,i=v.r/1200,q=i?v.L*i/(1-(1+i)**-N):v.L/N;let bal=v.L,rows=[],ti=0,tp=0,end=n;
+  for(let y=1;y<=n&&bal>0.005;y++){let ii=0,cc=0;for(let m=0;m<12&&bal>0.005;m++){const it=bal*i,k=Math.min(q-it,bal);ii+=it;cc+=k;bal-=k;tp+=it+k}
+   const ex=Math.min(v.x,bal);bal-=ex;cc+=ex;tp+=ex;ti+=ii;rows.push([y,cc,ii,bal]);end=y}
+  return{big:fm2(q),bigl:'Cuota mensual',
+   stats:[['Total pagado',fm(tp)],['Intereses totales',fm(ti)],['Préstamo liquidado en',`${end} años`]],
+   chart:{L:rows.map(r=>r[0]),A:rows.map(r=>r[1]),B:rows.map(r=>r[2]),an:'Capital',bn:'Intereses'},head:['Año','Capital amortizado','Intereses','Pendiente'],rows,
+   note:`Por cada ${fm(100)} prestados devuelves ${fm2(tp/v.L*100)}. ${v.x>0?`Amortizando ${fm(v.x)} al año reduces el plazo manteniendo la cuota.`:'Prueba a añadir una amortización anticipada anual para ver cuánto ahorras.'}`}}},
+{id:'objetivo',name:'Objetivo de ahorro',desc:'Cuánto tienes que ahorrar cada mes para llegar a una cifra en una fecha.',
+ f:[['G','Meta',50000,'$'],['p','Ahorro actual',5000,'$'],['n','Plazo',8,'años'],['r','Rentabilidad anual',4,'%']],
+ run(v){const n=yrs(v.n),N=n*12,i=v.r/1200,k=(1+i)**N,need=v.G-v.p*k,c=need<=0?0:i?need*i/(k-1):need/N,rows=grow(v.p,c,v.r,n),[,ap,int]=rows.at(-1);
+  return{big:fm2(c),bigl:`Al mes durante ${n} años para reunir ${fm(v.G)}`,
+   stats:[['Aportarás en total',fm(ap)],['Lo pondrá la rentabilidad',fm(int)],['Ahorro diario equivalente',fm2(c*12/365)]],
+   chart:rowsChart(rows,'Aportado','Rendimiento'),head:['Año','Aportado','Rendimiento','Saldo'],rows,
+   note:need<=0?'Con tu ahorro actual y esa rentabilidad ya alcanzas la meta sin aportar más.':`Sin rentabilidad necesitarías ${fm2(Math.max(0,v.G-v.p)/N)} al mes.`}}},
+{id:'jubilacion',name:'Jubilación e independencia',desc:'Cuántos años te faltan para vivir de tus inversiones según la regla del retiro seguro.',
+ f:[['e','Gasto anual deseado',24000,'$'],['w','Tasa de retiro segura',4,'%'],['p','Patrimonio invertido hoy',30000,'$'],['c','Aportación mensual',800,'$'],['r','Rentabilidad real anual',5,'%']],
+ run(v){const T=v.e/(Math.max(.1,v.w)/100),i=v.r/1200;let b=v.p,ap=v.p,m=0,rows=[];
+  while(b<T&&m<720){b=b*(1+i)+v.c;ap+=v.c;m++;if(m%12===0)rows.push([m/12,ap,b-ap,b])}
+  if(m%12)rows.push([Math.ceil(m/12),ap,b-ap,b]);
+  const ok=b>=T,y=m/12;
+  return{big:!m?'¡Ya!':ok?`${y.toFixed(1).replace('.',',')} años`:'Más de 60 años',bigl:'Hasta alcanzar la independencia financiera',
+   stats:[['Patrimonio necesario',fm(T)],['Llevas recorrido',pc(Math.min(1,v.p/T),0)],['Renta mensual al llegar',fm(v.e/12)]],
+   chart:{...rowsChart(rows,'Aportado','Rendimiento'),T},head:['Año','Aportado','Rendimiento','Patrimonio'],rows,
+   note:'Usa rentabilidad real (ya descontada la inflación) para que el gasto deseado esté en dinero de hoy. Una tasa del 3–3,5 % es más prudente para retiros de más de 30 años.'}}},
+{id:'inflacion',name:'Inflación',desc:'Cómo pierde valor tu dinero con el paso del tiempo si no lo inviertes.',
+ f:[['x','Cantidad',1000,'$'],['pi','Inflación anual',3,'%'],['n','Plazo',20,'años']],
+ run(v){const n=yrs(v.n),k=1+v.pi/100,rows=[];for(let y=1;y<=n;y++){const r=v.x/k**y;rows.push([y,r,v.x-r,v.x*k**y])}const [,real,,cost]=rows.at(-1);
+  return{big:fm(real),bigl:`Lo que podrás comprar con ${fm(v.x)} dentro de ${n} años`,
+   stats:[['Pérdida de poder adquisitivo',pc(1-real/v.x,1)],['Para comprar lo mismo necesitarás',fm(cost)],['Rentabilidad mínima para no perder',`${v.pi} %`]],
+   chart:rowsChart(rows,'Valor real','Pérdida'),head:['Año','Valor real','Pérdida','Coste equivalente'],rows,
+   note:`Con una inflación del ${v.pi} % los precios se duplican en unos ${(72/Math.max(.1,v.pi)).toFixed(0)} años (regla del 72).`}}},
+{id:'rentabilidad',name:'Rentabilidad y CAGR',desc:'Rentabilidad total y anual compuesta de una inversión que ya has hecho.',
+ f:[['a','Inversión inicial',10000,'$'],['b','Valor actual o de venta',16500,'$'],['d','Dividendos o intereses cobrados',600,'$'],['n','Años invertido',5,'años']],
+ run(v){const n=Math.max(.1,v.n),t=v.b+v.d,g=(t/v.a)**(1/n)-1,roi=(t-v.a)/v.a,rows=[];
+  for(let y=1;y<=Math.ceil(n);y++){const val=v.a*(1+g)**Math.min(y,n);rows.push([y,Math.min(v.a,val),val-v.a,val])}
+  return{big:pc(g),bigl:'Rentabilidad anual compuesta (CAGR)',
+   stats:[['Rentabilidad total (ROI)',pc(roi)],['Ganancia neta',fm(t-v.a)],['Al mismo ritmo se duplica en',g>0?`${(Math.log(2)/Math.log(1+g)).toFixed(1).replace('.',',')} años`:'nunca']],
+   chart:rowsChart(rows,'Inversión','Ganancia'),head:['Año','Inversión','Ganancia','Valor'],rows,
+   note:'La evolución anual es la trayectoria equivalente a crecer al CAGR cada año; la real habrá tenido subidas y bajadas.'}}},
+{id:'comisiones',name:'Coste de las comisiones',desc:'Cuánto patrimonio se llevan las comisiones de gestión de un fondo o plan a largo plazo.',
+ f:[['p','Capital inicial',20000,'$'],['c','Aportación mensual',300,'$'],['r','Rentabilidad bruta anual',7,'%'],['f','Comisión anual total',1.5,'%'],['n','Plazo',30,'años']],
+ run(v){const n=yrs(v.n),A=grow(v.p,v.c,v.r,n),B=grow(v.p,v.c,v.r-v.f,n),rows=A.map((r,k)=>[r[0],B[k][3],r[3]-B[k][3],r[3]]);const [,net,gap,gross]=rows.at(-1);
+  return{big:fm(gap),bigl:`Lo que te cuestan las comisiones en ${n} años`,
+   stats:[['Saldo sin comisiones',fm(gross)],['Saldo con comisiones',fm(net)],['Parte del resultado perdida',pc(gap/gross,1)]],
+   chart:rowsChart(rows,'Tu saldo','Comisiones'),head:['Año','Con comisiones','Coste acumulado','Sin comisiones'],rows,
+   note:'Compara la comisión de un fondo indexado (0,1–0,5 %) con la de un fondo de gestión activa (1,5–2 %): la diferencia es enorme a 30 años.'}}}
+];
+
+let cal=C[0],res=null,hover=-1;
+$('#cur').value=cur;
+const root=document.body.dataset.root||'./';
+$('#nav').innerHTML=C.map(c=>`<a href="${root}${c.id}/" data-id="${c.id}">${c.name}</a>`).join('');
+$('#all').innerHTML=C.map(c=>`<a href="${root}${c.id}/"><b>${c.name}</b><span>${c.desc}</span></a>`).join('');
+
+function save(){try{localStorage.setItem('calcfin-v1',JSON.stringify({cur,vals}))}catch(e){}}
+function get(){const v={};for(const [k,,d] of cal.f){const x=parseFloat(String(vals[cal.id]?.[k]??d).replace(',','.'));v[k]=isFinite(x)?x:0}return v}
+
+function show(){
+ const id=location.hash.slice(1)||document.body.dataset.calc;cal=C.find(c=>c.id===id)||C[0];
+ for(const a of document.querySelectorAll('#nav a'))a.dataset.id===cal.id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+ document.querySelector('#nav [aria-current]')?.scrollIntoView({block:'nearest',inline:'nearest'});
+ $('#t').textContent=cal.name;$('#d').textContent=cal.desc;
+ const v=vals[cal.id]||{};
+ $('#form').innerHTML=cal.f.map(([k,l,d,u])=>`<label>${l}<div class="f"><input id="in-${cal.id}-${k}" name="${k}" type="number" inputmode="decimal" step="any" value="${v[k]??d}"><span>${u==='$'?sym():u}</span></div></label>`).join('');
+ calc();
+}
+function calc(){
+ res=cal.run(get());hover=-1;
+ $('#big').textContent=res.big;$('#bigl').textContent=res.bigl;
+ $('#stats').innerHTML=res.stats.map(([l,x])=>`<div><small>${l}</small><b>${x}</b></div>`).join('');
+ const f=(x,j)=>j?fm(x):x;
+ $('#tbl').innerHTML=`<thead><tr>${res.head.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${res.rows.map(r=>`<tr>${r.map((x,j)=>`<td>${f(x,j)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+ $('#note').textContent=res.note;$('#info').textContent='Pasa el cursor o toca una barra para ver el detalle del año.';
+ draw();
+}
+function draw(){
+ const s=$('#chart'),W=s.clientWidth,H=300;if(!W||!res)return;
+ const {L,A,B,T,an,bn}=res.chart,n=L.length,pl=78,pb=26,pt=12,pr=8;
+ const max=Math.max(T||0,...A.map((a,k)=>a+B[k]))*1.05||1;
+ const sx=(W-pl-pr)/n,bw=Math.max(2,sx*.72),y=x=>pt+(H-pt-pb)*(1-x/max);
+ let o='';
+ for(let t=0;t<=4;t++){const vv=max/4*t,yy=y(vv);o+=`<line x1="${pl}" x2="${W-pr}" y1="${yy}" y2="${yy}" stroke="var(--line)"/><text x="${pl-8}" y="${yy+4}" text-anchor="end">${fc(vv)}</text>`}
+ const step=Math.ceil(n*34/(W-pl));
+ L.forEach((l,k)=>{const x=pl+sx*k+(sx-bw)/2,ya=y(A[k]),yb=y(A[k]+B[k]);
+  o+=`<g data-k="${k}"><rect x="${pl+sx*k}" y="${pt}" width="${sx}" height="${H-pt-pb}" fill="${k===hover?'var(--line)':'transparent'}"/><rect x="${x}" y="${ya}" width="${bw}" height="${Math.max(0,y(0)-ya)}" fill="var(--a)"/><rect x="${x}" y="${yb}" width="${bw}" height="${Math.max(0,ya-yb)}" fill="var(--b)" stroke="var(--ink)" stroke-width=".6"/></g>`;
+  if((n-1-k)%step===0)o+=`<text x="${pl+sx*k+sx/2}" y="${H-8}" text-anchor="middle">${l}</text>`});
+ if(T){const yt=y(T);o+=`<line x1="${pl}" x2="${W-pr}" y1="${yt}" y2="${yt}" stroke="var(--ink)" stroke-dasharray="5 4" stroke-width="1.5"/><text class="lab" x="${pl+6}" y="${yt-6}">Objetivo ${fm(T)}</text>`}
+ // etiquetas en la última barra
+ const k=n-1,xl=pl+sx*k+(sx-bw)/2-6,ha=y(0)-y(A[k]),hb=y(A[k])-y(A[k]+B[k]);
+ if(ha>18)o+=`<text class="lab" x="${xl}" y="${y(A[k]/2)+4}" text-anchor="end">${an}</text>`;
+ if(hb>18)o+=`<text class="lab" x="${xl}" y="${y(A[k]+B[k]/2)+4}" text-anchor="end">${bn}</text>`;
+ s.innerHTML=o;
+}
+function pick(e){
+ const g=e.target.closest('g[data-k]');if(!g||!res)return;const k=+g.dataset.k,r=res.rows[k];if(!r)return;
+ if(hover!==k){hover=k;draw()}
+ $('#info').textContent=`Año ${r[0]} · `+res.head.slice(1).map((h,j)=>`${h}: ${fm(r[j+1])}`).join(' · ');
+}
+$('#chart').addEventListener('pointermove',pick);$('#chart').addEventListener('click',pick);
+$('#form').addEventListener('input',e=>{const t=e.target;(vals[cal.id]??={})[t.name]=t.value;save();calc()});
+$('#form').addEventListener('submit',e=>e.preventDefault());
+$('#reset').addEventListener('click',()=>{delete vals[cal.id];save();show()});
+$('#cur').addEventListener('change',e=>{cur=e.target.value;save();show()});
+$('#copy').addEventListener('click',async e=>{
+ const v=get(),txt=[cal.name,...cal.f.map(([k,l,,u])=>`${l}: ${v[k]}${u==='$'?' '+sym():' '+u}`),`${res.bigl}: ${res.big}`,...res.stats.map(([l,x])=>`${l}: ${x}`)].join('\n');
+ try{await navigator.clipboard.writeText(txt);e.target.textContent='Copiado'}catch(err){e.target.textContent='No se pudo copiar'}
+ setTimeout(()=>e.target.textContent='Copiar resumen',1600);
+});
+addEventListener('hashchange',show);
+const ro=new ResizeObserver(draw);ro.observe($('#chart'));
+show();
+}
+</script>
+</body>
+</html>

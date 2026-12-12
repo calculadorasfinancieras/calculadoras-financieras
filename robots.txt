@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /src/
+
+Sitemap: https://estebanez9985-ship-it.github.io/calculadoras-financieras/sitemap.xml
