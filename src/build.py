@@ -104,19 +104,30 @@ HOME = {
 
 PAGES = {
  "interes-compuesto": {
-  "title": "Calculadora de interés compuesto con aportaciones mensuales",
-  "desc": "Calcula cuánto crecerá tu dinero con interés compuesto y aportaciones mensuales. Gráfico por años, intereses generados y valor ajustado por inflación.",
+  "title": "Calculadora de interés compuesto: aportaciones, mensual y diario",
+  "desc": "Calculadora de interés compuesto gratis: capital inicial, aportaciones mensuales y capitalización anual, mensual o diaria. Gráfico y tabla año a año.",
   "h1": "Calculadora de interés compuesto",
-  "intro": "Descubre cuánto puede crecer tu dinero si reinviertes los intereses y aportas una cantidad cada mes.",
+  "intro": "Descubre cuánto puede crecer tu dinero si reinviertes los intereses y aportas una cantidad cada mes. Elige si los intereses se capitalizan cada año, cada mes o cada día.",
   "art": [
    ("¿Qué es el interés compuesto?",
-    "Es el interés que se calcula sobre el capital inicial más los intereses ya acumulados. Cada año ganas intereses sobre una base mayor, por eso el crecimiento se acelera con el tiempo. La fórmula básica es VF = P·(1 + r/m)^(m·n), donde P es el capital, r el tipo anual, m las veces que se capitaliza al año y n los años."),
+    "Es el interés que se calcula sobre el capital inicial más los intereses ya acumulados. Cada año ganas intereses sobre una base mayor, por eso el crecimiento se acelera con el tiempo: al principio casi todo el saldo es dinero aportado y, con los años, los intereses pasan a ser la mayor parte. La fórmula básica es VF = P·(1 + r/m)^(m·n), donde P es el capital, r el tipo anual, m las veces que se capitaliza al año y n los años."),
+   ("Interés simple frente a interés compuesto",
+    "Con interés simple solo el capital inicial genera intereses; con interés compuesto también lo hacen los intereses anteriores. 10.000 € al 7 % durante 25 años se convierten en 27.500 € con interés simple y en unos 54.274 € con interés compuesto anual: casi el doble, con el mismo capital y el mismo tipo."),
    ("¿Cómo se calcula con aportaciones mensuales?",
-    "La calculadora simula mes a mes: al saldo se le suma el interés del mes (tipo anual dividido entre 12) y después la aportación. Puedes indicar una subida anual de la aportación para reflejar que ahorrarás más cuando suba tu sueldo."),
+    "La calculadora simula mes a mes: al saldo se le suma el interés del mes y después la aportación. Puedes indicar una subida anual de la aportación para reflejar que ahorrarás más cuando suba tu sueldo. Aportando 100 € al mes al 7 % anual reunirías unos 17.308 € en 10 años, 52.093 € en 20, 121.997 € en 30 y 262.481 € en 40, aunque solo habrías puesto 48.000 € de tu bolsillo en el último caso."),
+   ("Capitalización anual, mensual o diaria",
+    "Cuantas más veces se capitalizan los intereses, más crece el saldo, aunque la diferencia es pequeña. 10.000 € al 5 % durante 10 años terminan en unos 16.289 € con capitalización anual, 16.470 € con capitalización mensual y 16.487 € con capitalización diaria. La TAE resume ese efecto en un solo porcentaje: un 5 % capitalizado cada mes equivale a una TAE del 5,12 %."),
    ("¿Por qué importa la inflación?",
     "Un saldo de 200.000 € dentro de 25 años no comprará lo mismo que hoy. El dato «en dinero de hoy» divide el saldo final entre la inflación acumulada para mostrar su poder de compra real."),
    ("Ejemplo práctico",
-    "Con 10.000 € iniciales, 200 € al mes y una rentabilidad del 7 % anual, en 25 años reunirías unos 219.269 €. Tú habrías aportado 70.000 €; los otros 149.269 € son intereses, casi el 68 % del total. Con una inflación del 2,5 %, ese saldo equivale a unos 118.271 € de hoy."),
+    "Con 10.000 € iniciales, 200 € al mes y una rentabilidad del 7 % anual capitalizada cada mes, en 25 años reunirías unos 219.269 €. Tú habrías aportado 70.000 €; los otros 149.269 € son intereses, casi el 68 % del total. Con una inflación del 2,5 %, ese saldo equivale a unos 118.271 € de hoy."),
+  ],
+  "faq": [
+   ("¿Cuál es la fórmula del interés compuesto?", "Capital final = capital inicial × (1 + i/m)^(m·n), con i el tipo anual en decimal, m las capitalizaciones al año y n los años. Si además haces aportaciones periódicas, cada aportación crece con la misma fórmula desde el momento en que la haces, y por eso conviene usar una calculadora."),
+   ("¿Cuánto se tarda en duplicar el dinero con interés compuesto?", "Una regla rápida es la del 72: divide 72 entre la rentabilidad anual. Al 6 % el dinero se duplica en unos 12 años; al 9 %, en unos 8."),
+   ("¿Qué rentabilidad pongo en la calculadora?", "La que esperes obtener de verdad después de comisiones: la de un depósito o cuenta remunerada si es tu caso, o una estimación prudente si inviertes en fondos o bolsa, cuyas rentabilidades no están garantizadas y varían cada año."),
+   ("¿El interés compuesto funciona con un depósito?", "Solo si los intereses se reinvierten. En la mayoría de depósitos a plazo los intereses se pagan aparte; para que se compongan tienes que volver a invertirlos. En fondos de acumulación la reinversión es automática."),
+   ("¿Se pagan impuestos por los intereses?", "Sí, en la mayoría de países los intereses y las ganancias tributan. Esta calculadora muestra el resultado antes de impuestos; en España, por ejemplo, tributan en la base del ahorro del IRPF."),
   ]},
  "prestamo": {
   "title": "Calculadora de hipoteca y préstamos: cuota y cuadro de amortización",
@@ -463,9 +474,9 @@ def render(tpl, key, p, root):
     url = BASE + ("" if key is None else key + "/")
     art = "".join(f"<{'h2' if i == 0 else 'h3'}>{esc(h)}</{'h2' if i == 0 else 'h3'}><p>{esc(t)}</p>" for i, (h, t) in enumerate(p["art"]))
     ex = EXTRAS.get(key)
-    if ex and ex.get("faq"):
+    if p.get("faq"):
         art += "<h3>Preguntas frecuentes</h3>" + "".join(
-            f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in ex["faq"])
+            f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in p["faq"])
     if ex:
         otros = [e for e in EXTRAS.values() if e.get("tema") == ex.get("tema") and e["id"] != key]
         if otros:
@@ -497,9 +508,9 @@ def render(tpl, key, p, root):
             items.append({"@type": "ListItem", "position": 2, "name": PAISES[ex["pais"]][0], "item": BASE + "pais/" + PAISES[ex["pais"]][2] + "/"})
         items.append({"@type": "ListItem", "position": len(items) + 1, "name": p.get("h1") or p["title"], "item": url})
         ld = [ld, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items}]
-        if ex and ex.get("faq"):
+        if p.get("faq"):
             ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in ex["faq"]]})
+                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]]})
     rep = {"{{TITLE}}": esc(p["title"]), "{{DESC}}": esc(p["desc"]), "{{URL}}": url, "{{VERIFY}}": VERIFY, "{{ADS}}": ads_tag(), "{{BASE}}": BASE,
            "{{NAV}}": nav_html(tpl, key or p.get("calc"), root), "{{ALL}}": all_html(tpl, root),
            "{{LD}}": json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), "{{CALC}}": key or p["calc"],

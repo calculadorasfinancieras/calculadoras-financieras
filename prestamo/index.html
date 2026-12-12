@@ -212,12 +212,12 @@ const rowsChart=(rows,an,bn)=>({L:rows.map(r=>r[0]),A:rows.map(r=>r[1]),B:rows.m
 
 const C=[
 {id:'interes-compuesto',name:'Interés compuesto',desc:'Cuánto crece tu dinero con aportaciones periódicas y reinversión de los intereses.',
- f:[['p','Capital inicial',10000,'$'],['c','Aportación mensual',200,'$'],['r','Rentabilidad anual',7,'%'],['n','Plazo',25,'años'],['g','Subida anual de la aportación',0,'%'],['inf','Inflación estimada',2.5,'%']],
- run(v){const n=yrs(v.n),rows=grow(v.p,v.c,v.r,n,v.g),[,ap,int,b]=rows.at(-1);
+ f:[['p','Capital inicial',10000,'$'],['c','Aportación mensual',200,'$'],['r','Rentabilidad o interés anual',7,'%'],['n','Plazo',25,'años'],['m','Capitalización (veces al año: 1, 12 o 365)',12,'veces'],['g','Subida anual de la aportación',0,'%'],['inf','Inflación estimada',2.5,'%']],
+ run(v){const n=yrs(v.n),m=Math.max(1,Math.min(365,Math.round(v.m)||12)),re=((1+v.r/100/m)**(m/12)-1)*1200,rows=grow(v.p,v.c,re,n,v.g),[,ap,int,b]=rows.at(-1),tae=(1+v.r/100/m)**m-1;
   return{big:fm(b),bigl:`Saldo final dentro de ${n} años`,
    stats:[['Total aportado',fm(ap)],['Intereses generados',fm(int)],['En dinero de hoy',fm(b/(1+v.inf/100)**n)]],
    chart:rowsChart(rows,'Aportado','Intereses'),head:['Año','Aportado','Intereses','Saldo'],rows,
-   note:`Los intereses suponen el ${pc(int/b,0)} del saldo final. El valor en dinero de hoy descuenta una inflación del ${String(v.inf).replace(".",",")} % anual.`}}},
+   note:`Los intereses suponen el ${pc(b?int/b:0,0)} del saldo final. Con ${m===1?'capitalización anual':m===12?'capitalización mensual':m===365?'capitalización diaria':m+' capitalizaciones al año'}, el interés efectivo anual (TAE) es del ${pc(tae)}. El valor en dinero de hoy descuenta una inflación del ${String(v.inf).replace(".",",")} % anual.`}}},
 {id:'prestamo',name:'Préstamo e hipoteca',desc:'Cuota mensual, intereses totales y cuadro de amortización por el sistema francés.',
  f:[['L','Importe del préstamo',180000,'$'],['r','Tipo de interés (TIN)',3.2,'%'],['n','Plazo',25,'años'],['x','Amortización anticipada anual',0,'$']],
  run(v){const n=yrs(v.n),N=n*12,i=v.r/1200,q=i?v.L*i/(1-(1+i)**-N):v.L/N;let bal=v.L,rows=[],ti=0,tp=0,end=n;
