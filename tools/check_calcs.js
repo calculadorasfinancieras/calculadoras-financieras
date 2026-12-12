@@ -7,7 +7,7 @@
 const fs = require('fs');
 const path = require('path');
 const root = path.join(__dirname, '..');
-const {C, metaErr, extraIds, build} = require('./calcs_lib').loadCalcs('EUR');
+const {C, metaErr, extraIds, metas, build} =require('./calcs_lib').loadCalcs('EUR');
 const errors = [];
 errors.push(...metaErr);
 const bad = (x) => typeof x === 'number' && !Number.isFinite(x);
@@ -48,6 +48,46 @@ for (const c of C) {
   }
 }
 for (const m of build.matchAll(/^ "([a-z0-9-]+)": \{\n  "title"/gm)) if (!ids.has(m[1])) errors.push(`${m[1]}: está en PAGES pero no en el array C`);
+
+// Protección contra contenido duplicado o a escala (políticas de Google y AdSense):
+// dos páginas de país no pueden compartir mucho texto. Se comparan secuencias de 5 palabras
+// (los números cuentan como iguales, para pillar "misma página cambiando cifras y país").
+const warnings = [];
+const DUP_FAIL = 0.30, DUP_WARN = 0.20;
+const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[0-9.,]+/g, '#')
+  .replace(/[^a-zñ# ]+/g, ' ').split(/\s+/).filter(Boolean);
+const shingles = (m) => {
+  const w = norm(JSON.stringify([m.intro, m.art, m.faq]));
+  const s = new Set();
+  for (let i = 0; i + 5 <= w.length; i++) s.add(w.slice(i, i + 5).join(' '));
+  return s;
+};
+const mids = Object.keys(metas);
+const sh = Object.fromEntries(mids.map((i) => [i, shingles(metas[i])]));
+for (let a = 0; a < mids.length; a++) for (let b = a + 1; b < mids.length; b++) {
+  const A = sh[mids[a]], B = sh[mids[b]];
+  if (!A.size || !B.size) continue;
+  let n = 0;
+  for (const x of A) if (B.has(x)) n++;
+  const r = n / Math.min(A.size, B.size);
+  const msg = `${mids[a]} y ${mids[b]} comparten el ${Math.round(r * 100)} % del texto`;
+  if (r >= DUP_FAIL) errors.push(`${msg} (máximo ${DUP_FAIL * 100} %): reescribe una de las dos con lo que cambia de verdad en ese país`);
+  else if (r >= DUP_WARN) warnings.push(msg);
+}
+
+// Cifras caducadas: una página con cifras legales sin revisar en más de un año engaña al usuario
+// y es la clase de página que Google considera poco útil.
+const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+const now = new Date();
+for (const id of mids) {
+  const v = (metas[id].vigente || '').toLowerCase();
+  const mm = v.match(new RegExp(`(${MESES.join('|')})\\s+(?:de\\s+)?(\\d{4})`));
+  if (!mm) { errors.push(`${id}: "vigente" debe ser "mes de año" (p. ej. "enero de 2027")`); continue; }
+  const months = (now.getFullYear() - Number(mm[2])) * 12 + now.getMonth() - MESES.indexOf(mm[1]);
+  if (months > 13) errors.push(`${id}: cifras revisadas hace ${months} meses (${metas[id].vigente}); revisa la fuente oficial y actualiza "vigente"`);
+  else if (months > 10) warnings.push(`${id}: cifras revisadas hace ${months} meses; toca revisarlas pronto`);
+}
+if (warnings.length) console.log('AVISOS:\n- ' + warnings.join('\n- '));
 
 if (errors.length) { console.error('FALLOS:\n- ' + [...new Set(errors)].slice(0, 60).join('\n- ')); process.exit(1); }
 console.log(`OK: ${C.length} calculadoras comprobadas (${[...ids].join(', ')})`);

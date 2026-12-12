@@ -384,6 +384,14 @@ def _adsense():
             f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={pub}" crossorigin="anonymous"></script>')
 
 
+def sin_anuncios(page):
+    """Quita el script de anuncios (deja la medición y la etiqueta de verificación de AdSense).
+
+    AdSense prohíbe anuncios en páginas sin contenido propio (avisos legales, contacto, índices de navegación, 404):
+    se usa en todas ellas para no arriesgar la cuenta."""
+    return re.sub(r'\n?<script async src="https://pagead2\.googlesyndication\.com/[^"]*"[^>]*></script>', "", page)
+
+
 def guides_for(calc):
     return [g for g in GUIDES if g["calc"] == calc]
 
@@ -535,22 +543,22 @@ def main(out):
         open(os.path.join(out, k, "index.html"), "w", encoding="utf-8").write(render(tpl, k, p, "../"))
     for k, d in DOCS.items():
         os.makedirs(os.path.join(out, k), exist_ok=True)
-        open(os.path.join(out, k, "index.html"), "w", encoding="utf-8").write(render_doc(tpl, k, d))
+        open(os.path.join(out, k, "index.html"), "w", encoding="utf-8").write(sin_anuncios(render_doc(tpl, k, d)))
     os.makedirs(os.path.join(out, "guias"), exist_ok=True)
-    open(os.path.join(out, "guias", "index.html"), "w", encoding="utf-8").write(render_guides_index(tpl))
+    open(os.path.join(out, "guias", "index.html"), "w", encoding="utf-8").write(sin_anuncios(render_guides_index(tpl)))
     for g in GUIDES:
         os.makedirs(os.path.join(out, "guias", g["slug"]), exist_ok=True)
         open(os.path.join(out, "guias", g["slug"], "index.html"), "w", encoding="utf-8").write(render_guide(tpl, g))
     for code, (_, _, slug) in PAISES.items():
         if pais_calcs(code):
             os.makedirs(os.path.join(out, "pais", slug), exist_ok=True)
-            open(os.path.join(out, "pais", slug, "index.html"), "w", encoding="utf-8").write(render_pais(tpl, code))
+            open(os.path.join(out, "pais", slug, "index.html"), "w", encoding="utf-8").write(sin_anuncios(render_pais(tpl, code)))
     nf = ("Página no encontrada", "Esta página no existe.", "Página no encontrada",
           "La dirección que buscas no existe o ha cambiado.",
           '<h2>Prueba con una calculadora</h2><p>Vuelve al inicio o elige una calculadora:</p><p>' +
           " · ".join(f'<a href="/{i}/">{esc(n)}</a>' for i, n, _ in calc_list(tpl)) + "</p>")
     page = render_doc(tpl, "404", nf).replace('href="../', 'href="/').replace('<meta name="robots" content="index, follow">', '<meta name="robots" content="noindex">')
-    page = re.sub(r'\s*<link rel="canonical"[^>]*>', "", page)
+    page = sin_anuncios(re.sub(r'\s*<link rel="canonical"[^>]*>', "", page))
     open(os.path.join(out, "404.html"), "w", encoding="utf-8").write(page)
     today = datetime.date.today().isoformat()
     urls = ([BASE] + [BASE + k + "/" for k in PAGES] + [BASE + k + "/" for k in EXTRAS]

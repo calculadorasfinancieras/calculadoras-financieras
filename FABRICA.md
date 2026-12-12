@@ -5,10 +5,17 @@ Manual de la tanda diaria que amplía calculadorasdefinanzas.com, al estilo de l
 ## Reglas fijas
 
 - **Publicación automática solo si todo pasa las pruebas.** Si `check_calcs.js` o `smoke.py` fallan, la pieza no se publica: se arregla o se descarta y se anota en el informe. GitHub Actions vuelve a pasar las pruebas antes de desplegar, así que un fallo nunca llega a la web.
-- **Máximo 10 calculadoras nuevas por ejecución, en total** (y hasta 4 guías). Una sola tanda por ejecución: aunque sobre tiempo, no se empieza una segunda. Menos si no hay ideas que cumplan las reglas: nunca se rellena con páginas flojas o duplicadas.
+- **Máximo 3 calculadoras nuevas por ejecución, en total** (y 1 guía). Una sola tanda por ejecución: aunque sobre tiempo, no se empieza una segunda. Menos si no hay ideas que cumplan las reglas: nunca se rellena con páginas flojas o duplicadas. Publicar muchas páginas de golpe en una web nueva es justo lo que Google castiga como "contenido a escala" (*scaled content abuse*); es mejor crecer despacio y con páginas que la gente usa.
+- **Freno de seguridad.** No se publica nada nuevo en la tanda (solo mantenimiento y mejoras) si pasa cualquiera de estas cosas, y se avisa al dueño en el informe:
+  - Los clics de Google de los últimos 7 días caen más del 40 % frente a los 7 anteriores (con al menos 50 clics en la semana anterior).
+  - Más de la mitad de las calculadoras de país publicadas hace más de 8 semanas no tienen ni una impresión en Search Console (señal de que Google no las quiere: primero mejorar las que hay).
+  - El dueño avisa de un correo de Google, una acción manual en Search Console o un aviso en el Centro de políticas de AdSense.
+- **Mantenimiento antes que crecer.** En cada tanda se revisan primero los avisos de `check_calcs.js` ("cifras revisadas hace N meses"): se comprueba la fuente oficial, se actualiza la cifra y la fecha `vigente`. Una página con cifras de hace más de 13 meses hace fallar las pruebas y bloquea la publicación de toda la web hasta que se revisa.
+- **Utilidad real antes que palabras.** Cada página nueva tiene que resolver algo que la competencia no resuelve (un dato que nadie pide, un caso, una tabla). Nunca se alarga el texto con relleno para llegar a las 400 palabras.
 - **Cifras legales y fiscales solo de fuentes oficiales** del país (boletín/diario oficial, ley consolidada, agencia tributaria, seguridad social, banco central, ministerio de trabajo). Cada calculadora de país cita sus fuentes con URL en el bloque `PAGE` y la fecha de revisión en `vigente`. Si una cifra no se puede verificar en una fuente oficial, esa calculadora no se hace y vuelve a la cola como "bloqueada".
-- **Cada página es distinta de verdad:** una variante por país solo existe si cambia algo real (ley, tasa, tramos, prestación, plazos). Copiar la misma calculadora cambiando solo el nombre del país está prohibido (Google lo trata como contenido duplicado y AdSense lo rechaza).
+- **Cada página es distinta de verdad:** una variante por país solo existe si cambia algo real (ley, tasa, tramos, prestación, plazos). Copiar la misma calculadora cambiando solo el nombre del país está prohibido (Google lo trata como contenido duplicado y AdSense lo rechaza). `check_calcs.js` lo comprueba solo: si dos páginas comparten el 30 % o más del texto (secuencias de 5 palabras, con las cifras contadas como iguales) la prueba falla; a partir del 20 % avisa y conviene reescribir.
 - **Sin asesoramiento:** no se recomiendan productos ni entidades concretas.
+- **Anuncios solo en páginas con contenido propio** (calculadoras y guías). Las páginas legales, contacto, índices de país, índice de guías y 404 no llevan el script de AdSense (`sin_anuncios` en `src/build.py`); las páginas nuevas de ese tipo tampoco.
 - No se tocan las páginas legales, la medición (GTM, eventos), AdSense, el dominio ni el diseño general sin que el dueño lo pida.
 - El dueño puede pedir en cualquier momento que se retire o cambie algo: se hace en la siguiente tanda.
 
@@ -89,7 +96,7 @@ Con Search Console de los últimos 28 días:
 1. **CTR bajo con buena posición** (posición 3–15 y CTR por debajo del 2 %): reescribir `title` y `desc` para que coincidan con la búsqueda que más impresiones trae y hagan más apetecible el clic.
 2. **Posición 8–20 con muchas impresiones**: ampliar el texto con lo que esa búsqueda pide (un apartado o 2 preguntas frecuentes nuevas) y añadir enlaces desde las guías o calculadoras relacionadas.
 3. **Búsquedas que traen tráfico a una página que no las responde bien**: nueva calculadora o guía específica (va a la cola).
-4. **Calculadoras generales sin preguntas frecuentes** (entradas de `PAGES` en `src/build.py` sin `"faq"`): mejorar 2 por ejecución hasta completarlas todas, con el mismo nivel que `interes-compuesto` (más apartados con cifras calculadas, 4–6 preguntas frecuentes, título con las variantes que la gente busca). No cuentan para el límite de 10 calculadoras nuevas.
+4. **Calculadoras generales sin preguntas frecuentes** (entradas de `PAGES` en `src/build.py` sin `"faq"`): mejorar 2 por ejecución hasta completarlas todas, con el mismo nivel que `interes-compuesto` (más apartados con cifras calculadas, 4–6 preguntas frecuentes, título con las variantes que la gente busca). No cuentan para el límite de 3 calculadoras nuevas.
 5. Anotar en el informe qué se cambió y por qué, y revisar la evolución en la tanda de 4 semanas después.
 
 ## 4. Verificación (obligatoria)
