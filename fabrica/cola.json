@@ -96,8 +96,8 @@
    "tema": "Cuota del IRPF en la declaración de la renta",
    "prioridad": 95,
    "motivo": "Tema de alto valor en España",
-   "estado": "pendiente",
-   "nota": "Aplazada en la tanda del 12/12/2026 (tope de 10): necesita las escalas autonómicas de 2026 de las 15 comunidades de régimen común más el régimen foral."
+   "estado": "bloqueada",
+   "nota": "12/12/2026: el formato de calculadora solo admite campos numéricos y la cuota depende de la escala de cada comunidad autónoma (hace falta un selector de comunidad o una página por comunidad). Decisión del dueño: ¿selector, tabla con todas las comunidades o páginas por comunidad?"
   },
   {
    "id": "iva-colombia",
@@ -145,8 +145,9 @@
    "tema": "Pensión de jubilación estimada (Seguridad Social)",
    "prioridad": 92,
    "motivo": "Tema de alto valor en España",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-12"
   },
   {
    "id": "paro-espana",
@@ -154,8 +155,8 @@
    "tema": "Prestación por desempleo (paro)",
    "prioridad": 92,
    "motivo": "Tema de alto valor en España",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "bloqueada",
+   "nota": "12/12/2026: sin verificar en fuente oficial el IPREM 2026 ni el porcentaje desde el día 361 (60 % o 50 % tras el RDL 2/2024); sepe.es y boe.es no se pudieron abrir. Reintentar."
   },
   {
    "id": "aguinaldo-argentina",
@@ -163,8 +164,9 @@
    "tema": "Aguinaldo / SAC",
    "prioridad": 90,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-12"
   },
   {
    "id": "sueldo-liquido-chile",
@@ -172,8 +174,9 @@
    "tema": "Sueldo líquido",
    "prioridad": 90,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-12"
   },
   {
    "id": "prima-de-servicios-colombia",
@@ -181,8 +184,9 @@
    "tema": "Prima de servicios",
    "prioridad": 85,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-12"
   },
   {
    "id": "vacaciones-mexico",
@@ -190,8 +194,9 @@
    "tema": "Vacaciones y prima vacacional (LFT)",
    "prioridad": 85,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-12"
   },
   {
    "id": "paga-extra-espana",
@@ -199,8 +204,9 @@
    "tema": "Pagas extra (prorrateo)",
    "prioridad": 85,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-12"
   },
   {
    "id": "sueldo-neto-colombia",
@@ -208,8 +214,9 @@
    "tema": "Salario neto",
    "prioridad": 85,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-12"
   },
   {
    "id": "gratificacion-peru",
@@ -217,8 +224,9 @@
    "tema": "Gratificación de julio y diciembre",
    "prioridad": 84,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-12"
   },
   {
    "id": "sueldo-neto-argentina",
@@ -226,8 +234,8 @@
    "tema": "Sueldo neto (aportes)",
    "prioridad": 83,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "bloqueada",
+   "nota": "12/12/2026: la base imponible máxima de aportes de dic. 2026 (Res. ANSES 327/2026) no se pudo abrir en el Boletín Oficial; Ganancias verificado en ARCA. Reintentar."
   },
   {
    "id": "cts-peru",
@@ -235,8 +243,9 @@
    "tema": "CTS",
    "prioridad": 82,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-12"
   },
   {
    "id": "cesantias-colombia",
@@ -244,8 +253,9 @@
    "tema": "Cesantías e intereses",
    "prioridad": 82,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-12"
   },
   {
    "id": "iva-ecuador",
@@ -415,6 +425,96 @@
    "tema": "Vacaciones",
    "prioridad": 58,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "sueldo-neto-estados-unidos",
+   "pais": "us",
+   "tema": "Sueldo neto (retención federal + FICA)",
+   "prioridad": 100,
+   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): sueldo neto, país de alto valor (+15) y tema de alto pago (+10)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "impuesto-renta-anual-mexico",
+   "pais": "mx",
+   "tema": "Declaración anual de ISR (personas físicas)",
+   "prioridad": 90,
+   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): impuesto sobre la renta anual, México +5, tema de alto pago",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "sueldo-neto-peru",
+   "pais": "pe",
+   "tema": "Sueldo neto (renta de 5.ª, AFP/ONP)",
+   "prioridad": 85,
+   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): sueldo neto, replica lo publicado en España, México, Chile y Colombia",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "horas-extra-mexico",
+   "pais": "mx",
+   "tema": "Horas extra (LFT, reforma de 40 horas de 2026)",
+   "prioridad": 82,
+   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): horas extra, con la nueva jornada máxima de 2026",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "credito-infonavit-mexico",
+   "pais": "mx",
+   "tema": "Crédito INFONAVIT",
+   "prioridad": 80,
+   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): crédito hipotecario con instrumento del país",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "liquidacion-colombia",
+   "pais": "co",
+   "tema": "Indemnización por despido sin justa causa",
+   "prioridad": 78,
+   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): liquidación/indemnización por despido, replica México y España",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "horas-extra-colombia",
+   "pais": "co",
+   "tema": "Horas extra y recargos (Ley 2466 de 2025)",
+   "prioridad": 76,
+   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): horas extra, con los recargos dominicales nuevos de 2026",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "decimo-tercer-mes-panama",
+   "pais": "pa",
+   "tema": "Décimo tercer mes",
+   "prioridad": 62,
+   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): aguinaldo y pagas extra, replica México y Argentina",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "aguinaldo-uruguay",
+   "pais": "uy",
+   "tema": "Aguinaldo",
+   "prioridad": 62,
+   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): aguinaldo y pagas extra, replica México y Argentina",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "inflacion-argentina",
+   "pais": "ar",
+   "tema": "Inflación con el IPC del INDEC",
+   "prioridad": 60,
+   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): inflación con el índice oficial del país (penaliza: cambia cada mes)",
    "estado": "pendiente",
    "nota": ""
   }
