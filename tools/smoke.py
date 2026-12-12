@@ -35,6 +35,7 @@ def main():
     sm = open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read()
     paths = [u.replace(DOMAIN, "") for u in re.findall(r"<loc>([^<]+)</loc>", sm)]
     calc_ids = re.findall(r"\{id:'([^']+)'", open(os.path.join(ROOT, "src/template.html"), encoding="utf-8").read())
+    calc_ids += [f[:-3] for f in os.listdir(os.path.join(ROOT, "src/calcs")) if f.endswith(".js")] if os.path.isdir(os.path.join(ROOT, "src/calcs")) else []
     srv, base = serve()
     errors, links = [], set()
     with sync_playwright() as p:

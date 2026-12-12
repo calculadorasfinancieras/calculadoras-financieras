@@ -12,9 +12,31 @@ const build = fs.readFileSync(path.join(root, 'src/build.py'), 'utf8');
 
 let src = tpl.slice(tpl.indexOf("let cur='EUR'"), tpl.indexOf('let cal=C[0]'));
 src = src.replace(/\{const g=\(navigator[^\n]*\n/, '\n').replace(/try\{const s=JSON[^\n]*\n/, '\n');
+src = src.replace(/if\(document\.body[^\n]*\n/, '\n');
+// calculadoras de la fábrica (src/calcs/<id>.js): se añaden al array C y se revisa su bloque PAGE
+const PAISES = [...build.matchAll(/^ "([a-z]{2})": \("/gm)].map((m) => m[1]).concat([...build.matchAll(/, "([a-z]{2})": \("/g)].map((m) => m[1]));
+const extraDir = path.join(root, 'src/calcs');
+const extras = fs.existsSync(extraDir) ? fs.readdirSync(extraDir).filter((f) => f.endsWith('.js')).sort() : [];
+const metaErr = [], extraIds = new Set();
+const objs = extras.map((f) => {
+  const s = fs.readFileSync(path.join(extraDir, f), 'utf8');
+  const m = s.match(/^\s*\/\*PAGE\s*(\{[\s\S]*?\})\s*PAGE\*\/\s*([\s\S]*)$/);
+  if (!m) { metaErr.push(`${f}: falta el bloque PAGE`); return 'null'; }
+  let meta; try { meta = JSON.parse(m[1]); } catch (e) { metaErr.push(`${f}: JSON del bloque PAGE no válido (${e.message})`); return 'null'; }
+  const id = f.slice(0, -3); extraIds.add(id);
+  for (const k of ['pais', 'title', 'desc', 'h1', 'intro', 'art', 'fuentes', 'vigente']) if (!meta[k] || !meta[k].length) metaErr.push(`${id}: falta "${k}" en PAGE`);
+  if (meta.pais && !PAISES.includes(meta.pais)) metaErr.push(`${id}: país "${meta.pais}" no está en PAISES de src/build.py`);
+  if ((meta.title || '').length > 70) metaErr.push(`${id}: title de más de 70 caracteres`);
+  if ((meta.desc || '').length > 165) metaErr.push(`${id}: desc de más de 165 caracteres`);
+  if (!(meta.art || []).some((a) => a[0] === 'Ejemplo práctico')) metaErr.push(`${id}: falta el apartado "Ejemplo práctico"`);
+  for (const fu of meta.fuentes || []) if (!/^https:\/\//.test(fu[1] || '')) metaErr.push(`${id}: fuente sin URL https`);
+  return m[2].trim().replace(/[,;]\s*$/, '');
+});
+src = src.replace(/\n\/\*\{\{EXTRA\}\}\*\/\n/, () => (objs.length ? '\n,' + objs.join(',\n') + '\n' : '\n'));
 const {C} = new Function(src + '\nreturn {C};')();
 
 const errors = [];
+if (typeof metaErr !== 'undefined') errors.push(...metaErr);
 const bad = (x) => typeof x === 'number' && !Number.isFinite(x);
 const scan = (obj, where) => {
   const s = JSON.stringify(obj, (k, v) => (bad(v) ? '__BAD__' : v));
@@ -26,7 +48,7 @@ for (const c of C) {
   if (!c.id || !c.name || !c.desc || !Array.isArray(c.f) || typeof c.run !== 'function') { errors.push(`${c.id || '?'}: definición incompleta`); continue; }
   if (ids.has(c.id)) errors.push(`${c.id}: id repetido`);
   ids.add(c.id);
-  if (!new RegExp(`^ "${c.id}": \\{`, 'm').test(build)) errors.push(`${c.id}: falta su página en PAGES de src/build.py`);
+  if (!extraIds.has(c.id) && !new RegExp(`^ "${c.id}": \\{`, 'm').test(build)) errors.push(`${c.id}: falta su página en PAGES de src/build.py`);
   const keys = c.f.map((f) => f[0]);
   if (new Set(keys).size !== keys.length) errors.push(`${c.id}: campos repetidos`);
   const def = Object.fromEntries(c.f.map(([k, , d]) => [k, d]));
@@ -36,7 +58,7 @@ for (const c of C) {
     for (const [k, , d, u] of c.f) {
       const span = u === '%' ? 2 : 3;
       v[k] = Math.max(0, d * (0.1 + Math.random() * span));
-      if (u === 'años' || u === 'meses' || u === 'veces') v[k] = Math.max(1, Math.round(v[k]));
+      if (u === 'años' || u === 'meses' || u === 'veces' || u === 'días') v[k] = Math.max(1, Math.round(v[k]));
     }
     runs.push([`aleatorio ${i}`, v]);
   }

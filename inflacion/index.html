@@ -118,12 +118,12 @@ footer a{color:inherit}
 @media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
-<body data-calc="inflacion" data-root="../">
+<body data-calc="inflacion" data-root="../" data-cur="">
 <header class="band">
  <div class="wrap">
   <a class="brand" href="../">Calculadoras financieras</a>
   <label class="cur">Moneda
-   <select id="cur"><option value="EUR">Euro (€)</option><option value="USD">Dólar (US$)</option><option value="MXN">Peso mexicano</option><option value="COP">Peso colombiano</option><option value="ARS">Peso argentino</option><option value="CLP">Peso chileno</option><option value="PEN">Sol peruano</option><option value="UYU">Peso uruguayo</option><option value="DOP">Peso dominicano</option><option value="GTQ">Quetzal</option><option value="BOB">Boliviano</option><option value="PYG">Guaraní</option><option value="CRC">Colón costarricense</option><option value="GBP">Libra (£)</option></select>
+   <select id="cur"><option value="EUR">Euro (€)</option><option value="USD">Dólar (US$)</option><option value="MXN">Peso mexicano</option><option value="COP">Peso colombiano</option><option value="ARS">Peso argentino</option><option value="CLP">Peso chileno</option><option value="PEN">Sol peruano</option><option value="UYU">Peso uruguayo</option><option value="DOP">Peso dominicano</option><option value="GTQ">Quetzal</option><option value="BOB">Boliviano</option><option value="PYG">Guaraní</option><option value="CRC">Colón costarricense</option><option value="HNL">Lempira</option><option value="NIO">Córdoba</option><option value="VES">Bolívar</option><option value="GBP">Libra (£)</option></select>
   </label>
  </div>
 </header>
@@ -175,7 +175,7 @@ footer a{color:inherit}
 <section class="band all">
  <div class="wrap">
   <h2>Todas las calculadoras</h2>
-  <div class="grid" id="all" style="gap:0 36px"><a href="../interes-compuesto/"><b>Interés compuesto</b><span>Cuánto crece tu dinero con aportaciones periódicas y reinversión de los intereses.</span></a><a href="../prestamo/"><b>Préstamo e hipoteca</b><span>Cuota mensual, intereses totales y cuadro de amortización por el sistema francés.</span></a><a href="../objetivo/"><b>Objetivo de ahorro</b><span>Cuánto tienes que ahorrar cada mes para llegar a una cifra en una fecha.</span></a><a href="../jubilacion/"><b>Jubilación e independencia</b><span>Cuántos años te faltan para vivir de tus inversiones según la regla del retiro seguro.</span></a><a href="../inflacion/"><b>Inflación</b><span>Cómo pierde valor tu dinero con el paso del tiempo si no lo inviertes.</span></a><a href="../rentabilidad/"><b>Rentabilidad y CAGR</b><span>Rentabilidad total y anual compuesta de una inversión que ya has hecho.</span></a><a href="../comisiones/"><b>Coste de las comisiones</b><span>Cuánto patrimonio se llevan las comisiones de gestión de un fondo o plan a largo plazo.</span></a><a href="../cuanta-hipoteca/"><b>¿Cuánta hipoteca puedo pagar?</b><span>El precio máximo de vivienda que puedes permitirte según tus ingresos y tus ahorros.</span></a><a href="../alquilar-o-comprar/"><b>Alquilar o comprar</b><span>Compara tu patrimonio a largo plazo si compras una vivienda o si alquilas e inviertes la diferencia.</span></a><a href="../deposito/"><b>Depósito y TAE</b><span>Intereses de un depósito a plazo fijo o cuenta remunerada, TAE y retención fiscal.</span></a><a href="../deudas/"><b>Salir de deudas</b><span>Plan para pagar tarjetas y préstamos con el método avalancha: primero la deuda más cara.</span></a></div>
+  <div class="grid" id="all" style="gap:0 36px"><a href="../interes-compuesto/"><b>Interés compuesto</b><span>Cuánto crece tu dinero con aportaciones periódicas y reinversión de los intereses.</span></a><a href="../prestamo/"><b>Préstamo e hipoteca</b><span>Cuota mensual, intereses totales y cuadro de amortización por el sistema francés.</span></a><a href="../objetivo/"><b>Objetivo de ahorro</b><span>Cuánto tienes que ahorrar cada mes para llegar a una cifra en una fecha.</span></a><a href="../jubilacion/"><b>Jubilación e independencia</b><span>Cuántos años te faltan para vivir de tus inversiones según la regla del retiro seguro.</span></a><a href="../inflacion/"><b>Inflación</b><span>Cómo pierde valor tu dinero con el paso del tiempo si no lo inviertes.</span></a><a href="../rentabilidad/"><b>Rentabilidad y CAGR</b><span>Rentabilidad total y anual compuesta de una inversión que ya has hecho.</span></a><a href="../comisiones/"><b>Coste de las comisiones</b><span>Cuánto patrimonio se llevan las comisiones de gestión de un fondo o plan a largo plazo.</span></a><a href="../cuanta-hipoteca/"><b>¿Cuánta hipoteca puedo pagar?</b><span>El precio máximo de vivienda que puedes permitirte según tus ingresos y tus ahorros.</span></a><a href="../alquilar-o-comprar/"><b>Alquilar o comprar</b><span>Compara tu patrimonio a largo plazo si compras una vivienda o si alquilas e inviertes la diferencia.</span></a><a href="../deposito/"><b>Depósito y TAE</b><span>Intereses de un depósito a plazo fijo o cuenta remunerada, TAE y retención fiscal.</span></a><a href="../deudas/"><b>Salir de deudas</b><span>Plan para pagar tarjetas y préstamos con el método avalancha: primero la deuda más cara.</span></a><a href="../pais/mexico/"><b>Calculadoras de México</b><span>2 con las leyes y cifras oficiales de México.</span></a></div>
  </div>
 </section>
 
@@ -191,8 +191,9 @@ footer a{color:inherit}
 {
 const $=s=>document.querySelector(s);
 let cur='EUR',vals={};
-{const g=(navigator.language||'').split('-')[1]||'';cur={MX:'MXN',CO:'COP',AR:'ARS',CL:'CLP',PE:'PEN',US:'USD',GB:'GBP',UY:'UYU',DO:'DOP',GT:'GTQ',BO:'BOB',PY:'PYG',CR:'CRC'}[g.toUpperCase()]||'EUR'}
+{const g=(navigator.language||'').split('-')[1]||'';cur={MX:'MXN',CO:'COP',AR:'ARS',CL:'CLP',PE:'PEN',US:'USD',GB:'GBP',UY:'UYU',DO:'DOP',GT:'GTQ',BO:'BOB',PY:'PYG',CR:'CRC',HN:'HNL',NI:'NIO',VE:'VES',EC:'USD',SV:'USD',PA:'USD',PR:'USD'}[g.toUpperCase()]||'EUR'}
 try{const s=JSON.parse(localStorage.getItem('calcfin-v1')||'{}');cur=s.cur||cur;vals=s.vals||{}}catch(e){}
+if(document.body.dataset.cur)cur=document.body.dataset.cur;
 const nf=(d)=>new Intl.NumberFormat('es-ES',{style:'currency',currency:cur,maximumFractionDigits:d,minimumFractionDigits:d});
 const fm=x=>nf(0).format(x), fm2=x=>nf(2).format(x);
 const fc=x=>new Intl.NumberFormat('es-ES',{style:'currency',currency:cur,notation:'compact',maximumFractionDigits:1}).format(x);
@@ -307,6 +308,7 @@ const C=[
    stats:[['Intereses que pagarás',fm(A.ti)],['Solo con los pagos mínimos',B.ok?fmt(B.m):'nunca'],['Te ahorras en intereses',B.ok?fm(B.ti-A.ti):'—']],
    chart:{L:A.rows.map(r=>r[0]),A:A.rows.map(r=>Math.max(0,r[1])),B:A.rows.map(r=>r[2]),an:'Capital',bn:'Intereses'},head:['Año','Capital pagado','Intereses','Deuda pendiente'],rows:A.rows,
    note:A.ok?'Método avalancha: pagas el mínimo de todas y destinas el extra a la deuda con el interés más alto. Cuando liquidas una, su pago mínimo se suma al extra. Deja a cero el saldo de las deudas que no tengas.':'Los pagos no cubren los intereses: aumenta el pago extra o renegocia el tipo.'}}}
+
 ];
 
 let cal=C[0],res=null,hover=-1;
@@ -329,7 +331,7 @@ function calc(){
  res=cal.run(get());hover=-1;
  $('#big').textContent=res.big;$('#bigl').textContent=res.bigl;
  $('#stats').innerHTML=res.stats.map(([l,x])=>`<div><small>${l}</small><b>${x}</b></div>`).join('');
- const f=(x,j)=>j?fm(x):x;
+ const f=(x,j)=>j&&typeof x==='number'?fm(x):x;
  $('#tbl').innerHTML=`<thead><tr>${res.head.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${res.rows.map(r=>`<tr>${r.map((x,j)=>`<td>${f(x,j)}</td>`).join('')}</tr>`).join('')}</tbody>`;
  $('#note').textContent=res.note;$('#info').textContent='Pasa el cursor o toca una barra para ver el detalle del año.';
  draw();
@@ -355,7 +357,7 @@ function draw(){
 function pick(e){
  const g=e.target.closest('g[data-k]');if(!g||!res)return;const k=+g.dataset.k,r=res.rows[k];if(!r)return;
  if(hover!==k){hover=k;draw()}
- $('#info').textContent=`${res.head[0]} ${r[0]} · `+res.head.slice(1).map((h,j)=>`${h}: ${fm(r[j+1])}`).join(' · ');
+ $('#info').textContent=`${res.head[0]} ${r[0]} · `+res.head.slice(1).map((h,j)=>`${h}: ${typeof r[j+1]==='number'?fm(r[j+1]):r[j+1]}`).join(' · ');
 }
 $('#chart').addEventListener('pointermove',pick);$('#chart').addEventListener('click',pick);
 // medición: un evento por calculadora y visita cuando el usuario cambia algún dato

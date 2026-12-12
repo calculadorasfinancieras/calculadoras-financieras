@@ -12,19 +12,44 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: La web generada coincide con src/
+        run: |
+          python3 src/build.py
+          git status --porcelain -- . ':!sitemap.xml'
+          test -z "$(git status --porcelain -- . ':!sitemap.xml')"
+      - name: Lógica de las calculadoras
+        run: node tools/check_calcs.js
+      - name: Prueba en navegador
+        run: |
+          pip install -q playwright
+          python3 -m playwright install --with-deps chromium
+          python3 tools/smoke.py
+
   deploy:
+    needs: pruebas
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: Avisar a Bing y otros buscadores (IndexNow)
+        run: python3 tools/indexnow.py "${{ github.event.before }}"

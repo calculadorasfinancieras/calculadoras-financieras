@@ -1,16 +1,16 @@
 # Fábrica de calculadoras
 
-Manual de la ronda semanal que analiza los datos de calculadorasdefinanzas.com y prepara calculadoras y guías nuevas. Lo ejecuta Claude cada lunes; también sirve para hacerlo a mano.
+Manual de la tanda diaria que amplía calculadorasdefinanzas.com, al estilo de las "fábricas de Claude": una cola de ideas que se alimenta de los datos, se construye, se prueba, se publica sola y se avisa a los buscadores. Lo ejecuta Claude cada día como tarea programada; también sirve para hacerlo a mano.
 
 ## Reglas fijas
 
-- **Nada se publica sin aprobación.** Todo se prepara en una rama `fabrica/AAAA-MM-DD` con un pull request a `main`. Publicar = fusionar el PR (el despliegue a GitHub Pages es automático desde `main`).
-- **Máximo por ronda:** 2 calculadoras nuevas y 4 guías nuevas. Menos si no hay ideas con datos o argumentos que lo justifiquen.
-- **Una ronda sin buenas ideas no construye nada.** Se envía el informe igualmente.
-- **Calidad antes que cantidad:** cada calculadora resuelve una pregunta concreta de alguien que busca en Google, con un resultado claro, gráfico/tabla y un texto explicativo con un ejemplo práctico.
-- **Cifras legales y fiscales** (IRPF, cotizaciones, ITP, límites legales…): solo de fuentes oficiales (BOE, Agencia Tributaria, Seguridad Social, Banco de España, CNMV), citadas en el informe del PR, con el año al que se refieren. Si no se pueden verificar, esa calculadora no se hace.
+- **Publicación automática solo si todo pasa las pruebas.** Si `check_calcs.js` o `smoke.py` fallan, la pieza no se publica: se arregla o se descarta y se anota en el informe. GitHub Actions vuelve a pasar las pruebas antes de desplegar, así que un fallo nunca llega a la web.
+- **Máximo 10 calculadoras por tanda** (y hasta 4 guías). Menos si no hay ideas que cumplan las reglas: nunca se rellena con páginas flojas o duplicadas.
+- **Cifras legales y fiscales solo de fuentes oficiales** del país (boletín/diario oficial, ley consolidada, agencia tributaria, seguridad social, banco central, ministerio de trabajo). Cada calculadora de país cita sus fuentes con URL en el bloque `PAGE` y la fecha de revisión en `vigente`. Si una cifra no se puede verificar en una fuente oficial, esa calculadora no se hace y vuelve a la cola como "bloqueada".
+- **Cada página es distinta de verdad:** una variante por país solo existe si cambia algo real (ley, tasa, tramos, prestación, plazos). Copiar la misma calculadora cambiando solo el nombre del país está prohibido (Google lo trata como contenido duplicado y AdSense lo rechaza).
 - **Sin asesoramiento:** no se recomiendan productos ni entidades concretas.
-- No se tocan las páginas legales, la medición (GTM, eventos), AdSense ni el dominio sin que el dueño lo pida.
+- No se tocan las páginas legales, la medición (GTM, eventos), AdSense, el dominio ni el diseño general sin que el dueño lo pida.
+- El dueño puede pedir en cualquier momento que se retire o cambie algo: se hace en la siguiente tanda.
 
 ## 1. Datos (Supermetrics, conector "Supermetrics Marketing Analytics")
 
@@ -19,67 +19,74 @@ Cuentas: GA4 `569398550`, Search Console `sc-domain:calculadorasdefinanzas.com`,
 | Qué | ds_id | fields | rango |
 |---|---|---|---|
 | Búsquedas que nos muestran | GW (report_type STANDARD) | `query,pagepath,impressions,clicks,position` | last_28_days |
-| Uso de cada calculadora | GAWA (Default), filtro `eventName == calculator_use` | `pagePath,eventCount` | last_28_days |
-| Visitas por página | GAWA (Default) | `pagePath,screenPageViews,activeUsers,averageSessionDuration` | last_28_days |
-| Ingresos por página | ADM | `date,earnings_eur,page_views,page_views_rpm` (y por URL si hay canal de URL) | last_28_days |
+| Visitas desde Google por página | GW (report_type STANDARD) | `pagepath,clicks,impressions` | last_7_days |
+| Uso de cada calculadora | GAWA, filtro `eventName == calculator_use` | `pagePath,eventCount` | last_28_days |
+| Visitas por página y país | GAWA | `pagePath,country,screenPageViews` | last_28_days |
+| Ingresos | ADM | `date,earnings_eur,page_views,page_views_rpm` | last_28_days |
 
-La respuesta de `data_query` viene en `data.data` como tabla (fila 0 = nombres) y se mapea con `requested_field_ids`. Si `status` no es `completed`, llamar a `get_async_query_results`.
+`data_query` devuelve `data.data` como tabla (fila 0 = nombres); se mapea con `requested_field_ids`. Si `status` no es `completed`, `get_async_query_results`. Si aún no hay datos (web nueva), se sigue con la cola tal cual.
 
-## 2. Decidir qué construir
+## 2. La cola (`fabrica/cola.json`)
 
-Puntuación de cada idea (más alto = mejor):
+Lista de ideas pendientes, la fuente de verdad. Cada entrada:
 
-1. **Demanda vista en Search Console** (peso alto): búsquedas con impresiones que no tienen una página que las responda bien (posición > 10 o la página que sale no trata ese tema). Agrupar búsquedas parecidas en un tema.
-2. **Éxito de lo parecido** (peso medio): si una calculadora tiene mucho uso (`calculator_use` / páginas vistas) o RPM alto, las variantes cercanas a ella puntúan más.
-3. **Backlog** (peso bajo, sirve cuando aún no hay datos): ideas de la lista de abajo, en orden.
-4. Penalizar ideas que dependan de cifras legales que cambian cada año (más mantenimiento) o que dupliquen una calculadora existente; mejor añadir campos o una guía.
+```json
+{"id": "sueldo-neto-colombia", "pais": "co", "tema": "Sueldo neto", "prioridad": 80,
+ "motivo": "por qué (datos o patrón)", "estado": "pendiente", "nota": ""}
+```
 
-Para guías: preguntas con impresiones (Search Console) cercanas a una calculadora existente, o dudas que surgen al usarla. Cada guía enlaza a su calculadora.
+Estados: `pendiente`, `hecha` (con fecha), `bloqueada` (sin fuente oficial verificable; explicar en `nota`), `descartada`.
 
-### Backlog inicial (sin datos todavía)
+**Rellenar la cola** cuando queden menos de 20 pendientes:
 
-1. Amortizar hipoteca: reducir cuota o reducir plazo (comparativa).
-2. Fondo de emergencia: cuántos meses de gastos y cuánto ahorrar al mes.
-3. Presupuesto 50/30/20 a partir del sueldo neto.
-4. Aportaciones periódicas (DCA) frente a aportar todo de golpe.
-5. Interés simple.
-6. TAE real de un préstamo con comisiones.
-7. Coste total de financiar un coche.
-8. Ahorro para la entrada de una vivienda.
-9. Sueldo neto mensual a partir del bruto anual (12 o 14 pagas) — requiere tablas IRPF y cotizaciones oficiales del año; solo con fuentes verificadas.
-10. Rentabilidad por dividendo y renta pasiva.
+1. **Lo que ya funciona, a más países.** Las páginas con más visitas desde Google o más uso (`calculator_use`) se replican en los demás países hispanohablantes donde el concepto exista con reglas propias (ver `PAISES` en `src/build.py`). Ejemplo: si funciona *aguinaldo-mexico*, toca *aguinaldo-argentina* (SAC), *prima-colombia*, *gratificacion-peru*…
+2. **Búsquedas con impresiones y sin página propia** (Search Console, posición > 10 o página que no responde a esa búsqueda).
+3. **Temas por país con demanda conocida**, por orden: sueldo neto/salario líquido, aguinaldo y pagas extra, IVA/IGV/ITBIS, liquidación/finiquito/indemnización por despido, vacaciones, horas extra, impuesto sobre la renta anual, pensión/jubilación pública, crédito hipotecario con instrumentos del país (UF, UVA, UVR, INFONAVIT), cuota de préstamo con tasa máxima legal, inflación con el índice oficial del país.
+4. Prioridad: demanda vista en datos (alta) > éxito de lo parecido (media) > lista de temas (baja). Penalizar lo que cambia cada año (más mantenimiento).
 
-Al construir una idea del backlog, tacharla aquí en el mismo PR.
+## 3. Cómo se añade una calculadora de país
 
-## 3. Cómo se añade una calculadora
+Un archivo por calculadora: `src/calcs/<id>.js` (id en minúsculas con guiones, terminado en el país: `iva-colombia`). Formato (ver `src/calcs/iva-mexico.js` y `aguinaldo-mexico.js`):
 
-1. **Lógica y campos:** añadir un objeto al array `C` en `src/template.html`, con el mismo formato que los demás:
-   `{id, name, desc, f:[[clave, etiqueta, valor_ejemplo, unidad]], run(v){… return {big, bigl, stats, chart, head, rows, note}}}`.
-   Unidades: `'$'` (moneda elegida), `'%'`, `'años'`, `'meses'`, `'veces'`. Reutilizar `grow`, `fm`, `fm2`, `pc`, `rowsChart`.
-2. **Página:** añadir su entrada en `PAGES` de `src/build.py` (title ≤ 65 caracteres con la búsqueda principal, desc ≤ 160, h1, intro y `art` con 2–3 apartados y un **"Ejemplo práctico"** cuyas cifras salgan de ejecutar `run` con los valores de ejemplo).
-3. **Guías:** en `src/guias.py`, con `calc` apuntando a la calculadora. Cifras siempre calculadas con el código, nunca a mano.
-4. Ejecutar `python3 src/build.py` (regenera páginas, menú, sitemap, enlaces).
+```
+/*PAGE
+{ "pais": "co", "title": "≤ 70 car. con la búsqueda principal", "desc": "≤ 160 car.",
+  "h1": "Calculadora de … (País)", "intro": "…",
+  "art": [["Pregunta 1", "texto"], ["Pregunta 2", "texto"], ["Ejemplo práctico", "cifras sacadas de ejecutar run con los valores de ejemplo"]],
+  "fuentes": [["Nombre de la norma o del organismo", "https://…oficial…"]],
+  "vigente": "mes y año de la revisión" }
+PAGE*/
+{id:'<id>',name:'Tema (País)',desc:'…',f:[[clave,etiqueta,valor_ejemplo,unidad]],run(v){… return {big,bigl,stats,chart,head,rows,note}}}
+```
 
-## 4. Verificación (obligatoria antes del PR)
+- Unidades: `'$'` (moneda; en páginas de país se pone sola la del país), `'%'`, `'años'`, `'meses'`, `'días'`, `'veces'`.
+- Funciones disponibles: `fm`, `fm2` (moneda), `pc` (porcentaje de una fracción), `grow`. En `rows` la primera columna puede ser texto; las demás, números (se muestran como moneda) o texto.
+- `chart` = barras apiladas `{L, A, B, an, bn}`; puede ser por años, por meses o por escenarios.
+- Textos en español neutro con el vocabulario del país (sueldo/salario, impuesto/tributo, tasa/tipo).
+- No hace falta tocar `build.py`: la página, el menú del país, la página `/pais/<país>/`, el sitemap y los enlaces se generan solos. Si el país no está en `PAISES`, se añade allí (nombre, moneda ISO, slug).
+- Calculadoras generales (sin país) siguen yendo en el array `C` de `src/template.html` y `PAGES` de `src/build.py`; guías en `src/guias.py`.
+
+## 4. Verificación (obligatoria)
 
 ```bash
 python3 src/build.py
-node tools/check_calcs.js          # lógica de todas las calculadoras
-python3 tools/smoke.py --shots /tmp/capturas --only /nueva-calculadora/ /guias/nueva-guia/
+node tools/check_calcs.js          # lógica de todas las calculadoras y bloques PAGE
+python3 tools/smoke.py --shots /tmp/capturas --only /nueva-1/ /nueva-2/
 ```
 
-Las dos pruebas deben decir `OK`. Mirar las capturas (escritorio y móvil) antes de abrir el PR.
+Las dos deben decir `OK`. Mirar las capturas de escritorio y móvil de cada página nueva. Comprobar a mano que el "Ejemplo práctico" coincide con lo que muestra la calculadora y que cada fuente abre y dice lo que la página afirma.
 
-## 5. Pull request y aviso
+## 5. Publicar y avisar
 
-- Rama `fabrica/AAAA-MM-DD`, un commit por pieza.
-- Descripción del PR: datos que motivaron cada pieza (búsquedas, impresiones, uso), qué se ha construido, fuentes oficiales si las hay, resultado de las pruebas.
-- Avisar al dueño con un resumen corto y las capturas, y preguntar si fusiona el PR. Solo con su "sí" se fusiona.
+1. Un commit por calculadora en `main`, con la fuente en el mensaje. Push → GitHub Actions repite las pruebas, despliega y avisa a Bing/Yandex por IndexNow (`tools/indexnow.py`). Google las encuentra por el sitemap y los enlaces internos.
+2. Comprobar que el despliegue termina en `success` (`gh run list -R calculadorasfinancieras/calculadoras-financieras -L 1`) y que las URL nuevas responden 200.
+3. Actualizar `fabrica/cola.json` (estados) en el mismo push.
 
-## Informe semanal (aunque no se construya nada)
+## 6. Informe de cada tanda
 
-- Visitas, sesiones y páginas vistas de la semana frente a la anterior.
-- Calculadoras más usadas y páginas con más búsquedas.
-- Búsquedas con impresiones y sin página propia (oportunidades).
-- Ingresos de AdSense (cuando los haya).
-- Qué se propone construir y por qué.
+Notificación corta al dueño y registro en el panel (store `data/fabrica/rondas/<fecha>` y `data/fabrica/ideas/*`):
+
+- Qué se ha publicado (URL) y por qué (datos que lo motivaron).
+- Qué se ha bloqueado o descartado y por qué.
+- Visitas de Google de los últimos 7 días frente a los 7 anteriores, páginas que más suben, ingresos si los hay.
+- Pendientes en la cola.

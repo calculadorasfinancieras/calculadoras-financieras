@@ -4,7 +4,7 @@
 Uso: python3 build.py DESTINO
 Edita los textos de PAGES y vuelve a ejecutar.
 """
-import html, json, os, re, sys, datetime
+import glob, html, json, os, re, sys, datetime
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from guias import GUIDES  # noqa: E402
@@ -33,6 +33,46 @@ OWNER = {
  "email": os.environ.get("CONTACT_EMAIL", f"contacto@{DOMAIN}"),
 }
 UPDATED = "12 de diciembre de 2026"
+
+# Países con calculadoras propias (src/calcs/*.js). código: (nombre, moneda ISO, slug de la página del país)
+PAISES = {
+ "es": ("España", "EUR", "espana"), "mx": ("México", "MXN", "mexico"), "ar": ("Argentina", "ARS", "argentina"),
+ "co": ("Colombia", "COP", "colombia"), "cl": ("Chile", "CLP", "chile"), "pe": ("Perú", "PEN", "peru"),
+ "us": ("Estados Unidos", "USD", "estados-unidos"), "ec": ("Ecuador", "USD", "ecuador"), "ve": ("Venezuela", "VES", "venezuela"),
+ "gt": ("Guatemala", "GTQ", "guatemala"), "bo": ("Bolivia", "BOB", "bolivia"), "do": ("República Dominicana", "DOP", "republica-dominicana"),
+ "hn": ("Honduras", "HNL", "honduras"), "py": ("Paraguay", "PYG", "paraguay"), "sv": ("El Salvador", "USD", "el-salvador"),
+ "ni": ("Nicaragua", "NIO", "nicaragua"), "cr": ("Costa Rica", "CRC", "costa-rica"), "pa": ("Panamá", "USD", "panama"),
+ "uy": ("Uruguay", "UYU", "uruguay"), "pr": ("Puerto Rico", "USD", "puerto-rico"),
+}
+
+
+def load_extras():
+    """Calculadoras de la fábrica: un archivo src/calcs/<id>.js por calculadora.
+
+    Formato: comentario /*PAGE {json} PAGE*/ con los textos de la página y, debajo, el objeto JS de la calculadora
+    con el mismo formato que los del array C de la plantilla."""
+    out = {}
+    for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "calcs", "*.js"))):
+        s = open(f, encoding="utf-8").read()
+        m = re.match(r"\s*/\*PAGE\s*(\{.*?\})\s*PAGE\*/\s*(.*)$", s, re.S)
+        if not m:
+            raise SystemExit(f"{f}: falta el bloque /*PAGE {{...}} PAGE*/")
+        meta = json.loads(m.group(1))
+        js = m.group(2).strip().rstrip(",;")
+        cid = re.match(r"\{id:'([^']+)',name:'([^']+)',desc:'([^']+)'", js)
+        if not cid or cid.group(1) != os.path.basename(f)[:-3]:
+            raise SystemExit(f"{f}: el objeto debe empezar por {{id:'<nombre del archivo>',name:'…',desc:'…'")
+        meta.update(id=cid.group(1), name=cid.group(2), cdesc=cid.group(3), js=js, calc="")
+        meta["art"] = [tuple(a) for a in meta["art"]]
+        out[meta["id"]] = meta
+    return out
+
+
+EXTRAS = load_extras()
+
+
+def pais_calcs(code):
+    return [e for e in EXTRAS.values() if e.get("pais") == code]
 
 HOME = {
  "calc": "interes-compuesto",
@@ -376,17 +416,43 @@ def calc_list(tpl):
 
 
 def nav_html(tpl, key, root):
+    items = ([(e["id"], e["name"]) for e in pais_calcs(EXTRAS[key]["pais"])] if key in EXTRAS
+             else [(i, n) for i, n, _ in calc_list(tpl)])
     return "".join(f'<a href="{root}{i}/" data-id="{i}"' + (' aria-current="page"' if i == key else "") + f">{esc(n)}</a>"
-                   for i, n, _ in calc_list(tpl))
+                   for i, n in items)
 
 
 def all_html(tpl, root):
-    return "".join(f'<a href="{root}{i}/"><b>{esc(n)}</b><span>{esc(d)}</span></a>' for i, n, d in calc_list(tpl))
+    gen = "".join(f'<a href="{root}{i}/"><b>{esc(n)}</b><span>{esc(d)}</span></a>' for i, n, d in calc_list(tpl))
+    paises = "".join(f'<a href="{root}pais/{PAISES[c][2]}/"><b>Calculadoras de {esc(PAISES[c][0])}</b>'
+                     f'<span>{len(pais_calcs(c))} con las leyes y cifras oficiales de {esc(PAISES[c][0])}.</span></a>'
+                     for c in PAISES if pais_calcs(c))
+    return gen + paises
+
+
+def render_pais(tpl, code):
+    nombre, _, slug = PAISES[code]
+    cs = pais_calcs(code)
+    body = (f"<p>Calculadoras adaptadas a {esc(nombre)}: usan las leyes, impuestos y cifras oficiales del país, "
+            "con la fuente citada en cada una.</p><ul class=\"glist\">" +
+            "".join(f'<li><a href="/{e["id"]}/"><b>{esc(e["name"])}</b></a><br><span>{esc(e["cdesc"])}</span></li>' for e in cs) +
+            "</ul><p>Además puedes usar las <a href=\"/\">calculadoras generales</a> (interés compuesto, préstamos, ahorro…) "
+            f"en la moneda de {esc(nombre)}.</p>")
+    out = render_doc(tpl, "pais/" + slug, (f"Calculadoras financieras para {nombre}",
+                                            f"Calculadoras gratis para {nombre}: " + ", ".join(e["name"].split(" (")[0] for e in cs[:6]) + ". Con cifras oficiales.",
+                                            f"Calculadoras financieras para {nombre}",
+                                            f"{len(cs)} calculadoras con las normas y cifras oficiales de {nombre}.", body))
+    return out.replace('href="../', 'href="/')
 
 
 def render(tpl, key, p, root):
     url = BASE + ("" if key is None else key + "/")
     art = "".join(f"<{'h2' if i == 0 else 'h3'}>{esc(h)}</{'h2' if i == 0 else 'h3'}><p>{esc(t)}</p>" for i, (h, t) in enumerate(p["art"]))
+    ex = EXTRAS.get(key)
+    if ex:
+        art += ("<h3>Fuentes oficiales</h3><ul>" +
+                "".join(f'<li><a href="{esc(u)}" rel="noopener" target="_blank">{esc(n)}</a></li>' for n, u in ex["fuentes"]) +
+                f"</ul><p>Cifras revisadas: {esc(ex['vigente'])}. Si la norma cambia, actualizamos la calculadora.</p>")
     rel = guides_for(key) if key else GUIDES
     if rel and p["art"]:
         art += ("<h3>Guías relacionadas</h3><ul>" +
@@ -401,16 +467,19 @@ def render(tpl, key, p, root):
     if key is None:
         ld = [ld, {"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": BASE, "inLanguage": "es"}]
     else:
-        ld = [ld, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": SITE, "item": BASE},
-            {"@type": "ListItem", "position": 2, "name": p.get("h1") or p["title"], "item": url}]}]
+        items = [{"@type": "ListItem", "position": 1, "name": SITE, "item": BASE}]
+        if ex:
+            items.append({"@type": "ListItem", "position": 2, "name": PAISES[ex["pais"]][0], "item": BASE + "pais/" + PAISES[ex["pais"]][2] + "/"})
+        items.append({"@type": "ListItem", "position": len(items) + 1, "name": p.get("h1") or p["title"], "item": url})
+        ld = [ld, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items}]
     rep = {"{{TITLE}}": esc(p["title"]), "{{DESC}}": esc(p["desc"]), "{{URL}}": url, "{{VERIFY}}": VERIFY, "{{ADS}}": ads_tag(), "{{BASE}}": BASE,
            "{{NAV}}": nav_html(tpl, key or p.get("calc"), root), "{{ALL}}": all_html(tpl, root),
            "{{LD}}": json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), "{{CALC}}": key or p["calc"],
-           "{{ROOT}}": root, "{{H1}}": esc(p["h1"]), "{{INTRO}}": esc(p["intro"]), "{{ARTICLE}}": art}
+           "{{ROOT}}": root, "{{H1}}": esc(p["h1"]), "{{INTRO}}": esc(p["intro"]), "{{ARTICLE}}": art,
+           "{{CUR}}": PAISES[ex["pais"]][1] if ex else ""}
     for a, b in rep.items():
         tpl = tpl.replace(a, b)
-    return tpl
+    return tpl.replace("/*{{EXTRA}}*/", "," + ex["js"] if ex else "")
 
 
 def main(out):
@@ -418,7 +487,7 @@ def main(out):
     tpl = open(os.path.join(here, "template.html"), encoding="utf-8").read()
     os.makedirs(out, exist_ok=True)
     open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(render(tpl, None, HOME, "./"))
-    for k, p in PAGES.items():
+    for k, p in {**PAGES, **EXTRAS}.items():
         os.makedirs(os.path.join(out, k), exist_ok=True)
         open(os.path.join(out, k, "index.html"), "w", encoding="utf-8").write(render(tpl, k, p, "../"))
     for k, d in DOCS.items():
@@ -429,6 +498,10 @@ def main(out):
     for g in GUIDES:
         os.makedirs(os.path.join(out, "guias", g["slug"]), exist_ok=True)
         open(os.path.join(out, "guias", g["slug"], "index.html"), "w", encoding="utf-8").write(render_guide(tpl, g))
+    for code, (_, _, slug) in PAISES.items():
+        if pais_calcs(code):
+            os.makedirs(os.path.join(out, "pais", slug), exist_ok=True)
+            open(os.path.join(out, "pais", slug, "index.html"), "w", encoding="utf-8").write(render_pais(tpl, code))
     nf = ("Página no encontrada", "Esta página no existe.", "Página no encontrada",
           "La dirección que buscas no existe o ha cambiado.",
           '<h2>Prueba con una calculadora</h2><p>Vuelve al inicio o elige una calculadora:</p><p>' +
@@ -437,7 +510,8 @@ def main(out):
     page = re.sub(r'\s*<link rel="canonical"[^>]*>', "", page)
     open(os.path.join(out, "404.html"), "w", encoding="utf-8").write(page)
     today = datetime.date.today().isoformat()
-    urls = ([BASE] + [BASE + k + "/" for k in PAGES] + [BASE + "guias/"] + [BASE + "guias/" + g["slug"] + "/" for g in GUIDES]
+    urls = ([BASE] + [BASE + k + "/" for k in PAGES] + [BASE + k + "/" for k in EXTRAS]
+            + [BASE + "pais/" + PAISES[c][2] + "/" for c in PAISES if pais_calcs(c)] + [BASE + "guias/"] + [BASE + "guias/" + g["slug"] + "/" for g in GUIDES]
             + [BASE + k + "/" for k in DOCS])
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     sm += "".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n"

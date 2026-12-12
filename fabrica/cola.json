@@ -1,0 +1,376 @@
+{
+ "actualizada": "2026-12-12",
+ "cola": [
+  {
+   "id": "aguinaldo-mexico",
+   "pais": "mx",
+   "tema": "Aguinaldo",
+   "prioridad": 100,
+   "motivo": "Tanda inicial",
+   "estado": "hecha",
+   "fecha": "2026-12-12",
+   "nota": ""
+  },
+  {
+   "id": "iva-mexico",
+   "pais": "mx",
+   "tema": "IVA",
+   "prioridad": 100,
+   "motivo": "Tanda inicial",
+   "estado": "hecha",
+   "fecha": "2026-12-12",
+   "nota": ""
+  },
+  {
+   "id": "iva-espana",
+   "pais": "es",
+   "tema": "IVA (21/10/4 %)",
+   "prioridad": 90,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "iva-colombia",
+   "pais": "co",
+   "tema": "IVA (19/5 %)",
+   "prioridad": 88,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "igv-peru",
+   "pais": "pe",
+   "tema": "IGV 18 %",
+   "prioridad": 88,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "iva-argentina",
+   "pais": "ar",
+   "tema": "IVA (21/10,5/27 %)",
+   "prioridad": 87,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "iva-chile",
+   "pais": "cl",
+   "tema": "IVA 19 %",
+   "prioridad": 86,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "aguinaldo-argentina",
+   "pais": "ar",
+   "tema": "Aguinaldo / SAC",
+   "prioridad": 85,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "prima-de-servicios-colombia",
+   "pais": "co",
+   "tema": "Prima de servicios",
+   "prioridad": 85,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "gratificacion-peru",
+   "pais": "pe",
+   "tema": "Gratificación de julio y diciembre",
+   "prioridad": 84,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "cts-peru",
+   "pais": "pe",
+   "tema": "CTS",
+   "prioridad": 82,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "cesantias-colombia",
+   "pais": "co",
+   "tema": "Cesantías e intereses",
+   "prioridad": 82,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "vacaciones-mexico",
+   "pais": "mx",
+   "tema": "Vacaciones y prima vacacional (LFT)",
+   "prioridad": 80,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "finiquito-mexico",
+   "pais": "mx",
+   "tema": "Finiquito",
+   "prioridad": 80,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "indemnizacion-despido-espana",
+   "pais": "es",
+   "tema": "Indemnización por despido",
+   "prioridad": 80,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "liquidacion-mexico",
+   "pais": "mx",
+   "tema": "Liquidación por despido",
+   "prioridad": 78,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "sueldo-neto-espana",
+   "pais": "es",
+   "tema": "Sueldo neto (IRPF + Seguridad Social)",
+   "prioridad": 75,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "sueldo-neto-mexico",
+   "pais": "mx",
+   "tema": "Sueldo neto (ISR + IMSS)",
+   "prioridad": 75,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "itbis-republica-dominicana",
+   "pais": "do",
+   "tema": "ITBIS 18 %",
+   "prioridad": 72,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "paga-extra-espana",
+   "pais": "es",
+   "tema": "Pagas extra (prorrateo)",
+   "prioridad": 70,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "iva-ecuador",
+   "pais": "ec",
+   "tema": "IVA",
+   "prioridad": 70,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "sueldo-liquido-chile",
+   "pais": "cl",
+   "tema": "Sueldo líquido",
+   "prioridad": 70,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "sueldo-neto-colombia",
+   "pais": "co",
+   "tema": "Salario neto",
+   "prioridad": 70,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "iva-guatemala",
+   "pais": "gt",
+   "tema": "IVA 12 %",
+   "prioridad": 68,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "sueldo-neto-argentina",
+   "pais": "ar",
+   "tema": "Sueldo neto (aportes)",
+   "prioridad": 68,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "iva-uruguay",
+   "pais": "uy",
+   "tema": "IVA (22/10 %)",
+   "prioridad": 66,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "iva-paraguay",
+   "pais": "py",
+   "tema": "IVA (10/5 %)",
+   "prioridad": 64,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "iva-bolivia",
+   "pais": "bo",
+   "tema": "IVA 13 %",
+   "prioridad": 64,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "iva-costa-rica",
+   "pais": "cr",
+   "tema": "IVA 13 %",
+   "prioridad": 64,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "isv-honduras",
+   "pais": "hn",
+   "tema": "ISV 15 %",
+   "prioridad": 62,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "iva-el-salvador",
+   "pais": "sv",
+   "tema": "IVA 13 %",
+   "prioridad": 62,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "aguinaldo-guatemala",
+   "pais": "gt",
+   "tema": "Aguinaldo y Bono 14",
+   "prioridad": 62,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "decimo-tercer-sueldo-ecuador",
+   "pais": "ec",
+   "tema": "Décimo tercer y cuarto sueldo",
+   "prioridad": 62,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "regalia-pascual-republica-dominicana",
+   "pais": "do",
+   "tema": "Regalía pascual",
+   "prioridad": 62,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "iva-nicaragua",
+   "pais": "ni",
+   "tema": "IVA 15 %",
+   "prioridad": 60,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "itbms-panama",
+   "pais": "pa",
+   "tema": "ITBMS 7 %",
+   "prioridad": 60,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "aguinaldo-costa-rica",
+   "pais": "cr",
+   "tema": "Aguinaldo",
+   "prioridad": 60,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "indemnizacion-anos-servicio-chile",
+   "pais": "cl",
+   "tema": "Indemnización por años de servicio",
+   "prioridad": 60,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "vacaciones-colombia",
+   "pais": "co",
+   "tema": "Vacaciones",
+   "prioridad": 58,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "credito-uf-chile",
+   "pais": "cl",
+   "tema": "Crédito hipotecario en UF",
+   "prioridad": 58,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "credito-uva-argentina",
+   "pais": "ar",
+   "tema": "Crédito UVA",
+   "prioridad": 58,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  }
+ ]
+}
