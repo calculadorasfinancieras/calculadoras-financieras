@@ -15,6 +15,12 @@ SITE = "Calculadoras financieras"
 # Al rellenarlo se añade el script de AdSense a todas las páginas y se genera ads.txt.
 ADSENSE = "pub-2653976190798275"
 
+# Etiqueta de Google (Analytics). Vacío = sin medición.
+GTAG = "GTM-MW8RC8H7"
+# Países donde las cookies empiezan denegadas hasta que el visitante acepta (EEE, Reino Unido y Suiza)
+CONSENT_REGIONS = ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IS", "IE", "IT", "LV", "LI",
+                   "LT", "LU", "MT", "NL", "NO", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "GB", "CH"]
+
 # Titular de la web (aviso legal, LSSI-CE art. 10)
 OWNER = {
  "name": "Ivan Estebanez Gonzalez",
@@ -253,6 +259,7 @@ DOCS = {
 <ul>
 <li><strong>Datos técnicos de la visita.</strong> La web está alojada en GitHub Pages (GitHub, Inc.), que puede registrar tu dirección IP para servir la página y por motivos de seguridad. Las tipografías se cargan desde Google Fonts (Google), que recibe tu dirección IP al descargarlas. Base jurídica: interés legítimo en mostrar la web de forma segura y correcta (art. 6.1.f RGPD).</li>
 <li><strong>Correos que nos envías.</strong> Si nos escribes, usaremos tu dirección y tu mensaje solo para responderte, y los conservaremos el tiempo necesario para atender tu consulta. Base jurídica: tu consentimiento al escribirnos (art. 6.1.a RGPD).</li>
+<li><strong>Estadísticas de uso.</strong> Usamos Google Analytics para saber cuántas personas visitan la web, qué páginas y calculadoras usan, desde qué país aproximado y con qué tipo de dispositivo. No enviamos a Google los importes que escribes en las calculadoras, solo qué calculadora se ha usado. En el Espacio Económico Europeo, el Reino Unido y Suiza, Analytics solo usa cookies si lo aceptas en el mensaje de consentimiento. Base jurídica: tu consentimiento (art. 6.1.a RGPD).</li>
 <li><strong>Publicidad.</strong> La web muestra o puede mostrar anuncios de Google AdSense. Google y sus socios pueden usar cookies e identificadores para mostrar anuncios, medir su rendimiento y, si lo aceptas, personalizarlos. Para los usuarios del Espacio Económico Europeo y el Reino Unido se pide el consentimiento mediante un mensaje de consentimiento antes de usar cookies no necesarias. Base jurídica: tu consentimiento (art. 6.1.a RGPD), que puedes retirar en cualquier momento. Más información en <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">cómo usa Google los datos de los sitios que usan sus servicios</a>.</li>
 </ul>
 <h2>Destinatarios y transferencias internacionales</h2>
@@ -269,6 +276,8 @@ DOCS = {
 <p>Las cookies y tecnologías similares (como el almacenamiento local) son pequeños archivos o datos que una web guarda en tu dispositivo para recordar información sobre tu visita.</p>
 <h2>Almacenamiento propio, técnico</h2>
 <p>La web guarda en el almacenamiento local de tu navegador los valores que introduces en las calculadoras y la moneda elegida, para conservarlos entre visitas. Es necesario para el servicio que pides, no se envía a ningún servidor y está exento de consentimiento (art. 22.2 LSSI-CE).</p>
+<h2>Cookies de análisis</h2>
+<p>Usamos Google Analytics para medir cuántas visitas recibe la web y qué calculadoras se usan. Si lo aceptas, Google Analytics instala cookies propias de este sitio (como <code>_ga</code> y <code>_ga_*</code>) que distinguen visitantes de forma anónima y duran hasta 2 años. Si no lo aceptas, no se instalan y Google solo recibe señales sin cookies para estimar el número de visitas.</p>
 <h2>Cookies de terceros para publicidad</h2>
 <p>Cuando se muestran anuncios de Google AdSense, Google y sus socios publicitarios pueden instalar cookies para mostrar anuncios, limitar las veces que ves el mismo anuncio, medir resultados, prevenir el fraude y, si lo aceptas, personalizar los anuncios según tus intereses. Estas cookies solo se usan si das tu consentimiento en el mensaje que aparece al entrar en la web (salvo las estrictamente necesarias para servir el anuncio y prevenir el fraude, según la configuración de Google).</p>
 <p>La lista de cookies que usa Google y su finalidad está en <a href="https://policies.google.com/technologies/cookies" rel="noopener">la política de cookies de Google</a>. Puedes gestionar la personalización de anuncios en <a href="https://adssettings.google.com" rel="noopener">la configuración de anuncios de Google</a>.</p>
@@ -283,9 +292,24 @@ def esc(s):
     return html.escape(s, quote=True)
 
 
+def gtag_tag():
+    if not GTAG:
+        return ""
+    on = "{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'}"
+    off = ("{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',"
+           f"wait_for_update:500,region:{json.dumps(CONSENT_REGIONS)}}}")
+    return ("<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
+            f"gtag('consent','default',{on});gtag('consent','default',{off});gtag('js',new Date());</script>\n"
+            f'<script async src="https://www.googletagmanager.com/gtm.js?id={GTAG}"></script>')
+
+
 def ads_tag():
     if not ADSENSE:
-        return ""
+        return gtag_tag()
+    return gtag_tag() + "\n" + _adsense()
+
+
+def _adsense():
     pub = ADSENSE if ADSENSE.startswith("ca-") else "ca-" + ADSENSE
     return (f'<meta name="google-adsense-account" content="{pub}">\n'
             f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={pub}" crossorigin="anonymous"></script>')

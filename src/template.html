@@ -341,13 +341,16 @@ function pick(e){
  $('#info').textContent=`${res.head[0]} ${r[0]} · `+res.head.slice(1).map((h,j)=>`${h}: ${fm(r[j+1])}`).join(' · ');
 }
 $('#chart').addEventListener('pointermove',pick);$('#chart').addEventListener('click',pick);
-$('#form').addEventListener('input',e=>{const t=e.target;(vals[cal.id]??={})[t.name]=t.value;save();calc()});
+// medición: un evento por calculadora y visita cuando el usuario cambia algún dato
+const used=new Set(),ev=(n,p)=>{try{window.gtag&&gtag('event',n,p)}catch(e){}};
+$('#form').addEventListener('input',e=>{const t=e.target;(vals[cal.id]??={})[t.name]=t.value;save();calc();
+ if(!used.has(cal.id)){used.add(cal.id);ev('calculator_use',{calculator:cal.id})}});
 $('#form').addEventListener('submit',e=>e.preventDefault());
 $('#reset').addEventListener('click',()=>{delete vals[cal.id];save();show()});
-$('#cur').addEventListener('change',e=>{cur=e.target.value;save();show()});
+$('#cur').addEventListener('change',e=>{cur=e.target.value;save();show();ev('currency_change',{currency:cur})});
 $('#copy').addEventListener('click',async e=>{
  const v=get(),txt=[cal.name,...cal.f.map(([k,l,,u])=>`${l}: ${v[k]}${u==='$'?' '+sym():' '+u}`),`${res.bigl}: ${res.big}`,...res.stats.map(([l,x])=>`${l}: ${x}`)].join('\n');
- try{await navigator.clipboard.writeText(txt);e.target.textContent='Copiado'}catch(err){e.target.textContent='No se pudo copiar'}
+ try{await navigator.clipboard.writeText(txt);e.target.textContent='Copiado';ev('copy_summary',{calculator:cal.id})}catch(err){e.target.textContent='No se pudo copiar'}
  setTimeout(()=>e.target.textContent='Copiar resumen',1600);
 });
 addEventListener('hashchange',show);

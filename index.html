@@ -9,6 +9,8 @@
 <link rel="canonical" href="https://calculadorasdefinanzas.com/">
 <meta property="og:url" content="https://calculadorasdefinanzas.com/">
 <meta name="google-site-verification" content="VNfVg-lLTxWsKZvLGAZRYpInCeOtVbYJbSjNbuJ-lYA">
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500,region:["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IS", "IE", "IT", "LV", "LI", "LT", "LU", "MT", "NL", "NO", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "GB", "CH"]});gtag('js',new Date());</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MW8RC8H7"></script>
 <meta name="google-adsense-account" content="ca-pub-2653976190798275">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2653976190798275" crossorigin="anonymous"></script>
 <meta property="og:title" content="Calculadoras financieras gratis: interés compuesto, hipoteca y ahorro">
@@ -342,13 +344,16 @@ function pick(e){
  $('#info').textContent=`${res.head[0]} ${r[0]} · `+res.head.slice(1).map((h,j)=>`${h}: ${fm(r[j+1])}`).join(' · ');
 }
 $('#chart').addEventListener('pointermove',pick);$('#chart').addEventListener('click',pick);
-$('#form').addEventListener('input',e=>{const t=e.target;(vals[cal.id]??={})[t.name]=t.value;save();calc()});
+// medición: un evento por calculadora y visita cuando el usuario cambia algún dato
+const used=new Set(),ev=(n,p)=>{try{window.gtag&&gtag('event',n,p)}catch(e){}};
+$('#form').addEventListener('input',e=>{const t=e.target;(vals[cal.id]??={})[t.name]=t.value;save();calc();
+ if(!used.has(cal.id)){used.add(cal.id);ev('calculator_use',{calculator:cal.id})}});
 $('#form').addEventListener('submit',e=>e.preventDefault());
 $('#reset').addEventListener('click',()=>{delete vals[cal.id];save();show()});
-$('#cur').addEventListener('change',e=>{cur=e.target.value;save();show()});
+$('#cur').addEventListener('change',e=>{cur=e.target.value;save();show();ev('currency_change',{currency:cur})});
 $('#copy').addEventListener('click',async e=>{
  const v=get(),txt=[cal.name,...cal.f.map(([k,l,,u])=>`${l}: ${v[k]}${u==='$'?' '+sym():' '+u}`),`${res.bigl}: ${res.big}`,...res.stats.map(([l,x])=>`${l}: ${x}`)].join('\n');
- try{await navigator.clipboard.writeText(txt);e.target.textContent='Copiado'}catch(err){e.target.textContent='No se pudo copiar'}
+ try{await navigator.clipboard.writeText(txt);e.target.textContent='Copiado';ev('copy_summary',{calculator:cal.id})}catch(err){e.target.textContent='No se pudo copiar'}
  setTimeout(()=>e.target.textContent='Copiar resumen',1600);
 });
 addEventListener('hashchange',show);
