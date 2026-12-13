@@ -1,5 +1,5 @@
 {
- "actualizada": "2026-12-12",
+ "actualizada": "2026-12-13",
  "cola": [
   {
    "id": "aguinaldo-mexico",
@@ -434,8 +434,9 @@
    "tema": "Sueldo neto (retención federal + FICA)",
    "prioridad": 100,
    "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): sueldo neto, país de alto valor (+15) y tema de alto pago (+10)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-13"
   },
   {
    "id": "impuesto-renta-anual-mexico",
@@ -443,8 +444,9 @@
    "tema": "Declaración anual de ISR (personas físicas)",
    "prioridad": 90,
    "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): impuesto sobre la renta anual, México +5, tema de alto pago",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-13"
   },
   {
    "id": "sueldo-neto-peru",
@@ -452,8 +454,9 @@
    "tema": "Sueldo neto (renta de 5.ª, AFP/ONP)",
    "prioridad": 85,
    "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): sueldo neto, replica lo publicado en España, México, Chile y Colombia",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-13"
   },
   {
    "id": "horas-extra-mexico",
