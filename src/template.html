@@ -112,7 +112,7 @@ footer a{color:inherit}
 .doc .cta{background:var(--field);color:var(--fink);border-radius:12px;padding:16px 20px;margin:28px 0}
 .doc .cta p{margin:0 0 6px}
 .glist{list-style:none;padding:0}.glist li{border-top:1px solid var(--line);padding:14px 0}.glist span{color:var(--mute);font-size:15px}
-.art ul{padding-left:20px}.art details{border-top:1px solid var(--line);padding:12px 0}.art summary{cursor:pointer;font-weight:600}.art details p{margin:8px 0 0}.art a{color:inherit}
+.art ul{padding-left:20px}.top{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}.top a{border:1px solid var(--line);border-radius:999px;padding:7px 14px;text-decoration:none;color:inherit;font-weight:500}.top a:hover{border-color:currentColor}.art details{border-top:1px solid var(--line);padding:12px 0}.art summary{cursor:pointer;font-weight:600}.art details p{margin:8px 0 0}.art a{color:inherit}
 @media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
@@ -172,6 +172,8 @@ footer a{color:inherit}
 
 <section class="band all">
  <div class="wrap">
+  <h2>Las más buscadas</h2>
+  <nav class="top" aria-label="Calculadoras más buscadas">{{TOP}}</nav>
   <h2>Todas las calculadoras</h2>
   <div class="grid" id="all" style="gap:0 36px">{{ALL}}</div>
  </div>
@@ -179,7 +181,7 @@ footer a{color:inherit}
 
 <footer class="band">
  <div class="wrap">
-  <p>Los resultados son estimaciones con rentabilidades constantes y aportaciones a final de cada mes. No incluyen impuestos y no constituyen asesoramiento financiero: las rentabilidades pasadas no garantizan las futuras.</p>
+  <p>Los resultados son estimaciones orientativas: cada calculadora explica en su nota qué incluye y qué no. No constituyen asesoramiento financiero, fiscal ni legal, y las rentabilidades pasadas no garantizan las futuras.</p>
   <p>Tus datos se guardan solo en este navegador.</p>
   <p class="legal"><a href="{{ROOT}}guias/">Guías</a> · <a href="{{ROOT}}sobre-nosotros/">Sobre esta web</a> · <a href="{{ROOT}}contacto/">Contacto</a> · <a href="{{ROOT}}aviso-legal/">Aviso legal</a> · <a href="{{ROOT}}privacidad/">Privacidad</a> · <a href="{{ROOT}}cookies/">Cookies</a></p>
  </div>
@@ -215,7 +217,7 @@ const C=[
    stats:[['Total aportado',fm(ap)],['Intereses generados',fm(int)],['En dinero de hoy',fm(b/(1+v.inf/100)**n)]],
    chart:rowsChart(rows,'Aportado','Intereses'),head:['Año','Aportado','Intereses','Saldo'],rows,
    note:`Los intereses suponen el ${pc(b?int/b:0,0)} del saldo final. Con ${m===1?'capitalización anual':m===12?'capitalización mensual':m===365?'capitalización diaria':m+' capitalizaciones al año'}, el interés efectivo anual (TAE) es del ${pc(tae)}. El valor en dinero de hoy descuenta una inflación del ${String(v.inf).replace(".",",")} % anual.`}}},
-{id:'prestamo',name:'Préstamo e hipoteca',desc:'Cuota mensual, intereses totales y cuadro de amortización por el sistema francés.',
+{id:'prestamo',name:'Simulador de hipoteca',desc:'Cuota mensual, intereses totales y cuadro de amortización por el sistema francés.',
  f:[['L','Importe del préstamo',180000,'$'],['r','Tipo de interés (TIN)',3.2,'%'],['n','Plazo',25,'años'],['x','Amortización anticipada anual',0,'$']],
  run(v){const n=yrs(v.n),N=n*12,i=v.r/1200,q=i?v.L*i/(1-(1+i)**-N):v.L/N;let bal=v.L,rows=[],ti=0,tp=0,end=n;
   for(let y=1;y<=n&&bal>0.005;y++){let ii=0,cc=0;for(let m=0;m<12&&bal>0.005;m++){const it=bal*i,k=Math.min(q-it,bal);ii+=it;cc+=k;bal-=k;tp+=it+k}

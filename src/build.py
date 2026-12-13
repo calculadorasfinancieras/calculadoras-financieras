@@ -472,6 +472,19 @@ def nav_html(tpl, key, root):
                    for i, n in items)
 
 
+# Las más buscadas (Google Ads Keyword Planner, búsquedas/mes): enlazadas desde todas las páginas.
+# La fábrica actualiza esta lista cuando mide volúmenes nuevos (FABRICA.md).
+TOP = ["sueldo-neto-espana", "prestamo", "aguinaldo-mexico", "interes-compuesto", "aguinaldo-argentina", "iva-espana",
+       "vacaciones-mexico", "finiquito-mexico", "iva-mexico", "pension-jubilacion-espana", "indemnizacion-despido-espana",
+       "sueldo-neto-mexico"]
+
+
+def top_html(tpl, root):
+    names = {i: n for i, n, _ in calc_list(tpl)}
+    names.update({k: e["name"] for k, e in EXTRAS.items()})
+    return "".join(f'<a href="{root}{i}/">{esc(names[i])}</a>' for i in TOP if i in names)
+
+
 def all_html(tpl, root):
     gen = "".join(f'<a href="{root}{i}/"><b>{esc(n)}</b><span>{esc(d)}</span></a>' for i, n, d in calc_list(tpl))
     paises = "".join(f'<a href="{root}pais/{PAISES[c][2]}/"><b>Calculadoras de {esc(PAISES[c][0])}</b>'
@@ -537,7 +550,7 @@ def render(tpl, key, p, root):
             ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
                 {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]]})
     rep = {"{{TITLE}}": esc(p["title"]), "{{DESC}}": esc(p["desc"]), "{{URL}}": url, "{{VERIFY}}": VERIFY, "{{ADS}}": ads_tag(), "{{BASE}}": BASE,
-           "{{NAV}}": nav_html(tpl, key or p.get("calc"), root), "{{ALL}}": all_html(tpl, root),
+           "{{NAV}}": nav_html(tpl, key or p.get("calc"), root), "{{TOP}}": top_html(tpl, root), "{{ALL}}": all_html(tpl, root),
            "{{LD}}": json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), "{{CALC}}": key or p["calc"],
            "{{ROOT}}": root, "{{H1}}": esc(p["h1"]), "{{INTRO}}": esc(p["intro"]), "{{ARTICLE}}": art,
            "{{CUR}}": PAISES[ex["pais"]][1] if ex else ""}
