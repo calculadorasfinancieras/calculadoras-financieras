@@ -130,7 +130,7 @@ PAGES = {
    ("¿Se pagan impuestos por los intereses?", "Sí, en la mayoría de países los intereses y las ganancias tributan. Esta calculadora muestra el resultado antes de impuestos; en España, por ejemplo, tributan en la base del ahorro del IRPF."),
   ]},
  "prestamo": {
-  "title": "Calculadora de hipoteca y préstamos: cuota mensual y amortización",
+  "title": "Simulador de hipoteca y préstamos: calcula tu cuota mensual",
   "desc": "Calcula la cuota mensual de tu hipoteca o préstamo personal, los intereses totales y el cuadro de amortización (sistema francés). Con amortización anticipada.",
   "h1": "Calculadora de hipoteca y préstamos",
   "intro": "Calcula la cuota mensual de una hipoteca o de un préstamo personal, cuánto pagarás de intereses en total y cómo baja la deuda cada año. Añade una amortización anticipada anual para ver cuántos años e intereses te ahorras.",

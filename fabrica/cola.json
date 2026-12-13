@@ -255,10 +255,51 @@
    "id": "letras-del-tesoro-espana",
    "pais": "es",
    "tema": "Letras del Tesoro (rentabilidad y lo que cobras)",
-   "prioridad": 115,
+   "prioridad": 140,
    "motivo": "Inversión: muy buscada en España y de alto valor",
    "estado": "pendiente",
-   "nota": ""
+   "nota": "",
+   "busquedas_mes": 60500
+  },
+  {
+   "id": "cetes-mexico",
+   "pais": "mx",
+   "tema": "Inversión en CETES (rendimiento e ISR)",
+   "prioridad": 140,
+   "motivo": "Inversión: búsqueda masiva en México",
+   "estado": "pendiente",
+   "nota": "",
+   "busquedas_mes": 153100
+  },
+  {
+   "id": "afore-mexico",
+   "pais": "mx",
+   "tema": "Afore: ahorro para el retiro (México)",
+   "prioridad": 135,
+   "motivo": "Volumen medido en Google Ads",
+   "estado": "pendiente",
+   "nota": "",
+   "busquedas_mes": 110000
+  },
+  {
+   "id": "irpf-renta-espana",
+   "pais": "es",
+   "tema": "Cuota del IRPF en la declaración de la renta",
+   "prioridad": 120,
+   "motivo": "Tema de alto valor en España",
+   "estado": "pendiente",
+   "nota": "Desbloquear: hace falta un campo de selección (comunidad autónoma) en las calculadoras. 12/12/2026: el formato de calculadora solo admite campos numéricos y la cuota depende de la escala de cada comunidad autónoma (hace falta un selector de comunidad o una página por comunidad). Decisión del dueño: ¿selector, tabla con todas las comunidades o páginas por comunidad?",
+   "busquedas_mes": 40500
+  },
+  {
+   "id": "dividendos",
+   "pais": "",
+   "tema": "Rentabilidad por dividendo y renta pasiva (general)",
+   "prioridad": 115,
+   "motivo": "Inversión: tema global muy buscado",
+   "estado": "pendiente",
+   "nota": "",
+   "busquedas_mes": 49500
   },
   {
    "id": "plazo-fijo-argentina",
@@ -267,16 +308,8 @@
    "prioridad": 112,
    "motivo": "Inversión: búsqueda masiva en Argentina",
    "estado": "pendiente",
-   "nota": ""
-  },
-  {
-   "id": "cetes-mexico",
-   "pais": "mx",
-   "tema": "Inversión en CETES (rendimiento e ISR)",
-   "prioridad": 112,
-   "motivo": "Inversión: búsqueda masiva en México",
-   "estado": "pendiente",
-   "nota": ""
+   "nota": "",
+   "busquedas_mes": 90500
   },
   {
    "id": "impuestos-inversiones-espana",
@@ -284,24 +317,6 @@
    "tema": "Impuestos de las ganancias de inversión (base del ahorro)",
    "prioridad": 112,
    "motivo": "Inversión + impuestos, alto valor",
-   "estado": "pendiente",
-   "nota": ""
-  },
-  {
-   "id": "plan-pensiones-deduccion-espana",
-   "pais": "es",
-   "tema": "Plan de pensiones: ahorro fiscal en el IRPF",
-   "prioridad": 108,
-   "motivo": "Inversión + impuestos, alto valor",
-   "estado": "pendiente",
-   "nota": ""
-  },
-  {
-   "id": "dividendos",
-   "pais": "",
-   "tema": "Rentabilidad por dividendo y renta pasiva (general)",
-   "prioridad": 106,
-   "motivo": "Inversión: tema global muy buscado",
    "estado": "pendiente",
    "nota": ""
   },
@@ -342,6 +357,16 @@
    "nota": ""
   },
   {
+   "id": "cuenta-remunerada",
+   "pais": "",
+   "tema": "Cuenta remunerada: intereses netos (general)",
+   "prioridad": 99,
+   "motivo": "Ahorro e inversión",
+   "estado": "pendiente",
+   "nota": "",
+   "busquedas_mes": 27100
+  },
+  {
    "id": "regla-del-72",
    "pais": "",
    "tema": "Regla del 72: años para duplicar el dinero (general)",
@@ -360,31 +385,54 @@
    "nota": ""
   },
   {
-   "id": "cuenta-remunerada",
-   "pais": "",
-   "tema": "Cuenta remunerada: intereses netos (general)",
-   "prioridad": 96,
-   "motivo": "Ahorro e inversión",
-   "estado": "pendiente",
-   "nota": ""
-  },
-  {
-   "id": "irpf-renta-espana",
-   "pais": "es",
-   "tema": "Cuota del IRPF en la declaración de la renta",
-   "prioridad": 95,
-   "motivo": "Tema de alto valor en España",
-   "estado": "bloqueada",
-   "nota": "12/12/2026: el formato de calculadora solo admite campos numéricos y la cuota depende de la escala de cada comunidad autónoma (hace falta un selector de comunidad o una página por comunidad). Decisión del dueño: ¿selector, tabla con todas las comunidades o páginas por comunidad?"
-  },
-  {
    "id": "paro-espana",
    "pais": "es",
    "tema": "Prestación por desempleo (paro)",
    "prioridad": 92,
    "motivo": "Tema de alto valor en España",
-   "estado": "bloqueada",
-   "nota": "12/12/2026: sin verificar en fuente oficial el IPREM 2026 ni el porcentaje desde el día 361 (60 % o 50 % tras el RDL 2/2024); sepe.es y boe.es no se pudieron abrir. Reintentar."
+   "estado": "pendiente",
+   "nota": "Reintentar la verificación del IPREM 2026 y del porcentaje del día 361 en boe.es/sepe.es. 12/12/2026: sin verificar en fuente oficial el IPREM 2026 ni el porcentaje desde el día 361 (60 % o 50 % tras el RDL 2/2024); sepe.es y boe.es no se pudieron abrir. Reintentar.",
+   "busquedas_mes": 12100
+  },
+  {
+   "id": "isr-mensual-mexico",
+   "pais": "mx",
+   "tema": "ISR de tu sueldo mensual (México)",
+   "prioridad": 91,
+   "motivo": "Volumen medido en Google Ads",
+   "estado": "pendiente",
+   "nota": "",
+   "busquedas_mes": 22200
+  },
+  {
+   "id": "plan-pensiones-deduccion-espana",
+   "pais": "es",
+   "tema": "Plan de pensiones: ahorro fiscal en el IRPF",
+   "prioridad": 88,
+   "motivo": "Inversión + impuestos, alto valor",
+   "estado": "pendiente",
+   "nota": "",
+   "busquedas_mes": 8100
+  },
+  {
+   "id": "finiquito-espana",
+   "pais": "es",
+   "tema": "Finiquito (España)",
+   "prioridad": 87,
+   "motivo": "Volumen medido en Google Ads",
+   "estado": "pendiente",
+   "nota": "",
+   "busquedas_mes": 6600
+  },
+  {
+   "id": "indemnizacion-despido-argentina",
+   "pais": "ar",
+   "tema": "Indemnización por despido (Argentina)",
+   "prioridad": 84,
+   "motivo": "Volumen medido en Google Ads",
+   "estado": "pendiente",
+   "nota": "",
+   "busquedas_mes": 12100
   },
   {
    "id": "sueldo-neto-argentina",
@@ -393,7 +441,8 @@
    "prioridad": 83,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
    "estado": "bloqueada",
-   "nota": "12/12/2026: la base imponible máxima de aportes de dic. 2026 (Res. ANSES 327/2026) no se pudo abrir en el Boletín Oficial; Ganancias verificado en ARCA. Reintentar."
+   "nota": "12/12/2026: la base imponible máxima de aportes de dic. 2026 (Res. ANSES 327/2026) no se pudo abrir en el Boletín Oficial; Ganancias verificado en ARCA. Reintentar.",
+   "busquedas_mes": 6600
   },
   {
    "id": "horas-extra-mexico",
@@ -403,6 +452,16 @@
    "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): horas extra, con la nueva jornada máxima de 2026",
    "estado": "pendiente",
    "nota": ""
+  },
+  {
+   "id": "credito-uva-argentina",
+   "pais": "ar",
+   "tema": "Crédito UVA",
+   "prioridad": 81,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": "",
+   "busquedas_mes": 1900
   },
   {
    "id": "credito-infonavit-mexico",
@@ -508,15 +567,6 @@
    "pais": "cr",
    "tema": "IVA 13 %",
    "prioridad": 69,
-   "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
-  },
-  {
-   "id": "credito-uva-argentina",
-   "pais": "ar",
-   "tema": "Crédito UVA",
-   "prioridad": 68,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
    "estado": "pendiente",
    "nota": ""

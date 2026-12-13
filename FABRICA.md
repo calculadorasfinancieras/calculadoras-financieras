@@ -33,6 +33,14 @@ Cuentas: GA4 `569398550`, Search Console `sc-domain:calculadorasdefinanzas.com`,
 
 `data_query` devuelve `data.data` como tabla (fila 0 = nombres); se mapea con `requested_field_ids`. Si `status` no es `completed`, `get_async_query_results`. Si aún no hay datos (web nueva), se sigue con la cola tal cual.
 
+### Volumen de búsqueda (Google Ads Keyword Planner)
+
+Herramienta `google_ads_keyword_planner` del conector Supermetrics, cuenta `6296063080`, `language: "es"`, `location` = código del país. Solo lectura de volúmenes: **nunca crear campañas ni gastar dinero en Google Ads.**
+
+- `action: "volumes"` con 10–20 variantes de la búsqueda ("calculadora X", "simulador X", "calcular X", "X {año}") antes de construir cada calculadora: guarda el mayor en `busquedas_mes` de la cola y usa **la variante más buscada** en el `title` y el `h1` (por ejemplo, "simulador plazo fijo" tiene 25 veces más búsquedas que "calculadora plazo fijo" en Argentina).
+- `action: "ideas"` con los temas que funcionan para encontrar ideas nuevas al rellenar la cola.
+- Prioridad base de una idea con volumen medido: 80 + min(60, miles de búsquedas/mes × valor del país), con valor 1 para España y EE. UU., 0,5 para México y Chile, 0,35 para el resto.
+
 ## 2. La cola (`fabrica/cola.json`)
 
 Lista de ideas pendientes, la fuente de verdad. Cada entrada:
