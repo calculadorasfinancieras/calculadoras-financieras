@@ -106,7 +106,8 @@ Con Search Console de los últimos 28 días:
 2. **Posición 8–20 con muchas impresiones**: ampliar el texto con lo que esa búsqueda pide (un apartado o 2 preguntas frecuentes nuevas) y añadir enlaces desde las guías o calculadoras relacionadas.
 3. **Búsquedas que traen tráfico a una página que no las responde bien**: nueva calculadora o guía específica (va a la cola).
 4. **Calculadoras generales sin preguntas frecuentes** (entradas de `PAGES` en `src/build.py` sin `"faq"`): mejorar 2 por ejecución hasta completarlas todas, con el mismo nivel que `interes-compuesto` (más apartados con cifras calculadas, 4–6 preguntas frecuentes, título con las variantes que la gente busca). No cuentan para el límite de 3 calculadoras nuevas.
-5. Anotar en el informe qué se cambió y por qué, y revisar la evolución en la tanda de 4 semanas después.
+5. **Lista «Las más buscadas»** (`TOP` en `src/build.py`, enlazada desde todas las calculadoras): mantener ahí las 10–12 calculadoras con más búsquedas al mes (Keyword Planner) o más clics en Search Console. Cuando una calculadora nueva supere a alguna de la lista, sustituirla.
+6. Anotar en el informe qué se cambió y por qué, y revisar la evolución en la tanda de 4 semanas después.
 
 ## 4. Verificación (obligatoria)
 
