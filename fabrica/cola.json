@@ -2,26 +2,6 @@
  "actualizada": "2026-12-13",
  "cola": [
   {
-   "id": "aguinaldo-mexico",
-   "pais": "mx",
-   "tema": "Aguinaldo",
-   "prioridad": 100,
-   "motivo": "Tanda inicial",
-   "estado": "hecha",
-   "fecha": "2026-12-12",
-   "nota": ""
-  },
-  {
-   "id": "iva-mexico",
-   "pais": "mx",
-   "tema": "IVA",
-   "prioridad": 100,
-   "motivo": "Tanda inicial",
-   "estado": "hecha",
-   "fecha": "2026-12-12",
-   "nota": ""
-  },
-  {
    "id": "iva-espana",
    "pais": "es",
    "tema": "IVA (21/10/4 %)",
@@ -52,6 +32,26 @@
    "fecha": "2026-12-12"
   },
   {
+   "id": "aguinaldo-mexico",
+   "pais": "mx",
+   "tema": "Aguinaldo",
+   "prioridad": 100,
+   "motivo": "Tanda inicial",
+   "estado": "hecha",
+   "fecha": "2026-12-12",
+   "nota": ""
+  },
+  {
+   "id": "iva-mexico",
+   "pais": "mx",
+   "tema": "IVA",
+   "prioridad": 100,
+   "motivo": "Tanda inicial",
+   "estado": "hecha",
+   "fecha": "2026-12-12",
+   "nota": ""
+  },
+  {
    "id": "finiquito-mexico",
    "pais": "mx",
    "tema": "Finiquito",
@@ -62,13 +62,14 @@
    "fecha": "2026-12-12"
   },
   {
-   "id": "gastos-compra-vivienda-espana",
-   "pais": "es",
-   "tema": "Gastos e impuestos de comprar vivienda (ITP/IVA/AJD por comunidad)",
+   "id": "sueldo-neto-estados-unidos",
+   "pais": "us",
+   "tema": "Sueldo neto (retención federal + FICA)",
    "prioridad": 100,
-   "motivo": "Tema de alto valor en España",
-   "estado": "bloqueada",
-   "nota": "12/12/2026: sin fuente oficial verificable para los tramos actuales del ITP de Asturias, el AJD de Bizkaia y el IGIC/IPSI de vivienda nueva en Canarias, Ceuta y Melilla. El resto está en Hacienda, Tributación Autonómica 2026, cap. I. Reintentar con esas fuentes."
+   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): sueldo neto, país de alto valor (+15) y tema de alto pago (+10)",
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-13"
   },
   {
    "id": "iva-chile",
@@ -89,15 +90,6 @@
    "estado": "hecha",
    "nota": "",
    "fecha": "2026-12-12"
-  },
-  {
-   "id": "irpf-renta-espana",
-   "pais": "es",
-   "tema": "Cuota del IRPF en la declaración de la renta",
-   "prioridad": 95,
-   "motivo": "Tema de alto valor en España",
-   "estado": "bloqueada",
-   "nota": "12/12/2026: el formato de calculadora solo admite campos numéricos y la cuota depende de la escala de cada comunidad autónoma (hace falta un selector de comunidad o una página por comunidad). Decisión del dueño: ¿selector, tabla con todas las comunidades o páginas por comunidad?"
   },
   {
    "id": "iva-colombia",
@@ -150,15 +142,6 @@
    "fecha": "2026-12-12"
   },
   {
-   "id": "paro-espana",
-   "pais": "es",
-   "tema": "Prestación por desempleo (paro)",
-   "prioridad": 92,
-   "motivo": "Tema de alto valor en España",
-   "estado": "bloqueada",
-   "nota": "12/12/2026: sin verificar en fuente oficial el IPREM 2026 ni el porcentaje desde el día 361 (60 % o 50 % tras el RDL 2/2024); sepe.es y boe.es no se pudieron abrir. Reintentar."
-  },
-  {
    "id": "aguinaldo-argentina",
    "pais": "ar",
    "tema": "Aguinaldo / SAC",
@@ -177,6 +160,16 @@
    "estado": "hecha",
    "nota": "",
    "fecha": "2026-12-12"
+  },
+  {
+   "id": "impuesto-renta-anual-mexico",
+   "pais": "mx",
+   "tema": "Declaración anual de ISR (personas físicas)",
+   "prioridad": 90,
+   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): impuesto sobre la renta anual, México +5, tema de alto pago",
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-13"
   },
   {
    "id": "prima-de-servicios-colombia",
@@ -219,6 +212,16 @@
    "fecha": "2026-12-12"
   },
   {
+   "id": "sueldo-neto-peru",
+   "pais": "pe",
+   "tema": "Sueldo neto (renta de 5.ª, AFP/ONP)",
+   "prioridad": 85,
+   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): sueldo neto, replica lo publicado en España, México, Chile y Colombia",
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-13"
+  },
+  {
    "id": "gratificacion-peru",
    "pais": "pe",
    "tema": "Gratificación de julio y diciembre",
@@ -227,15 +230,6 @@
    "estado": "hecha",
    "nota": "",
    "fecha": "2026-12-12"
-  },
-  {
-   "id": "sueldo-neto-argentina",
-   "pais": "ar",
-   "tema": "Sueldo neto (aportes)",
-   "prioridad": 83,
-   "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "bloqueada",
-   "nota": "12/12/2026: la base imponible máxima de aportes de dic. 2026 (Res. ANSES 327/2026) no se pudo abrir en el Boletín Oficial; Ganancias verificado en ARCA. Reintentar."
   },
   {
    "id": "cts-peru",
@@ -256,6 +250,186 @@
    "estado": "hecha",
    "nota": "",
    "fecha": "2026-12-12"
+  },
+  {
+   "id": "letras-del-tesoro-espana",
+   "pais": "es",
+   "tema": "Letras del Tesoro (rentabilidad y lo que cobras)",
+   "prioridad": 115,
+   "motivo": "Inversión: muy buscada en España y de alto valor",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "plazo-fijo-argentina",
+   "pais": "ar",
+   "tema": "Plazo fijo (tasa del BCRA, interés y TNA/TEA)",
+   "prioridad": 112,
+   "motivo": "Inversión: búsqueda masiva en Argentina",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "cetes-mexico",
+   "pais": "mx",
+   "tema": "Inversión en CETES (rendimiento e ISR)",
+   "prioridad": 112,
+   "motivo": "Inversión: búsqueda masiva en México",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "impuestos-inversiones-espana",
+   "pais": "es",
+   "tema": "Impuestos de las ganancias de inversión (base del ahorro)",
+   "prioridad": 112,
+   "motivo": "Inversión + impuestos, alto valor",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "plan-pensiones-deduccion-espana",
+   "pais": "es",
+   "tema": "Plan de pensiones: ahorro fiscal en el IRPF",
+   "prioridad": 108,
+   "motivo": "Inversión + impuestos, alto valor",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "dividendos",
+   "pais": "",
+   "tema": "Rentabilidad por dividendo y renta pasiva (general)",
+   "prioridad": 106,
+   "motivo": "Inversión: tema global muy buscado",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "cdt-colombia",
+   "pais": "co",
+   "tema": "CDT: rendimiento y retención en la fuente",
+   "prioridad": 104,
+   "motivo": "Inversión muy buscada en Colombia",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "aportaciones-o-todo-de-golpe",
+   "pais": "",
+   "tema": "Aportaciones periódicas (DCA) o invertir todo de golpe (general)",
+   "prioridad": 104,
+   "motivo": "Inversión: tema global muy buscado",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "gastos-compra-vivienda-espana",
+   "pais": "es",
+   "tema": "Gastos e impuestos de comprar vivienda (ITP/IVA/AJD por comunidad)",
+   "prioridad": 100,
+   "motivo": "Tema de alto valor en España",
+   "estado": "bloqueada",
+   "nota": "12/12/2026: sin fuente oficial verificable para los tramos actuales del ITP de Asturias, el AJD de Bizkaia y el IGIC/IPSI de vivienda nueva en Canarias, Ceuta y Melilla. El resto está en Hacienda, Tributación Autonómica 2026, cap. I. Reintentar con esas fuentes."
+  },
+  {
+   "id": "deposito-plazo-chile",
+   "pais": "cl",
+   "tema": "Depósito a plazo (Chile)",
+   "prioridad": 100,
+   "motivo": "Inversión",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "regla-del-72",
+   "pais": "",
+   "tema": "Regla del 72: años para duplicar el dinero (general)",
+   "prioridad": 98,
+   "motivo": "Inversión: búsqueda frecuente",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "bonos-tir",
+   "pais": "",
+   "tema": "Rentabilidad de un bono (TIR y cupones) (general)",
+   "prioridad": 96,
+   "motivo": "Inversión",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "cuenta-remunerada",
+   "pais": "",
+   "tema": "Cuenta remunerada: intereses netos (general)",
+   "prioridad": 96,
+   "motivo": "Ahorro e inversión",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "irpf-renta-espana",
+   "pais": "es",
+   "tema": "Cuota del IRPF en la declaración de la renta",
+   "prioridad": 95,
+   "motivo": "Tema de alto valor en España",
+   "estado": "bloqueada",
+   "nota": "12/12/2026: el formato de calculadora solo admite campos numéricos y la cuota depende de la escala de cada comunidad autónoma (hace falta un selector de comunidad o una página por comunidad). Decisión del dueño: ¿selector, tabla con todas las comunidades o páginas por comunidad?"
+  },
+  {
+   "id": "paro-espana",
+   "pais": "es",
+   "tema": "Prestación por desempleo (paro)",
+   "prioridad": 92,
+   "motivo": "Tema de alto valor en España",
+   "estado": "bloqueada",
+   "nota": "12/12/2026: sin verificar en fuente oficial el IPREM 2026 ni el porcentaje desde el día 361 (60 % o 50 % tras el RDL 2/2024); sepe.es y boe.es no se pudieron abrir. Reintentar."
+  },
+  {
+   "id": "sueldo-neto-argentina",
+   "pais": "ar",
+   "tema": "Sueldo neto (aportes)",
+   "prioridad": 83,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "bloqueada",
+   "nota": "12/12/2026: la base imponible máxima de aportes de dic. 2026 (Res. ANSES 327/2026) no se pudo abrir en el Boletín Oficial; Ganancias verificado en ARCA. Reintentar."
+  },
+  {
+   "id": "horas-extra-mexico",
+   "pais": "mx",
+   "tema": "Horas extra (LFT, reforma de 40 horas de 2026)",
+   "prioridad": 82,
+   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): horas extra, con la nueva jornada máxima de 2026",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "credito-infonavit-mexico",
+   "pais": "mx",
+   "tema": "Crédito INFONAVIT",
+   "prioridad": 80,
+   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): crédito hipotecario con instrumento del país",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "liquidacion-colombia",
+   "pais": "co",
+   "tema": "Indemnización por despido sin justa causa",
+   "prioridad": 78,
+   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): liquidación/indemnización por despido, replica México y España",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "horas-extra-colombia",
+   "pais": "co",
+   "tema": "Horas extra y recargos (Ley 2466 de 2025)",
+   "prioridad": 76,
+   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): horas extra, con los recargos dominicales nuevos de 2026",
+   "estado": "pendiente",
+   "nota": ""
   },
   {
    "id": "iva-ecuador",
@@ -411,90 +585,6 @@
    "nota": ""
   },
   {
-   "id": "itbms-panama",
-   "pais": "pa",
-   "tema": "ITBMS 7 %",
-   "prioridad": 60,
-   "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
-  },
-  {
-   "id": "vacaciones-colombia",
-   "pais": "co",
-   "tema": "Vacaciones",
-   "prioridad": 58,
-   "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
-  },
-  {
-   "id": "sueldo-neto-estados-unidos",
-   "pais": "us",
-   "tema": "Sueldo neto (retención federal + FICA)",
-   "prioridad": 100,
-   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): sueldo neto, país de alto valor (+15) y tema de alto pago (+10)",
-   "estado": "hecha",
-   "nota": "",
-   "fecha": "2026-12-13"
-  },
-  {
-   "id": "impuesto-renta-anual-mexico",
-   "pais": "mx",
-   "tema": "Declaración anual de ISR (personas físicas)",
-   "prioridad": 90,
-   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): impuesto sobre la renta anual, México +5, tema de alto pago",
-   "estado": "hecha",
-   "nota": "",
-   "fecha": "2026-12-13"
-  },
-  {
-   "id": "sueldo-neto-peru",
-   "pais": "pe",
-   "tema": "Sueldo neto (renta de 5.ª, AFP/ONP)",
-   "prioridad": 85,
-   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): sueldo neto, replica lo publicado en España, México, Chile y Colombia",
-   "estado": "hecha",
-   "nota": "",
-   "fecha": "2026-12-13"
-  },
-  {
-   "id": "horas-extra-mexico",
-   "pais": "mx",
-   "tema": "Horas extra (LFT, reforma de 40 horas de 2026)",
-   "prioridad": 82,
-   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): horas extra, con la nueva jornada máxima de 2026",
-   "estado": "pendiente",
-   "nota": ""
-  },
-  {
-   "id": "credito-infonavit-mexico",
-   "pais": "mx",
-   "tema": "Crédito INFONAVIT",
-   "prioridad": 80,
-   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): crédito hipotecario con instrumento del país",
-   "estado": "pendiente",
-   "nota": ""
-  },
-  {
-   "id": "liquidacion-colombia",
-   "pais": "co",
-   "tema": "Indemnización por despido sin justa causa",
-   "prioridad": 78,
-   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): liquidación/indemnización por despido, replica México y España",
-   "estado": "pendiente",
-   "nota": ""
-  },
-  {
-   "id": "horas-extra-colombia",
-   "pais": "co",
-   "tema": "Horas extra y recargos (Ley 2466 de 2025)",
-   "prioridad": 76,
-   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): horas extra, con los recargos dominicales nuevos de 2026",
-   "estado": "pendiente",
-   "nota": ""
-  },
-  {
    "id": "decimo-tercer-mes-panama",
    "pais": "pa",
    "tema": "Décimo tercer mes",
@@ -513,11 +603,29 @@
    "nota": ""
   },
   {
+   "id": "itbms-panama",
+   "pais": "pa",
+   "tema": "ITBMS 7 %",
+   "prioridad": 60,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
    "id": "inflacion-argentina",
    "pais": "ar",
    "tema": "Inflación con el IPC del INDEC",
    "prioridad": 60,
    "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): inflación con el índice oficial del país (penaliza: cambia cada mes)",
+   "estado": "pendiente",
+   "nota": ""
+  },
+  {
+   "id": "vacaciones-colombia",
+   "pais": "co",
+   "tema": "Vacaciones",
+   "prioridad": 58,
+   "motivo": "Lista de temas por país (aún sin datos de Google)",
    "estado": "pendiente",
    "nota": ""
   }

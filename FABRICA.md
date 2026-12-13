@@ -53,6 +53,7 @@ Estados: `pendiente`, `hecha` (con fecha), `bloqueada` (sin fuente oficial verif
 5. **Valor de cada visita (ingresos).** Una visita no vale lo mismo en todos los países ni en todos los temas. Ajuste a la prioridad:
    - País: España y Estados Unidos +15; México, Chile, Puerto Rico +5; resto 0.
    - Tema: hipoteca, préstamo, crédito, seguros, inversión, impuestos sobre la renta y sueldo neto +10 (los anunciantes pagan más); IVA, aguinaldo y prestaciones laborales 0 (mucho volumen, pago bajo).
+   - Inversión (depósitos, plazo fijo, CETES, CDT, letras del Tesoro, bonos, dividendos, fondos, planes de pensiones): +10 adicional; es lo más buscado y lo que mejor paga. Las ideas sin país (`"pais": ""`) son calculadoras generales: van en el array `C` de `src/template.html` y en `PAGES`.
    - Volumen: temas que la gente busca cada mes o cada año (sueldo neto, IVA, aguinaldo, finiquito) +5.
 
 ## 3. Cómo se añade una calculadora de país
