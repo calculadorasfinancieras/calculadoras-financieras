@@ -5,7 +5,11 @@ Manual de la tanda diaria que amplía calculadorasdefinanzas.com, al estilo de l
 ## Reglas fijas
 
 - **Publicación automática solo si todo pasa las pruebas.** Si `check_calcs.js` o `smoke.py` fallan, la pieza no se publica: se arregla o se descarta y se anota en el informe. GitHub Actions vuelve a pasar las pruebas antes de desplegar, así que un fallo nunca llega a la web.
-- **Máximo 3 calculadoras nuevas por ejecución, en total** (y 1 guía). Una sola tanda por ejecución: aunque sobre tiempo, no se empieza una segunda. Menos si no hay ideas que cumplan las reglas: nunca se rellena con páginas flojas o duplicadas. Publicar muchas páginas de golpe en una web nueva es justo lo que Google castiga como "contenido a escala" (*scaled content abuse*); es mejor crecer despacio y con páginas que la gente usa.
+- **Ritmo escalonado (decisión del dueño del 14/12/2026).** El máximo de calculadoras nuevas por ejecución depende de `fabrica/ritmo.json`:
+  - **3 al día (y 1 guía)** mientras AdSense no muestre anuncios.
+  - Cuando AdSense ya muestre anuncios (en Supermetrics `ADM`, `individual_ad_impressions` > 0 algún día), la tanda anota esa fecha en `adsense_activo_desde` y empieza la subida: **5 al día** la primera semana, **10 al día** la segunda y **20 al día** desde la tercera (hasta 4 guías por tanda a partir de 10).
+  - Solo se sube de escalón si en la semana anterior los clics de Google no bajaron frente a la anterior y no saltó el freno de seguridad. Si salta el freno, se vuelve al escalón anterior (`nivel` en `ritmo.json`) y se anota el motivo en `historial`.
+  - Una sola tanda por ejecución: aunque sobre tiempo, no se empieza otra. Con 20 al día la tanda puede durar horas; si no da tiempo, se publica lo que esté listo y verificado. Nunca se rellena con páginas flojas o duplicadas para llegar al número: publicar muchas páginas de golpe es lo que Google castiga como "contenido a escala" (*scaled content abuse*).
 - **Freno de seguridad.** No se publica nada nuevo en la tanda (solo mantenimiento y mejoras) si pasa cualquiera de estas cosas, y se avisa al dueño en el informe:
   - Los clics de Google de los últimos 7 días caen más del 40 % frente a los 7 anteriores (con al menos 50 clics en la semana anterior).
   - Más de la mitad de las calculadoras de país publicadas hace más de 8 semanas no tienen ni una impresión en Search Console (señal de que Google no las quiere: primero mejorar las que hay).

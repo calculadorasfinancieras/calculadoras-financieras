@@ -1,0 +1,17 @@
+{
+ "nivel": 3,
+ "escalones": [
+  3,
+  5,
+  10,
+  20
+ ],
+ "adsense_activo_desde": null,
+ "historial": [
+  {
+   "fecha": "2026-12-14",
+   "nivel": 3,
+   "motivo": "AdSense en revisión; subida escalonada aprobada por el dueño para cuando muestre anuncios"
+  }
+ ]
+}
