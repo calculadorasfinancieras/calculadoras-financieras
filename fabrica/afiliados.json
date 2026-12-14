@@ -1,0 +1,4 @@
+{
+ "_nota": "Enlaces de afiliado por calculadora. Solo se publican programas aprobados en la red (financeAds, Awin). Cada entrada: id de calculadora -> lista de {marca, texto, url, red}. Vacío = no se muestra nada.",
+ "enlaces": {}
+}

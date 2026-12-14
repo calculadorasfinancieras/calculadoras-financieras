@@ -73,6 +73,10 @@ def load_extras():
 
 EXTRAS = load_extras()
 
+# Enlaces de afiliado aprobados (fabrica/afiliados.json): se muestran en un recuadro marcado como patrocinado.
+_af = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fabrica", "afiliados.json")
+AFILIADOS = json.load(open(_af, encoding="utf-8")).get("enlaces", {}) if os.path.exists(_af) else {}
+
 
 PRE = {}
 
@@ -527,6 +531,13 @@ def render(tpl, key, p, root):
         art += ("<h3>Fuentes oficiales</h3><ul>" +
                 "".join(f'<li><a href="{esc(u)}" rel="noopener" target="_blank">{esc(n)}</a></li>' for n, u in ex["fuentes"]) +
                 f"</ul><p>Cifras revisadas: {esc(ex['vigente'])}. Si la norma cambia, actualizamos la calculadora.</p>")
+    afs = AFILIADOS.get(key or p.get("calc") or "", [])
+    if afs:
+        art = ('<aside class="afi" aria-label="Enlaces patrocinados"><p class="afi-t">Enlaces patrocinados</p><ul>' +
+               "".join(f'<li><a href="{esc(a["url"])}" rel="sponsored nofollow noopener" target="_blank">{esc(a["marca"])}</a>'
+                       f'<span>{esc(a["texto"])}</span></li>' for a in afs) +
+               '</ul><p class="afi-n">Si contratas a través de estos enlaces, la web puede recibir una comisión sin coste para ti. '
+               'No cambia los resultados de la calculadora ni supone una recomendación.</p></aside>') + art
     rel = guides_for(key) if key else GUIDES
     if rel and p["art"]:
         art += ("<h3>Guías relacionadas</h3><ul>" +
