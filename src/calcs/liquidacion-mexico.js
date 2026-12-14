@@ -2,6 +2,7 @@
 {
  "pais": "mx",
  "tema": "liquidacion",
+ "busqueda": "calculadora liquidacion",
  "title": "Calculadora de liquidación por despido México {año}",
  "desc": "Calcula tu liquidación por despido injustificado en México: 3 meses de salario, prima de antigüedad, 20 días por año y partes proporcionales según la LFT.",
  "h1": "Calculadora de liquidación por despido (México)",

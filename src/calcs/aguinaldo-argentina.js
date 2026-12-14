@@ -2,6 +2,7 @@
 {
  "pais": "ar",
  "tema": "aguinaldo",
+ "busqueda": "calcular aguinaldo",
  "title": "Calculadora de aguinaldo {año}: medio SAC (Argentina)",
  "desc": "Calculá tu medio aguinaldo (SAC) de junio o diciembre: 50 % del mejor sueldo del semestre, completo o proporcional, con los aportes descontados.",
  "h1": "Calculadora de aguinaldo / SAC (Argentina)",

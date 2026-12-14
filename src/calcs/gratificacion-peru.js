@@ -2,6 +2,7 @@
 {
  "pais": "pe",
  "tema": "aguinaldo",
+ "busqueda": "calcular gratificacion",
  "title": "Calculadora de gratificación {año}: julio y diciembre (Perú)",
  "desc": "Calcula tu gratificación de julio o diciembre en Perú, completa o trunca, con la bonificación extraordinaria del 9 % (EsSalud) o 6,75 % (EPS).",
  "h1": "Calculadora de gratificación (Perú)",

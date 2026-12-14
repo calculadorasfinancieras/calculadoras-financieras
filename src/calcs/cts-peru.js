@@ -2,6 +2,7 @@
 {
  "pais": "pe",
  "tema": "cts",
+ "busqueda": "calculadora cts",
  "title": "Calculadora de CTS {año}: depósito de mayo y noviembre (Perú)",
  "desc": "Calcula tu CTS en Perú: remuneración computable con un sexto de la gratificación y depósito por meses y días trabajados en mayo o noviembre.",
  "h1": "Calculadora de CTS (Perú)",

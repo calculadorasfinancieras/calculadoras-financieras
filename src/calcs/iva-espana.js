@@ -2,6 +2,7 @@
 {
  "pais": "es",
  "tema": "iva",
+ "busqueda": "calculadora iva",
  "title": "Calculadora de IVA {año}: sumar o quitar el 21 %, 10 % y 4 %",
  "desc": "Calcula el IVA en España gratis: suma el 21 %, 10 % o 4 % a un precio o desglosa la base y la cuota de IVA de un importe que ya lo incluye.",
  "h1": "Calculadora de IVA (España)",

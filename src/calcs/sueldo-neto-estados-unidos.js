@@ -2,6 +2,7 @@
 {
  "pais": "us",
  "tema": "sueldo-neto",
+ "busqueda": "calculadora salario neto",
  "title": "Calculadora de salario neto en Estados Unidos {año}",
  "desc": "Calcula tu salario neto en Estados Unidos con los tramos federales del IRS de {año}, Seguro Social, Medicare, 401(k) e impuesto estatal. Gratis y en español.",
  "h1": "Calculadora de salario neto (Estados Unidos)",

@@ -2,6 +2,7 @@
 {
  "pais": "co",
  "tema": "prima",
+ "busqueda": "calcular prima",
  "title": "Calculadora de prima de servicios {año} (Colombia)",
  "desc": "Calcula tu prima de servicios de junio o diciembre en Colombia: 15 días de salario por semestre con auxilio de transporte, completa o proporcional.",
  "h1": "Calculadora de prima de servicios (Colombia)",

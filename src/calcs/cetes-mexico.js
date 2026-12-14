@@ -2,6 +2,7 @@
 {
  "pais": "mx",
  "tema": "letras-tesoro",
+ "busqueda": "calculadora cetes",
  "title": "Calculadora de CETES {año}: cuánto ganas con ISR descontado",
  "desc": "Calcula cuánto ganas en CETES: títulos que compras, intereses, retención de ISR del 0,90 % (2026) y reinversión plazo tras plazo. Gratis y sin registro.",
  "h1": "Calculadora de CETES (México)",

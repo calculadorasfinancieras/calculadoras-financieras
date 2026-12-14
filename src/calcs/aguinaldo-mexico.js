@@ -2,6 +2,7 @@
 {
  "pais": "mx",
  "tema": "aguinaldo",
+ "busqueda": "calculadora aguinaldo",
  "title": "Calculadora de aguinaldo México {año}: completo y proporcional",
  "desc": "Calcula tu aguinaldo en México según la Ley Federal del Trabajo: 15 días de salario como mínimo o la parte proporcional si no trabajaste todo el año.",
  "h1": "Calculadora de aguinaldo (México)",

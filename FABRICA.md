@@ -23,6 +23,22 @@ Manual de la tanda diaria que amplía calculadorasdefinanzas.com, al estilo de l
 - No se tocan las páginas legales, la medición (GTM, eventos), AdSense, el dominio ni el diseño general sin que el dueño lo pida.
 - El dueño puede pedir en cualquier momento que se retire o cambie algo: se hace en la siguiente tanda.
 
+## Objetivo: salir el primero en Google
+
+Cada página se construye y se mejora para ganar **una búsqueda concreta** (la "búsqueda objetivo") y sus variantes. Es la prioridad de la fábrica después de la calidad y las cifras oficiales.
+
+1. **Elegir la búsqueda que se puede ganar.** Con Keyword Planner, la variante con más búsquedas al mes; pero si en los 10 primeros resultados (WebSearch) solo hay bancos, ministerios y medios muy grandes, apuntar también a una variante más concreta con menos competencia ("simulador plazo fijo 30 días", "cuota hipoteca 150.000 euros") y cubrirla en un apartado o una guía.
+2. **Guardarla en la página:** campo `"busqueda"` del bloque `PAGE` (por ejemplo `"busqueda": "simulador plazo fijo"`). `check_calcs.js` avisa si el `title`, el `h1` o la `intro` no la contienen.
+3. **Ganar a los 3 primeros resultados:** antes de escribir, leer los 3 primeros (WebFetch) y anotar qué datos piden, qué preguntas responden y qué les falta. La página tiene que tener todo eso y al menos una cosa más (un caso con cifras reales, una tabla comparativa, una pregunta que ellos no responden, un dato oficial más reciente), sin copiar textos.
+4. **Responder arriba:** la calculadora y el resultado primero; la respuesta directa a la búsqueda en la `intro` (una frase con el dato clave: "El IVA general en México es del 16 %"), para optar al fragmento destacado de Google.
+5. **Enlaces internos hacia la página:** desde su página de país, desde 2–3 calculadoras o guías relacionadas y, si está entre las más buscadas, desde la lista `TOP`.
+6. **Seguimiento semanal de posiciones** (los lunes, o en la primera tanda de la semana): con Search Console (`query,pagepath,impressions,clicks,position`, 28 días) comprobar la posición de cada búsqueda objetivo:
+   - Posición 1–3: no tocar salvo para actualizar cifras.
+   - Posición 4–10: mejorar `title`/`desc` para ganar clics y añadir lo que tengan los que van por delante.
+   - Posición 11–30: ampliar la página con lo que pide la búsqueda (apartado, preguntas frecuentes, ejemplo) y sumar enlaces internos.
+   - Sin aparecer tras 4 semanas: revisar si la búsqueda elegida era demasiado difícil y cambiar a una variante más concreta.
+   Anotar en el informe las 5 búsquedas que más han subido y las 5 que más cerca están del top 3.
+
 ## 1. Datos (Supermetrics, conector "Supermetrics Marketing Analytics")
 
 Cuentas: GA4 `569398550`, Search Console `sc-domain:calculadorasdefinanzas.com`, AdSense `ca-pub-2653976190798275`. Zona horaria `Europe/Madrid`.
@@ -74,7 +90,7 @@ Un archivo por calculadora: `src/calcs/<id>.js` (id en minúsculas con guiones, 
 
 ```
 /*PAGE
-{ "pais": "co", "tema": "iva", "title": "≤ 65 car.: Calculadora de … (País) {año}", "desc": "110–160 car.",
+{ "pais": "co", "tema": "iva", "busqueda": "calculadora iva colombia", "title": "≤ 65 car.: Calculadora de … (País) {año}", "desc": "110–160 car.",
   "h1": "Calculadora de … (País)", "intro": "…",
   "art": [["Pregunta 1", "texto"], ["Pregunta 2", "texto"], ["Ejemplo práctico", "cifras sacadas de ejecutar run con los valores de ejemplo"]],
   "faq": [["Pregunta frecuente", "respuesta corta"], …3 a 6…],

@@ -2,6 +2,7 @@
 {
  "pais": "es",
  "tema": "pension-jubilacion",
+ "busqueda": "calcular pension jubilacion",
  "title": "Calculadora de pensión de jubilación {año} (España)",
  "desc": "Calcula tu pensión de jubilación en España: base reguladora, porcentaje por años cotizados, jubilación anticipada y pensión máxima de {año}.",
  "h1": "Calculadora de pensión de jubilación (España)",

@@ -2,6 +2,7 @@
 {
  "pais": "cl",
  "tema": "iva",
+ "busqueda": "calculadora iva",
  "title": "Calculadora de IVA Chile {año}: agregar o sacar el 19 %",
  "desc": "Calcula el IVA en Chile: agrega el 19 % a un monto neto o saca el IVA de un precio con IVA incluido. Con impuestos adicionales a bebidas y lujo.",
  "h1": "Calculadora de IVA (Chile)",

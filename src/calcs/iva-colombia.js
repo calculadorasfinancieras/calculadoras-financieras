@@ -2,6 +2,7 @@
 {
  "pais": "co",
  "tema": "iva",
+ "busqueda": "calculadora iva",
  "title": "Calculadora de IVA Colombia {año}: sumar o quitar el 19 %",
  "desc": "Calcula el IVA en Colombia: suma el 19 % o el 5 % a un valor o saca el IVA incluido para conocer la base gravable. Gratis y con la tarifa vigente.",
  "h1": "Calculadora de IVA (Colombia)",

@@ -2,6 +2,7 @@
 {
  "pais": "mx",
  "tema": "iva",
+ "busqueda": "calculadora iva",
  "title": "Calculadora de IVA México {año}: agregar o quitar el 16 %",
  "desc": "Calcula el IVA en México: agrega el 16 % a un precio o desglosa el IVA incluido. Con tasa del 8 % y del 0 % para comparar.",
  "h1": "Calculadora de IVA (México)",

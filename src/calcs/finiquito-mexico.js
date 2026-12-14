@@ -2,6 +2,7 @@
 {
  "pais": "mx",
  "tema": "finiquito",
+ "busqueda": "calculadora finiquito",
  "title": "Calculadora de finiquito México {año}: renuncia voluntaria",
  "desc": "Calcula tu finiquito por renuncia en México: sueldo pendiente, aguinaldo y vacaciones proporcionales y prima vacacional según la Ley Federal del Trabajo.",
  "h1": "Calculadora de finiquito (México)",

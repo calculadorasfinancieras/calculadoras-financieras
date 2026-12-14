@@ -2,6 +2,7 @@
 {
  "pais": "es",
  "tema": "sueldo-neto",
+ "busqueda": "calculadora sueldo neto",
  "title": "Calculadora de sueldo neto {año}: de bruto a neto (España)",
  "desc": "Calcula tu sueldo neto en España con la retención de IRPF y las cotizaciones de {año}. Gratis: neto por nómina, por paga extra y al año.",
  "h1": "Calculadora de sueldo neto (España)",

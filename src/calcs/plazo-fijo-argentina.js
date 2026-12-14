@@ -2,6 +2,7 @@
 {
  "pais": "ar",
  "tema": "plazo-fijo",
+ "busqueda": "simulador plazo fijo",
  "title": "Simulador de plazo fijo {año}: interés, TEA y renovaciones",
  "desc": "Simulá tu plazo fijo en pesos: interés con la TNA del banco, TEA, renovaciones sucesivas y si le ganás a la inflación. Gratis, con tabla plazo a plazo.",
  "h1": "Simulador de plazo fijo (Argentina)",

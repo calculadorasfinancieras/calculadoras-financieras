@@ -2,6 +2,7 @@
 {
  "pais": "mx",
  "tema": "isr-anual",
+ "busqueda": "declaracion anual isr",
  "title": "Calculadora de declaración anual ISR {año}: saldo a favor",
  "desc": "Calcula tu declaración anual de ISR como asalariado en México: tarifa del artículo 152, tope de deducciones personales y saldo a favor o a cargo. Gratis.",
  "h1": "Calculadora de la declaración anual de ISR (México)",

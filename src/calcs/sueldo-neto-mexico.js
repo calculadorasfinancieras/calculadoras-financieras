@@ -2,6 +2,7 @@
 {
  "pais": "mx",
  "tema": "sueldo-neto",
+ "busqueda": "calculadora sueldo neto",
  "title": "Calculadora de sueldo neto México {año}: ISR e IMSS",
  "desc": "Calcula tu sueldo neto mensual en México con la tarifa de ISR de {año}, el subsidio para el empleo y las cuotas obreras del IMSS. Gratis y al instante.",
  "h1": "Calculadora de sueldo neto (México)",

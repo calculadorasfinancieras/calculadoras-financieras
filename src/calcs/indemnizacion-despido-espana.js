@@ -2,6 +2,7 @@
 {
  "pais": "es",
  "tema": "indemnizacion-despido",
+ "busqueda": "calculadora indemnizacion despido",
  "title": "Calculadora de indemnización por despido {año} (España)",
  "desc": "Calcula tu indemnización por despido improcedente (33 días por año), objetivo (20 días) o fin de contrato (12 días) según el Estatuto de los Trabajadores.",
  "h1": "Calculadora de indemnización por despido (España)",

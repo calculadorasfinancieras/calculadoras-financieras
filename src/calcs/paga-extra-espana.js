@@ -2,6 +2,7 @@
 {
  "pais": "es",
  "tema": "paga-extra",
+ "busqueda": "calcular paga extra",
  "title": "Calculadora de paga extra {año}: 12 o 14 pagas (España)",
  "desc": "Calcula cuánto es tu paga extra en España, tu nómina en 12, 14 o 16 pagas y la paga extra proporcional si no trabajaste todo el periodo de devengo.",
  "h1": "Calculadora de pagas extra (España)",

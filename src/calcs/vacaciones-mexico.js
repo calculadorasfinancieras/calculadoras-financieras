@@ -2,6 +2,7 @@
 {
  "pais": "mx",
  "tema": "vacaciones",
+ "busqueda": "calcular prima vacacional",
  "title": "Calculadora de vacaciones y prima vacacional México {año}",
  "desc": "Cuántos días de vacaciones te tocan en México según tu antigüedad (tabla de 2023, 12 días el primer año) y cuánto es tu prima vacacional del 25 %.",
  "h1": "Calculadora de vacaciones y prima vacacional (México)",

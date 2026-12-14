@@ -2,6 +2,7 @@
 {
  "pais": "pe",
  "tema": "sueldo-neto",
+ "busqueda": "calcular sueldo neto",
  "title": "Calculadora de sueldo neto Perú {año}: AFP, ONP y quinta",
  "desc": "Calcula tu sueldo neto mensual en Perú con la UIT de {año}: descuento de ONP o AFP y retención de renta de quinta categoría. Incluye gratificaciones. Gratis.",
  "h1": "Calculadora de sueldo neto (Perú)",

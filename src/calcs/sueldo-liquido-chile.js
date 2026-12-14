@@ -2,6 +2,7 @@
 {
  "pais": "cl",
  "tema": "sueldo-neto",
+ "busqueda": "calcular sueldo liquido",
  "title": "Calculadora de sueldo líquido Chile {año}: de bruto a líquido",
  "desc": "Calcula tu sueldo líquido en Chile: AFP con la comisión de tu administradora, salud 7 %, seguro de cesantía e impuesto único con la UTM del mes.",
  "h1": "Calculadora de sueldo líquido (Chile)",

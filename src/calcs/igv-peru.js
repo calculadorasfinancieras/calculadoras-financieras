@@ -2,6 +2,7 @@
 {
  "pais": "pe",
  "tema": "iva",
+ "busqueda": "calcular igv",
  "title": "Calculadora de IGV Perú {año}: agregar o quitar el 18 %",
  "desc": "Calcula el IGV en Perú: agrega el 18 % a un valor de venta o saca el IGV de un precio. Con el reparto de 2026 entre IGV (15,5 %) e IPM (2,5 %).",
  "h1": "Calculadora de IGV (Perú)",

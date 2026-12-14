@@ -2,6 +2,7 @@
 {
  "pais": "co",
  "tema": "sueldo-neto",
+ "busqueda": "calcular salario neto",
  "title": "Calculadora de salario neto Colombia {año}: aportes y retención",
  "desc": "Calcula tu salario neto mensual en Colombia: salud 4 %, pensión 4 %, Fondo de Solidaridad Pensional y retención en la fuente con la UVT de {año}.",
  "h1": "Calculadora de salario neto (Colombia)",

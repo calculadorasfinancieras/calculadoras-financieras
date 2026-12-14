@@ -2,6 +2,7 @@
 {
  "pais": "co",
  "tema": "cesantias",
+ "busqueda": "calcular cesantias",
  "title": "Calculadora de cesantías e intereses {año} (Colombia)",
  "desc": "Calcula tus cesantías en Colombia (un mes de salario por año) y los intereses del 12 % anual, completos o proporcionales, con auxilio de transporte.",
  "h1": "Calculadora de cesantías e intereses (Colombia)",

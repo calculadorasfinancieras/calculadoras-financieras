@@ -87,6 +87,16 @@ for (const id of mids) {
   if (months > 13) errors.push(`${id}: cifras revisadas hace ${months} meses (${metas[id].vigente}); revisa la fuente oficial y actualiza "vigente"`);
   else if (months > 10) warnings.push(`${id}: cifras revisadas hace ${months} meses; toca revisarlas pronto`);
 }
+// Búsqueda objetivo: la frase más buscada (Keyword Planner) que la página quiere ganar en Google
+const normKw = (t) => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9ñ ]+/g, ' ').replace(/\bcalcul(ar|adora|adoras|o|a)\b/g, 'calcul').replace(/\s+/g, ' ').trim();
+for (const id of mids) {
+  const m = metas[id], kw = normKw(m.busqueda);
+  if (!kw) { warnings.push(`${id}: falta "busqueda" (frase objetivo con más búsquedas) en PAGE`); continue; }
+  const words = kw.split(' ').filter((w) => w.length > 2 && !['de', 'del', 'la', 'el', 'los', 'las', 'en', 'para', 'con'].includes(w));
+  const inT = (t) => words.every((w) => normKw(t).includes(w));
+  if (!inT(m.title)) warnings.push(`${id}: el title no contiene la búsqueda objetivo "${m.busqueda}"`);
+  if (!inT(m.h1) && !inT(m.intro)) warnings.push(`${id}: ni el h1 ni la intro contienen la búsqueda objetivo "${m.busqueda}"`);
+}
 if (warnings.length) console.log('AVISOS:\n- ' + warnings.join('\n- '));
 
 if (errors.length) { console.error('FALLOS:\n- ' + [...new Set(errors)].slice(0, 60).join('\n- ')); process.exit(1); }

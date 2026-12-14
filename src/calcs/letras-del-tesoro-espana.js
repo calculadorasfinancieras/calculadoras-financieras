@@ -2,6 +2,7 @@
 {
  "pais": "es",
  "tema": "letras-tesoro",
+ "busqueda": "simulador letras del tesoro",
  "title": "Simulador de Letras del Tesoro {año}: rentabilidad e IRPF",
  "desc": "Simula tus Letras del Tesoro: precio que pagas, intereses al vencimiento, TAE e IRPF del ahorro (sin retención). Con el tipo de la última subasta. Gratis.",
  "h1": "Simulador de Letras del Tesoro (España)",

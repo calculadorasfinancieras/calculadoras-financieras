@@ -2,6 +2,7 @@
 {
  "pais": "ar",
  "tema": "iva",
+ "busqueda": "calculadora iva",
  "title": "Calculadora de IVA Argentina {año}: 21 %, 10,5 % y 27 %",
  "desc": "Calculá el IVA en Argentina: sumá el 21 %, 10,5 % o 27 % a un precio neto o discriminá el IVA contenido en un precio final. Gratis y al instante.",
  "h1": "Calculadora de IVA (Argentina)",
