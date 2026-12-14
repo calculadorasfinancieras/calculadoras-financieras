@@ -32,7 +32,7 @@ OWNER = {
  "address": "Calle Real 31, Villanueva de Valdueza (León), España",
  "email": os.environ.get("CONTACT_EMAIL", f"contacto@{DOMAIN}"),
 }
-UPDATED = "12 de diciembre de 2026"
+UPDATED = "14 de diciembre de 2026"
 
 # Países con calculadoras propias (src/calcs/*.js). código: (nombre, moneda ISO, slug de la página del país)
 PAISES = {
@@ -335,6 +335,7 @@ DOCS = {
 <p>Los textos, el diseño y el código de esta web son propiedad del titular o se usan con licencia. Se permite enlazar a cualquier página y citar fragmentos breves indicando la fuente. No se permite su reproducción total con fines comerciales sin autorización.</p>
 <h2>Enlaces y publicidad</h2>
 <p>La web puede incluir enlaces a sitios de terceros y anuncios servidos por terceros. El titular no controla esos sitios ni el contenido de los anuncios, y no se responsabiliza de ellos.</p>
+<p><strong>Enlaces de afiliación.</strong> Algunas páginas incluyen enlaces patrocinados a productos de entidades financieras, identificados con el rótulo «Enlaces patrocinados». Si el usuario contrata a través de ellos, el titular puede recibir una comisión del anunciante, sin coste adicional para el usuario. Estos enlaces no modifican los resultados de las calculadoras ni constituyen una recomendación o asesoramiento. Los programas se gestionan a través de redes de afiliación como Awin y financeAds.</p>
 <h2>Protección de datos y cookies</h2>
 <p>El tratamiento de datos personales se explica en la <a href="../privacidad/">política de privacidad</a> y el uso de cookies en la <a href="../cookies/">política de cookies</a>.</p>
 <h2>Legislación aplicable</h2>
@@ -371,6 +372,8 @@ DOCS = {
 <h2>Cookies de terceros para publicidad</h2>
 <p>Cuando se muestran anuncios de Google AdSense, Google y sus socios publicitarios pueden instalar cookies para mostrar anuncios, limitar las veces que ves el mismo anuncio, medir resultados, prevenir el fraude y, si lo aceptas, personalizar los anuncios según tus intereses. Estas cookies solo se usan si das tu consentimiento en el mensaje que aparece al entrar en la web (salvo las estrictamente necesarias para servir el anuncio y prevenir el fraude, según la configuración de Google).</p>
 <p>La lista de cookies que usa Google y su finalidad está en <a href="https://policies.google.com/technologies/cookies" rel="noopener">la política de cookies de Google</a>. Puedes gestionar la personalización de anuncios en <a href="https://adssettings.google.com" rel="noopener">la configuración de anuncios de Google</a>.</p>
+<h2>Enlaces de afiliación</h2>
+<p>Los enlaces del recuadro «Enlaces patrocinados» llevan a la web del anunciante a través de una red de afiliación (Awin o financeAds). Esta web no instala cookies por mostrarlos; al hacer clic, la red de afiliación y el anunciante pueden usar cookies o identificadores en sus propios sitios para atribuir la contratación al enlace, según sus políticas de privacidad y cookies, que puedes consultar en sus webs.</p>
 <h2>Cómo cambiar o retirar tu consentimiento</h2>
 <p>Puedes cambiar tu elección en cualquier momento desde el enlace de privacidad del mensaje de consentimiento, o borrando las cookies de este sitio en tu navegador. También puedes bloquear las cookies desde la configuración de tu navegador; si lo haces, las calculadoras seguirán funcionando.</p>
 <h2>Más información</h2>
