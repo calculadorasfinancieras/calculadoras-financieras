@@ -474,9 +474,9 @@ def nav_html(tpl, key, root):
 
 # Las más buscadas (Google Ads Keyword Planner, búsquedas/mes): enlazadas desde todas las páginas.
 # La fábrica actualiza esta lista cuando mide volúmenes nuevos (FABRICA.md).
-TOP = ["sueldo-neto-espana", "prestamo", "aguinaldo-mexico", "interes-compuesto", "aguinaldo-argentina", "iva-espana",
-       "vacaciones-mexico", "finiquito-mexico", "iva-mexico", "pension-jubilacion-espana", "indemnizacion-despido-espana",
-       "sueldo-neto-mexico"]
+TOP = ["sueldo-neto-espana", "plazo-fijo-argentina", "interes-compuesto", "prestamo", "letras-del-tesoro-espana",
+       "iva-espana", "finiquito-mexico", "iva-mexico", "cetes-mexico", "aguinaldo-mexico", "pension-jubilacion-espana",
+       "indemnizacion-despido-espana"]
 
 
 def top_html(tpl, root):
