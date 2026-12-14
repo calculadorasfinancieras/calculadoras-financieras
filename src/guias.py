@@ -240,4 +240,45 @@ GUIDES = [
 <h2>Cuidado con las tarjetas revolving</h2>
 <p>Con tarjetas revolving o de pago aplazado, pagar solo el mínimo puede alargar la deuda durante años, porque una gran parte de cada pago se va en intereses. Si puedes, empieza por ellas.</p>
 """},
+ {
+  "slug": "tramos-irpf-ahorro-intereses",
+  "calc": "deposito",
+  "title": "Tramos del IRPF del ahorro: cuánto pagan tus intereses (19 % a 30 %)",
+  "desc": "Escala del IRPF del ahorro en España: 19 %, 21 %, 23 %, 27 % y 30 %. Ejemplos de cuánto pagan intereses, depósitos y Letras del Tesoro, con tabla calculada.",
+  "h1": "Tramos del IRPF del ahorro: cuánto pagan tus intereses",
+  "intro": "Los intereses de cuentas y depósitos, los rendimientos de las Letras del Tesoro, los dividendos y las ganancias al vender inversiones no tributan con la escala del sueldo, sino con una escala propia y más baja: la del ahorro.",
+  "body": """
+<h2>La escala del ahorro</h2>
+<p>Se aplica sumando la parte estatal (artículo 66.1 de la Ley del IRPF) y la autonómica (artículo 76), que tienen los mismos tramos. Según el Manual práctico de Renta 2025 de la Agencia Tributaria, el resultado es este:</p>
+<div class="tblw"><table>
+<thead><tr><th>Base liquidable del ahorro</th><th>Tipo estatal</th><th>Tipo autonómico</th><th>Tipo total</th></tr></thead>
+<tbody>
+<tr><td>Hasta 6.000 €</td><td>9,5 %</td><td>9,5 %</td><td>19 %</td></tr>
+<tr><td>De 6.000 a 50.000 €</td><td>10,5 %</td><td>10,5 %</td><td>21 %</td></tr>
+<tr><td>De 50.000 a 200.000 €</td><td>11,5 %</td><td>11,5 %</td><td>23 %</td></tr>
+<tr><td>De 200.000 a 300.000 €</td><td>13,5 %</td><td>13,5 %</td><td>27 %</td></tr>
+<tr><td>Más de 300.000 €</td><td>15 %</td><td>15 %</td><td>30 %</td></tr>
+</tbody></table></div>
+<p>Como en la escala del sueldo, cada tipo se aplica solo a la parte de la base que cae dentro de su tramo: quien tiene 10.000 € de rentas del ahorro no paga el 21 % sobre todo, sino el 19 % sobre los primeros 6.000 € y el 21 % sobre los 4.000 € restantes.</p>
+<h2>Cuánto se paga según lo que ganes</h2>
+<div class="tblw"><table>
+<thead><tr><th>Rentas del ahorro del año</th><th>IRPF</th><th>Tipo medio</th></tr></thead>
+<tbody>
+<tr><td>1.000 €</td><td>190 €</td><td>19 %</td></tr>
+<tr><td>6.000 €</td><td>1.140 €</td><td>19 %</td></tr>
+<tr><td>10.000 €</td><td>1.980 €</td><td>19,8 %</td></tr>
+<tr><td>30.000 €</td><td>6.180 €</td><td>20,6 %</td></tr>
+<tr><td>60.000 €</td><td>12.680 €</td><td>21,13 %</td></tr>
+<tr><td>250.000 €</td><td>58.380 €</td><td>23,35 %</td></tr>
+<tr><td>400.000 €</td><td>101.880 €</td><td>25,47 %</td></tr>
+</tbody></table></div>
+<p>La mayoría de ahorradores no pasa del primer tramo: hasta 6.000 € de intereses, dividendos y ganancias al año, el impuesto es un 19 % justo.</p>
+<h2>Lo que se suma: todas tus rentas del ahorro del año</h2>
+<p>Los tramos se aplican sobre el total del año, no sobre cada producto. Si ya tienes 10.000 € de ganancias por vender un fondo y además cobras 212,33 € de una Letra del Tesoro, esa letra no paga el 19 % (40,34 €) sino el 21 % de tu tramo, 44,59 €. Por eso el <a href="/letras-del-tesoro-espana/">simulador de Letras del Tesoro</a> tiene un campo para tus otras rentas del ahorro.</p>
+<h2>Retención: cuándo te la descuentan y cuándo no</h2>
+<p>En las cuentas y los depósitos el banco suele retener una parte de los intereses a cuenta del impuesto, que después se descuenta en la declaración. Las Letras del Tesoro son una excepción: el artículo 75.3 del Reglamento del IRPF las deja sin retención, así que cobras los intereses íntegros y pagas todo el impuesto en la declaración de la renta del año en que vencen o las vendes. Conviene apartar ese dinero para no llevarse una sorpresa en junio.</p>
+<h2>Cómo usarlo para comparar</h2>
+<p>Para comparar un depósito con una Letra del Tesoro o un fondo monetario, mira la rentabilidad neta: la TAE menos el impuesto de tu tramo. Con la <a href="/deposito/">calculadora de depósitos</a> ves los intereses brutos de cualquier plazo, y con esta tabla sabes qué parte se quedará Hacienda.</p>
+<p><small>Fuentes: Agencia Tributaria, Manual práctico de Renta 2025 (gravamen estatal y autonómico de la base liquidable del ahorro, artículos 66.1 y 76 de la Ley 35/2006); Reglamento del IRPF, Real Decreto 439/2007, artículo 75.3. Revisado en diciembre de 2026.</small></p>
+"""},
 ]

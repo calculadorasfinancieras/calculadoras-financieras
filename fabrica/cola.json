@@ -1,5 +1,5 @@
 {
- "actualizada": "2026-12-13",
+ "actualizada": "2026-12-14",
  "cola": [
   {
    "id": "iva-espana",
@@ -257,9 +257,10 @@
    "tema": "Letras del Tesoro (rentabilidad y lo que cobras)",
    "prioridad": 140,
    "motivo": "Inversión: muy buscada en España y de alto valor",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
-   "busquedas_mes": 60500
+   "busquedas_mes": 60500,
+   "fecha": "2026-12-14"
   },
   {
    "id": "cetes-mexico",
@@ -267,9 +268,10 @@
    "tema": "Inversión en CETES (rendimiento e ISR)",
    "prioridad": 140,
    "motivo": "Inversión: búsqueda masiva en México",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
-   "busquedas_mes": 153100
+   "busquedas_mes": 301000,
+   "fecha": "2026-12-14"
   },
   {
    "id": "afore-mexico",
@@ -277,8 +279,8 @@
    "tema": "Afore: ahorro para el retiro (México)",
    "prioridad": 135,
    "motivo": "Volumen medido en Google Ads",
-   "estado": "pendiente",
-   "nota": "",
+   "estado": "bloqueada",
+   "nota": "14/12/2026: no se pudo leer en fuente oficial (DOF 16/12/2020, artículo cuarto transitorio de la reforma a la LSS) la tabla de cuotas patronales de cesantía y vejez de 2026 por rango de UMA; reintentar con el PDF del DOF o la LSS consolidada del IMSS.",
    "busquedas_mes": 110000
   },
   {
@@ -307,9 +309,10 @@
    "tema": "Plazo fijo (tasa del BCRA, interés y TNA/TEA)",
    "prioridad": 112,
    "motivo": "Inversión: búsqueda masiva en Argentina",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
-   "busquedas_mes": 90500
+   "busquedas_mes": 90500,
+   "fecha": "2026-12-14"
   },
   {
    "id": "impuestos-inversiones-espana",
