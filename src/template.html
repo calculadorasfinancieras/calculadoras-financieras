@@ -207,6 +207,7 @@ function grow(p,c,r,years,g=0){
  return rows;
 }
 const yrs=n=>Math.max(1,Math.min(100,Math.round(n)));
+function simple(p,c,r,n,g=0){const N=n*12;let s=p*(1+r/100*n);for(let j=1;j<=N;j++){const cj=c*(1+g/100)**Math.floor((j-1)/12);s+=cj*(1+r/1200*(N-j))}return s}
 const rowsChart=(rows,an,bn)=>({L:rows.map(r=>r[0]),A:rows.map(r=>r[1]),B:rows.map(r=>Math.max(0,r[2])),an,bn});
 
 const C=[
@@ -214,7 +215,7 @@ const C=[
  f:[['p','Capital inicial',10000,'$'],['c','Aportación mensual',200,'$'],['r','Rentabilidad o interés anual',7,'%'],['n','Plazo',25,'años'],['m','Capitalización (veces al año: 1, 12 o 365)',12,'veces'],['g','Subida anual de la aportación',0,'%'],['inf','Inflación estimada',2.5,'%']],
  run(v){const n=yrs(v.n),m=Math.max(1,Math.min(365,Math.round(v.m)||12)),re=((1+v.r/100/m)**(m/12)-1)*1200,rows=grow(v.p,v.c,re,n,v.g),[,ap,int,b]=rows.at(-1),tae=(1+v.r/100/m)**m-1;
   return{big:fm(b),bigl:`Saldo final dentro de ${n} años`,
-   stats:[['Total aportado',fm(ap)],['Intereses generados',fm(int)],['En dinero de hoy',fm(b/(1+v.inf/100)**n)]],
+   stats:[['Total aportado',fm(ap)],['Intereses generados',fm(int)],['En dinero de hoy',fm(b/(1+v.inf/100)**n)],['Con interés simple tendrías',fm(simple(v.p,v.c,v.r,n,v.g))],['El dinero se duplica en',tae>0?`${(Math.log(2)/Math.log(1+tae)).toFixed(1).replace('.',',')} años`:'—']],
    chart:rowsChart(rows,'Aportado','Intereses'),head:['Año','Aportado','Intereses','Saldo'],rows,
    note:`Los intereses suponen el ${pc(b?int/b:0,0)} del saldo final. Con ${m===1?'capitalización anual':m===12?'capitalización mensual':m===365?'capitalización diaria':m+' capitalizaciones al año'}, el interés efectivo anual (TAE) es del ${pc(tae)}. El valor en dinero de hoy descuenta una inflación del ${String(v.inf).replace(".",",")} % anual.`}}},
 {id:'prestamo',name:'Simulador de hipoteca',desc:'Cuota mensual, intereses totales y cuadro de amortización por el sistema francés.',
@@ -223,7 +224,7 @@ const C=[
   for(let y=1;y<=n&&bal>0.005;y++){let ii=0,cc=0;for(let m=0;m<12&&bal>0.005;m++){const it=bal*i,k=Math.min(q-it,bal);ii+=it;cc+=k;bal-=k;tp+=it+k}
    const ex=Math.min(v.x,bal);bal-=ex;cc+=ex;tp+=ex;ti+=ii;rows.push([y,cc,ii,bal]);end=y}
   return{big:fm2(q),bigl:'Cuota mensual',
-   stats:[['Total pagado',fm(tp)],['Intereses totales',fm(ti)],['Préstamo liquidado en',`${end} años`]],
+   stats:[['Total pagado',fm(tp)],['Intereses totales',fm(ti)],['Préstamo liquidado en',`${end} años`],['Ingresos netos aconsejados para esta cuota',`${fm(q/0.35)} al mes`]],
    chart:{L:rows.map(r=>r[0]),A:rows.map(r=>r[1]),B:rows.map(r=>r[2]),an:'Capital',bn:'Intereses'},head:['Año','Capital amortizado','Intereses','Pendiente'],rows,
    note:`Por cada ${fm(100)} prestados devuelves ${fm2(tp/v.L*100)}. ${v.x>0?`Amortizando ${fm(v.x)} al año reduces el plazo manteniendo la cuota.`:'Prueba a añadir una amortización anticipada anual para ver cuánto ahorras.'}`}}},
 {id:'objetivo',name:'Objetivo de ahorro',desc:'Cuánto tienes que ahorrar cada mes para llegar a una cifra en una fecha.',

@@ -111,7 +111,7 @@ PAGES = {
   "title": "Calculadora de interés compuesto: aportaciones, mensual y diario",
   "desc": "Calculadora de interés compuesto gratis: capital inicial, aportaciones mensuales y capitalización anual, mensual o diaria. Gráfico y tabla año a año.",
   "h1": "Calculadora de interés compuesto",
-  "intro": "Descubre cuánto puede crecer tu dinero si reinviertes los intereses y aportas una cantidad cada mes. Elige si los intereses se capitalizan cada año, cada mes o cada día.",
+  "intro": "10.000 € al 7 % con 200 € al mes se convierten en unos 219.269 € en 25 años; con interés simple serían unos 139.825 €. Descubre cuánto puede crecer tu dinero si reinviertes los intereses y aportas cada mes, en cuántos años se duplica y cuánto vale en dinero de hoy. Elige si los intereses se capitalizan cada año, cada mes o cada día.",
   "art": [
    ("¿Qué es el interés compuesto?",
     "Es el interés que se calcula sobre el capital inicial más los intereses ya acumulados. Cada año ganas intereses sobre una base mayor, por eso el crecimiento se acelera con el tiempo: al principio casi todo el saldo es dinero aportado y, con los años, los intereses pasan a ser la mayor parte. La fórmula básica es VF = P·(1 + r/m)^(m·n), donde P es el capital, r el tipo anual, m las veces que se capitaliza al año y n los años."),
@@ -137,7 +137,7 @@ PAGES = {
   "title": "Simulador de hipoteca y préstamos: calcula tu cuota mensual",
   "desc": "Calcula la cuota mensual de tu hipoteca o préstamo personal, los intereses totales y el cuadro de amortización (sistema francés). Con amortización anticipada.",
   "h1": "Calculadora de hipoteca y préstamos",
-  "intro": "Calcula la cuota mensual de una hipoteca o de un préstamo personal, cuánto pagarás de intereses en total y cómo baja la deuda cada año. Añade una amortización anticipada anual para ver cuántos años e intereses te ahorras.",
+  "intro": "Una hipoteca de 180.000 € a 25 años al 3,2 % tiene una cuota de 872,42 € al mes y 81.727 € de intereses. Calcula la cuota de tu hipoteca o préstamo personal, los intereses totales, cómo baja la deuda cada año y los ingresos que necesitas para que la cuota no pase del 35 % de tu sueldo. Añade una amortización anticipada anual para ver cuántos años e intereses te ahorras.",
   "art": [
    ("¿Cómo se calcula la cuota de una hipoteca?",
     "Casi todas las hipotecas y préstamos personales usan el sistema francés: una cuota fija durante toda la vida del préstamo. La fórmula es cuota = C·i / (1 − (1 + i)^−N), donde C es el importe, i el tipo mensual (TIN anual entre 12) y N el número de cuotas."),
@@ -155,6 +155,7 @@ PAGES = {
    ("¿Qué es el sistema de amortización francés?", "Es el método en que todas las cuotas son iguales: al principio pagas sobre todo intereses y al final sobre todo capital. Es el que usan casi todas las hipotecas y préstamos al consumo."),
    ("¿Es mejor reducir cuota o reducir plazo al amortizar?", "Reducir plazo ahorra más intereses, porque la deuda desaparece antes. Reducir cuota alivia el presupuesto mensual. La calculadora muestra la opción de reducir plazo manteniendo la cuota."),
    ("¿Cuánto debería ser la cuota respecto a mi sueldo?", "Una referencia prudente es que todas tus deudas juntas no pasen del 30–35 % de tus ingresos netos. La calculadora de cuánta hipoteca puedo pagar hace esa cuenta al revés."),
+   ("¿Qué sueldo necesito para una hipoteca de 180.000 euros?", "Con 180.000 € a 25 años al 3,2 % la cuota es de 872,42 €. Para que no pase del 35 % de tus ingresos, el hogar debería ingresar al menos unos 2493 € netos al mes; con el 30 % que piden muchos bancos, unos 2908 €."),
    ("¿Sirve para hipotecas de tipo variable?", "Sí, como estimación: pon el tipo actual (índice de referencia más diferencial). La cuota real cambiará en cada revisión si cambia el índice."),
   ]},
  "objetivo": {

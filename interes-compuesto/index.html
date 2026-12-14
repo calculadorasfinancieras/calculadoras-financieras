@@ -132,7 +132,7 @@ footer a{color:inherit}
 <section class="band top">
  <div class="wrap">
   <h1>Calculadora de interés compuesto</h1>
-  <p>Descubre cuánto puede crecer tu dinero si reinviertes los intereses y aportas una cantidad cada mes. Elige si los intereses se capitalizan cada año, cada mes o cada día.</p>
+  <p>10.000 € al 7 % con 200 € al mes se convierten en unos 219.269 € en 25 años; con interés simple serían unos 139.825 €. Descubre cuánto puede crecer tu dinero si reinviertes los intereses y aportas cada mes, en cuántos años se duplica y cuánto vale en dinero de hoy. Elige si los intereses se capitalizan cada año, cada mes o cada día.</p>
  </div>
 </section>
 
@@ -148,7 +148,7 @@ footer a{color:inherit}
   <div class="acts"><button type="button" id="copy">Copiar resumen</button><button type="button" id="reset">Valores de ejemplo</button></div>
  </div>
  <div class="main">
-  <div class="stats" id="stats"><div><small>Total aportado</small><b>70.000 €</b></div><div><small>Intereses generados</small><b>149.269 €</b></div><div><small>En dinero de hoy</small><b>118.271 €</b></div></div>
+  <div class="stats" id="stats"><div><small>Total aportado</small><b>70.000 €</b></div><div><small>Intereses generados</small><b>149.269 €</b></div><div><small>En dinero de hoy</small><b>118.271 €</b></div><div><small>Con interés simple tendrías</small><b>139.825 €</b></div><div><small>El dinero se duplica en</small><b>9,9 años</b></div></div>
   <div><svg id="chart" role="img" aria-label="Evolución por año"></svg><p id="info">Pasa el cursor o toca una barra para ver el detalle del año.</p></div>
   <div class="tbl"><table id="tbl"><thead><tr><th>Año</th><th>Aportado</th><th>Intereses</th><th>Saldo</th></tr></thead><tbody><tr><td>1</td><td>12.400 €</td><td>801 €</td><td>13.201 €</td></tr><tr><td>2</td><td>14.800 €</td><td>1834 €</td><td>16.634 €</td></tr><tr><td>3</td><td>17.200 €</td><td>3115 €</td><td>20.315 €</td></tr><tr><td>4</td><td>19.600 €</td><td>4662 €</td><td>24.262 €</td></tr><tr><td>5</td><td>22.000 €</td><td>6495 €</td><td>28.495 €</td></tr><tr><td>6</td><td>24.400 €</td><td>8633 €</td><td>33.033 €</td></tr><tr><td>7</td><td>26.800 €</td><td>11.100 €</td><td>37.900 €</td></tr><tr><td>8</td><td>29.200 €</td><td>13.918 €</td><td>43.118 €</td></tr><tr><td>9</td><td>31.600 €</td><td>17.114 €</td><td>48.714 €</td></tr><tr><td>10</td><td>34.000 €</td><td>20.714 €</td><td>54.714 €</td></tr><tr><td>11</td><td>36.400 €</td><td>24.747 €</td><td>61.147 €</td></tr><tr><td>12</td><td>38.800 €</td><td>29.246 €</td><td>68.046 €</td></tr><tr><td>13</td><td>41.200 €</td><td>34.244 €</td><td>75.444 €</td></tr><tr><td>14</td><td>43.600 €</td><td>39.776 €</td><td>83.376 €</td></tr><tr><td>15</td><td>46.000 €</td><td>45.882 €</td><td>91.882 €</td></tr><tr><td>16</td><td>48.400 €</td><td>52.603 €</td><td>101.003 €</td></tr><tr><td>17</td><td>50.800 €</td><td>59.983 €</td><td>110.783 €</td></tr><tr><td>18</td><td>53.200 €</td><td>68.070 €</td><td>121.270 €</td></tr><tr><td>19</td><td>55.600 €</td><td>76.915 €</td><td>132.515 €</td></tr><tr><td>20</td><td>58.000 €</td><td>86.573 €</td><td>144.573 €</td></tr><tr><td>21</td><td>60.400 €</td><td>97.102 €</td><td>157.502 €</td></tr><tr><td>22</td><td>62.800 €</td><td>108.567 €</td><td>171.367 €</td></tr><tr><td>23</td><td>65.200 €</td><td>121.033 €</td><td>186.233 €</td></tr><tr><td>24</td><td>67.600 €</td><td>134.575 €</td><td>202.175 €</td></tr><tr><td>25</td><td>70.000 €</td><td>149.269 €</td><td>219.269 €</td></tr></tbody></table></div>
   <p class="note" id="note">Los intereses suponen el 68 % del saldo final. Con capitalización mensual, el interés efectivo anual (TAE) es del 7,23 %. El valor en dinero de hoy descuenta una inflación del 2,5 % anual.</p>
@@ -210,6 +210,7 @@ function grow(p,c,r,years,g=0){
  return rows;
 }
 const yrs=n=>Math.max(1,Math.min(100,Math.round(n)));
+function simple(p,c,r,n,g=0){const N=n*12;let s=p*(1+r/100*n);for(let j=1;j<=N;j++){const cj=c*(1+g/100)**Math.floor((j-1)/12);s+=cj*(1+r/1200*(N-j))}return s}
 const rowsChart=(rows,an,bn)=>({L:rows.map(r=>r[0]),A:rows.map(r=>r[1]),B:rows.map(r=>Math.max(0,r[2])),an,bn});
 
 const C=[
@@ -217,7 +218,7 @@ const C=[
  f:[['p','Capital inicial',10000,'$'],['c','Aportación mensual',200,'$'],['r','Rentabilidad o interés anual',7,'%'],['n','Plazo',25,'años'],['m','Capitalización (veces al año: 1, 12 o 365)',12,'veces'],['g','Subida anual de la aportación',0,'%'],['inf','Inflación estimada',2.5,'%']],
  run(v){const n=yrs(v.n),m=Math.max(1,Math.min(365,Math.round(v.m)||12)),re=((1+v.r/100/m)**(m/12)-1)*1200,rows=grow(v.p,v.c,re,n,v.g),[,ap,int,b]=rows.at(-1),tae=(1+v.r/100/m)**m-1;
   return{big:fm(b),bigl:`Saldo final dentro de ${n} años`,
-   stats:[['Total aportado',fm(ap)],['Intereses generados',fm(int)],['En dinero de hoy',fm(b/(1+v.inf/100)**n)]],
+   stats:[['Total aportado',fm(ap)],['Intereses generados',fm(int)],['En dinero de hoy',fm(b/(1+v.inf/100)**n)],['Con interés simple tendrías',fm(simple(v.p,v.c,v.r,n,v.g))],['El dinero se duplica en',tae>0?`${(Math.log(2)/Math.log(1+tae)).toFixed(1).replace('.',',')} años`:'—']],
    chart:rowsChart(rows,'Aportado','Intereses'),head:['Año','Aportado','Intereses','Saldo'],rows,
    note:`Los intereses suponen el ${pc(b?int/b:0,0)} del saldo final. Con ${m===1?'capitalización anual':m===12?'capitalización mensual':m===365?'capitalización diaria':m+' capitalizaciones al año'}, el interés efectivo anual (TAE) es del ${pc(tae)}. El valor en dinero de hoy descuenta una inflación del ${String(v.inf).replace(".",",")} % anual.`}}},
 {id:'prestamo',name:'Simulador de hipoteca',desc:'Cuota mensual, intereses totales y cuadro de amortización por el sistema francés.',
@@ -226,7 +227,7 @@ const C=[
   for(let y=1;y<=n&&bal>0.005;y++){let ii=0,cc=0;for(let m=0;m<12&&bal>0.005;m++){const it=bal*i,k=Math.min(q-it,bal);ii+=it;cc+=k;bal-=k;tp+=it+k}
    const ex=Math.min(v.x,bal);bal-=ex;cc+=ex;tp+=ex;ti+=ii;rows.push([y,cc,ii,bal]);end=y}
   return{big:fm2(q),bigl:'Cuota mensual',
-   stats:[['Total pagado',fm(tp)],['Intereses totales',fm(ti)],['Préstamo liquidado en',`${end} años`]],
+   stats:[['Total pagado',fm(tp)],['Intereses totales',fm(ti)],['Préstamo liquidado en',`${end} años`],['Ingresos netos aconsejados para esta cuota',`${fm(q/0.35)} al mes`]],
    chart:{L:rows.map(r=>r[0]),A:rows.map(r=>r[1]),B:rows.map(r=>r[2]),an:'Capital',bn:'Intereses'},head:['Año','Capital amortizado','Intereses','Pendiente'],rows,
    note:`Por cada ${fm(100)} prestados devuelves ${fm2(tp/v.L*100)}. ${v.x>0?`Amortizando ${fm(v.x)} al año reduces el plazo manteniendo la cuota.`:'Prueba a añadir una amortización anticipada anual para ver cuánto ahorras.'}`}}},
 {id:'objetivo',name:'Objetivo de ahorro',desc:'Cuánto tienes que ahorrar cada mes para llegar a una cifra en una fecha.',
