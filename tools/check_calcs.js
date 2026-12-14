@@ -87,6 +87,19 @@ for (const id of mids) {
   if (months > 13) errors.push(`${id}: cifras revisadas hace ${months} meses (${metas[id].vigente}); revisa la fuente oficial y actualiza "vigente"`);
   else if (months > 10) warnings.push(`${id}: cifras revisadas hace ${months} meses; toca revisarlas pronto`);
 }
+// Fuentes del gobierno de cada país: cada calculadora por país cita al menos una fuente y todas
+// son webs oficiales (dominios .gob/.gov, boletines oficiales, agencias tributarias, seguridad social,
+// bancos centrales y supervisores). Una fuente no oficial bloquea la publicación.
+const OFICIAL = /(^|\.)(gob|gov)(\.[a-z]{2})?$|(^|\.)(boe\.es|seg-social\.es|cnmv\.es|bde\.es|tesoro\.es|sii\.cl|spensiones\.cl|bcentral\.cl|cmfchile\.cl|elperuano\.pe|inegi\.org\.mx|banxico\.org\.mx|condusef\.gob\.mx|irs\.gov|ssa\.gov|banrep\.gov\.co|bcrp\.gob\.pe)$/;
+for (const id of mids) {
+  const f = metas[id].fuentes || [];
+  if (!f.length) { errors.push(`${id}: faltan las fuentes oficiales del gobierno del país en PAGE`); continue; }
+  for (const [nombre, url] of f) {
+    let host = '';
+    try { host = new URL(url).hostname.toLowerCase(); } catch (e) { errors.push(`${id}: URL de fuente no válida (${nombre})`); continue; }
+    if (!OFICIAL.test(host)) errors.push(`${id}: la fuente "${nombre}" (${host}) no es una web oficial del gobierno; usa el boletín oficial, la ley o el organismo público`);
+  }
+}
 // Búsqueda objetivo: la frase más buscada (Keyword Planner) que la página quiere ganar en Google
 const normKw = (t) => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9ñ ]+/g, ' ').replace(/\bcalcul(ar|adora|adoras|o|a)\b/g, 'calcul').replace(/\s+/g, ' ').trim();
 for (const id of mids) {
