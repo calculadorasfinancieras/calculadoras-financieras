@@ -219,6 +219,13 @@ PAGES = {
     "Sí. Suma los dividendos o intereses cobrados para medir la rentabilidad total. Si los reinvertiste, ya están dentro del valor actual y debes dejar el campo de dividendos a cero."),
    ("Ejemplo práctico",
     "Si invertiste 10.000 €, cobraste 600 € de dividendos y cinco años después la inversión vale 16.500 €, tu ganancia es de 7.100 €: un 71 % en total, que equivale a un 11,33 % anual compuesto. A ese ritmo el dinero se duplica en unos 6,5 años."),
+  ],
+  "faq": [
+   ("¿Cómo se calcula la rentabilidad de una inversión?", "Rentabilidad total = (valor final + dividendos − inversión inicial) / inversión inicial. Con 10.000 € que se convierten en 16.500 € y 600 € de dividendos, la rentabilidad es del 71 %."),
+   ("¿Qué es el CAGR?", "La tasa de crecimiento anual compuesta: el porcentaje que, repetido cada año, lleva del valor inicial al final. En el ejemplo anterior, un 11,33 % anual durante 5 años."),
+   ("¿Por qué no divido el 71 % entre 5 años?", "Porque la rentabilidad se acumula: el 14,2 % anual de la división simple sobrestima lo que has ganado cada año. El CAGR tiene en cuenta que cada año ganas sobre lo ganado antes."),
+   ("¿Y si hice aportaciones durante esos años?", "Esta calculadora supone una sola inversión inicial. Con aportaciones en distintas fechas, la medida correcta es la rentabilidad ponderada por el dinero (TIR), que tiene en cuenta cuándo entró cada euro."),
+   ("¿Cuenta la inflación?", "No: el resultado es una rentabilidad nominal. Para saber cuánto has ganado en poder de compra, resta aproximadamente la inflación media de esos años."),
   ]},
  "comisiones": {
   "title": "Calculadora de comisiones de fondos de inversión",
@@ -264,10 +271,10 @@ PAGES = {
     "Con una vivienda de 250.000 €, un alquiler equivalente de 950 € que sube un 3 % al año, una revalorización del 2 % y un 5 % de rentabilidad si inviertes, a 20 años comprar sale mejor: unos 284.163 € de patrimonio frente a 151.036 € alquilando e invirtiendo. Cambia la revalorización o el plazo y verás que el resultado puede darse la vuelta."),
   ]},
  "deposito": {
-  "title": "Calculadora de depósitos a plazo fijo y TAE",
-  "desc": "Calcula los intereses de un depósito a plazo fijo o cuenta remunerada, la TAE a partir del TIN y los intereses netos después de la retención.",
+  "title": "Calcular intereses de un depósito: simulador plazo fijo y TAE",
+  "desc": "Simulador de depósitos a plazo fijo: calcula los intereses brutos y netos de tu depósito, la TAE a partir del TIN y la retención. Gratis y mes a mes.",
   "h1": "Calculadora de depósitos y TAE",
-  "intro": "Calcula cuánto te pagará un depósito o una cuenta remunerada, en bruto y en neto.",
+  "intro": "Un depósito de 10.000 € a 12 meses con un TIN del 2,5 % genera 250 € de intereses brutos y 202,50 € netos tras la retención del 19 %. Escribe tu capital, el tipo y el plazo para calcular los intereses de tu depósito a plazo fijo, en bruto y en neto, y su TAE.",
   "art": [
    ("Diferencia entre TIN y TAE",
     "El TIN es el tipo de interés que te paga el banco. La TAE tiene en cuenta cuántas veces al año te pagan los intereses y permite comparar productos: TAE = (1 + TIN/n)^n − 1, donde n es el número de pagos al año."),
@@ -277,6 +284,63 @@ PAGES = {
     "En la Unión Europea los depósitos están cubiertos por el fondo de garantía hasta 100.000 € por titular y entidad. Comprueba en qué país está registrado el banco."),
    ("Ejemplo práctico",
     "Un depósito de 10.000 € a 12 meses con un TIN del 2,5 % y pago anual de intereses genera 250 € brutos. Tras la retención del 19 % (47,50 €) cobrarías 202,50 € netos. La TAE coincide con el TIN porque los intereses se pagan una sola vez al año."),
+   ("Intereses de 10.000 € según el plazo",
+    "Con el mismo TIN del 2,5 % y la retención del 19 %, 10.000 € dan 62,50 € brutos (50,63 € netos) a 3 meses, 125 € (101,25 € netos) a 6 meses, 250 € (202,50 € netos) a 12 meses y 500 € (405 € netos) a 24 meses si los intereses no se reinvierten. A plazos cortos el tipo anual se reparte: un depósito a 3 meses al 2,5 % no paga un 2,5 %, sino la cuarta parte."),
+   ("¿Depósito o cuenta remunerada?",
+    "El depósito fija el tipo durante todo el plazo, pero el dinero queda inmovilizado o con penalización si lo sacas antes. La cuenta remunerada permite disponer del dinero cuando quieras, aunque suele tener un saldo máximo remunerado y el banco puede cambiar el tipo. Para comparar una con otro, calcula los intereses netos de los dos en el mismo plazo; para la cuenta, usa la calculadora de cuenta remunerada."),
+  ],
+  "faq": [
+   ("¿Cómo se calculan los intereses de un depósito?", "Intereses = capital × TIN × días del plazo / 365 (o meses / 12). A 10.000 € al 2,5 % durante 6 meses: 10.000 × 0,025 × 6 / 12 = 125 € brutos."),
+   ("¿Cuánto me queda después de Hacienda?", "En España el banco retiene un 19 % de los intereses al pagarlos. De 250 € brutos cobras 202,50 €. En la declaración de la renta se ajusta según tu tramo del ahorro."),
+   ("¿Qué diferencia hay entre TIN y TAE en un depósito?", "El TIN es el tipo con el que se calculan los intereses; la TAE además tiene en cuenta cada cuánto se pagan. Si te pagan una vez al año, coinciden; con pagos mensuales, la TAE es algo mayor."),
+   ("¿Puedo sacar el dinero antes de que venza?", "Depende del contrato: muchos depósitos permiten cancelar con una penalización sobre los intereses y otros no permiten sacar el dinero hasta el vencimiento. Revisa la información precontractual antes de contratar."),
+   ("¿Están garantizados los depósitos?", "En la Unión Europea el fondo de garantía de depósitos cubre hasta 100.000 € por titular y entidad."),
+  ]},
+ "cuenta-remunerada": {
+  "title": "Calculadora de cuenta remunerada: intereses mes a mes",
+  "desc": "Calcula los intereses de una cuenta remunerada con TAE de bienvenida, saldo máximo remunerado y aportaciones mensuales. Intereses brutos y netos, gratis.",
+  "h1": "Calculadora de cuenta remunerada",
+  "intro": "15.000 € en una cuenta remunerada al 2 % TAE, con un 3 % los cuatro primeros meses y 200 € al mes de ahorro, generan 372,03 € brutos en un año y 301,34 € netos. Escribe tu saldo, la TAE, la promoción y el saldo máximo que remunera tu banco: verás los intereses de cada mes y cuánto tendrás al final.",
+  "art": [
+   ("¿Cómo pagan los intereses las cuentas remuneradas?",
+    "La mayoría liquida los intereses cada mes sobre el saldo que tienes, y los anuncia como TAE. Para pasar de la TAE al tipo de cada mes se usa (1 + TAE)^(1/12) − 1: con un 2 % TAE el mes rinde un 0,165 %. Como los intereses se quedan en la cuenta, el mes siguiente cobras también sobre ellos. Si la cuenta liquida una vez al año, el resultado anual es parecido, pero no ves el dinero hasta el final."),
+   ("El saldo máximo remunerado",
+    "Muchas cuentas solo pagan intereses hasta un saldo, por ejemplo 30.000 o 50.000 €; por encima de esa cifra el dinero no rinde nada. La calculadora aplica el tipo solo hasta ese límite y te dice cuánto dinero queda sin remunerar al final del plazo. Si lo superas, la TAE real sobre todo tu dinero es más baja que la anunciada."),
+   ("Las TAE de bienvenida",
+    "Es habitual un tipo más alto durante los primeros meses y uno más bajo después. Lo que importa es el total del año: un 3 % durante 4 meses y un 2 % el resto equivale aproximadamente a un 2,33 % anual. Pon la promoción y su duración y compara el resultado con el de un depósito a 12 meses con la calculadora de depósitos."),
+   ("Ejemplo práctico",
+    "Con 15.000 € de saldo inicial, 200 € de aportación al mes desde el segundo mes, un 3 % TAE de bienvenida durante 4 meses y un 2 % después, saldo máximo remunerado de 30.000 € y retención del 19 %: el primer mes cobras 36,99 € brutos, en un año suman 372,03 € brutos, Hacienda retiene 70,68 € y recibes 301,34 € netos. Has aportado 17.200 € y terminas con 17.501,34 €."),
+  ],
+  "faq": [
+   ("¿Cuánto me da una cuenta remunerada de 10.000 €?", "Al 2 % TAE, unos 200 € brutos en un año si no tocas el dinero, y unos 162 € netos tras la retención del 19 %. Con la calculadora puedes ponerle tu TAE exacta."),
+   ("¿Los intereses de la cuenta tributan?", "Sí. En España son rendimientos del capital mobiliario: el banco retiene un 19 % y después se declaran en la base del ahorro de la renta."),
+   ("¿Qué es mejor, cuenta remunerada o depósito?", "La cuenta te deja el dinero disponible, pero el tipo puede bajar en cualquier momento; el depósito fija el tipo a cambio de inmovilizar el dinero. Compara los intereses netos en el mismo plazo."),
+   ("¿Qué pasa si supero el saldo máximo remunerado?", "Lo que pase del límite no genera intereses. La calculadora muestra cuánto dinero queda fuera de la remuneración al final del plazo."),
+   ("¿La TAE incluye la retención?", "No. La TAE es bruta: para saber lo que cobras de verdad hay que restar la retención, como hace la calculadora."),
+  ]},
+ "dividendos": {
+  "title": "Calculadora de dividendos: rentabilidad por dividendo y reinversión",
+  "desc": "Calcula la rentabilidad por dividendo de una acción y cuánto cobrarías al año y al mes reinvirtiendo los dividendos, con retención y aportaciones. Gratis.",
+  "h1": "Calculadora de dividendos",
+  "intro": "La rentabilidad por dividendo es el dividendo anual por acción dividido entre su precio: una acción de 20 € que paga 0,80 € al año rinde un 4 %. Escribe la inversión, el precio, el dividendo y cuánto aportarás cada año: verás cuánto cobrarías en dividendos año a año, reinvirtiéndolos, y cuánto al mes al final del plazo.",
+  "art": [
+   ("Cómo calcular la rentabilidad por dividendo",
+    "Rentabilidad por dividendo = dividendo anual por acción / precio de la acción × 100. Se usa el dividendo de los últimos doce meses o el anunciado para el año, sumando todos los pagos (muchas empresas pagan en dos o cuatro veces). Si la acción baja de precio y el dividendo se mantiene, la rentabilidad sube, por eso una rentabilidad muy alta puede ser una señal de que el mercado espera un recorte."),
+   ("Rentabilidad sobre lo aportado (yield on cost)",
+    "Es el dividendo que cobras hoy dividido entre lo que pusiste. Si la empresa sube el dividendo cada año, ese porcentaje crece aunque no inviertas más: en el ejemplo de la calculadora, con un 4 % inicial y un dividendo que crece un 5 % al año, a los 15 años el dividendo bruto supone un 10,06 % de todo lo aportado. Es un dato útil para ver el efecto del tiempo, pero no sirve para comparar con la rentabilidad de otras acciones a su precio actual."),
+   ("¿Cuánto hay que invertir para cobrar dividendos cada mes?",
+    "Con una rentabilidad del 4 % y una retención del 19 %, cada euro invertido da 3,24 céntimos netos al año. Para cobrar 100 € netos al mes hacen falta unos 37.037 €; para 500 €, unos 185.185 €, y para 1.000 €, unos 370.370 €. Con un 5 % de rentabilidad las cifras bajan una quinta parte. Pagar más impuestos o cobrar menos dividendo obliga a invertir más."),
+   ("La retención del dividendo",
+    "Al cobrar un dividendo el banco aplica una retención a cuenta del impuesto; en España es del 19 % y los dividendos tributan después en la base del ahorro de la renta. En acciones extranjeras puede aplicarse además una retención en el país de origen, que en parte se puede recuperar. Ajusta el porcentaje a tu caso."),
+   ("Ejemplo práctico",
+    "Inviertes 10.000 € en una acción de 20 € que paga 0,80 € al año (rentabilidad del 4 %): el primer año cobras 400 € brutos. Si el dividendo crece un 5 % al año, la acción se revaloriza un 3 %, aportas 1.200 € al año y reinviertes todo con una retención del 19 %, en el año 15 cobras 2.183,42 € netos (181,95 € al mes). Habrás aportado 26.800 € y la cartera valdrá 55.210,91 €."),
+  ],
+  "faq": [
+   ("¿Qué es una buena rentabilidad por dividendo?", "No hay una cifra fija: depende del sector y de los tipos de interés. Más que el porcentaje, importa que la empresa pueda mantener el dividendo con sus beneficios."),
+   ("¿Cómo se calcula el dividendo que voy a cobrar?", "Número de acciones × dividendo por acción, menos la retención. Con 500 acciones y 0,80 € por acción cobras 400 € brutos y 324 € netos con un 19 % de retención."),
+   ("¿Qué pasa con el precio de la acción cuando paga el dividendo?", "El día en que la acción deja de dar derecho al dividendo, su precio suele bajar aproximadamente en el importe pagado. Por eso el dividendo no es un dinero gratis: es parte del valor de la empresa que pasa a tu cuenta."),
+   ("¿Es mejor reinvertir los dividendos?", "Reinvertirlos compra más acciones que a su vez pagan dividendos, y el efecto se acumula con los años. La calculadora supone que reinviertes todo el dividendo neto."),
+   ("¿Cuánto tributan los dividendos en España?", "Se retiene un 19 % al cobrarlos y en la declaración tributan en la base del ahorro: 19 % hasta 6.000 €, 21 % hasta 50.000 €, 23 % hasta 200.000 €, 27 % hasta 300.000 € y 30 % por encima."),
   ]},
  "deudas": {
   "title": "Calculadora para salir de deudas: método avalancha",
@@ -422,7 +486,9 @@ def guides_for(calc):
 
 
 def render_guide(tpl, g):
-    name = dict((i, n) for i, n, _ in calc_list(tpl)).get(g["calc"], "la calculadora")
+    names = dict((i, n) for i, n, _ in calc_list(tpl))
+    names.update({k: e["name"].split(" (")[0] for k, e in EXTRAS.items()})
+    name = names.get(g["calc"], "la calculadora")
     others = [o for o in GUIDES if o["slug"] != g["slug"]][:4]
     body = (g["body"] +
             f'<div class="cta"><p><b>Haz tus propios números</b></p><p>Cambia los datos del ejemplo por los tuyos en la '

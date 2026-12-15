@@ -1,5 +1,5 @@
 {
- "actualizada": "2026-12-14",
+ "actualizada": "2026-12-15",
  "cola": [
   {
    "id": "iva-espana",
@@ -290,7 +290,7 @@
    "prioridad": 120,
    "motivo": "Tema de alto valor en España",
    "estado": "pendiente",
-   "nota": "Desbloquear: hace falta un campo de selección (comunidad autónoma) en las calculadoras. 12/12/2026: el formato de calculadora solo admite campos numéricos y la cuota depende de la escala de cada comunidad autónoma (hace falta un selector de comunidad o una página por comunidad). Decisión del dueño: ¿selector, tabla con todas las comunidades o páginas por comunidad?",
+   "nota": "15/12/2026: aplazada a una tanda dedicada: necesita las escalas autonómicas de las 15 CCAA de régimen común, cada una con su fuente oficial",
    "busquedas_mes": 40500
   },
   {
@@ -299,9 +299,11 @@
    "tema": "Rentabilidad por dividendo y renta pasiva (general)",
    "prioridad": 115,
    "motivo": "Inversión: tema global muy buscado",
-   "estado": "pendiente",
-   "nota": "",
-   "busquedas_mes": 49500
+   "estado": "hecha",
+   "nota": "Calculadora general /dividendos/; \"calculadora dividendos\" 170/mes, \"dividendos\" 49.500 es informativa",
+   "busquedas_mes": 480,
+   "fecha": "2026-12-15",
+   "busqueda": "rentabilidad por dividendo"
   },
   {
    "id": "plazo-fijo-argentina",
@@ -320,8 +322,11 @@
    "tema": "Impuestos de las ganancias de inversión (base del ahorro)",
    "prioridad": 112,
    "motivo": "Inversión + impuestos, alto valor",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "Publicada como /ganancia-patrimonial-espana/ (FIFO, comisiones, compensación de pérdidas) + guía regla de los dos meses",
+   "fecha": "2026-12-15",
+   "busqueda": "calcular ganancia patrimonial",
+   "busquedas_mes": 260
   },
   {
    "id": "cdt-colombia",
@@ -329,8 +334,10 @@
    "tema": "CDT: rendimiento y retención en la fuente",
    "prioridad": 104,
    "motivo": "Inversión muy buscada en Colombia",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "bloqueada",
+   "nota": "15/12/2026: tarifa de retención sobre rendimientos financieros en litigio (Decreto 572/2025 suspendido por el Consejo de Estado en mayo de 2026 y restablecido en junio); falta confirmar la tarifa vigente en el normograma de la DIAN",
+   "busqueda": "simulador cdt",
+   "busquedas_mes": 14800
   },
   {
    "id": "aportaciones-o-todo-de-golpe",
@@ -339,7 +346,7 @@
    "prioridad": 104,
    "motivo": "Inversión: tema global muy buscado",
    "estado": "pendiente",
-   "nota": ""
+   "nota": "15/12/2026: sin volumen medible en Keyword Planner (ES); \"dollar cost averaging\" 390/mes"
   },
   {
    "id": "gastos-compra-vivienda-espana",
@@ -365,9 +372,11 @@
    "tema": "Cuenta remunerada: intereses netos (general)",
    "prioridad": 99,
    "motivo": "Ahorro e inversión",
-   "estado": "pendiente",
-   "nota": "",
-   "busquedas_mes": 27100
+   "estado": "hecha",
+   "nota": "Calculadora general /cuenta-remunerada/ (saldo máximo, TAE de bienvenida)",
+   "busquedas_mes": 720,
+   "fecha": "2026-12-15",
+   "busqueda": "calculadora cuenta remunerada"
   },
   {
    "id": "regla-del-72",
@@ -376,7 +385,8 @@
    "prioridad": 98,
    "motivo": "Inversión: búsqueda frecuente",
    "estado": "pendiente",
-   "nota": ""
+   "nota": "",
+   "busquedas_mes": 140
   },
   {
    "id": "bonos-tir",
@@ -393,9 +403,10 @@
    "tema": "Prestación por desempleo (paro)",
    "prioridad": 92,
    "motivo": "Tema de alto valor en España",
-   "estado": "pendiente",
-   "nota": "Reintentar la verificación del IPREM 2026 y del porcentaje del día 361 en boe.es/sepe.es. 12/12/2026: sin verificar en fuente oficial el IPREM 2026 ni el porcentaje desde el día 361 (60 % o 50 % tras el RDL 2/2024); sepe.es y boe.es no se pudieron abrir. Reintentar.",
-   "busquedas_mes": 12100
+   "estado": "bloqueada",
+   "nota": "15/12/2026: no se pudo leer en fuente oficial el IPREM de 2026 ni los topes de la prestación (sepe.es bloquea la lectura automática y el BOE no respondió); reintentar",
+   "busquedas_mes": 12100,
+   "busqueda": "calculadora paro"
   },
   {
    "id": "isr-mensual-mexico",
