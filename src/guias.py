@@ -278,7 +278,39 @@ GUIDES = [
 <h2>Retención: cuándo te la descuentan y cuándo no</h2>
 <p>En las cuentas y los depósitos el banco suele retener una parte de los intereses a cuenta del impuesto, que después se descuenta en la declaración. Las Letras del Tesoro son una excepción: el artículo 75.3 del Reglamento del IRPF las deja sin retención, así que cobras los intereses íntegros y pagas todo el impuesto en la declaración de la renta del año en que vencen o las vendes. Conviene apartar ese dinero para no llevarse una sorpresa en junio.</p>
 <h2>Cómo usarlo para comparar</h2>
-<p>Para comparar un depósito con una Letra del Tesoro o un fondo monetario, mira la rentabilidad neta: la TAE menos el impuesto de tu tramo. Con la <a href="/deposito/">calculadora de depósitos</a> ves los intereses brutos de cualquier plazo, y con esta tabla sabes qué parte se quedará Hacienda.</p>
+<p>Para comparar un depósito con una Letra del Tesoro o un fondo monetario, mira la rentabilidad neta: la TAE menos el impuesto de tu tramo. Con la <a href="/deposito/">calculadora de depósitos</a> ves los intereses brutos de cualquier plazo, y con esta tabla sabes qué parte se quedará Hacienda. Si lo que vendes son acciones o fondos, la <a href="/ganancia-patrimonial-espana/">calculadora de ganancia patrimonial</a> aplica estos tramos a tu venta con el método FIFO, y la <a href="/dividendos/">calculadora de dividendos</a> resta la retención a lo que cobras cada año.</p>
 <p><small>Fuentes: Agencia Tributaria, Manual práctico de Renta 2025 (gravamen estatal y autonómico de la base liquidable del ahorro, artículos 66.1 y 76 de la Ley 35/2006); Reglamento del IRPF, Real Decreto 439/2007, artículo 75.3. Revisado en diciembre de 2026.</small></p>
+"""},
+ {
+  "slug": "regla-dos-meses-acciones",
+  "calc": "ganancia-patrimonial-espana",
+  "title": "Regla de los dos meses en acciones: cuándo no puedes compensar pérdidas",
+  "desc": "Qué es la regla de los dos meses de Hacienda al vender acciones o fondos con pérdidas, cuándo se aplica, qué pasa si recompras solo una parte y ejemplos con cifras.",
+  "h1": "La regla de los dos meses en acciones y fondos",
+  "intro": "Si vendes acciones con pérdidas y compras acciones iguales en los dos meses anteriores o posteriores, no puedes restar esa pérdida en la declaración de ese año: queda aplazada hasta que vendas las recompradas.",
+  "body": """
+<h2>Qué dice la norma</h2>
+<p>La Ley del IRPF no deja computar una pérdida patrimonial por la venta de valores que cotizan en un mercado regulado si, dentro de los <b>dos meses anteriores o posteriores</b> a esa venta, has comprado valores homogéneos (de la misma empresa y la misma clase) que siguen en tu patrimonio. Para valores que <b>no cotizan</b> en un mercado regulado, el plazo es de <b>un año</b> antes o después. Busca impedir que se venda con pérdidas solo para pagar menos impuestos y se vuelva a comprar enseguida.</p>
+<p>La pérdida no se pierde: se queda <b>aplazada</b> y se integra en la declaración del año en que vendas de forma definitiva los títulos recomprados.</p>
+<h2>Ejemplo: venta con pérdidas y recompra completa</h2>
+<p>Compraste 100 acciones a 50 € (5.000 €). Las vendes a 40 € (4.000 €): pérdida de 1.000 €. Tres semanas después recompras 100 acciones a 41 € (4.100 €).</p>
+<ul>
+<li>Ese año no puedes restar los 1.000 € de pérdida: hay recompra dentro de los dos meses.</li>
+<li>Al año siguiente vendes las 100 acciones a 45 € (4.500 €) sin volver a comprar. Esa venta da una ganancia de 400 € (4.500 − 4.100) y, a la vez, se integra la pérdida aplazada de 1.000 €. El resultado de ese año es una pérdida neta de 600 €.</li>
+</ul>
+<p>En total, el resultado fiscal es el mismo (−1.000 + 400 = −600 €); lo que cambia es el año en que lo declaras.</p>
+<h2>Si recompras solo una parte</h2>
+<p>Si en el ejemplo anterior recompras solo 40 acciones dentro de los dos meses, la parte de la pérdida que corresponde a esos 40 títulos (400 €) queda aplazada y los otros 600 € se pueden compensar ese mismo año. Cuando hay varias compras en los dos meses anteriores, la Agencia Tributaria limita la recompra al número de valores que te quedan después de la venta.</p>
+<h2>Cuándo no se aplica</h2>
+<ul>
+<li>Si la venta da <b>ganancia</b>: la regla solo afecta a las pérdidas.</li>
+<li>Si compras valores <b>distintos</b>: otra empresa, o un fondo distinto, no son valores homogéneos.</li>
+<li>Si esperas más de dos meses (un año en valores no cotizados) para volver a comprar.</li>
+</ul>
+<h2>Cómo encaja con el método FIFO</h2>
+<p>Con títulos iguales comprados en varias veces, Hacienda considera que vendes primero los más antiguos (FIFO). Así se sabe qué títulos generan la pérdida y cuáles quedan. Para calcular la ganancia o pérdida de una venta con dos compras distintas y el IRPF que corresponde, usa la <a href="/ganancia-patrimonial-espana/">calculadora de ganancia patrimonial</a>; los tramos que se aplican están en la guía de <a href="/guias/tramos-irpf-ahorro-intereses/">tramos del IRPF del ahorro</a>.</p>
+<h2>Qué pasa con la pérdida que sí puedes compensar</h2>
+<p>Una pérdida computable se resta primero de las ganancias por ventas del mismo año; si sobra, de los intereses y dividendos hasta el 25 % de su importe, y el resto se arrastra a los cuatro años siguientes.</p>
+<p><small>Fuentes: Agencia Tributaria, Manual práctico de Renta 2025 (pérdidas patrimoniales que no se computan como tales e integración y compensación de rentas en la base imponible del ahorro); CNMV, Guía de fiscalidad de las acciones 2026. Revisado en diciembre de 2026. No es asesoramiento fiscal: en País Vasco y Navarra rige la normativa foral.</small></p>
 """},
 ]
