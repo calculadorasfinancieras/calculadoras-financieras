@@ -119,6 +119,12 @@ PAGE*/
 - Vocabulario del país en títulos y textos (aguinaldo/paga extra, sueldo/salario, IGV/ITBIS…).
 - El formulario y el resultado salen ya en el HTML (`tools/prerender.js`): no hay que hacer nada, pero `run` no puede usar el DOM.
 
+### Usabilidad (decisión del dueño del 15/12/2026: fácil e intuitiva, que la gente se quede)
+- Cada campo importante lleva una ayuda corta como quinto elemento: `['s','Sueldo mensual',12000,'$','Bruto, antes de impuestos, como viene en tu contrato.']`. Dice qué poner y de dónde sacarlo, en una línea.
+- El resultado principal (`big`) responde a lo que busca la gente (por ejemplo, el neto, no solo el bruto) y `stats` lo desglosa como un recibo: bruto, exento, impuesto, neto.
+- La plantilla ya pone la ruta (Inicio › País › Calculadora), la fecha de actualización, la barra fija con el resultado en el móvil, el botón Compartir y el bloque "Sigue calculando" con 4 calculadoras relacionadas; no se quitan.
+- Al revisar a la competencia (top 3), anota también qué hace fácil su calculadora (campos, ayudas, cómo enseña el resultado) y copia la idea, nunca el texto.
+
 ## 3b. Mejorar las páginas que ya existen (cada tanda, hasta 5)
 
 Con Search Console de los últimos 28 días:

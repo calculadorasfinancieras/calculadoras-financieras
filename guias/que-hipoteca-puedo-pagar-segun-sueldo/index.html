@@ -60,7 +60,7 @@ h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 10px;font-weight:7
 .big{font-size:clamp(40px,6vw,64px);font-weight:700;line-height:1.05;margin:0;overflow-wrap:anywhere}
 .bigl{margin:4px 0 24px;font-size:15px}
 form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
-form label{display:grid;gap:4px;font-size:14px;font-weight:500}
+form label{display:grid;gap:4px;font-size:14px;font-weight:500;align-content:start}
 .f{display:flex;align-items:center;background:var(--in);border:1px solid color-mix(in srgb,var(--fink) 35%,transparent);border-radius:8px}
 .f:focus-within{outline:2px solid var(--fink);outline-offset:1px}
 .f input{flex:1;width:100%;min-height:44px;border:0;background:none;padding:0 10px;outline:none;color:var(--ink)}
@@ -71,7 +71,7 @@ button:focus-visible,nav a:focus-visible,select:focus-visible{outline:2px solid 
 .main{padding:clamp(20px,3vw,40px);display:grid;gap:22px;align-content:start}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:16px}
 .stats div{border-top:2px solid var(--ink);padding-top:8px}
-.stats b{display:block;font:700 clamp(20px,2.4vw,26px)/1.15 "Space Grotesk",Inter,sans-serif;overflow-wrap:anywhere}
+.stats b{display:block;font:700 clamp(19px,2.1vw,24px)/1.15 "Space Grotesk",Inter,sans-serif;overflow-wrap:break-word}
 .stats small{font-size:14px;color:var(--mute)}
 svg{display:block;width:100%;height:300px}
 svg text{font:12px Inter,sans-serif;fill:var(--mute)}
@@ -116,7 +116,18 @@ footer a{color:inherit}
 .doc .cta p{margin:0 0 6px}
 .glist{list-style:none;padding:0}.glist li{border-top:1px solid var(--line);padding:14px 0}.glist span{color:var(--mute);font-size:15px}
 .art ul{padding-left:20px}.afi{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 24px}.afi .afi-t{font-size:12px;text-transform:uppercase;letter-spacing:.06em;opacity:.7;margin:0 0 6px}.afi ul{list-style:none;padding:0;margin:0}.afi li{padding:6px 0}.afi li a{font-weight:600;margin-right:8px}.afi .afi-n{font-size:12px;opacity:.7;margin:8px 0 0}.top{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}.top a{border:1px solid var(--line);border-radius:999px;padding:7px 14px;text-decoration:none;color:inherit;font-weight:500}.top a:hover{border-color:currentColor}.art details{border-top:1px solid var(--line);padding:12px 0}.art summary{cursor:pointer;font-weight:600}.art details p{margin:8px 0 0}.art a{color:inherit}
-@media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}
+.crumbs{display:flex;flex-wrap:wrap;gap:4px 8px;padding:0;margin:0 0 12px;font-size:14px;color:var(--mute)}.crumbs a{padding:0;border:0;border-radius:0;font-size:14px;font-weight:400;color:var(--mute);text-decoration:underline;text-underline-offset:2px;white-space:normal}.crumbs span[aria-hidden]{opacity:.6}
+.upd{display:inline-flex;align-items:center;gap:8px;margin:14px 0 0!important;font-size:14px;background:var(--field);color:var(--fink)!important;padding:6px 12px;border-radius:999px}
+form small.h{font-weight:400;font-size:13px;opacity:.75;line-height:1.35}
+.rel h2{font-size:clamp(24px,2.8vw,32px);line-height:1.1;margin:0 0 18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.cards a{display:block;border:1px solid var(--line);border-radius:12px;padding:16px 18px;text-decoration:none;color:var(--ink)}
+.cards a:hover{border-color:var(--ink)}.cards b{display:block;font:700 18px/1.2 "Space Grotesk",Inter,sans-serif;margin-bottom:4px}.cards span{font-size:14px;color:var(--mute)}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:none;align-items:center;justify-content:space-between;gap:12px;padding:10px max(16px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));background:var(--field);color:var(--fink);border-top:1px solid color-mix(in srgb,var(--fink) 30%,transparent);font-size:14px;transform:translateY(110%);transition:transform .2s}
+#bar b{font:700 20px/1.1 "Space Grotesk",Inter,sans-serif;white-space:nowrap}#bar a{color:inherit;font-weight:600;white-space:nowrap}
+#bar.on{transform:none}
+header.band{padding-block:12px}
+@media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}#bar{display:flex}header.band{padding-block:8px}header .wrap{flex-wrap:nowrap}label.cur{font-size:0;gap:0}label.cur select{font-size:15px;min-height:40px;max-width:40vw}.brand{font-size:17px;white-space:nowrap}section.top{padding-block:16px 8px}h1{font-size:30px}.top p{font-size:15px}.upd{font-size:13px;padding:4px 10px}body:not([data-home]) .side h2,body:not([data-home]) .side .d{display:none}}
 </style>
 </head>
 <body data-calc="guias/que-hipoteca-puedo-pagar-segun-sueldo" data-root="../" data-cur="">
@@ -128,8 +139,9 @@ footer a{color:inherit}
 
 <section class="band top">
  <div class="wrap">
-  <h1>¿Qué hipoteca puedo pagar con mi sueldo?</h1>
+  <nav class="crumbs" aria-label="Ruta"><a href="/">Inicio</a><span aria-hidden="true">›</span><span aria-current="page">¿Qué hipoteca puedo pagar con mi sueldo?</span></nav><h1>¿Qué hipoteca puedo pagar con mi sueldo?</h1>
   <p>Los bancos miran dos cosas: que la cuota no supere cierto porcentaje de tus ingresos y que tengas ahorros para la entrada y los gastos.</p>
+  
  </div>
 </section>
 

@@ -81,7 +81,7 @@
 }
 PAGE*/
 {id:'iva-espana',name:'IVA (España)',desc:'Suma el IVA a un precio o desglosa el IVA incluido, con los tipos del 21 %, 10 % y 4 %.',
- f:[['x','Importe',1000,'$'],['t','Tipo de IVA',21,'%'],['ir','Retención de IRPF si facturas como autónomo (0, 7 o 15)',0,'%']],
+ f:[['x','Importe',1000,'$'],['t','Tipo de IVA',21,'%'],['ir','Retención de IRPF si facturas como autónomo (0, 7 o 15)',0,'%','15 % en general y 7 % los tres primeros años de actividad. Pon 0 si no eres autónomo.']],
  run(v){const x=Math.max(0,v.x),t=Math.max(0,v.t)/100,ir=Math.min(50,Math.max(0,v.ir||0))/100,base=x/(1+t);
   const rows=[4,10,21].map(r=>[`${r} %`,x*r/100,x*(1+r/100),x-x/(1+r/100)]);
   return{big:fm2(x*(1+t)),bigl:'Total con IVA',

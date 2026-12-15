@@ -65,7 +65,7 @@
 }
 PAGE*/
 {id:'finiquito-mexico',name:'Finiquito (México)',desc:'Finiquito por renuncia: sueldo pendiente, aguinaldo y vacaciones proporcionales y prima vacacional según la LFT.',
- f:[['s','Sueldo mensual',15000,'$'],['an','Años de servicio cumplidos',2,'años'],['dv','Días desde tu último aniversario en la empresa',120,'días'],['da','Días trabajados este año (desde el 1 de enero)',300,'días'],['dp','Días de sueldo pendientes de pago',10,'días'],['pv','Prima vacacional',25,'%']],
+ f:[['s','Sueldo mensual',15000,'$','Bruto mensual, antes de impuestos.'],['an','Años de servicio cumplidos',2,'años'],['dv','Días desde tu último aniversario en la empresa',120,'días'],['da','Días trabajados este año (desde el 1 de enero)',300,'días'],['dp','Días de sueldo pendientes de pago',10,'días'],['pv','Prima vacacional',25,'%']],
  run(v){const sd=Math.max(0,v.s)/30,an=Math.max(0,Math.floor(v.an)),dv=Math.min(365,Math.max(0,v.dv)),da=Math.min(365,Math.max(0,v.da)),dp=Math.max(0,v.dp),pv=Math.max(0,v.pv)/100;
   const vac=y=>y<=5?12+2*(y-1):20+2*Math.floor((y-1)/5),dvac=vac(an+1);
   const sp=sd*dp,ag=sd*15*da/365,va=sd*dvac*dv/365,pr=va*pv,pa=an>=15?12*Math.min(sd,630.08)*(an+dv/365):0,tot=sp+ag+va+pr+pa;

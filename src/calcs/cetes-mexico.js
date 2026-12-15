@@ -73,7 +73,7 @@
 }
 PAGE*/
 {id:'cetes-mexico',name:'CETES (México)',desc:'Cuánto ganas en CETES con títulos de 10 pesos, retención de ISR sobre el capital y reinversión.',
- f:[['m','Monto a invertir',100000,'$'],['r','Tasa de rendimiento anual',7,'%'],['d','Plazo de cada CETE',28,'días'],['n','Plazos seguidos (reinversiones)',13,'veces'],['t','Retención anual de ISR sobre el capital',0.9,'%']],
+ f:[['m','Monto a invertir',100000,'$'],['r','Tasa de rendimiento anual',7,'%','La tasa de la última subasta, que publica Banxico.'],['d','Plazo de cada CETE',28,'días'],['n','Plazos seguidos (reinversiones)',13,'veces'],['t','Retención anual de ISR sobre el capital',0.9,'%']],
  run(v){let cap=Math.max(0,v.m);const c0=cap,r=Math.max(0,v.r)/100,d=Math.min(728,Math.max(1,Math.round(v.d))),n=Math.min(120,Math.max(1,Math.round(v.n))),t=Math.max(0,v.t)/100;
   const pr=10/(1+r*d/360);let B=0,I=0;const rows=[],L=[],A=[],Bc=[];
   for(let k=1;k<=n;k++){const tit=Math.floor(cap/pr),inv=tit*pr,it=tit*10-inv,isr=Math.min(it,inv*t*d/365);B+=it;I+=isr;rows.push([`Plazo ${k}`,cap,String(tit),it,isr,cap+it-isr]);cap+=it-isr;L.push(k);A.push(c0);Bc.push(cap-c0)}

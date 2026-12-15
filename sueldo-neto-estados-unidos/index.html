@@ -60,7 +60,7 @@ h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 10px;font-weight:7
 .big{font-size:clamp(40px,6vw,64px);font-weight:700;line-height:1.05;margin:0;overflow-wrap:anywhere}
 .bigl{margin:4px 0 24px;font-size:15px}
 form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
-form label{display:grid;gap:4px;font-size:14px;font-weight:500}
+form label{display:grid;gap:4px;font-size:14px;font-weight:500;align-content:start}
 .f{display:flex;align-items:center;background:var(--in);border:1px solid color-mix(in srgb,var(--fink) 35%,transparent);border-radius:8px}
 .f:focus-within{outline:2px solid var(--fink);outline-offset:1px}
 .f input{flex:1;width:100%;min-height:44px;border:0;background:none;padding:0 10px;outline:none;color:var(--ink)}
@@ -71,7 +71,7 @@ button:focus-visible,nav a:focus-visible,select:focus-visible{outline:2px solid 
 .main{padding:clamp(20px,3vw,40px);display:grid;gap:22px;align-content:start}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:16px}
 .stats div{border-top:2px solid var(--ink);padding-top:8px}
-.stats b{display:block;font:700 clamp(20px,2.4vw,26px)/1.15 "Space Grotesk",Inter,sans-serif;overflow-wrap:anywhere}
+.stats b{display:block;font:700 clamp(19px,2.1vw,24px)/1.15 "Space Grotesk",Inter,sans-serif;overflow-wrap:break-word}
 .stats small{font-size:14px;color:var(--mute)}
 svg{display:block;width:100%;height:300px}
 svg text{font:12px Inter,sans-serif;fill:var(--mute)}
@@ -116,7 +116,18 @@ footer a{color:inherit}
 .doc .cta p{margin:0 0 6px}
 .glist{list-style:none;padding:0}.glist li{border-top:1px solid var(--line);padding:14px 0}.glist span{color:var(--mute);font-size:15px}
 .art ul{padding-left:20px}.afi{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 24px}.afi .afi-t{font-size:12px;text-transform:uppercase;letter-spacing:.06em;opacity:.7;margin:0 0 6px}.afi ul{list-style:none;padding:0;margin:0}.afi li{padding:6px 0}.afi li a{font-weight:600;margin-right:8px}.afi .afi-n{font-size:12px;opacity:.7;margin:8px 0 0}.top{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}.top a{border:1px solid var(--line);border-radius:999px;padding:7px 14px;text-decoration:none;color:inherit;font-weight:500}.top a:hover{border-color:currentColor}.art details{border-top:1px solid var(--line);padding:12px 0}.art summary{cursor:pointer;font-weight:600}.art details p{margin:8px 0 0}.art a{color:inherit}
-@media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}
+.crumbs{display:flex;flex-wrap:wrap;gap:4px 8px;padding:0;margin:0 0 12px;font-size:14px;color:var(--mute)}.crumbs a{padding:0;border:0;border-radius:0;font-size:14px;font-weight:400;color:var(--mute);text-decoration:underline;text-underline-offset:2px;white-space:normal}.crumbs span[aria-hidden]{opacity:.6}
+.upd{display:inline-flex;align-items:center;gap:8px;margin:14px 0 0!important;font-size:14px;background:var(--field);color:var(--fink)!important;padding:6px 12px;border-radius:999px}
+form small.h{font-weight:400;font-size:13px;opacity:.75;line-height:1.35}
+.rel h2{font-size:clamp(24px,2.8vw,32px);line-height:1.1;margin:0 0 18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.cards a{display:block;border:1px solid var(--line);border-radius:12px;padding:16px 18px;text-decoration:none;color:var(--ink)}
+.cards a:hover{border-color:var(--ink)}.cards b{display:block;font:700 18px/1.2 "Space Grotesk",Inter,sans-serif;margin-bottom:4px}.cards span{font-size:14px;color:var(--mute)}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:none;align-items:center;justify-content:space-between;gap:12px;padding:10px max(16px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));background:var(--field);color:var(--fink);border-top:1px solid color-mix(in srgb,var(--fink) 30%,transparent);font-size:14px;transform:translateY(110%);transition:transform .2s}
+#bar b{font:700 20px/1.1 "Space Grotesk",Inter,sans-serif;white-space:nowrap}#bar a{color:inherit;font-weight:600;white-space:nowrap}
+#bar.on{transform:none}
+header.band{padding-block:12px}
+@media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}#bar{display:flex}header.band{padding-block:8px}header .wrap{flex-wrap:nowrap}label.cur{font-size:0;gap:0}label.cur select{font-size:15px;min-height:40px;max-width:40vw}.brand{font-size:17px;white-space:nowrap}section.top{padding-block:16px 8px}h1{font-size:30px}.top p{font-size:15px}.upd{font-size:13px;padding:4px 10px}body:not([data-home]) .side h2,body:not([data-home]) .side .d{display:none}}
 </style>
 </head>
 <body data-calc="sueldo-neto-estados-unidos" data-root="../" data-cur="USD">
@@ -124,15 +135,16 @@ footer a{color:inherit}
  <div class="wrap">
   <a class="brand" href="../">Calculadoras financieras</a>
   <label class="cur">Moneda
-   <select id="cur"><option value="EUR">Euro (€)</option><option value="USD">Dólar (US$)</option><option value="MXN">Peso mexicano</option><option value="COP">Peso colombiano</option><option value="ARS">Peso argentino</option><option value="CLP">Peso chileno</option><option value="PEN">Sol peruano</option><option value="UYU">Peso uruguayo</option><option value="DOP">Peso dominicano</option><option value="GTQ">Quetzal</option><option value="BOB">Boliviano</option><option value="PYG">Guaraní</option><option value="CRC">Colón costarricense</option><option value="HNL">Lempira</option><option value="NIO">Córdoba</option><option value="VES">Bolívar</option><option value="GBP">Libra (£)</option></select>
+   <select id="cur" aria-label="Moneda"><option value="EUR">Euro (€)</option><option value="USD">Dólar (US$)</option><option value="MXN">Peso mexicano</option><option value="COP">Peso colombiano</option><option value="ARS">Peso argentino</option><option value="CLP">Peso chileno</option><option value="PEN">Sol peruano</option><option value="UYU">Peso uruguayo</option><option value="DOP">Peso dominicano</option><option value="GTQ">Quetzal</option><option value="BOB">Boliviano</option><option value="PYG">Guaraní</option><option value="CRC">Colón costarricense</option><option value="HNL">Lempira</option><option value="NIO">Córdoba</option><option value="VES">Bolívar</option><option value="GBP">Libra (£)</option></select>
   </label>
  </div>
 </header>
 
 <section class="band top">
  <div class="wrap">
-  <h1>Calculadora de salario neto (Estados Unidos)</h1>
+  <nav class="crumbs" aria-label="Ruta"><a href="../">Inicio</a><span aria-hidden="true">›</span><a href="../pais/estados-unidos/">Estados Unidos</a><span aria-hidden="true">›</span><span aria-current="page">Calculadora de salario neto (Estados Unidos)</span></nav><h1>Calculadora de salario neto (Estados Unidos)</h1>
   <p>Escribe tu salario bruto anual, lo que aportas a tu plan 401(k) y el tipo aproximado de impuesto de tu estado: verás el impuesto federal sobre la renta, las retenciones de Seguro Social y Medicare (FICA) y lo que te queda al año, al mes y en cada pago quincenal. También te mostramos cuánto cambiaría si presentaras la declaración en conjunto con tu cónyuge.</p>
+  <p class="upd">Actualizado: diciembre de 2026 · cifras de fuentes oficiales</p>
  </div>
 </section>
 
@@ -145,7 +157,7 @@ footer a{color:inherit}
   <p class="big" id="big">45.470,00 US$</p>
   <p class="bigl" id="bigl">Salario neto anual (soltero)</p>
   <form id="form" autocomplete="off"><label>Salario bruto anual<div class="f"><input id="in-sueldo-neto-estados-unidos-s" name="s" type="number" inputmode="decimal" step="any" value="60000"><span>US$</span></div></label><label>Aportación al 401(k)<div class="f"><input id="in-sueldo-neto-estados-unidos-k" name="k" type="number" inputmode="decimal" step="any" value="5"><span>%</span></div></label><label>Impuesto estatal y local (tipo medio)<div class="f"><input id="in-sueldo-neto-estados-unidos-e" name="e" type="number" inputmode="decimal" step="any" value="4"><span>%</span></div></label></form>
-  <div class="acts"><button type="button" id="copy">Copiar resumen</button><button type="button" id="reset">Valores de ejemplo</button></div>
+  <div class="acts"><button type="button" id="copy">Copiar resumen</button><button type="button" id="share">Compartir</button><button type="button" id="reset">Valores de ejemplo</button></div>
  </div>
  <div class="main">
   <div class="stats" id="stats"><div><small>Al mes</small><b>3789,17 US$</b></div><div><small>Cada dos semanas (26 pagos)</small><b>1748,85 US$</b></div><div><small>Impuesto federal sobre la renta</small><b>4660,00 US$</b></div><div><small>Seguro Social (6,2 %)</small><b>3720,00 US$</b></div><div><small>Medicare</small><b>870,00 US$</b></div><div><small>Impuesto estatal y local</small><b>2280,00 US$</b></div><div><small>Aportación al 401(k)</small><b>3000,00 US$</b></div><div><small>Tramo marginal federal</small><b>12 %</b></div><div><small>Tipo efectivo total (impuestos / salario)</small><b>19,22 %</b></div><div><small>Neto si declaras en conjunto (un solo sueldo)</small><b>47.650,00 US$</b></div></div>
@@ -155,7 +167,9 @@ footer a{color:inherit}
  </div>
 </section>
 
+
 <section class="band art"><div class="wrap"><h2>¿Qué te descuentan del cheque de pago?</h2><p>En la nómina de un empleado (formulario W-2) hay tres bloques de descuentos obligatorios. El primero es la retención del impuesto federal sobre la renta, que el empleador calcula a partir del formulario W-4. El segundo son los impuestos FICA: 6,2 % para el Seguro Social hasta un salario máximo de 184.500 dólares en 2026 y 1,45 % para Medicare sin límite, más un 0,9 % adicional sobre lo que pase de 200.000 dólares. El tercero son los impuestos estatales y, en algunas ciudades, locales. Aparte quedan los descuentos voluntarios, como el 401(k) o el seguro médico de la empresa.</p><h3>¿Cómo se calcula el impuesto federal de 2026?</h3><p>Primero se resta la deducción estándar: 16.100 dólares si declaras como soltero y 32.200 si declaras en conjunto con tu cónyuge. Lo que queda se reparte por tramos y cada tramo paga su tipo: para un soltero, 10 % hasta 12.400 dólares, 12 % hasta 50.400, 22 % hasta 105.700, 24 % hasta 201.775, 32 % hasta 256.225, 35 % hasta 640.600 y 37 % por encima. Subir de tramo no encarece todo el salario, solo la parte que entra en el tramo nuevo. Por eso el tipo medio que pagas siempre es más bajo que tu tramo marginal.</p><h3>¿Cómo influyen el 401(k) y el estado donde vives?</h3><p>Lo que aportas a un 401(k) tradicional se descuenta antes de calcular el impuesto federal, así que cada dólar ahorrado te cuesta menos de un dólar de sueldo neto; en cambio sí paga Seguro Social y Medicare. El impuesto estatal cambia mucho: Alaska, Florida, Nevada, Dakota del Sur, Tennessee, Texas, Washington y Wyoming no gravan los salarios, mientras que otros estados aplican tipos fijos o progresivos. Por eso la calculadora te deja poner el tipo medio de tu estado (y de tu ciudad, si la hay) en lugar de suponerlo.</p><h3>Ejemplo práctico</h3><p>Un soltero con un salario de 60.000 dólares al año que aporta el 5 % a su 401(k) (3000 dólares) y paga un 4 % de impuesto estatal tiene una renta gravable federal de 40.900 dólares. El impuesto federal es de 4660 dólares; el Seguro Social, de 3720, y Medicare, de 870. El impuesto estatal suma 2280 dólares. El salario neto anual es de 45.470 dólares: 3789,17 al mes o 1748,85 en cada uno de los 26 pagos cada dos semanas. Si declarara en conjunto con un cónyuge sin ingresos, el impuesto federal bajaría a 2480 dólares y el neto subiría a 47.650.</p><h3>Preguntas frecuentes</h3><details><summary>¿Cuánto es el neto de 60.000 dólares al año?</summary><p>Para un soltero sin 401(k) en un estado sin impuesto sobre la renta, unos 50.390 dólares: 5020 de impuesto federal y 4590 de FICA.</p></details><details><summary>¿Cuál es la deducción estándar en 2026?</summary><p>16.100 dólares para solteros y 32.200 para matrimonios que declaran en conjunto, según el IRS.</p></details><details><summary>¿Hasta qué salario se paga Seguro Social?</summary><p>En 2026, hasta 184.500 dólares. A partir de ahí el 6,2 % deja de retenerse, pero Medicare se sigue pagando.</p></details><details><summary>¿Por qué mi cheque no coincide con la calculadora?</summary><p>El empleador calcula la retención con tu W-4 y la frecuencia de pago, y puede descontar seguro médico, cuentas HSA o FSA, cuotas sindicales u otros conceptos que aquí no se incluyen. La cuenta exacta se hace en la declaración anual.</p></details><details><summary>¿Qué es el tramo marginal y el tipo efectivo?</summary><p>El tramo marginal es el porcentaje que paga tu último dólar; el tipo efectivo es el impuesto total dividido entre tu salario. La calculadora muestra los dos.</p></details><h3>Esta calculadora en otros países</h3><ul><li><a href="../sueldo-liquido-chile/">Calculadora de sueldo líquido (Chile)</a></li><li><a href="../sueldo-neto-colombia/">Calculadora de salario neto (Colombia)</a></li><li><a href="../sueldo-neto-espana/">Calculadora de sueldo neto (España)</a></li><li><a href="../sueldo-neto-mexico/">Calculadora de sueldo neto (México)</a></li><li><a href="../sueldo-neto-peru/">Calculadora de sueldo neto (Perú)</a></li></ul><h3>Fuentes oficiales</h3><ul><li><a href="https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill" rel="noopener" target="_blank">IRS: ajustes por inflación para el año fiscal 2026 (tramos y deducción estándar)</a></li><li><a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf" rel="noopener" target="_blank">IRS: Revenue Procedure 2025-32</a></li><li><a href="https://www.ssa.gov/OACT/cola/cbb.html" rel="noopener" target="_blank">Social Security Administration: salario máximo cotizable y tipos de FICA</a></li><li><a href="https://www.irs.gov/ADMTfaqs" rel="noopener" target="_blank">IRS: preguntas sobre el impuesto adicional de Medicare (0,9 %)</a></li></ul><p>Cifras revisadas: diciembre de 2026. Si la norma cambia, actualizamos la calculadora.</p></div></section>
+<div id="bar" aria-hidden="true"><span><span id="barl"></span><br><b id="barv"></b></span><a href="#calc">Cambiar datos ↑</a></div>
 
 <section class="band learn">
  <div class="wrap">
@@ -215,14 +229,14 @@ const rowsChart=(rows,an,bn)=>({L:rows.map(r=>r[0]),A:rows.map(r=>r[1]),B:rows.m
 
 const C=[
 {id:'interes-compuesto',name:'Interés compuesto',desc:'Cuánto crece tu dinero con aportaciones periódicas y reinversión de los intereses.',
- f:[['p','Capital inicial',10000,'$'],['c','Aportación mensual',200,'$'],['r','Rentabilidad o interés anual',7,'%'],['n','Plazo',25,'años'],['m','Capitalización (veces al año: 1, 12 o 365)',12,'veces'],['g','Subida anual de la aportación',0,'%'],['inf','Inflación estimada',2.5,'%']],
+ f:[['p','Capital inicial',10000,'$'],['c','Aportación mensual',200,'$','Pon 0 si solo inviertes el capital inicial.'],['r','Rentabilidad o interés anual',7,'%','Sé prudente: usa lo que te paga tu depósito o una rentabilidad media razonable para tu inversión.'],['n','Plazo',25,'años'],['m','Capitalización (veces al año: 1, 12 o 365)',12,'veces'],['g','Subida anual de la aportación',0,'%'],['inf','Inflación estimada',2.5,'%']],
  run(v){const n=yrs(v.n),m=Math.max(1,Math.min(365,Math.round(v.m)||12)),re=((1+v.r/100/m)**(m/12)-1)*1200,rows=grow(v.p,v.c,re,n,v.g),[,ap,int,b]=rows.at(-1),tae=(1+v.r/100/m)**m-1;
   return{big:fm(b),bigl:`Saldo final dentro de ${n} años`,
    stats:[['Total aportado',fm(ap)],['Intereses generados',fm(int)],['En dinero de hoy',fm(b/(1+v.inf/100)**n)],['Con interés simple tendrías',fm(simple(v.p,v.c,v.r,n,v.g))],['El dinero se duplica en',tae>0?`${(Math.log(2)/Math.log(1+tae)).toFixed(1).replace('.',',')} años`:'—']],
    chart:rowsChart(rows,'Aportado','Intereses'),head:['Año','Aportado','Intereses','Saldo'],rows,
    note:`Los intereses suponen el ${pc(b?int/b:0,0)} del saldo final. Con ${m===1?'capitalización anual':m===12?'capitalización mensual':m===365?'capitalización diaria':m+' capitalizaciones al año'}, el interés efectivo anual (TAE) es del ${pc(tae)}. El valor en dinero de hoy descuenta una inflación del ${String(v.inf).replace(".",",")} % anual.`}}},
 {id:'prestamo',name:'Simulador de hipoteca',desc:'Cuota mensual, intereses totales y cuadro de amortización por el sistema francés.',
- f:[['L','Importe del préstamo',180000,'$'],['r','Tipo de interés (TIN)',3.2,'%'],['n','Plazo',25,'años'],['x','Amortización anticipada anual',0,'$']],
+ f:[['L','Importe del préstamo',180000,'$','Lo que te presta el banco, no el precio de la vivienda.'],['r','Tipo de interés (TIN)',3.2,'%','El TIN de la oferta, no la TAE.'],['n','Plazo',25,'años'],['x','Amortización anticipada anual',0,'$','Déjalo en 0 si no piensas adelantar pagos.']],
  run(v){const n=yrs(v.n),N=n*12,i=v.r/1200,q=i?v.L*i/(1-(1+i)**-N):v.L/N;let bal=v.L,rows=[],ti=0,tp=0,end=n;
   for(let y=1;y<=n&&bal>0.005;y++){let ii=0,cc=0;for(let m=0;m<12&&bal>0.005;m++){const it=bal*i,k=Math.min(q-it,bal);ii+=it;cc+=k;bal-=k;tp+=it+k}
    const ex=Math.min(v.x,bal);bal-=ex;cc+=ex;tp+=ex;ti+=ii;rows.push([y,cc,ii,bal]);end=y}
@@ -364,12 +378,12 @@ function show(){
  document.querySelector('#nav [aria-current]')?.scrollIntoView({block:'nearest',inline:'nearest'});
  $('#t').textContent=cal.name;$('#d').textContent=cal.desc;
  const v=vals[cal.id]||{};
- $('#form').innerHTML=cal.f.map(([k,l,d,u])=>`<label>${l}<div class="f"><input id="in-${cal.id}-${k}" name="${k}" type="number" inputmode="decimal" step="any" value="${v[k]??d}"><span>${u==='$'?sym():u}</span></div></label>`).join('');
+ $('#form').innerHTML=cal.f.map(([k,l,d,u,h])=>`<label>${l}<div class="f"><input id="in-${cal.id}-${k}" name="${k}" type="number" inputmode="decimal" step="any" value="${v[k]??d}"><span>${u==='$'?sym():u}</span></div>${h?`<small class="h">${h}</small>`:''}</label>`).join('');
  calc();
 }
 function calc(){
  res=cal.run(get());hover=-1;
- $('#big').textContent=res.big;$('#bigl').textContent=res.bigl;
+ $('#big').textContent=res.big;$('#bigl').textContent=res.bigl;$('#barv').textContent=res.big;$('#barl').textContent=res.bigl;
  $('#stats').innerHTML=res.stats.map(([l,x])=>`<div><small>${l}</small><b>${x}</b></div>`).join('');
  const f=(x,j)=>j&&typeof x==='number'?fm(x):x;
  $('#tbl').innerHTML=`<thead><tr>${res.head.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${res.rows.map(r=>`<tr>${r.map((x,j)=>`<td>${f(x,j)}</td>`).join('')}</tr>`).join('')}</tbody>`;
@@ -411,6 +425,15 @@ $('#copy').addEventListener('click',async e=>{
  const v=get(),txt=[cal.name,...cal.f.map(([k,l,,u])=>`${l}: ${v[k]}${u==='$'?' '+sym():' '+u}`),`${res.bigl}: ${res.big}`,...res.stats.map(([l,x])=>`${l}: ${x}`)].join('\n');
  try{await navigator.clipboard.writeText(txt);e.target.textContent='Copiado';ev('copy_summary',{calculator:cal.id})}catch(err){e.target.textContent='No se pudo copiar'}
  setTimeout(()=>e.target.textContent='Copiar resumen',1600);
+});
+// barra fija en el móvil con el resultado cuando el número grande no se ve
+{let inCalc=false,bigVis=true;const upd=()=>$('#bar').classList.toggle('on',inCalc&&!bigVis);
+ if('IntersectionObserver' in window){new IntersectionObserver(es=>{for(const e of es){if(e.target.id==='big')bigVis=e.isIntersecting;else inCalc=e.isIntersecting}upd()}).observe($('#big'));
+  new IntersectionObserver(es=>{inCalc=es[0].isIntersecting;upd()},{rootMargin:'0px 0px -40% 0px'}).observe($('#calc'))}}
+$('#share').addEventListener('click',async e=>{
+ const url=location.href.split('#')[0],txt=`${res.bigl}: ${res.big} — ${cal.name}`;
+ try{if(navigator.share){await navigator.share({title:document.title,text:txt,url});ev('share',{calculator:cal.id,method:'native'})}
+  else{await navigator.clipboard.writeText(url);e.target.textContent='Enlace copiado';ev('share',{calculator:cal.id,method:'copy'});setTimeout(()=>e.target.textContent='Compartir',1600)}}catch(err){}
 });
 addEventListener('hashchange',show);
 const ro=new ResizeObserver(draw);ro.observe($('#chart'));

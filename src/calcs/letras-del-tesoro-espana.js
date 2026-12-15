@@ -73,7 +73,7 @@
 }
 PAGE*/
 {id:'letras-del-tesoro-espana',name:'Letras del Tesoro (España)',desc:'Precio, intereses, TAE e IRPF de una inversión en Letras del Tesoro según el tipo de la subasta.',
- f:[['n','Importe nominal a invertir',10000,'$'],['r','Tipo de interés de la subasta',2.936,'%'],['d','Días hasta el vencimiento',266,'días'],['o','Otras rentas del ahorro del año',0,'$']],
+ f:[['n','Importe nominal a invertir',10000,'$'],['r','Tipo de interés de la subasta',2.936,'%','El tipo medio de la última subasta, que publica el Tesoro Público.'],['d','Días hasta el vencimiento',266,'días'],['o','Otras rentas del ahorro del año',0,'$','Intereses, dividendos y ganancias que ya tengas este año: pueden cambiar tu tramo de IRPF.']],
  run(v){const N=Math.floor(Math.max(0,v.n)/1000)*1000,r=Math.max(0,v.r)/100,d=Math.min(728,Math.max(1,Math.round(v.d))),o=Math.max(0,v.o);
   const T=[[6000,.19],[50000,.21],[200000,.23],[300000,.27],[Infinity,.30]];
   const cuota=b=>{let c=0,lo=0;for(const[hi,t]of T){if(b>lo)c+=(Math.min(b,hi)-lo)*t;lo=hi}return c};

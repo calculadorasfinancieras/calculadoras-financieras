@@ -89,7 +89,7 @@
 }
 PAGE*/
 {id:'aguinaldo-mexico',name:'Aguinaldo (México)',desc:'Aguinaldo completo o proporcional según la Ley Federal del Trabajo: 15 días de salario como mínimo.',
- f:[['s','Sueldo mensual',12000,'$'],['d','Días de aguinaldo',15,'días'],['t','Días trabajados en el año',365,'días']],
+ f:[['s','Sueldo mensual',12000,'$','Bruto, antes de impuestos, como viene en tu contrato.'],['d','Días de aguinaldo',15,'días','La ley marca 15 como mínimo; muchas empresas dan 20 o 30.'],['t','Días trabajados en el año',365,'días','365 si trabajaste todo el año; si entraste después, los días desde tu ingreso.']],
  run(v){const T=[[0.01,0,1.92],[844.6,16.22,6.4],[7168.52,420.95,10.88],[12598.03,1011.68,16],[14644.65,1339.14,17.92],[17533.65,1856.84,21.36],[35362.84,5665.16,23.52],[55736.69,10457.09,30],[106410.51,25659.23,32],[141880.67,37009.69,34],[425642,133488.54,35]];
   const isr=s=>{if(s<=0)return 0;let r=T[0];for(const x of T)if(s>=x[0])r=x;return r[1]+(s-r[0])*r[2]/100};
   const s=Math.max(0,v.s),dia=s/30,dias=Math.max(0,v.d),t=Math.min(365,Math.max(0,v.t)),ag=dia*dias*t/365,EX=30*117.31;

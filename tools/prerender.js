@@ -17,7 +17,7 @@ for (const [id, cur] of Object.entries(want)) {
   const f = (x, j) => (j && typeof x === 'number' ? fm(x) : x);
   out[id] = {
     t: esc(cal.name), d: esc(cal.desc), big: esc(r.big), bigl: esc(r.bigl),
-    form: cal.f.map(([k, l, d, u]) => `<label>${esc(l)}<div class="f"><input id="in-${id}-${k}" name="${k}" type="number" inputmode="decimal" step="any" value="${d}"><span>${esc(u === '$' ? sym() : u)}</span></div></label>`).join(''),
+    form: cal.f.map(([k, l, d, u, h]) => `<label>${esc(l)}<div class="f"><input id="in-${id}-${k}" name="${k}" type="number" inputmode="decimal" step="any" value="${d}"><span>${esc(u === '$' ? sym() : u)}</span></div>${h ? `<small class="h">${esc(h)}</small>` : ''}</label>`).join(''),
     stats: r.stats.map(([l, x]) => `<div><small>${esc(l)}</small><b>${esc(x)}</b></div>`).join(''),
     tbl: `<thead><tr>${r.head.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${r.rows.map((row) => `<tr>${row.map((x, j) => `<td>${esc(f(x, j))}</td>`).join('')}</tr>`).join('')}</tbody>`,
     note: esc(r.note),

@@ -69,7 +69,7 @@
 }
 PAGE*/
 {id:'aguinaldo-argentina',name:'Aguinaldo / SAC (Argentina)',desc:'Calculá el medio aguinaldo (SAC): 50 % del mejor sueldo del semestre, completo o proporcional a los días trabajados.',
- f:[['m','Mejor sueldo bruto mensual del semestre',1000000,'$'],['d','Días trabajados en el semestre',184,'días'],['t','Días del semestre',184,'días']],
+ f:[['m','Mejor sueldo bruto mensual del semestre',1000000,'$','La remuneración bruta más alta de enero a junio o de julio a diciembre.'],['d','Días trabajados en el semestre',184,'días','Si trabajaste todo el semestre, pon lo mismo que en el campo de abajo.'],['t','Días del semestre',184,'días','181 de enero a junio (182 en año bisiesto) y 184 de julio a diciembre.']],
  run(v){const m=Math.max(0,v.m),t=Math.max(1,v.t),d=Math.min(t,Math.max(0,v.d)),sac=m/2*d/t;
   const L=[],A=[],B=[],rows=[];for(let k=1;k<=6;k++){const x=m/2*k/6;L.push(k);A.push(x*0.83);B.push(x*0.17);rows.push([`${k} ${k===1?'mes':'meses'}`,x,x*0.17,x*0.83])}
   return{big:fm(sac),bigl:'Medio aguinaldo bruto',

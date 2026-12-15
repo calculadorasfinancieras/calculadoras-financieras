@@ -60,7 +60,7 @@ h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 10px;font-weight:7
 .big{font-size:clamp(40px,6vw,64px);font-weight:700;line-height:1.05;margin:0;overflow-wrap:anywhere}
 .bigl{margin:4px 0 24px;font-size:15px}
 form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
-form label{display:grid;gap:4px;font-size:14px;font-weight:500}
+form label{display:grid;gap:4px;font-size:14px;font-weight:500;align-content:start}
 .f{display:flex;align-items:center;background:var(--in);border:1px solid color-mix(in srgb,var(--fink) 35%,transparent);border-radius:8px}
 .f:focus-within{outline:2px solid var(--fink);outline-offset:1px}
 .f input{flex:1;width:100%;min-height:44px;border:0;background:none;padding:0 10px;outline:none;color:var(--ink)}
@@ -71,7 +71,7 @@ button:focus-visible,nav a:focus-visible,select:focus-visible{outline:2px solid 
 .main{padding:clamp(20px,3vw,40px);display:grid;gap:22px;align-content:start}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:16px}
 .stats div{border-top:2px solid var(--ink);padding-top:8px}
-.stats b{display:block;font:700 clamp(20px,2.4vw,26px)/1.15 "Space Grotesk",Inter,sans-serif;overflow-wrap:anywhere}
+.stats b{display:block;font:700 clamp(19px,2.1vw,24px)/1.15 "Space Grotesk",Inter,sans-serif;overflow-wrap:break-word}
 .stats small{font-size:14px;color:var(--mute)}
 svg{display:block;width:100%;height:300px}
 svg text{font:12px Inter,sans-serif;fill:var(--mute)}
@@ -116,7 +116,18 @@ footer a{color:inherit}
 .doc .cta p{margin:0 0 6px}
 .glist{list-style:none;padding:0}.glist li{border-top:1px solid var(--line);padding:14px 0}.glist span{color:var(--mute);font-size:15px}
 .art ul{padding-left:20px}.afi{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 24px}.afi .afi-t{font-size:12px;text-transform:uppercase;letter-spacing:.06em;opacity:.7;margin:0 0 6px}.afi ul{list-style:none;padding:0;margin:0}.afi li{padding:6px 0}.afi li a{font-weight:600;margin-right:8px}.afi .afi-n{font-size:12px;opacity:.7;margin:8px 0 0}.top{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}.top a{border:1px solid var(--line);border-radius:999px;padding:7px 14px;text-decoration:none;color:inherit;font-weight:500}.top a:hover{border-color:currentColor}.art details{border-top:1px solid var(--line);padding:12px 0}.art summary{cursor:pointer;font-weight:600}.art details p{margin:8px 0 0}.art a{color:inherit}
-@media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}
+.crumbs{display:flex;flex-wrap:wrap;gap:4px 8px;padding:0;margin:0 0 12px;font-size:14px;color:var(--mute)}.crumbs a{padding:0;border:0;border-radius:0;font-size:14px;font-weight:400;color:var(--mute);text-decoration:underline;text-underline-offset:2px;white-space:normal}.crumbs span[aria-hidden]{opacity:.6}
+.upd{display:inline-flex;align-items:center;gap:8px;margin:14px 0 0!important;font-size:14px;background:var(--field);color:var(--fink)!important;padding:6px 12px;border-radius:999px}
+form small.h{font-weight:400;font-size:13px;opacity:.75;line-height:1.35}
+.rel h2{font-size:clamp(24px,2.8vw,32px);line-height:1.1;margin:0 0 18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.cards a{display:block;border:1px solid var(--line);border-radius:12px;padding:16px 18px;text-decoration:none;color:var(--ink)}
+.cards a:hover{border-color:var(--ink)}.cards b{display:block;font:700 18px/1.2 "Space Grotesk",Inter,sans-serif;margin-bottom:4px}.cards span{font-size:14px;color:var(--mute)}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:none;align-items:center;justify-content:space-between;gap:12px;padding:10px max(16px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));background:var(--field);color:var(--fink);border-top:1px solid color-mix(in srgb,var(--fink) 30%,transparent);font-size:14px;transform:translateY(110%);transition:transform .2s}
+#bar b{font:700 20px/1.1 "Space Grotesk",Inter,sans-serif;white-space:nowrap}#bar a{color:inherit;font-weight:600;white-space:nowrap}
+#bar.on{transform:none}
+header.band{padding-block:12px}
+@media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}#bar{display:flex}header.band{padding-block:8px}header .wrap{flex-wrap:nowrap}label.cur{font-size:0;gap:0}label.cur select{font-size:15px;min-height:40px;max-width:40vw}.brand{font-size:17px;white-space:nowrap}section.top{padding-block:16px 8px}h1{font-size:30px}.top p{font-size:15px}.upd{font-size:13px;padding:4px 10px}body:not([data-home]) .side h2,body:not([data-home]) .side .d{display:none}}
 </style>
 </head>
 <body data-calc="rentabilidad" data-root="../" data-cur="">
@@ -124,15 +135,16 @@ footer a{color:inherit}
  <div class="wrap">
   <a class="brand" href="../">Calculadoras financieras</a>
   <label class="cur">Moneda
-   <select id="cur"><option value="EUR">Euro (€)</option><option value="USD">Dólar (US$)</option><option value="MXN">Peso mexicano</option><option value="COP">Peso colombiano</option><option value="ARS">Peso argentino</option><option value="CLP">Peso chileno</option><option value="PEN">Sol peruano</option><option value="UYU">Peso uruguayo</option><option value="DOP">Peso dominicano</option><option value="GTQ">Quetzal</option><option value="BOB">Boliviano</option><option value="PYG">Guaraní</option><option value="CRC">Colón costarricense</option><option value="HNL">Lempira</option><option value="NIO">Córdoba</option><option value="VES">Bolívar</option><option value="GBP">Libra (£)</option></select>
+   <select id="cur" aria-label="Moneda"><option value="EUR">Euro (€)</option><option value="USD">Dólar (US$)</option><option value="MXN">Peso mexicano</option><option value="COP">Peso colombiano</option><option value="ARS">Peso argentino</option><option value="CLP">Peso chileno</option><option value="PEN">Sol peruano</option><option value="UYU">Peso uruguayo</option><option value="DOP">Peso dominicano</option><option value="GTQ">Quetzal</option><option value="BOB">Boliviano</option><option value="PYG">Guaraní</option><option value="CRC">Colón costarricense</option><option value="HNL">Lempira</option><option value="NIO">Córdoba</option><option value="VES">Bolívar</option><option value="GBP">Libra (£)</option></select>
   </label>
  </div>
 </header>
 
 <section class="band top">
  <div class="wrap">
-  <h1>Calculadora de rentabilidad y CAGR</h1>
+  <nav class="crumbs" aria-label="Ruta"><a href="../">Inicio</a><span aria-hidden="true">›</span><span aria-current="page">Calculadora de rentabilidad y CAGR</span></nav><h1>Calculadora de rentabilidad y CAGR</h1>
   <p>Calcula qué rentabilidad anual has obtenido de verdad con una inversión de varios años.</p>
+  <p class="upd">Actualizado: diciembre de 2026 · fórmulas explicadas paso a paso</p>
  </div>
 </section>
 
@@ -145,7 +157,7 @@ footer a{color:inherit}
   <p class="big" id="big">11,33 %</p>
   <p class="bigl" id="bigl">Rentabilidad anual compuesta (CAGR)</p>
   <form id="form" autocomplete="off"><label>Inversión inicial<div class="f"><input id="in-rentabilidad-a" name="a" type="number" inputmode="decimal" step="any" value="10000"><span>€</span></div></label><label>Valor actual o de venta<div class="f"><input id="in-rentabilidad-b" name="b" type="number" inputmode="decimal" step="any" value="16500"><span>€</span></div></label><label>Dividendos o intereses cobrados<div class="f"><input id="in-rentabilidad-d" name="d" type="number" inputmode="decimal" step="any" value="600"><span>€</span></div></label><label>Años invertido<div class="f"><input id="in-rentabilidad-n" name="n" type="number" inputmode="decimal" step="any" value="5"><span>años</span></div></label></form>
-  <div class="acts"><button type="button" id="copy">Copiar resumen</button><button type="button" id="reset">Valores de ejemplo</button></div>
+  <div class="acts"><button type="button" id="copy">Copiar resumen</button><button type="button" id="share">Compartir</button><button type="button" id="reset">Valores de ejemplo</button></div>
  </div>
  <div class="main">
   <div class="stats" id="stats"><div><small>Rentabilidad total (ROI)</small><b>71 %</b></div><div><small>Ganancia neta</small><b>7100 €</b></div><div><small>Al mismo ritmo se duplica en</small><b>6,5 años</b></div></div>
@@ -155,7 +167,9 @@ footer a{color:inherit}
  </div>
 </section>
 
+<section class="band rel"><div class="wrap"><h2>Sigue calculando</h2><div class="cards"><a href="../interes-compuesto/"><b>Interés compuesto</b><span>Cuánto crece tu dinero con aportaciones periódicas y reinversión de los intereses.</span></a><a href="../dividendos/"><b>Dividendos</b><span>Rentabilidad por dividendo y cuánto cobrarías al año reinvirtiendo los dividendos.</span></a><a href="../comisiones/"><b>Coste de las comisiones</b><span>Cuánto patrimonio se llevan las comisiones de gestión de un fondo o plan a largo plazo.</span></a><a href="../inflacion/"><b>Inflación</b><span>Cómo pierde valor tu dinero con el paso del tiempo si no lo inviertes.</span></a></div></div></section>
 <section class="band art"><div class="wrap"><h2>Diferencia entre ROI y CAGR</h2><p>El ROI es la ganancia total dividida entre lo invertido. Un 71 % en 5 años suena muy bien, pero no se puede comparar con una inversión a 2 años. El CAGR lo convierte en un porcentaje anual compuesto: CAGR = (valor final / valor inicial)^(1/años) − 1.</p><h3>¿Incluyo los dividendos?</h3><p>Sí. Suma los dividendos o intereses cobrados para medir la rentabilidad total. Si los reinvertiste, ya están dentro del valor actual y debes dejar el campo de dividendos a cero.</p><h3>Ejemplo práctico</h3><p>Si invertiste 10.000 €, cobraste 600 € de dividendos y cinco años después la inversión vale 16.500 €, tu ganancia es de 7.100 €: un 71 % en total, que equivale a un 11,33 % anual compuesto. A ese ritmo el dinero se duplica en unos 6,5 años.</p><h3>Preguntas frecuentes</h3><details><summary>¿Cómo se calcula la rentabilidad de una inversión?</summary><p>Rentabilidad total = (valor final + dividendos − inversión inicial) / inversión inicial. Con 10.000 € que se convierten en 16.500 € y 600 € de dividendos, la rentabilidad es del 71 %.</p></details><details><summary>¿Qué es el CAGR?</summary><p>La tasa de crecimiento anual compuesta: el porcentaje que, repetido cada año, lleva del valor inicial al final. En el ejemplo anterior, un 11,33 % anual durante 5 años.</p></details><details><summary>¿Por qué no divido el 71 % entre 5 años?</summary><p>Porque la rentabilidad se acumula: el 14,2 % anual de la división simple sobrestima lo que has ganado cada año. El CAGR tiene en cuenta que cada año ganas sobre lo ganado antes.</p></details><details><summary>¿Y si hice aportaciones durante esos años?</summary><p>Esta calculadora supone una sola inversión inicial. Con aportaciones en distintas fechas, la medida correcta es la rentabilidad ponderada por el dinero (TIR), que tiene en cuenta cuándo entró cada euro.</p></details><details><summary>¿Cuenta la inflación?</summary><p>No: el resultado es una rentabilidad nominal. Para saber cuánto has ganado en poder de compra, resta aproximadamente la inflación media de esos años.</p></details></div></section>
+<div id="bar" aria-hidden="true"><span><span id="barl"></span><br><b id="barv"></b></span><a href="#calc">Cambiar datos ↑</a></div>
 
 <section class="band learn">
  <div class="wrap">
@@ -215,14 +229,14 @@ const rowsChart=(rows,an,bn)=>({L:rows.map(r=>r[0]),A:rows.map(r=>r[1]),B:rows.m
 
 const C=[
 {id:'interes-compuesto',name:'Interés compuesto',desc:'Cuánto crece tu dinero con aportaciones periódicas y reinversión de los intereses.',
- f:[['p','Capital inicial',10000,'$'],['c','Aportación mensual',200,'$'],['r','Rentabilidad o interés anual',7,'%'],['n','Plazo',25,'años'],['m','Capitalización (veces al año: 1, 12 o 365)',12,'veces'],['g','Subida anual de la aportación',0,'%'],['inf','Inflación estimada',2.5,'%']],
+ f:[['p','Capital inicial',10000,'$'],['c','Aportación mensual',200,'$','Pon 0 si solo inviertes el capital inicial.'],['r','Rentabilidad o interés anual',7,'%','Sé prudente: usa lo que te paga tu depósito o una rentabilidad media razonable para tu inversión.'],['n','Plazo',25,'años'],['m','Capitalización (veces al año: 1, 12 o 365)',12,'veces'],['g','Subida anual de la aportación',0,'%'],['inf','Inflación estimada',2.5,'%']],
  run(v){const n=yrs(v.n),m=Math.max(1,Math.min(365,Math.round(v.m)||12)),re=((1+v.r/100/m)**(m/12)-1)*1200,rows=grow(v.p,v.c,re,n,v.g),[,ap,int,b]=rows.at(-1),tae=(1+v.r/100/m)**m-1;
   return{big:fm(b),bigl:`Saldo final dentro de ${n} años`,
    stats:[['Total aportado',fm(ap)],['Intereses generados',fm(int)],['En dinero de hoy',fm(b/(1+v.inf/100)**n)],['Con interés simple tendrías',fm(simple(v.p,v.c,v.r,n,v.g))],['El dinero se duplica en',tae>0?`${(Math.log(2)/Math.log(1+tae)).toFixed(1).replace('.',',')} años`:'—']],
    chart:rowsChart(rows,'Aportado','Intereses'),head:['Año','Aportado','Intereses','Saldo'],rows,
    note:`Los intereses suponen el ${pc(b?int/b:0,0)} del saldo final. Con ${m===1?'capitalización anual':m===12?'capitalización mensual':m===365?'capitalización diaria':m+' capitalizaciones al año'}, el interés efectivo anual (TAE) es del ${pc(tae)}. El valor en dinero de hoy descuenta una inflación del ${String(v.inf).replace(".",",")} % anual.`}}},
 {id:'prestamo',name:'Simulador de hipoteca',desc:'Cuota mensual, intereses totales y cuadro de amortización por el sistema francés.',
- f:[['L','Importe del préstamo',180000,'$'],['r','Tipo de interés (TIN)',3.2,'%'],['n','Plazo',25,'años'],['x','Amortización anticipada anual',0,'$']],
+ f:[['L','Importe del préstamo',180000,'$','Lo que te presta el banco, no el precio de la vivienda.'],['r','Tipo de interés (TIN)',3.2,'%','El TIN de la oferta, no la TAE.'],['n','Plazo',25,'años'],['x','Amortización anticipada anual',0,'$','Déjalo en 0 si no piensas adelantar pagos.']],
  run(v){const n=yrs(v.n),N=n*12,i=v.r/1200,q=i?v.L*i/(1-(1+i)**-N):v.L/N;let bal=v.L,rows=[],ti=0,tp=0,end=n;
   for(let y=1;y<=n&&bal>0.005;y++){let ii=0,cc=0;for(let m=0;m<12&&bal>0.005;m++){const it=bal*i,k=Math.min(q-it,bal);ii+=it;cc+=k;bal-=k;tp+=it+k}
    const ex=Math.min(v.x,bal);bal-=ex;cc+=ex;tp+=ex;ti+=ii;rows.push([y,cc,ii,bal]);end=y}
@@ -349,12 +363,12 @@ function show(){
  document.querySelector('#nav [aria-current]')?.scrollIntoView({block:'nearest',inline:'nearest'});
  $('#t').textContent=cal.name;$('#d').textContent=cal.desc;
  const v=vals[cal.id]||{};
- $('#form').innerHTML=cal.f.map(([k,l,d,u])=>`<label>${l}<div class="f"><input id="in-${cal.id}-${k}" name="${k}" type="number" inputmode="decimal" step="any" value="${v[k]??d}"><span>${u==='$'?sym():u}</span></div></label>`).join('');
+ $('#form').innerHTML=cal.f.map(([k,l,d,u,h])=>`<label>${l}<div class="f"><input id="in-${cal.id}-${k}" name="${k}" type="number" inputmode="decimal" step="any" value="${v[k]??d}"><span>${u==='$'?sym():u}</span></div>${h?`<small class="h">${h}</small>`:''}</label>`).join('');
  calc();
 }
 function calc(){
  res=cal.run(get());hover=-1;
- $('#big').textContent=res.big;$('#bigl').textContent=res.bigl;
+ $('#big').textContent=res.big;$('#bigl').textContent=res.bigl;$('#barv').textContent=res.big;$('#barl').textContent=res.bigl;
  $('#stats').innerHTML=res.stats.map(([l,x])=>`<div><small>${l}</small><b>${x}</b></div>`).join('');
  const f=(x,j)=>j&&typeof x==='number'?fm(x):x;
  $('#tbl').innerHTML=`<thead><tr>${res.head.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${res.rows.map(r=>`<tr>${r.map((x,j)=>`<td>${f(x,j)}</td>`).join('')}</tr>`).join('')}</tbody>`;
@@ -396,6 +410,15 @@ $('#copy').addEventListener('click',async e=>{
  const v=get(),txt=[cal.name,...cal.f.map(([k,l,,u])=>`${l}: ${v[k]}${u==='$'?' '+sym():' '+u}`),`${res.bigl}: ${res.big}`,...res.stats.map(([l,x])=>`${l}: ${x}`)].join('\n');
  try{await navigator.clipboard.writeText(txt);e.target.textContent='Copiado';ev('copy_summary',{calculator:cal.id})}catch(err){e.target.textContent='No se pudo copiar'}
  setTimeout(()=>e.target.textContent='Copiar resumen',1600);
+});
+// barra fija en el móvil con el resultado cuando el número grande no se ve
+{let inCalc=false,bigVis=true;const upd=()=>$('#bar').classList.toggle('on',inCalc&&!bigVis);
+ if('IntersectionObserver' in window){new IntersectionObserver(es=>{for(const e of es){if(e.target.id==='big')bigVis=e.isIntersecting;else inCalc=e.isIntersecting}upd()}).observe($('#big'));
+  new IntersectionObserver(es=>{inCalc=es[0].isIntersecting;upd()},{rootMargin:'0px 0px -40% 0px'}).observe($('#calc'))}}
+$('#share').addEventListener('click',async e=>{
+ const url=location.href.split('#')[0],txt=`${res.bigl}: ${res.big} — ${cal.name}`;
+ try{if(navigator.share){await navigator.share({title:document.title,text:txt,url});ev('share',{calculator:cal.id,method:'native'})}
+  else{await navigator.clipboard.writeText(url);e.target.textContent='Enlace copiado';ev('share',{calculator:cal.id,method:'copy'});setTimeout(()=>e.target.textContent='Compartir',1600)}}catch(err){}
 });
 addEventListener('hashchange',show);
 const ro=new ResizeObserver(draw);ro.observe($('#chart'));

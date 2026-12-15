@@ -61,7 +61,7 @@
 }
 PAGE*/
 {id:'plazo-fijo-argentina',name:'Plazo fijo (Argentina)',desc:'Simulá un plazo fijo en pesos: interés con la TNA, TEA, renovaciones y ganancia real frente a la inflación.',
- f:[['c','Capital a depositar',1000000,'$'],['r','TNA del banco',30,'%'],['d','Días del plazo',30,'días'],['n','Plazos seguidos (renovaciones)',12,'veces'],['i','Inflación mensual esperada',2,'%']],
+ f:[['c','Capital a depositar',1000000,'$'],['r','TNA del banco',30,'%','La tasa nominal anual que te ofrece tu banco.'],['d','Días del plazo',30,'días'],['n','Plazos seguidos (renovaciones)',12,'veces'],['i','Inflación mensual esperada',2,'%','Para saber si le ganas a la inflación: usa la última del INDEC o tu estimación.']],
  run(v){let cap=Math.max(0,v.c);const c0=cap,r=Math.max(0,v.r)/100,d=Math.min(3650,Math.max(1,Math.round(v.d))),n=Math.min(120,Math.max(1,Math.round(v.n))),inf=Math.max(-0.5,v.i/100);
   let I=0;const rows=[],L=[],A=[],B=[];
   for(let k=1;k<=n;k++){const it=cap*r*d/365;I+=it;rows.push([`Plazo ${k}`,cap,it,cap+it]);cap+=it;L.push(k);A.push(c0);B.push(cap-c0)}

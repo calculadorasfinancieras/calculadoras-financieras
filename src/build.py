@@ -553,6 +553,24 @@ TOP = ["sueldo-neto-espana", "plazo-fijo-argentina", "interes-compuesto", "prest
        "indemnizacion-despido-espana"]
 
 
+# Calculadoras generales relacionadas para el bloque "Sigue calculando"
+RELACIONADAS = {
+    "interes-compuesto": ["objetivo", "jubilacion", "comisiones", "dividendos"],
+    "prestamo": ["cuanta-hipoteca", "alquilar-o-comprar", "deudas", "interes-compuesto"],
+    "objetivo": ["interes-compuesto", "cuenta-remunerada", "deposito", "inflacion"],
+    "jubilacion": ["interes-compuesto", "comisiones", "objetivo", "inflacion"],
+    "inflacion": ["interes-compuesto", "rentabilidad", "deposito", "cuenta-remunerada"],
+    "rentabilidad": ["interes-compuesto", "dividendos", "comisiones", "inflacion"],
+    "comisiones": ["interes-compuesto", "rentabilidad", "jubilacion", "dividendos"],
+    "cuanta-hipoteca": ["prestamo", "alquilar-o-comprar", "objetivo", "deudas"],
+    "alquilar-o-comprar": ["cuanta-hipoteca", "prestamo", "interes-compuesto", "inflacion"],
+    "deposito": ["cuenta-remunerada", "interes-compuesto", "inflacion", "objetivo"],
+    "cuenta-remunerada": ["deposito", "interes-compuesto", "objetivo", "inflacion"],
+    "dividendos": ["rentabilidad", "interes-compuesto", "comisiones", "jubilacion"],
+    "deudas": ["prestamo", "objetivo", "interes-compuesto", "cuanta-hipoteca"],
+}
+
+
 def top_html(tpl, root):
     names = {i: n for i, n, _ in calc_list(tpl)}
     names.update({k: e["name"] for k, e in EXTRAS.items()})
@@ -630,7 +648,31 @@ def render(tpl, key, p, root):
         if p.get("faq"):
             ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
                 {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]]})
-    rep = {"{{TITLE}}": esc(p["title"]), "{{DESC}}": esc(p["desc"]), "{{URL}}": url, "{{VERIFY}}": VERIFY, "{{ADS}}": ads_tag(), "{{BASE}}": BASE,
+    # Ruta de navegación visible, fecha de actualización y "Sigue calculando" (permanencia y enlazado interno)
+    crumbs = rel = upd = ""
+    if key is not None:
+        cr = [f'<a href="{root}">Inicio</a>']
+        if ex:
+            cr.append(f'<a href="{root}pais/{PAISES[ex["pais"]][2]}/">{esc(PAISES[ex["pais"]][0])}</a>')
+        cr.append(f'<span aria-current="page">{esc(p.get("h1") or p["title"])}</span>')
+        crumbs = '<nav class="crumbs" aria-label="Ruta">' + '<span aria-hidden="true">›</span>'.join(cr) + "</nav>"
+    if p["art"]:
+        mes = ex["vigente"] if ex else UPDATED.split(" ", 2)[2]
+        upd = f'<p class="upd">Actualizado: {esc(mes)} · {"cifras de fuentes oficiales" if ex else "fórmulas explicadas paso a paso"}</p>'
+        if ex:
+            cand = sorted((e for e in pais_calcs(ex["pais"]) if e["id"] != key), key=lambda e: (e["id"] not in TOP, TOP.index(e["id"]) if e["id"] in TOP else 0))
+            cards = [(e["id"], e["name"], e["cdesc"]) for e in cand[:4]]
+        else:
+            gl = {i: (n, d) for i, n, d in calc_list(tpl)}
+            pref = RELACIONADAS.get(key or p.get("calc"), [])
+            ids = [i for i in pref if i in gl] + [i for i in gl if i not in pref and i != (key or p.get("calc"))]
+            cards = [(i, gl[i][0], gl[i][1]) for i in ids[:4]]
+        if cards:
+            rel = ('<section class="band rel"><div class="wrap"><h2>Sigue calculando</h2><div class="cards">' +
+                   "".join(f'<a href="{root}{i}/"><b>{esc(n)}</b><span>{esc(d)}</span></a>' for i, n, d in cards) +
+                   "</div></div></section>")
+    rep = {"{{HOMEATTR}}": " data-home" if key is None else "", "{{CRUMBS}}": crumbs, "{{UPD}}": upd, "{{REL}}": rel,
+           "{{TITLE}}": esc(p["title"]), "{{DESC}}": esc(p["desc"]), "{{URL}}": url, "{{VERIFY}}": VERIFY, "{{ADS}}": ads_tag(), "{{BASE}}": BASE,
            "{{NAV}}": nav_html(tpl, key or p.get("calc"), root), "{{TOP}}": top_html(tpl, root), "{{ALL}}": all_html(tpl, root),
            "{{LD}}": json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), "{{CALC}}": key or p["calc"],
            "{{ROOT}}": root, "{{H1}}": esc(p["h1"]), "{{INTRO}}": esc(p["intro"]), "{{ARTICLE}}": art,

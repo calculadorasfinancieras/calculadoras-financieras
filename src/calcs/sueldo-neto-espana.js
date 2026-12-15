@@ -85,7 +85,7 @@
 }
 PAGE*/
 {id:'sueldo-neto-espana',name:'Sueldo neto (España)',desc:'Pasa de sueldo bruto a neto: cotizaciones a la Seguridad Social y retención de IRPF de 2026.',
- f:[['b','Sueldo bruto anual',30000,'$'],['p','Número de pagas',14,'pagas'],['h','Hijos menores de 25 años que conviven contigo',0,'hijos']],
+ f:[['b','Sueldo bruto anual',30000,'$','El de tu contrato o tu nómina, antes de impuestos.'],['p','Número de pagas',14,'pagas','12 si tienes las pagas extra prorrateadas; 14 si las cobras aparte.'],['h','Hijos menores de 25 años que conviven contigo',0,'hijos','Bajan la retención de IRPF. Pon 0 si no tienes.']],
  run(v){const b=Math.max(0,v.b),p=Math.min(16,Math.max(12,Math.round(v.p))),h=Math.min(10,Math.max(0,Math.floor(v.h)));
   const esc=x=>{let c=0,prev=0;for(const[l,r]of[[12450,.19],[20200,.24],[35200,.30],[60000,.37],[300000,.45],[Infinity,.47]]){if(x>prev)c+=(Math.min(x,l)-prev)*r;prev=l}return c};
   const calc=b=>{const m=b/12,base=Math.min(m,5101.2);
