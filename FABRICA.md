@@ -9,6 +9,8 @@ Manual de la tanda diaria que amplía calculadorasdefinanzas.com, al estilo de l
   - **3 al día (y 1 guía)** mientras AdSense no muestre anuncios.
   - Cuando AdSense ya muestre anuncios (en Supermetrics `ADM`, `individual_ad_impressions` > 0 algún día), la tanda anota esa fecha en `adsense_activo_desde` y empieza la subida: **5 al día** la primera semana, **10 al día** la segunda y **20 al día** desde la tercera (hasta 4 guías por tanda a partir de 10).
   - Solo se sube de escalón si en la semana anterior los clics de Google no bajaron frente a la anterior y no saltó el freno de seguridad. Si salta el freno, se vuelve al escalón anterior (`nivel` en `ritmo.json`) y se anota el motivo en `historial`.
+  - **Condición extra para subir (decisión del dueño del 17/12/2026):** además, al menos el 60 % de las calculadoras publicadas hace más de 3 semanas tienen que tener impresiones en Search Console (últimos 28 días). Si no se cumple, se mantiene el escalón y la tanda dedica el tiempo sobrante a mejorar las páginas que ya existen (apartado 3b). Una web nueva de finanzas que publica mucho y Google no indexa es la que acaba frenada entera.
+  - **Primero España y México (decisión del dueño del 17/12/2026):** mientras la web tenga menos de 200 clics de Google a la semana, al menos 2 de cada 3 calculadoras nuevas son de España, de México o generales, que es donde Google ya está respondiendo. Los demás países solo entran con demanda medida (Keyword Planner o impresiones en Search Console) o por el calendario de temporadas.
   - Una sola tanda por ejecución: aunque sobre tiempo, no se empieza otra. Con 20 al día la tanda puede durar horas; si no da tiempo, se publica lo que esté listo y verificado. Nunca se rellena con páginas flojas o duplicadas para llegar al número: publicar muchas páginas de golpe es lo que Google castiga como "contenido a escala" (*scaled content abuse*).
 - **Freno de seguridad.** No se publica nada nuevo en la tanda (solo mantenimiento y mejoras) si pasa cualquiera de estas cosas, y se avisa al dueño en el informe:
   - Los clics de Google de los últimos 7 días caen más del 40 % frente a los 7 anteriores (con al menos 50 clics en la semana anterior).
@@ -39,6 +41,25 @@ Cada página se construye y se mejora para ganar **una búsqueda concreta** (la 
    - Posición 11–30: ampliar la página con lo que pide la búsqueda (apartado, preguntas frecuentes, ejemplo) y sumar enlaces internos.
    - Sin aparecer tras 4 semanas: revisar si la búsqueda elegida era demasiado difícil y cambiar a una variante más concreta.
    Anotar en el informe las 5 búsquedas que más han subido y las 5 que más cerca están del top 3.
+
+## Cambio de año (decisión del dueño del 17/12/2026, prioridad máxima en diciembre, enero y febrero)
+
+Los títulos dicen el año en curso (`{año}`), así que el 1 de enero todas las páginas pasan a decir "2027". Si las cifras siguen siendo las de 2026, la página engaña y pierde puestos frente a la competencia que ya ha actualizado. `fabrica/temporadas.json` → `cambio_de_anio` dice qué cambia en cada país, quién lo publica y qué páginas afecta.
+
+1. **Del 15 de diciembre al último día de febrero**, cada tanda empieza por aquí, antes de las calculadoras nuevas: buscar en la fuente oficial de cada país si ya se ha publicado la cifra del año nuevo (salario mínimo, UMA, UVT, UIT, tablas de ISR/IRPF, bases de cotización, tramos del IRS…).
+2. Cifra publicada → actualizar la calculadora (valores en `run`, textos, ejemplo práctico recalculado ejecutando `run`, preguntas frecuentes), la fuente oficial nueva y `vigente`. Si la cifra nueva entra en vigor más tarde (la UMA de México el 1 de febrero), la página explica las dos y la calculadora usa la que está en vigor ese día.
+3. Cifra aún no publicada a 1 de enero → la página lo dice claramente arriba ("La cifra de 2027 aún no se ha publicado en el DOF; mientras tanto se usa la de 2026") y se revisa en cada tanda hasta que salga.
+4. Páginas cuyas cifras no cambian (por ejemplo tipos de IVA) → comprobar en la fuente oficial que siguen vigentes y poner `vigente` del mes actual.
+5. `check_calcs.js` avisa ("CAMBIO DE AÑO") de cada página con `vigente` del año anterior; el informe de la tanda lista las que quedan pendientes. El objetivo es tenerlas todas revisadas antes del 31 de enero.
+6. Las guías con el año en el título (p. ej. "Tabla ISR 2026") tienen su versión del año nuevo en cuanto la fuente oficial la publique; la del año anterior enlaza a la nueva.
+
+## Calendario de temporadas (decisión del dueño del 17/12/2026)
+
+Casi todo lo que buscamos es estacional (aguinaldo en noviembre-diciembre, renta en abril, prima en junio y diciembre…). `fabrica/temporadas.json` → `temporadas` dice, por país y tema, los meses de pico y los meses en que hay que prepararlo (4-8 semanas antes).
+
+- Al empezar cada tanda, mirar qué temporadas están en su mes de `preparar`: sus páginas pasan delante en la mejora del apartado 3b (cifras revisadas, título con la búsqueda de temporada, preguntas frecuentes de esa época, enlaces desde la portada del país) y las que tengan `"paginas": []` suben a lo alto de la cola como idea nueva (+40 de prioridad).
+- En los meses de `pico` no se cambia nada grande de esas páginas (solo cifras y errores): Google tiene que verlas estables cuando más se buscan.
+- Si Search Console enseña un pico que no está en el calendario, se añade.
 
 ## 1. Datos (Supermetrics, conector "Supermetrics Marketing Analytics")
 
@@ -126,6 +147,13 @@ PAGE*/
 - Al revisar a la competencia (top 3), anota también qué hace fácil su calculadora (campos, ayudas, cómo enseña el resultado) y copia la idea, nunca el texto.
 
 ## 3b. Mejorar las páginas que ya existen (cada tanda, hasta 5)
+
+**Pasada semanal "a punto de primera página" (decisión del dueño del 17/12/2026).** En la primera tanda de cada semana, antes que nada nuevo: con Search Console de 28 días, las 5 páginas con más impresiones que estén entre los puestos 5 y 20. Para cada una:
+- Leer las búsquedas exactas que la traen (`query` filtrado por esa página) y responder las preguntas concretas arriba: en la `intro` o en un resultado de la calculadora si se puede calcular ("¿cuántos días de aguinaldo me tocan?", "¿cuánto me toca por 2 meses?", "¿cuánto me toca si renuncio con 6 años?"), y como pregunta frecuente con la misma forma en que la escribe la gente.
+- Si falta un caso que la gente busca (por ejemplo "aguinaldo proporcional"), añadirlo a la calculadora como campo o resultado, no solo como texto.
+- Volver a mirar los 3 primeros resultados y añadir lo que tengan y nos falte.
+- Anotar la posición de partida en el informe para medir el efecto 2-4 semanas después.
+Esta pasada cuenta dentro de las 5 mejoras de la tanda.
 
 Con Search Console de los últimos 28 días:
 

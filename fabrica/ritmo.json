@@ -12,6 +12,17 @@
    "fecha": "2026-12-14",
    "nivel": 3,
    "motivo": "AdSense en revisión; subida escalonada aprobada por el dueño para cuando muestre anuncios"
+  },
+  {
+   "fecha": "2026-12-17",
+   "nivel": 3,
+   "motivo": "Condiciones extra para subir de escalón (60 % de páginas con impresiones) y prioridad a España y México, decisión del dueño"
   }
- ]
+ ],
+ "condiciones_subida": {
+  "min_paginas_con_impresiones": 0.6,
+  "antiguedad_minima_semanas": 3,
+  "prioridad_es_mx_hasta_clics_semana": 200,
+  "proporcion_es_mx_generales": 0.67
+ }
 }

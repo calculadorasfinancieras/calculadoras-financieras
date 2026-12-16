@@ -86,6 +86,8 @@ for (const id of mids) {
   const months = (now.getFullYear() - Number(mm[2])) * 12 + now.getMonth() - MESES.indexOf(mm[1]);
   if (months > 13) errors.push(`${id}: cifras revisadas hace ${months} meses (${metas[id].vigente}); revisa la fuente oficial y actualiza "vigente"`);
   else if (months > 10) warnings.push(`${id}: cifras revisadas hace ${months} meses; toca revisarlas pronto`);
+  // Cambio de año: el título dice el año en curso ({año}), así que las cifras tienen que ser las de este año.
+  else if (Number(mm[2]) < now.getFullYear()) warnings.push(`${id}: CAMBIO DE AÑO: cifras revisadas en ${metas[id].vigente}; comprueba en la fuente oficial las de ${now.getFullYear()} (FABRICA.md, "Cambio de año")`);
 }
 // Fuentes del gobierno de cada país: cada calculadora por país cita al menos una fuente y todas
 // son webs oficiales (dominios .gob/.gov, boletines oficiales, agencias tributarias, seguridad social,
