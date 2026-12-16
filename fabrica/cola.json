@@ -1,5 +1,5 @@
 {
- "actualizada": "2026-12-15",
+ "actualizada": "2026-12-16",
  "cola": [
   {
    "id": "iva-espana",
@@ -414,9 +414,11 @@
    "tema": "ISR de tu sueldo mensual (México)",
    "prioridad": 91,
    "motivo": "Volumen medido en Google Ads",
-   "estado": "pendiente",
-   "nota": "",
-   "busquedas_mes": 22200
+   "estado": "hecha",
+   "nota": "Búsqueda objetivo \"calculadora isr\" (22.200/mes en MX); tarifas mensual, quincenal y semanal del Anexo 8 RMF 2026 + guía \"tabla isr 2026\" (14.800/mes)",
+   "busquedas_mes": 22200,
+   "fecha": "2026-12-16",
+   "busqueda": "calculadora isr"
   },
   {
    "id": "plan-pensiones-deduccion-espana",
@@ -424,9 +426,11 @@
    "tema": "Plan de pensiones: ahorro fiscal en el IRPF",
    "prioridad": 88,
    "motivo": "Inversión + impuestos, alto valor",
-   "estado": "pendiente",
-   "nota": "",
-   "busquedas_mes": 8100
+   "estado": "hecha",
+   "nota": "Búsqueda objetivo \"simulador plan de pensiones\" (880/mes; \"cuanto desgrava un plan de pensiones\" 720/mes); incluye el impuesto al rescatar",
+   "busquedas_mes": 880,
+   "fecha": "2026-12-16",
+   "busqueda": "simulador plan de pensiones"
   },
   {
    "id": "finiquito-espana",
@@ -434,9 +438,11 @@
    "tema": "Finiquito (España)",
    "prioridad": 87,
    "motivo": "Volumen medido en Google Ads",
-   "estado": "pendiente",
-   "nota": "",
-   "busquedas_mes": 6600
+   "estado": "hecha",
+   "nota": "Búsqueda objetivo \"calcular finiquito\" (6600/mes en ES); compara baja voluntaria, sin preaviso y fin de contrato",
+   "busquedas_mes": 6600,
+   "fecha": "2026-12-16",
+   "busqueda": "calcular finiquito"
   },
   {
    "id": "indemnizacion-despido-argentina",

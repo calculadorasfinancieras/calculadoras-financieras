@@ -6,7 +6,7 @@
  "title": "Calculadora de IVA México {año}: agregar o quitar el 16 %",
  "desc": "Calcula el IVA en México: agrega el 16 % a un precio o desglosa el IVA incluido. Con tasa del 8 % y del 0 % para comparar.",
  "h1": "Calculadora de IVA (México)",
- "intro": "Escribe un importe y la tasa: verás el IVA que hay que agregar y, si el precio ya lo incluye, cuánto es base y cuánto impuesto.",
+ "intro": "El IVA en México es del 16 %: 100 pesos más IVA son 116 pesos. Con esta calculadora de IVA escribe un importe y la tasa: verás el IVA que hay que agregar y, si el precio ya lo incluye, cuánto es base y cuánto impuesto.",
  "art": [
   [
    "¿Cuál es la tasa del IVA en México?",
@@ -27,8 +27,12 @@
  ],
  "faq": [
   [
-   "¿Cómo calculo el 16 % de IVA rápido?",
-   "Multiplica el importe por 0,16 para obtener el impuesto y por 1,16 para obtener el total con IVA."
+   "¿Cuánto es el IVA de 100 pesos?",
+   "16 pesos: 100 pesos más IVA son 116. Si los 100 pesos ya incluyen el IVA, la base es de 86,21 pesos y el impuesto, de 13,79."
+  ],
+  [
+   "¿Cuánto es 1100 menos IVA?",
+   "Si los 1100 pesos ya incluyen el IVA del 16 %, el precio sin IVA es 1100 entre 1,16: 948,28 pesos, y el IVA incluido, 151,72 pesos. Restar el 16 % directamente (924 pesos) da un resultado equivocado."
   ],
   [
    "¿Cómo saco el IVA de un total?",

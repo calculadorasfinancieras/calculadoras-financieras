@@ -3,7 +3,7 @@
  "pais": "mx",
  "tema": "sueldo-neto",
  "busqueda": "calculadora sueldo neto",
- "title": "Calculadora de sueldo neto México {año}: ISR e IMSS",
+ "title": "Calculadora de sueldo neto México {año}: de bruto a neto",
  "desc": "Calcula tu sueldo neto mensual en México con la tarifa de ISR de {año}, el subsidio para el empleo y las cuotas obreras del IMSS. Gratis y al instante.",
  "h1": "Calculadora de sueldo neto (México)",
  "intro": "Escribe tu sueldo bruto mensual: verás el ISR que te retienen, el subsidio para el empleo, las cuotas del IMSS y el sueldo neto que llega a tu cuenta. La tabla compara varios sueldos para que veas cómo cambian los descuentos.",
@@ -33,6 +33,10 @@
   [
    "¿Cuánto es el neto de 15.000 pesos?",
    "Unos 13.202,63 pesos al mes, después de 1402,82 de ISR y 394,55 de IMSS."
+  ],
+  [
+   "¿Cómo calculo mi sueldo neto a partir del bruto?",
+   "Al sueldo bruto se le restan el ISR que retiene tu empleador (tarifa del SAT menos el subsidio para el empleo, si te toca) y tus cuotas del IMSS. Con 20.000 pesos brutos al mes son 2383,65 de ISR y 540,34 de IMSS: 17.076,01 pesos netos."
   ],
   [
    "¿Quién tiene derecho al subsidio para el empleo en 2026?",

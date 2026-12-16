@@ -43,6 +43,10 @@
    "Al menos el 25 % del salario de los días de vacaciones."
   ],
   [
+   "¿Cómo se calcula la prima vacacional en 2026?",
+   "Se multiplica el salario diario por los días de vacaciones que te tocan y por el 25 % como mínimo. Con 500 pesos diarios y 3 años de antigüedad (16 días), el salario de las vacaciones es de 8000 pesos y la prima vacacional, de 2000 pesos."
+  ],
+  [
    "¿Me pueden pagar las vacaciones en lugar de disfrutarlas?",
    "No mientras sigas trabajando; solo se pagan al terminar la relación laboral."
   ],
