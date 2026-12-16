@@ -1,0 +1,87 @@
+/*PAGE
+{
+ "pais": "mx",
+ "tema": "isr",
+ "busqueda": "calculadora isr",
+ "title": "Calculadora ISR {año}: mensual, quincenal o semanal (SAT)",
+ "desc": "Calcula el ISR que te retienen del sueldo con las tarifas {año} del SAT: mensual, quincenal o semanal, con tu tramo, la cuota fija y el subsidio para el empleo.",
+ "h1": "Calculadora ISR de sueldos (México)",
+ "intro": "Con esta calculadora ISR sabes cuánto te retienen de impuesto por tu sueldo: con 15.000 pesos al mes, la tarifa 2026 del SAT da 1402,82 pesos de ISR. Escribe lo que cobras en bruto y cada cuántos días te pagan: verás tu tramo de la tabla, el cálculo paso a paso y el subsidio para el empleo si te toca.",
+ "art": [
+  [
+   "Cómo se calcula el ISR de un sueldo paso a paso",
+   "La retención sale de la tarifa del artículo 96 de la Ley del ISR que el SAT publica cada año en el Anexo 8 de la Resolución Miscelánea Fiscal. Son cuatro pasos: 1) buscas en la tabla la fila cuyo límite inferior es el mayor que no supera tu ingreso; 2) restas ese límite inferior a tu ingreso para obtener el excedente; 3) multiplicas el excedente por el porcentaje de esa fila; 4) sumas la cuota fija. El resultado es el impuesto según la tarifa. Después se resta el subsidio para el empleo cuando corresponde, y lo que queda es lo que tu empleador retiene y entera al SAT."
+  ],
+  [
+   "Tarifa mensual, quincenal o semanal: cuál te aplica",
+   "El empleador usa la tarifa del mismo periodo con el que te paga. Si cobras por quincena, se aplica la tarifa quincenal a lo que ganas en la quincena; no se calcula el mes y se divide entre dos. Por eso escribe en la calculadora el sueldo bruto de un periodo y los días: 30 si te pagan al mes, 15 por quincena y 7 por semana. La tabla de resultados muestra la tarifa completa de tu periodo y marca la fila que te toca. Con dos quincenas de 7500 pesos la retención es de 709,86 pesos cada una, 1419,72 al mes: un poco más que la mensual, porque las tarifas de cada periodo están redondeadas y se calculan por separado. Las diferencias se ajustan en el cálculo anual."
+  ],
+  [
+   "El subsidio para el empleo en 2026",
+   "Desde 2026 el subsidio es el 15,02 % del valor mensual de la UMA: 535,65 pesos al mes para quien gana hasta 11.492,66 pesos mensuales. Si te pagan por quincena o por semana, se calcula por días: 535,65 entre 30,4 y por los días del periodo, sin pasar del monto mensual. El subsidio solo reduce el ISR: si es mayor que el impuesto, la retención queda en cero y la diferencia no se entrega en efectivo. Quien gana el salario mínimo no tiene retención de ISR por ese salario."
+  ],
+  [
+   "Ejemplo práctico",
+   "Con un sueldo de 15.000 pesos al mes, la fila de la tarifa mensual empieza en 14.644,65 pesos. El excedente es de 355,35 pesos, que al 17,92 % son 63,68 pesos; sumando la cuota fija de 1339,14 pesos, el ISR es de 1402,82 pesos. Como el sueldo supera los 11.492,66 pesos no hay subsidio, así que la retención es de 1402,82 pesos, el 9,35 % del sueldo, y te quedan 13.597,18 pesos antes de las cuotas del IMSS."
+  ]
+ ],
+ "faq": [
+  [
+   "¿Cuánto ISR pago si gano 10.000 pesos al mes?",
+   "Según la tarifa mensual 2026, el ISR es de 729,02 pesos. Como 10.000 pesos no pasan de 11.492,66, se restan 535,65 de subsidio para el empleo y la retención queda en 193,37 pesos."
+  ],
+  [
+   "¿Qué es la tasa marginal y la tasa efectiva del ISR?",
+   "La marginal es el porcentaje de tu fila de la tabla y solo se aplica a lo que excede del límite inferior. La efectiva es el ISR dividido entre tu sueldo: siempre es menor que la marginal porque las primeras partes del sueldo pagan menos."
+  ],
+  [
+   "¿Por qué mi recibo de nómina retiene un ISR distinto?",
+   "Puede incluir conceptos gravados que no están aquí (horas extra, bonos, comisiones), partes exentas como la previsión social o el ajuste mensual o anual del empleador. La calculadora usa solo el sueldo gravado del periodo."
+  ],
+  [
+   "¿El aguinaldo y la prima vacacional pagan ISR con esta tarifa?",
+   "Solo la parte que supera la exención: 30 UMA del aguinaldo y 15 UMA de la prima vacacional. Lo gravado se suma al sueldo del mes en que se paga o se calcula con el procedimiento opcional del reglamento."
+  ],
+  [
+   "¿Cada cuánto cambia la tabla del ISR?",
+   "Se actualiza cuando la inflación acumulada supera el 10 %. La de 2026 se publicó en el Diario Oficial el 28 de diciembre de 2025, en el Anexo 8 de la Resolución Miscelánea Fiscal."
+  ]
+ ],
+ "fuentes": [
+  [
+   "Anexo 8 de la RMF 2026: tarifas mensual, quincenal y semanal para retenciones (SAT)",
+   "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo-8-RMF-2026_DOF-28122025.pdf"
+  ],
+  [
+   "Decreto que modifica el subsidio para el empleo, DOF 31/12/2025 (SIDOF, Secretaría de Gobernación)",
+   "https://sidof.segob.gob.mx/notas/docFuente/5777649"
+  ],
+  [
+   "Ley del Impuesto sobre la Renta, artículos 93 y 96 (Cámara de Diputados)",
+   "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+  ]
+ ],
+ "vigente": "diciembre de 2026"
+}
+PAGE*/
+{id:'isr-mensual-mexico',name:'ISR de sueldos (México)',desc:'Calcula el ISR que te retienen del sueldo con la tarifa 2026 del SAT: mensual, quincenal o semanal.',
+ f:[['s','Sueldo bruto del periodo',15000,'$','Lo que cobras en el mes, la quincena o la semana, antes de descuentos.'],['d','Días del periodo de pago',30,'días','30 si te pagan al mes, 15 por quincena, 7 por semana.']],
+ run(v){
+  const TM=[[0.01,844.59,0,1.92],[844.6,7168.51,16.22,6.4],[7168.52,12598.02,420.95,10.88],[12598.03,14644.64,1011.68,16],[14644.65,17533.64,1339.14,17.92],[17533.65,35362.83,1856.84,21.36],[35362.84,55736.68,5665.16,23.52],[55736.69,106410.5,10457.09,30],[106410.51,141880.66,25659.23,32],[141880.67,425641.99,37009.69,34],[425642,Infinity,133488.54,35]];
+  const TQ=[[0.01,416.7,0,1.92],[416.71,3537.15,7.95,6.4],[3537.16,6216.15,207.75,10.88],[6216.16,7225.95,499.2,16],[7225.96,8651.4,660.75,17.92],[8651.41,17448.75,916.2,21.36],[17448.76,27501.6,2795.25,23.52],[27501.61,52505.25,5159.7,30],[52505.26,70006.95,12660.75,32],[70006.96,210020.7,18261.3,34],[210020.71,Infinity,65866.05,35]];
+  const TS=[[0.01,194.46,0,1.92],[194.47,1650.67,3.71,6.4],[1650.68,2900.87,96.95,10.88],[2900.88,3372.11,232.96,16],[3372.12,4037.32,308.35,17.92],[4037.33,8142.75,427.56,21.36],[8142.76,12834.08,1304.45,23.52],[12834.09,24502.45,2407.86,30],[24502.46,32669.91,5908.35,32],[32669.92,98009.66,8521.94,34],[98009.67,Infinity,30737.49,35]];
+  const dd=Math.round(v.d)||30,dias=dd<=10?7:dd<=22?15:30,T=dias===7?TS:dias===15?TQ:TM;
+  const per=dias===7?'semanal':dias===15?'quincenal':'mensual',SUB=535.65,LIM=11492.66,MIN=315.04;
+  const calc=s=>{if(s<=0)return{isr:0,sub:0,ret:0,i:0};let i=0;for(let k=0;k<T.length;k++)if(s>=T[k][0])i=k;
+   const r=T[i],isr=r[2]+(s-r[0])*r[3]/100,mes=s/dias*30.4;
+   const sb=mes<=LIM?(dias===30?SUB:Math.min(SUB,SUB/30.4*dias)):0,mini=s/dias<=MIN+0.005;
+   const ret=mini?0:Math.max(0,isr-sb);return{isr,sub:mini?0:Math.min(sb,isr),ret,i,mini}};
+  const s=Math.max(0,v.s),r=calc(s),t=T[r.i];
+  const L=[],A=[],B=[];
+  for(const m of [...new Set([8000,11492.66,15000,20000,30000,50000,80000].map(x=>Math.round(x/30.4*dias*100)/100).concat([s]))].sort((a,b)=>a-b)){const q=calc(m);L.push(fm(m));A.push(m-q.ret);B.push(q.ret)}
+  const rows=T.map((x,k)=>[fm2(x[0]),x[1]===Infinity?'En adelante':fm2(x[1]),fm2(x[2]),`${String(x[3]).replace('.',',')} %${k===r.i&&s>0?' ← tu tramo':''}`]);
+  return{big:fm2(r.ret),bigl:`ISR a retener (pago ${per})`,
+   stats:[['Excedente sobre el límite inferior',fm2(Math.max(0,s-t[0]))],[`Impuesto marginal (${String(t[3]).replace('.',',')} %)`,fm2(Math.max(0,s-t[0])*t[3]/100)],['Cuota fija',fm2(t[2])],['ISR según tarifa',fm2(r.isr)],['Subsidio para el empleo',fm2(r.sub)],['Sueldo después del ISR',fm2(s-r.ret)],['Tasa efectiva',s>0?pc(r.ret/s):'0 %']],
+   chart:{L,A,B,an:'Sueldo después del ISR',bn:'ISR retenido'},
+   head:['Límite inferior','Límite superior','Cuota fija','% sobre excedente'],rows,
+   note:`Tarifa ${per} 2026 del Anexo 8 de la RMF (artículo 96 de la LISR). Con 7 días se usa la tarifa semanal, con 15 la quincenal y con 30 la mensual; otros valores se redondean a la más cercana. Subsidio para el empleo de 2026: 535,65 pesos al mes (o la parte proporcional por días) si el ingreso mensual no pasa de 11.492,66 pesos. Sin retención para el salario mínimo general (315,04 pesos diarios); en la zona libre de la frontera norte el mínimo es mayor. No incluye las cuotas del IMSS.`}}}

@@ -313,4 +313,55 @@ GUIDES = [
 <p>Una pérdida computable se resta primero de las ganancias por ventas del mismo año; si sobra, de los intereses y dividendos hasta el 25 % de su importe, y el resto se arrastra a los cuatro años siguientes.</p>
 <p><small>Fuentes: Agencia Tributaria, Manual práctico de Renta 2025 (pérdidas patrimoniales que no se computan como tales e integración y compensación de rentas en la base imponible del ahorro); CNMV, Guía de fiscalidad de las acciones 2026. Revisado en diciembre de 2026. No es asesoramiento fiscal: en País Vasco y Navarra rige la normativa foral.</small></p>
 """},
+ {
+  "slug": "tabla-isr-2026",
+  "calc": "isr-mensual-mexico",
+  "title": "Tabla ISR 2026: tarifa mensual, quincenal y semanal del SAT",
+  "desc": "Tabla ISR 2026 del SAT (Anexo 8): tarifas mensual, quincenal y semanal, cómo usarla paso a paso, subsidio para el empleo y cuánto ISR se paga según el sueldo.",
+  "h1": "Tabla ISR 2026: tarifas mensual, quincenal y semanal",
+  "intro": "La tabla ISR 2026 tiene 11 filas con porcentajes del 1,92 % al 35 %: buscas la fila de tu sueldo, aplicas el porcentaje a lo que pasa del límite inferior y sumas la cuota fija. Con 15.000 pesos al mes, el ISR es de 1402,82 pesos.",
+  "body": """
+<h2>Tabla ISR 2026 mensual</h2>
+<p>Es la tarifa del artículo 96 de la Ley del ISR para los pagos mensuales, publicada por el SAT en el Anexo 8 de la Resolución Miscelánea Fiscal para 2026 (Diario Oficial del 28 de diciembre de 2025). Las cantidades son pesos:</p>
+<div class="tblw"><table>
+<thead><tr><th>Límite inferior</th><th>Límite superior</th><th>Cuota fija</th><th>% sobre el excedente</th></tr></thead>
+<tbody>
+<tr><td>0,01</td><td>844,59</td><td>0,00</td><td>1,92 %</td></tr><tr><td>844,60</td><td>7.168,51</td><td>16,22</td><td>6,4 %</td></tr><tr><td>7.168,52</td><td>12.598,02</td><td>420,95</td><td>10,88 %</td></tr><tr><td>12.598,03</td><td>14.644,64</td><td>1.011,68</td><td>16 %</td></tr><tr><td>14.644,65</td><td>17.533,64</td><td>1.339,14</td><td>17,92 %</td></tr><tr><td>17.533,65</td><td>35.362,83</td><td>1.856,84</td><td>21,36 %</td></tr><tr><td>35.362,84</td><td>55.736,68</td><td>5.665,16</td><td>23,52 %</td></tr><tr><td>55.736,69</td><td>106.410,50</td><td>10.457,09</td><td>30 %</td></tr><tr><td>106.410,51</td><td>141.880,66</td><td>25.659,23</td><td>32 %</td></tr><tr><td>141.880,67</td><td>425.641,99</td><td>37.009,69</td><td>34 %</td></tr><tr><td>425.642,00</td><td>En adelante</td><td>133.488,54</td><td>35 %</td></tr>
+</tbody></table></div>
+<h2>Cómo usar la tabla: ejemplo con 15.000 pesos</h2>
+<ol>
+<li>Busca la fila en la que cae tu ingreso gravable del periodo: 15.000 pesos están entre 14.644,65 y 17.533,64.</li>
+<li>Resta el límite inferior: 15.000 − 14.644,65 = 355,35 pesos de excedente.</li>
+<li>Aplica el porcentaje de la fila: 355,35 × 17,92 % = 63,68 pesos.</li>
+<li>Suma la cuota fija: 63,68 + 1339,14 = <b>1402,82 pesos de ISR</b>.</li>
+</ol>
+<p>Si tu sueldo mensual no pasa de 11.492,66 pesos, a ese impuesto se le resta el subsidio para el empleo de 2026, 535,65 pesos al mes (el 15,02 % de la UMA mensual). El subsidio solo reduce el impuesto: si es mayor, la retención queda en cero.</p>
+<h2>Cuánto ISR se paga según el sueldo</h2>
+<p>Retención mensual con la tarifa y el subsidio de 2026, sin otros conceptos gravados:</p>
+<div class="tblw"><table>
+<thead><tr><th>Sueldo mensual</th><th>ISR según tarifa</th><th>ISR a retener</th><th>Tasa efectiva</th></tr></thead>
+<tbody>
+<tr><td>8.000,00</td><td>511,42</td><td>0,00</td><td>0 %</td></tr><tr><td>10.000,00</td><td>729,02</td><td>193,37</td><td>1,93 %</td></tr><tr><td>12.000,00</td><td>946,62</td><td>946,62</td><td>7,89 %</td></tr><tr><td>15.000,00</td><td>1.402,82</td><td>1.402,82</td><td>9,35 %</td></tr><tr><td>20.000,00</td><td>2.383,65</td><td>2.383,65</td><td>11,92 %</td></tr><tr><td>30.000,00</td><td>4.519,65</td><td>4.519,65</td><td>15,07 %</td></tr><tr><td>50.000,00</td><td>9.107,82</td><td>9.107,82</td><td>18,22 %</td></tr><tr><td>80.000,00</td><td>17.736,08</td><td>17.736,08</td><td>22,17 %</td></tr>
+</tbody></table></div>
+<p>La tasa efectiva sube poco a poco: aunque 30.000 pesos estén en la fila del 21,36 %, el impuesto total es menos del 16 % del sueldo, porque ese porcentaje solo se aplica a lo que pasa del límite inferior.</p>
+<h2>Tabla ISR 2026 quincenal</h2>
+<p>Si te pagan cada quincena, el empleador aplica esta tarifa a lo que cobras en la quincena (no divide el ISR mensual entre dos):</p>
+<div class="tblw"><table>
+<thead><tr><th>Límite inferior</th><th>Límite superior</th><th>Cuota fija</th><th>% sobre el excedente</th></tr></thead>
+<tbody>
+<tr><td>0,01</td><td>416,70</td><td>0,00</td><td>1,92 %</td></tr><tr><td>416,71</td><td>3.537,15</td><td>7,95</td><td>6,4 %</td></tr><tr><td>3.537,16</td><td>6.216,15</td><td>207,75</td><td>10,88 %</td></tr><tr><td>6.216,16</td><td>7.225,95</td><td>499,20</td><td>16 %</td></tr><tr><td>7.225,96</td><td>8.651,40</td><td>660,75</td><td>17,92 %</td></tr><tr><td>8.651,41</td><td>17.448,75</td><td>916,20</td><td>21,36 %</td></tr><tr><td>17.448,76</td><td>27.501,60</td><td>2.795,25</td><td>23,52 %</td></tr><tr><td>27.501,61</td><td>52.505,25</td><td>5.159,70</td><td>30 %</td></tr><tr><td>52.505,26</td><td>70.006,95</td><td>12.660,75</td><td>32 %</td></tr><tr><td>70.006,96</td><td>210.020,70</td><td>18.261,30</td><td>34 %</td></tr><tr><td>210.020,71</td><td>En adelante</td><td>65.866,05</td><td>35 %</td></tr>
+</tbody></table></div>
+<h2>Tabla ISR 2026 semanal</h2>
+<p>Para pagos cada semana, con los mismos porcentajes y límites ajustados a 7 días:</p>
+<div class="tblw"><table>
+<thead><tr><th>Límite inferior</th><th>Límite superior</th><th>Cuota fija</th><th>% sobre el excedente</th></tr></thead>
+<tbody>
+<tr><td>0,01</td><td>194,46</td><td>0,00</td><td>1,92 %</td></tr><tr><td>194,47</td><td>1.650,67</td><td>3,71</td><td>6,4 %</td></tr><tr><td>1.650,68</td><td>2.900,87</td><td>96,95</td><td>10,88 %</td></tr><tr><td>2.900,88</td><td>3.372,11</td><td>232,96</td><td>16 %</td></tr><tr><td>3.372,12</td><td>4.037,32</td><td>308,35</td><td>17,92 %</td></tr><tr><td>4.037,33</td><td>8.142,75</td><td>427,56</td><td>21,36 %</td></tr><tr><td>8.142,76</td><td>12.834,08</td><td>1.304,45</td><td>23,52 %</td></tr><tr><td>12.834,09</td><td>24.502,45</td><td>2.407,86</td><td>30 %</td></tr><tr><td>24.502,46</td><td>32.669,91</td><td>5.908,35</td><td>32 %</td></tr><tr><td>32.669,92</td><td>98.009,66</td><td>8.521,94</td><td>34 %</td></tr><tr><td>98.009,67</td><td>En adelante</td><td>30.737,49</td><td>35 %</td></tr>
+</tbody></table></div>
+<h2>Qué cambió respecto a 2025</h2>
+<p>Los límites de cada fila subieron porque la inflación acumulada desde la última actualización superó el 10 %, como pide el artículo 152 de la Ley del ISR; los porcentajes, del 1,92 % al 35 %, son los mismos. Con un mismo sueldo, la retención de 2026 es algo menor que la de 2025. El subsidio para el empleo pasó a ser el 15,02 % de la UMA mensual para sueldos de hasta 11.492,66 pesos.</p>
+<h2>Calcúlalo con tu sueldo</h2>
+<p>La <a href="/isr-mensual-mexico/">calculadora de ISR</a> hace estos pasos con la tarifa mensual, quincenal o semanal y te marca tu fila. Para ver también las cuotas del IMSS y lo que te llega a la cuenta, usa la <a href="/sueldo-neto-mexico/">calculadora de sueldo neto</a>; para el ajuste del año, la <a href="/impuesto-renta-anual-mexico/">calculadora de la declaración anual</a>, y para la parte exenta del aguinaldo, la <a href="/aguinaldo-mexico/">calculadora de aguinaldo</a>.</p>
+<p><small>Fuentes: SAT, Anexo 8 de la Resolución Miscelánea Fiscal para 2026 (DOF 28/12/2025); Decreto que modifica el diverso que otorga el subsidio para el empleo (DOF 31/12/2025). Revisado en diciembre de 2026.</small></p>
+"""},
 ]
