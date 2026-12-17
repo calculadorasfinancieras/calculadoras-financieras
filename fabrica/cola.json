@@ -1,5 +1,5 @@
 {
- "actualizada": "2026-12-16",
+ "actualizada": "2026-12-17",
  "cola": [
   {
    "id": "iva-espana",
@@ -288,7 +288,7 @@
    "pais": "es",
    "tema": "Cuota del IRPF en la declaración de la renta",
    "prioridad": 120,
-   "motivo": "Tema de alto valor en España",
+   "motivo": "Keyword Planner ES: \"calcular irpf\" 40500/mes, \"simulador renta\" 8100; requiere escalas autonómicas de las 15 CCAA de régimen común (fuente AEAT)",
    "estado": "pendiente",
    "nota": "15/12/2026: aplazada a una tanda dedicada: necesita las escalas autonómicas de las 15 CCAA de régimen común, cada una con su fuente oficial",
    "busquedas_mes": 40500
@@ -468,10 +468,11 @@
    "id": "horas-extra-mexico",
    "pais": "mx",
    "tema": "Horas extra (LFT, reforma de 40 horas de 2026)",
-   "prioridad": 82,
-   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): horas extra, con la nueva jornada máxima de 2026",
+   "prioridad": 90,
+   "motivo": "Keyword Planner MX: \"como se pagan las horas extras\" 4400/mes, \"calculadora horas extra\" 590; nueva jornada 2026",
    "estado": "pendiente",
-   "nota": ""
+   "nota": "",
+   "busquedas_mes": 4400
   },
   {
    "id": "credito-uva-argentina",
@@ -487,10 +488,11 @@
    "id": "credito-infonavit-mexico",
    "pais": "mx",
    "tema": "Crédito INFONAVIT",
-   "prioridad": 80,
-   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): crédito hipotecario con instrumento del país",
+   "prioridad": 92,
+   "motivo": "Keyword Planner MX: \"simulador credito infonavit\" 2400/mes; crédito +10",
    "estado": "pendiente",
-   "nota": ""
+   "nota": "",
+   "busquedas_mes": 2400
   },
   {
    "id": "liquidacion-colombia",
@@ -698,6 +700,92 @@
    "motivo": "Lista de temas por país (aún sin datos de Google)",
    "estado": "pendiente",
    "nota": ""
+  },
+  {
+   "pais": "es",
+   "tema": "TAE de un préstamo",
+   "prioridad": 104,
+   "motivo": "Keyword Planner ES: \"calcular tae\" 1900/mes; préstamos e inversión pagan más",
+   "estado": "hecha",
+   "nota": "",
+   "id": "tae-espana",
+   "fecha": "2026-12-17",
+   "busquedas_mes": 1900,
+   "busqueda": "calcular tae"
+  },
+  {
+   "pais": "mx",
+   "tema": "RESICO personas físicas",
+   "prioridad": 98,
+   "motivo": "Keyword Planner MX: \"calculadora resico\" 5400/mes; reforma LISR DOF 13/11/2026 (límite 5 millones en 2027)",
+   "estado": "hecha",
+   "nota": "",
+   "id": "resico-mexico",
+   "fecha": "2026-12-17",
+   "busquedas_mes": 5400,
+   "busqueda": "calculadora resico"
+  },
+  {
+   "pais": "mx",
+   "tema": "Salario diario integrado",
+   "prioridad": 92,
+   "motivo": "Keyword Planner MX: \"salario diario integrado\" 4400/mes y \"factor de integracion 2026\" 12100/mes (guía)",
+   "estado": "hecha",
+   "nota": "",
+   "id": "salario-diario-integrado-mexico",
+   "fecha": "2026-12-17",
+   "busquedas_mes": 4400,
+   "busqueda": "salario diario integrado"
+  },
+  {
+   "pais": "mx",
+   "tema": "Pensión IMSS Ley 73",
+   "prioridad": 96,
+   "motivo": "Keyword Planner MX: \"calculadora pension imss\" 1900/mes, \"calcular pension imss ley 73\" 1300; pensión +10",
+   "estado": "pendiente",
+   "nota": "",
+   "id": "pension-imss-ley-73-mexico",
+   "busquedas_mes": 1900
+  },
+  {
+   "pais": "mx",
+   "tema": "Cuotas IMSS obrero-patronales",
+   "prioridad": 88,
+   "motivo": "Keyword Planner MX: \"calculadora imss\" 2400/mes; enlaza con SDI",
+   "estado": "pendiente",
+   "nota": "",
+   "id": "cuotas-imss-mexico",
+   "busquedas_mes": 2400
+  },
+  {
+   "pais": "mx",
+   "tema": "Prima de antigüedad",
+   "prioridad": 86,
+   "motivo": "Keyword Planner MX: \"prima de antiguedad\" 18100/mes, \"calculadora prima de antiguedad\" 720; cuidado: la liquidación ya la incluye, debe ser página propia con renuncia a partir de 15 años y tope de 2 salarios mínimos",
+   "estado": "pendiente",
+   "nota": "",
+   "id": "prima-antiguedad-mexico",
+   "busquedas_mes": 18100
+  },
+  {
+   "pais": "es",
+   "tema": "Cuota de autónomos por ingresos reales",
+   "prioridad": 100,
+   "motivo": "Keyword Planner ES: \"calculadora cuota autonomo\" 1600/mes; tramos 2027 pendientes del BOE",
+   "estado": "pendiente",
+   "nota": "",
+   "id": "cuota-autonomos-espana",
+   "busquedas_mes": 1600
+  },
+  {
+   "pais": "mx",
+   "tema": "Reparto de utilidades (PTU)",
+   "prioridad": 85,
+   "motivo": "Calendario de temporadas (preparar marzo-abril); Keyword Planner MX: \"calculadora ptu\" 880/mes",
+   "estado": "pendiente",
+   "nota": "",
+   "id": "ptu-mexico",
+   "busquedas_mes": 880
   }
  ]
 }
