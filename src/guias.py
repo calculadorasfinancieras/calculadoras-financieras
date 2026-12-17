@@ -69,6 +69,7 @@ GUIDES = [
 <li><strong>TAE:</strong> el coste o rendimiento real anual, útil para comparar.</li>
 <li>Para ahorrar, busca la TAE más alta; para pedir prestado, la más baja.</li>
 </ul>
+<p>Para saber la TAE real de una oferta de préstamo con su comisión de apertura y sus gastos, usa la <a href="/tae-espana/">calculadora para calcular la TAE de un préstamo</a>.</p>
 """},
  {
   "slug": "interes-compuesto-ejemplos",
@@ -363,5 +364,35 @@ GUIDES = [
 <h2>Calcúlalo con tu sueldo</h2>
 <p>La <a href="/isr-mensual-mexico/">calculadora de ISR</a> hace estos pasos con la tarifa mensual, quincenal o semanal y te marca tu fila. Para ver también las cuotas del IMSS y lo que te llega a la cuenta, usa la <a href="/sueldo-neto-mexico/">calculadora de sueldo neto</a>; para el ajuste del año, la <a href="/impuesto-renta-anual-mexico/">calculadora de la declaración anual</a>, y para la parte exenta del aguinaldo, la <a href="/aguinaldo-mexico/">calculadora de aguinaldo</a>.</p>
 <p><small>Fuentes: SAT, Anexo 8 de la Resolución Miscelánea Fiscal para 2026 (DOF 28/12/2025); Decreto que modifica el diverso que otorga el subsidio para el empleo (DOF 31/12/2025). Revisado en diciembre de 2026.</small></p>
+"""},
+ {
+  "slug": "factor-de-integracion-2026",
+  "calc": "salario-diario-integrado-mexico",
+  "title": "Factor de integración 2026: tabla por años de antigüedad",
+  "desc": "Tabla del factor de integración 2026 para el SDI del IMSS por años de servicio, con 15 o 30 días de aguinaldo y prima del 25 % o del 50 %. Fórmula y ejemplos.",
+  "h1": "Factor de integración 2026: tabla por antigüedad",
+  "intro": "El factor de integración 2026 con prestaciones de ley es 1,0493 el primer año de servicio y sube con los días de vacaciones: 1,0548 el quinto año y 1,0562 del sexto al décimo. Multiplicado por el salario diario da el salario diario integrado (SDI) con el que cotizas al IMSS.",
+  "body": """
+<h2>Fórmula del factor de integración</h2>
+<p>Factor = (365 + días de aguinaldo + días de vacaciones × prima vacacional) ÷ 365. Con las prestaciones mínimas de la Ley Federal del Trabajo, el aguinaldo es de 15 días (artículo 87), la prima vacacional del 25 % (artículo 80) y las vacaciones, desde la reforma de 2023, de 12 días el primer año, 2 más por año hasta 20 en el quinto y 2 más cada cinco años después (artículo 76). El salario diario integrado es el salario diario multiplicado por ese factor, más la parte diaria de otras prestaciones fijas que integren según el artículo 27 de la Ley del Seguro Social.</p>
+<h2>Tabla del factor de integración 2026</h2>
+<p>Factor por año de servicio en curso. La última columna es el SDI de un sueldo de 15.000 pesos al mes (500 pesos diarios) con prestaciones de ley:</p>
+<div class="tblw"><table>
+<thead><tr><th>Año de servicio</th><th>Vacaciones</th><th>Ley (15 días, 25 %)</th><th>30 días de aguinaldo, 25 %</th><th>15 días, prima del 50 %</th><th>SDI con 500 pesos diarios</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>12 días</td><td>1,0493</td><td>1,0904</td><td>1,0575</td><td>524,66</td></tr><tr><td>2</td><td>14 días</td><td>1,0507</td><td>1,0918</td><td>1,0603</td><td>525,34</td></tr><tr><td>3</td><td>16 días</td><td>1,0521</td><td>1,0932</td><td>1,0630</td><td>526,03</td></tr><tr><td>4</td><td>18 días</td><td>1,0534</td><td>1,0945</td><td>1,0658</td><td>526,71</td></tr><tr><td>5</td><td>20 días</td><td>1,0548</td><td>1,0959</td><td>1,0685</td><td>527,40</td></tr><tr><td>6 a 10</td><td>22 días</td><td>1,0562</td><td>1,0973</td><td>1,0712</td><td>528,08</td></tr><tr><td>11 a 15</td><td>24 días</td><td>1,0575</td><td>1,0986</td><td>1,0740</td><td>528,77</td></tr><tr><td>16 a 20</td><td>26 días</td><td>1,0589</td><td>1,1000</td><td>1,0767</td><td>529,45</td></tr><tr><td>21 a 25</td><td>28 días</td><td>1,0603</td><td>1,1014</td><td>1,0795</td><td>530,14</td></tr><tr><td>26 a 30</td><td>30 días</td><td>1,0616</td><td>1,1027</td><td>1,0822</td><td>530,82</td></tr><tr><td>31 a 35</td><td>32 días</td><td>1,0630</td><td>1,1041</td><td>1,0849</td><td>531,51</td></tr>
+</tbody></table></div>
+<h2>Ejemplo paso a paso</h2>
+<ol>
+<li>Sueldo de 15.000 pesos al mes: 15.000 ÷ 30 = 500 pesos diarios.</li>
+<li>Tercer año de servicio: 16 días de vacaciones; la prima del 25 % equivale a 4 días.</li>
+<li>Factor: (365 + 15 + 4) ÷ 365 = 384 ÷ 365 = 1,0521.</li>
+<li>SDI: 500 × 1,0521 = <b>526,03 pesos diarios</b>.</li>
+</ol>
+<h2>Límites del IMSS en 2026</h2>
+<p>El salario base de cotización no puede ser menor que el salario mínimo (315,04 pesos diarios en 2026 fuera de la zona libre de la frontera norte) ni mayor que 25 veces la UMA (artículo 28 de la Ley del Seguro Social). Con la UMA vigente desde el 1 de febrero de 2026, de 117,31 pesos diarios según el INEGI, el tope es de 2932,75 pesos diarios. El factor no cambia con el año: lo que cambia cada año son el salario mínimo (en enero) y la UMA (en febrero), y con ellos los límites.</p>
+<h2>Calcúlalo con tu sueldo</h2>
+<p>La <a href="/salario-diario-integrado-mexico/">calculadora de salario diario integrado</a> hace la cuenta con tus días de aguinaldo, tu prima vacacional y otras prestaciones fijas, y aplica los límites del IMSS. El SDI también se usa para la <a href="/liquidacion-mexico/">liquidación por despido injustificado</a>; para el cálculo de tus días de descanso, usa la <a href="/vacaciones-mexico/">calculadora de vacaciones y prima vacacional</a>.</p>
+<p><small>Fuentes: Ley Federal del Trabajo, artículos 76, 80 y 87 (Cámara de Diputados); Ley del Seguro Social, artículos 27 y 28 (IMSS); INEGI, valor de la UMA 2026; CONASAMI, salarios mínimos 2026 (DOF). Revisado en diciembre de 2026.</small></p>
 """},
 ]
