@@ -40,16 +40,27 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: .
+      # GitHub tarda a veces unos segundos en registrar el artefacto: esperar evita el error
+      # "No artifacts named github-pages were found" y, si aun así falla, se reintenta una vez.
+      - name: Esperar a que GitHub registre el artefacto
+        run: sleep 15
       - id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Reintentar el despliegue
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - id: deployment2
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
       - name: Avisar a Bing y otros buscadores (IndexNow)
         run: python3 tools/indexnow.py "${{ github.event.before }}"
