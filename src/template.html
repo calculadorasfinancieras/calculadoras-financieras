@@ -241,6 +241,17 @@ const C=[
    stats:[['Total pagado',fm(tp)],['Intereses totales',fm(ti)],['Préstamo liquidado en',`${end} años`],['Ingresos netos aconsejados para esta cuota',`${fm(q/0.35)} al mes`]],
    chart:{L:rows.map(r=>r[0]),A:rows.map(r=>r[1]),B:rows.map(r=>r[2]),an:'Capital',bn:'Intereses'},head:['Año','Capital amortizado','Intereses','Pendiente'],rows,
    note:`Por cada ${fm(100)} prestados devuelves ${fm2(tp/v.L*100)}. ${v.x>0?`Amortizando ${fm(v.x)} al año reduces el plazo manteniendo la cuota.`:'Prueba a añadir una amortización anticipada anual para ver cuánto ahorras.'}`}}},
+{id:'amortizar-hipoteca',name:'Amortizar hipoteca',desc:'Cuánto ahorras si adelantas dinero de la hipoteca reduciendo plazo o reduciendo cuota, con comisión.',
+ f:[['C','Capital pendiente',120000,'$','Lo que debes hoy, no lo que pediste. Lo ves en tu banca online.'],['r','Interés (TIN)',3,'%','El tipo que pagas ahora, no la TAE.'],['n','Años que te quedan',20,'años'],['X','Dinero que vas a adelantar',10000,'$'],['e','Aportación extra cada año',0,'$','Opcional: si piensas repetirlo cada año, por ejemplo con la paga extra.'],['k','Comisión por amortización anticipada',0,'%','Mírala en tu escritura. Muchas hipotecas variables no la tienen.']],
+ run(v){const C=Math.max(0,v.C),i=Math.max(0,v.r)/1200,n=Math.max(1,Math.min(50,v.n))*12|0,X=Math.min(C,Math.max(0,v.X)),e=Math.max(0,v.e),k=Math.max(0,v.k)/100,q=(c,m)=>m<=0?c:i?c*i/(1-Math.pow(1+i,-m)):c/m,q0=q(C,n);
+  const sim=(x,ex,plazo)=>{let s=C-x,it=0,cm=x*k,m=0,q1=plazo?q0:q(s,n);const S=[],T=[];while(s>.005&&m<n){m++;const a=s*i;it+=a;s=Math.max(0,s+a-q1);if(m%12===0){if(ex&&s>0&&m<n){const p=Math.min(s,ex);s-=p;cm+=p*k;if(!plazo)q1=q(s,n-m)}S.push(s);T.push(it)}}return{it,m,cm,S,T,q:plazo?q0:q(C-x,n)}};
+  const O=sim(0,0,true),P=sim(X,e,true),Q=sim(X,e,false),ah=o=>O.it-o.it-o.cm,yr=m=>{const a=Math.floor(m/12),b=m%12,A=a===1?'1 año':`${a} años`,B=b===1?'1 mes':`${b} meses`;return a&&b?`${A} y ${B}`:a?A:B};
+  const N=Math.ceil(n/12),L=[],A=[],B=[],rows=[],g=(a,t,d)=>t<a.length?a[t]:d;
+  for(let t=0;t<N;t++){const o=g(O.T,t,O.it),p=g(P.T,t,P.it);L.push(t+1);A.push(p);B.push(Math.max(0,o-p));rows.push([t+1,g(O.S,t,0),g(P.S,t,0),g(Q.S,t,0),Math.max(0,o-p)])}
+  return{big:fm2(ah(P)),bigl:'Lo que ahorras en intereses si reduces plazo',
+   stats:[['Ahorro si reduces cuota',fm2(ah(Q))],['Reduciendo plazo terminas antes',O.m-P.m>0?yr(O.m-P.m):'Igual'],['Cuota actual',fm2(q0)],['Cuota nueva si reduces cuota',fm2(Q.q)],['Bajada de la cuota al mes',fm2(q0-Q.q)],['Intereses pendientes sin amortizar',fm2(O.it)],['Comisión incluida',fm2(P.cm)]],
+   chart:{L,A,B,an:'Intereses pagados reduciendo plazo',bn:'Intereses que te ahorras'},head:['Año','Deuda sin amortizar','Deuda si reduces plazo','Deuda si reduces cuota','Ahorro acumulado (plazo)'],rows,
+   note:'Sistema francés con tipo constante. El ahorro ya descuenta la comisión. Con «reducir plazo» sigues pagando la misma cuota y terminas antes; con «reducir cuota» mantienes la fecha final y pagas menos cada mes. La aportación extra anual se aplica al final de cada año en los dos casos. No incluye deducciones fiscales.'}}},
 {id:'objetivo',name:'Objetivo de ahorro',desc:'Cuánto tienes que ahorrar cada mes para llegar a una cifra en una fecha.',
  f:[['G','Meta',50000,'$'],['p','Ahorro actual',5000,'$'],['n','Plazo',8,'años'],['r','Rentabilidad anual',4,'%']],
  run(v){const n=yrs(v.n),N=n*12,i=v.r/1200,k=(1+i)**N,need=v.G-v.p*k,c=need<=0?0:i?need*i/(k-1):need/N,rows=grow(v.p,c,v.r,n),[,ap,int]=rows.at(-1);

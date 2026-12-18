@@ -158,6 +158,35 @@ PAGES = {
    ("¿Qué sueldo necesito para una hipoteca de 180.000 euros?", "Con 180.000 € a 25 años al 3,2 % la cuota es de 872,42 €. Para que no pase del 35 % de tus ingresos, el hogar debería ingresar al menos unos 2493 € netos al mes; con el 30 % que piden muchos bancos, unos 2908 €."),
    ("¿Sirve para hipotecas de tipo variable?", "Sí, como estimación: pon el tipo actual (índice de referencia más diferencial). La cuota real cambiará en cada revisión si cambia el índice."),
   ]},
+ "amortizar-hipoteca": {
+  "title": "Amortizar hipoteca: calculadora para reducir cuota o plazo",
+  "desc": "Calcula cuánto ahorras al amortizar hipoteca antes de tiempo: compara reducir cuota o plazo, con comisión y aportaciones anuales. Gratis y sin registro.",
+  "h1": "Calculadora para amortizar hipoteca: ¿cuota o plazo?",
+  "intro": "Al amortizar hipoteca, reducir plazo ahorra más intereses que reducir cuota. Con 120.000 € pendientes al 3 % y 20 años por delante, adelantar 10.000 € ahorra 7.633,69 € si reduces plazo y 3.310,34 € si reduces cuota. Escribe tus datos y compara las dos opciones, con la comisión de tu banco y las aportaciones que pienses hacer cada año.",
+  "art": [
+   ("¿Es mejor reducir cuota o plazo?",
+    "Si buscas pagar menos intereses, plazo: sigues pagando la misma cuota, pero una parte mayor va a capital y terminas antes. En el ejemplo acabas 2 años y 2 meses antes. Si buscas aire cada mes, cuota: la mensualidad baja de 665,52 a 610,06 €, 55,46 € menos, y la fecha final no cambia. La elección no es solo de números: si tus ingresos son irregulares o esperas gastos, una cuota más baja te protege más que ahorrar intereses a largo plazo."),
+   ("Por qué el plazo ahorra más",
+    "Los intereses se calculan cada mes sobre lo que debes. Al reducir plazo, la deuda baja más rápido porque mantienes la cuota, y todos los meses que quitas del final dejan de generar intereses. Al reducir cuota devuelves el capital más despacio. Hay un punto medio: si reduces cuota y cada mes guardas la diferencia para volver a amortizar, te acercas al ahorro del plazo sin perder el margen."),
+   ("Amortizar pronto o tarde",
+    "Cuantos más años queden, más se ahorra. Adelantar 10.000 € de una deuda de 120.000 € al 3 % ahorra 7.633,69 € si quedan 20 años, pero solo 1.552,44 € si quedan 5. En el sistema francés los primeros años se pagan sobre todo intereses, por eso el mismo dinero rinde más al principio."),
+   ("Repetirlo cada año",
+    "Destinar 2.000 € de una paga extra cada año, además de los 10.000 € iniciales, lleva el ahorro del ejemplo a 15.574,92 € y adelanta el final 6 años y 5 meses. Pon la cantidad en «Aportación extra cada año» para ver tu caso."),
+   ("La comisión por amortización anticipada",
+    "En España depende de la fecha y del tipo de la hipoteca. Según el Banco de España, en las firmadas desde el 16 de junio de 2019 sobre vivienda, el máximo con tipo fijo es el 2 % durante los diez primeros años y el 1,5 % después; con tipo variable es el 0,25 % durante los tres primeros años o el 0,15 % durante los cinco primeros, según lo pactado, y después nada. En el ejemplo, un 2 % serían 200 € y el ahorro por plazo quedaría en 7.433,69 €. En otros países mira el contrato y la norma local."),
+   ("¿Amortizar o invertir el dinero?",
+    "Adelantar hipoteca equivale a ganar el tipo de interés de tu préstamo, sin riesgo: con una hipoteca al 3 %, dejas de pagar un 3 % anual por ese dinero. Para que compense más invertirlo, la inversión tendría que dar más que eso después de impuestos y comisiones, y aceptar que puede perder valor. Ten en cuenta también que el dinero amortizado ya no lo recuperas: conviene guardar antes un colchón para imprevistos."),
+   ("Ejemplo práctico",
+    "Debes 120.000 € al 3 %, te quedan 20 años y adelantas 10.000 € sin comisión. Sin amortizar pagarías 39.724,11 € de intereses. Reduciendo plazo mantienes la cuota de 665,52 €, terminas 2 años y 2 meses antes y ahorras 7.633,69 €. Reduciendo cuota pagas 610,06 € al mes y ahorras 3.310,34 €."),
+  ],
+  "faq": [
+   ("¿Cuánto ahorro si amortizo 5.000 € de hipoteca?", "Con 120.000 € pendientes al 3 % y 20 años, 3.962,55 € reduciendo plazo y 1.655,17 € reduciendo cuota. Con un tipo más alto o más años, el ahorro crece."),
+   ("¿Puedo cambiar de opción cada vez que amortizo?", "Sí, en cada amortización parcial puedes pedir reducir cuota o plazo. Puedes combinar las dos en momentos distintos."),
+   ("¿Cuántas veces al año se puede amortizar?", "Las que quieras, salvo que tu contrato fije un importe mínimo por operación. Lo que cambia es el aviso previo y la comisión que tengas pactada."),
+   ("¿Se puede desgravar la amortización?", "En España, solo si compraste tu vivienda habitual antes de 2013 y ya aplicabas la deducción: un 15 % de lo pagado en el año, con un máximo de 9.040 € entre cuotas y amortizaciones. La calculadora no incluye ese ahorro."),
+   ("¿Qué interés pongo si mi hipoteca es variable?", "El TIN que pagas ahora (euríbor más diferencial). El resultado supone que no cambia; repite el cálculo con un punto más y otro menos para ver el margen."),
+   ("¿Qué pasa si amortizo toda la hipoteca?", "Te ahorras todos los intereses pendientes. Después hay que cancelar la hipoteca en el Registro de la Propiedad, que tiene gastos aparte."),
+  ]},
  "objetivo": {
   "title": "Calculadora de ahorro: cuánto ahorrar al mes para una meta",
   "desc": "Calcula cuánto tienes que ahorrar al mes (y al día) para reunir una cantidad en un plazo, con tu ahorro actual y la rentabilidad. Gratis, con tabla año a año.",
@@ -231,7 +260,7 @@ PAGES = {
   "title": "Calculadora de comisiones de fondos de inversión",
   "desc": "Calcula cuánto dinero pierdes por las comisiones de un fondo de inversión o plan de pensiones a largo plazo, comparado con no pagarlas.",
   "h1": "Calculadora del coste de las comisiones",
-  "intro": "Compara tu inversión con y sin comisiones para ver cuánto se queda la gestora a largo plazo.",
+  "intro": "Una comisión del 1,5 % anual se lleva el 28,5 % de lo que tendrías en 30 años: de 528.321 € a 377.831 € con 20.000 € iniciales y 300 € al mes al 7 %. Compara tu fondo o plan de pensiones con y sin comisiones para ver cuánto te cuestan a largo plazo.",
   "art": [
    ("¿Por qué las comisiones pesan tanto?",
     "La comisión de gestión se cobra cada año sobre todo tu patrimonio, no sobre las ganancias. Además, el dinero que pagas deja de generar rentabilidad compuesta, así que el coste crece con el tiempo."),
@@ -239,12 +268,21 @@ PAGES = {
     "Los fondos indexados suelen cobrar entre un 0,1 % y un 0,5 % anual; muchos fondos de gestión activa y planes de pensiones, entre un 1,5 % y un 2 %. Busca en el folleto el gasto corriente o TER, que incluye todas las comisiones del fondo."),
    ("Ejemplo práctico",
     "Con 20.000 € iniciales, 300 € al mes y una rentabilidad bruta del 7 % durante 30 años, sin comisiones llegarías a unos 528.321 €. Con una comisión total del 1,5 % anual te quedarían 377.831 €: las comisiones se llevan unos 150.490 €, el 28,5 % del resultado."),
+   ("Cuánto cuesta cada punto de comisión",
+    "Con ese mismo ejemplo a 30 años, una comisión del 0,2 % cuesta 23.521 €; del 1 %, 106.515 €, y del 2 %, 189.289 €. El plazo también cuenta: con el 1,5 %, en 10 años pierdes 9.645 € (el 10,5 % del resultado), en 20 años 46.432 € (19,6 %) y en 30 años 150.490 € (28,5 %)."),
+  ],
+  "faq": [
+   ("¿Cómo se calculan las comisiones de un fondo?", "El fondo descuenta cada día una parte de la comisión anual de su valor liquidativo. No ves un cargo en tu cuenta: simplemente la rentabilidad que obtienes ya viene reducida. La calculadora resta la comisión total a la rentabilidad bruta de cada año."),
+   ("¿Cuánto me cuesta una comisión del 1,5 % sobre 10.000 €?", "El primer año, unos 150 €. En 20 años, sin aportar más y con una rentabilidad bruta del 7 %, la diferencia es de 10.421 €: terminarías con 29.966 € en lugar de 40.387 €. Con una comisión del 0,2 % la diferencia sería de 1.575 €."),
+   ("¿Qué comisiones tengo que sumar?", "Las que se cobran cada año: gestión, depósito y otros gastos, que vienen juntos en el dato de gastos corrientes (TER). Si tu banco o plataforma cobra además custodia, súmala. Las de suscripción y reembolso se pagan una sola vez y aquí no se incluyen."),
+   ("¿La rentabilidad que publica un fondo ya descuenta las comisiones?", "Sí, la rentabilidad del valor liquidativo es neta de gestión y depósito. Por eso en «Rentabilidad bruta» debes poner lo que daría la inversión antes de comisiones."),
+   ("¿Compensa pagar más por un fondo de gestión activa?", "Solo si bate a su índice por más de lo que cobra de más, y de forma sostenida. Con un 1,3 % de diferencia de comisión, el gestor tiene que ganar un 1,3 % más cada año únicamente para empatar."),
   ]},
  "cuanta-hipoteca": {
   "title": "¿Cuánta hipoteca puedo pagar? Calculadora según tu sueldo",
   "desc": "Calcula el precio máximo de vivienda y la hipoteca que puedes pagar según tus ingresos, tus ahorros y el porcentaje que financia el banco.",
   "h1": "¿Cuánta hipoteca puedo pagar?",
-  "intro": "Calcula qué precio de vivienda te puedes permitir con tus ingresos y tus ahorros, antes de ir al banco.",
+  "intro": "Con 2.000 € netos al mes puedes pagar una cuota de unos 600 €, que al 3 % y 30 años equivale a una hipoteca de 142.314 €. Escribe tus ingresos, tus deudas y tus ahorros: verás qué hipoteca puedes pagar, el precio máximo de vivienda y si te frenan los ingresos o la entrada.",
   "art": [
    ("¿Cuánto me prestará el banco?",
     "Los bancos suelen exigir que la cuota de todas tus deudas no supere entre el 30 % y el 35 % de tus ingresos netos, y en vivienda habitual financian como máximo el 80 % del precio de tasación. El resto, la entrada, lo tienes que poner tú."),
@@ -254,6 +292,15 @@ PAGES = {
     "La calculadora calcula dos precios máximos: el que permite tu cuota y el que permiten tus ahorros para la entrada y los gastos. El precio que puedes pagar es el menor de los dos, y te dice cuál de ellos te está frenando."),
    ("Ejemplo práctico",
     "Un hogar con 2.800 € netos al mes, 45.000 € ahorrados y un esfuerzo máximo del 30 % podría pagar la cuota de una vivienda de hasta unos 249.049 €. Pero, con una financiación del 80 % y un 10 % de gastos de compra, sus ahorros solo cubren la entrada y los gastos de una vivienda de 150.000 €. Ese es su límite real, con una hipoteca de 120.000 € y una cuota de 505,92 € a 30 años al 3 %."),
+   ("Hipoteca según tu sueldo",
+    "Con un esfuerzo del 30 %, sin otras deudas, al 3 % y 30 años: con 1.500 € netos al mes, la cuota es de 450 € y la hipoteca, de 106.735 €; con 2.000 €, 600 € y 142.314 €; con 3.000 €, 900 € y 213.470 €, y con 4.000 €, 1.200 € y 284.627 €. Para financiar el 80 % y pagar un 10 % de gastos necesitas ahorrado un 30 % del precio de la vivienda."),
+  ],
+  "faq": [
+   ("¿Qué hipoteca me dan con un sueldo de 2.000 euros?", "Unos 142.000 € a 30 años al 3 %, con una cuota de 600 € y sin otras deudas. Si ya pagas 200 € al mes por un préstamo, baja a unos 94.900 €."),
+   ("¿Cuánto tengo que ganar para una hipoteca de 160.000 €?", "Al 3 % y 30 años la cuota es de 674,57 €. Para que no pase del 30 % de tus ingresos necesitas unos 2.250 € netos al mes en el hogar."),
+   ("¿Cuánto ahorro hace falta para comprar?", "Con una financiación del 80 % y un 10 % de gastos, el 30 % del precio: 60.000 € para una vivienda de 200.000 €."),
+   ("¿Cuánto cambia si suben los tipos?", "Bastante. Con 2.000 € de ingresos, pasar del 3 % al 4 % baja la hipoteca que puedes pagar de 142.314 a 125.677 €, un 12 % menos."),
+   ("¿Cuentan los ingresos de los dos si compramos en pareja?", "Sí, el banco suma los ingresos netos de los titulares y también sus deudas. Pon en la calculadora el total del hogar."),
   ]},
  "alquilar-o-comprar": {
   "title": "¿Alquilar o comprar vivienda? Calculadora comparativa",
@@ -549,25 +596,25 @@ def nav_html(tpl, key, root):
 # Las más buscadas (Google Ads Keyword Planner, búsquedas/mes): enlazadas desde todas las páginas.
 # La fábrica actualiza esta lista cuando mide volúmenes nuevos (FABRICA.md).
 TOP = ["sueldo-neto-espana", "plazo-fijo-argentina", "interes-compuesto", "prestamo", "letras-del-tesoro-espana",
-       "iva-espana", "finiquito-mexico", "iva-mexico", "cetes-mexico", "aguinaldo-mexico", "pension-jubilacion-espana",
-       "indemnizacion-despido-espana"]
+       "iva-espana", "prima-antiguedad-mexico", "finiquito-mexico", "iva-mexico", "cetes-mexico", "aguinaldo-mexico", "pension-jubilacion-espana"]
 
 
 # Calculadoras generales relacionadas para el bloque "Sigue calculando"
 RELACIONADAS = {
     "interes-compuesto": ["objetivo", "jubilacion", "comisiones", "dividendos"],
-    "prestamo": ["cuanta-hipoteca", "alquilar-o-comprar", "deudas", "interes-compuesto"],
+    "prestamo": ["amortizar-hipoteca", "cuanta-hipoteca", "alquilar-o-comprar", "deudas", "interes-compuesto"],
+    "amortizar-hipoteca": ["prestamo", "cuanta-hipoteca", "deudas", "interes-compuesto"],
     "objetivo": ["interes-compuesto", "cuenta-remunerada", "deposito", "inflacion"],
     "jubilacion": ["interes-compuesto", "comisiones", "objetivo", "inflacion"],
     "inflacion": ["interes-compuesto", "rentabilidad", "deposito", "cuenta-remunerada"],
     "rentabilidad": ["interes-compuesto", "dividendos", "comisiones", "inflacion"],
     "comisiones": ["interes-compuesto", "rentabilidad", "jubilacion", "dividendos"],
-    "cuanta-hipoteca": ["prestamo", "alquilar-o-comprar", "objetivo", "deudas"],
+    "cuanta-hipoteca": ["prestamo", "amortizar-hipoteca", "alquilar-o-comprar", "objetivo"],
     "alquilar-o-comprar": ["cuanta-hipoteca", "prestamo", "interes-compuesto", "inflacion"],
     "deposito": ["cuenta-remunerada", "interes-compuesto", "inflacion", "objetivo"],
     "cuenta-remunerada": ["deposito", "interes-compuesto", "objetivo", "inflacion"],
     "dividendos": ["rentabilidad", "interes-compuesto", "comisiones", "jubilacion"],
-    "deudas": ["prestamo", "objetivo", "interes-compuesto", "cuanta-hipoteca"],
+    "deudas": ["prestamo", "amortizar-hipoteca", "objetivo", "interes-compuesto"],
 }
 
 
