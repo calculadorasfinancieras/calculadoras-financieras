@@ -22,7 +22,7 @@
   ],
   [
    "¿Hay un SDI mínimo y uno máximo?",
-   "Sí. El salario base de cotización no puede ser menor que el salario mínimo (315,04 pesos diarios en 2026, fuera de la zona libre de la frontera norte) y tiene un tope de 25 veces la Unidad de Medida y Actualización (artículo 28 de la Ley del Seguro Social). Con la UMA vigente desde el 1 de febrero de 2026, de 117,31 pesos diarios según el INEGI, el tope es de 2932,75 pesos diarios. La UMA se actualiza cada febrero, así que el tope cambia una vez al año."
+   "Sí. El salario base de cotización no puede ser menor que el salario mínimo (315,04 pesos diarios en 2026 y 348,12 desde el 1 de enero de 2027, fuera de la zona libre de la frontera norte) y tiene un tope de 25 veces la Unidad de Medida y Actualización (artículo 28 de la Ley del Seguro Social). Con la UMA vigente desde el 1 de febrero de 2026, de 117,31 pesos diarios según el INEGI, el tope es de 2932,75 pesos diarios. La UMA se actualiza cada febrero, así que el tope cambia una vez al año."
   ],
   [
    "Ejemplo práctico",
@@ -53,6 +53,10 @@
  ],
  "fuentes": [
   [
+   "Salario mínimo 2027: 348,12 pesos el general y 462,91 en la frontera (Presidencia de la República)",
+   "https://www.gob.mx/presidencia/prensa/salario-minimo-acumula-alza-historica-de-173-en-terminos-reales-en-2027-sera-de-348-12-pesos-el-general-y-462-91-en-frontera-presidenta"
+  ],
+  [
    "Ley del Seguro Social, artículos 27 y 28 (IMSS)",
    "https://www.imss.gob.mx/sites/all/statics/pdf/leyes/LSS.pdf"
   ],
@@ -74,7 +78,7 @@
 PAGE*/
 {id:'salario-diario-integrado-mexico',name:'Salario diario integrado (México)',desc:'Calcula tu salario diario integrado (SDI) y el factor de integración con aguinaldo, vacaciones y prima vacacional.',
  f:[['s','Sueldo mensual',15000,'$','Bruto, como aparece en tu contrato o recibo de nómina.'],['a','Año de servicio en curso',1,'años','1 si aún no cumples un año en la empresa.'],['ag','Días de aguinaldo al año',15,'días','La ley da al menos 15; algunas empresas dan 20 o 30.'],['pv','Prima vacacional',25,'%','Mínimo 25 % por ley.'],['o','Otras prestaciones fijas que integran',0,'$','Al mes: bonos fijos, despensa por encima del límite… Pon 0 si no tienes.']],
- run(v){const UMA=117.31,TOPE=25*UMA,SMG=315.04;
+ run(v){const UMA=117.31,TOPE=25*UMA,SMG=new Date().getFullYear()>=2027?348.12:315.04;
   const sd=Math.max(0,v.s)/30,a=Math.max(1,Math.floor(v.a)),ag=Math.max(0,v.ag),pv=Math.max(0,v.pv)/100,od=Math.max(0,v.o)*12/365;
   const vac=y=>y<=5?12+2*(y-1):20+2*Math.floor((y-1)/5);
   const calc=y=>{const dv=vac(y),pa=sd*ag/365,pp=sd*dv*pv/365,sdi=sd+pa+pp+od;return{dv,pa,pp,sdi,fac:sd>0?(sd+pa+pp)/sd:0}};
@@ -86,4 +90,4 @@ PAGE*/
    stats:[['Factor de integración',f4(r.fac)],['Salario diario (sueldo ÷ 30)',fm2(sd)],['Parte diaria del aguinaldo',fm2(r.pa)],['Parte diaria de la prima vacacional',fm2(r.pp)],['Otras prestaciones (al día)',fm2(od)],['Días de vacaciones este año',`${r.dv} días`],['Salario base de cotización IMSS (con límites)',fm2(sbc)],['Tope de 25 UMA',fm2(TOPE)]],
    chart:{L,A,B,an:'Aguinaldo (al día)',bn:'Prima vacacional y otras (al día)'},
    head:['Año de servicio','Vacaciones','Factor de integración','SDI'],rows,
-   note:'SDI = salario diario + aguinaldo ÷ 365 + salario diario × días de vacaciones × prima ÷ 365 + otras prestaciones fijas. Vacaciones según el artículo 76 de la LFT (reforma de 2023). El salario base de cotización se limita entre el salario mínimo (315,04 pesos diarios en 2026, fuera de la zona fronteriza) y 25 UMA (2932,75 pesos con la UMA vigente desde febrero de 2026).'}}}
+   note:'SDI = salario diario + aguinaldo ÷ 365 + salario diario × días de vacaciones × prima ÷ 365 + otras prestaciones fijas. Vacaciones según el artículo 76 de la LFT (reforma de 2023). El salario base de cotización se limita entre el salario mínimo (315,04 pesos diarios en 2026 y 348,12 en 2027, fuera de la zona fronteriza) y 25 UMA (2932,75 pesos con la UMA vigente desde febrero de 2026).'}}}

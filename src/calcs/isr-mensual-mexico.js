@@ -49,6 +49,10 @@
  ],
  "fuentes": [
   [
+   "Salario mínimo 2027: 348,12 pesos el general y 462,91 en la frontera (Presidencia de la República)",
+   "https://www.gob.mx/presidencia/prensa/salario-minimo-acumula-alza-historica-de-173-en-terminos-reales-en-2027-sera-de-348-12-pesos-el-general-y-462-91-en-frontera-presidenta"
+  ],
+  [
    "Anexo 8 de la RMF 2026: tarifas mensual, quincenal y semanal para retenciones (SAT)",
    "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo-8-RMF-2026_DOF-28122025.pdf"
   ],
@@ -71,7 +75,7 @@ PAGE*/
   const TQ=[[0.01,416.7,0,1.92],[416.71,3537.15,7.95,6.4],[3537.16,6216.15,207.75,10.88],[6216.16,7225.95,499.2,16],[7225.96,8651.4,660.75,17.92],[8651.41,17448.75,916.2,21.36],[17448.76,27501.6,2795.25,23.52],[27501.61,52505.25,5159.7,30],[52505.26,70006.95,12660.75,32],[70006.96,210020.7,18261.3,34],[210020.71,Infinity,65866.05,35]];
   const TS=[[0.01,194.46,0,1.92],[194.47,1650.67,3.71,6.4],[1650.68,2900.87,96.95,10.88],[2900.88,3372.11,232.96,16],[3372.12,4037.32,308.35,17.92],[4037.33,8142.75,427.56,21.36],[8142.76,12834.08,1304.45,23.52],[12834.09,24502.45,2407.86,30],[24502.46,32669.91,5908.35,32],[32669.92,98009.66,8521.94,34],[98009.67,Infinity,30737.49,35]];
   const dd=Math.round(v.d)||30,dias=dd<=10?7:dd<=22?15:30,T=dias===7?TS:dias===15?TQ:TM;
-  const per=dias===7?'semanal':dias===15?'quincenal':'mensual',SUB=535.65,LIM=11492.66,MIN=315.04;
+  const per=dias===7?'semanal':dias===15?'quincenal':'mensual',SUB=535.65,LIM=11492.66,MIN=new Date().getFullYear()>=2027?348.12:315.04;
   const calc=s=>{if(s<=0)return{isr:0,sub:0,ret:0,i:0};let i=0;for(let k=0;k<T.length;k++)if(s>=T[k][0])i=k;
    const r=T[i],isr=r[2]+(s-r[0])*r[3]/100,mes=s/dias*30.4;
    const sb=mes<=LIM?(dias===30?SUB:Math.min(SUB,SUB/30.4*dias)):0,mini=s/dias<=MIN+0.005;

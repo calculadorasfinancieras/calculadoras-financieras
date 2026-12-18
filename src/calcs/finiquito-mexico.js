@@ -53,6 +53,10 @@
  ],
  "fuentes": [
   [
+   "Salario mínimo 2027: 348,12 pesos el general y 462,91 en la frontera (Presidencia de la República)",
+   "https://www.gob.mx/presidencia/prensa/salario-minimo-acumula-alza-historica-de-173-en-terminos-reales-en-2027-sera-de-348-12-pesos-el-general-y-462-91-en-frontera-presidenta"
+  ],
+  [
    "Ley Federal del Trabajo, artículos 76, 79, 80, 87 y 162 (Cámara de Diputados)",
    "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
   ],
@@ -68,7 +72,7 @@ PAGE*/
  f:[['s','Sueldo mensual',15000,'$','Bruto mensual, antes de impuestos.'],['an','Años de servicio cumplidos',2,'años'],['dv','Días desde tu último aniversario en la empresa',120,'días'],['da','Días trabajados este año (desde el 1 de enero)',300,'días'],['dp','Días de sueldo pendientes de pago',10,'días'],['pv','Prima vacacional',25,'%']],
  run(v){const sd=Math.max(0,v.s)/30,an=Math.max(0,Math.floor(v.an)),dv=Math.min(365,Math.max(0,v.dv)),da=Math.min(365,Math.max(0,v.da)),dp=Math.max(0,v.dp),pv=Math.max(0,v.pv)/100;
   const vac=y=>y<=5?12+2*(y-1):20+2*Math.floor((y-1)/5),dvac=vac(an+1);
-  const sp=sd*dp,ag=sd*15*da/365,va=sd*dvac*dv/365,pr=va*pv,pa=an>=15?12*Math.min(sd,630.08)*(an+dv/365):0,tot=sp+ag+va+pr+pa;
+  const sp=sd*dp,ag=sd*15*da/365,va=sd*dvac*dv/365,pr=va*pv,pa=an>=15?12*Math.min(sd,(new Date().getFullYear()>=2027?696.24:630.08))*(an+dv/365):0,tot=sp+ag+va+pr+pa;
   const rows=[['Sueldo pendiente',`${Math.round(dp)} días`,sp],['Aguinaldo proporcional','15 × '+Math.round(da)+'/365 días',ag],['Vacaciones proporcionales',dvac+' × '+Math.round(dv)+'/365 días',va],['Prima vacacional',pc(pv,0),pr],['Prima de antigüedad',an>=15?'12 días por año':'Desde 15 años',pa]];
   const L=[],A=[],B=[];for(let mth=1;mth<=12;mth++){const d=Math.round(365*mth/12);L.push(mth);A.push(sd*15*d/365);B.push(sd*dvac*d/365*(1+pv))}
   return{big:fm2(tot),bigl:'Finiquito bruto estimado',

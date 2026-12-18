@@ -60,7 +60,7 @@
   ],
   [
    "¿Cambia algo en 2027?",
-   "El Real Decreto-ley 38/2026 introduce desde enero de 2027 una rebaja de la retención para sueldos cercanos al salario mínimo. Actualizaremos la calculadora cuando la Agencia Tributaria publique el algoritmo de 2027."
+   "Sí. La cotización del trabajador al Mecanismo de Equidad Intergeneracional sube del 0,15 % al 0,17 % (Real Decreto-ley 46/2026): unos 6 euros menos al año con un sueldo de 30.000. Además, el Real Decreto-ley 38/2026 introduce desde enero de 2027 una rebaja de la retención para sueldos cercanos al salario mínimo. Actualizaremos la calculadora cuando la Agencia Tributaria publique el algoritmo de 2027."
   ]
  ],
  "fuentes": [

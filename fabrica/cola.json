@@ -1,5 +1,5 @@
 {
- "actualizada": "2026-12-17",
+ "actualizada": "2026-12-18",
  "cola": [
   {
    "id": "iva-espana",
@@ -470,9 +470,11 @@
    "tema": "Horas extra (LFT, reforma de 40 horas de 2026)",
    "prioridad": 90,
    "motivo": "Keyword Planner MX: \"como se pagan las horas extras\" 4400/mes, \"calculadora horas extra\" 590; nueva jornada 2026",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
-   "busquedas_mes": 4400
+   "busquedas_mes": 4400,
+   "fecha": "2026-12-18",
+   "busqueda": "horas extras"
   },
   {
    "id": "credito-uva-argentina",
@@ -762,30 +764,81 @@
    "tema": "Prima de antigüedad",
    "prioridad": 86,
    "motivo": "Keyword Planner MX: \"prima de antiguedad\" 18100/mes, \"calculadora prima de antiguedad\" 720; cuidado: la liquidación ya la incluye, debe ser página propia con renuncia a partir de 15 años y tope de 2 salarios mínimos",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
    "id": "prima-antiguedad-mexico",
-   "busquedas_mes": 18100
+   "busquedas_mes": 18100,
+   "fecha": "2026-12-18",
+   "busqueda": "prima de antiguedad"
   },
   {
    "pais": "es",
    "tema": "Cuota de autónomos por ingresos reales",
    "prioridad": 100,
    "motivo": "Keyword Planner ES: \"calculadora cuota autonomo\" 1600/mes; tramos 2027 pendientes del BOE",
-   "estado": "pendiente",
-   "nota": "",
+   "estado": "hecha",
+   "nota": "18/12/2026: publicada con las tablas de 2026 (Seguridad Social). PENDIENTE: las tablas de 2027 (RDL 46/2026, BOE-A-2026-26373) no se pudieron leer, el BOE no respondió; actualizar la calculadora y el MEI al 1 % antes del 1 de enero",
    "id": "cuota-autonomos-espana",
-   "busquedas_mes": 1600
+   "busquedas_mes": 8100,
+   "fecha": "2026-12-18",
+   "busqueda": "cuota autonomos"
   },
   {
    "pais": "mx",
    "tema": "Reparto de utilidades (PTU)",
    "prioridad": 85,
    "motivo": "Calendario de temporadas (preparar marzo-abril); Keyword Planner MX: \"calculadora ptu\" 880/mes",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
    "id": "ptu-mexico",
-   "busquedas_mes": 880
+   "busquedas_mes": 6600,
+   "fecha": "2026-12-18",
+   "busqueda": "reparto de utilidades"
+  },
+  {
+   "id": "amortizar-hipoteca",
+   "pais": "",
+   "tema": "Amortizar hipoteca: cuota o plazo (general)",
+   "prioridad": 102,
+   "motivo": "Keyword Planner ES: \"amortizar hipoteca\" 2400/mes, \"calculadora amortizacion hipoteca\" 1600; hipoteca +10",
+   "estado": "hecha",
+   "nota": "",
+   "busqueda": "amortizar hipoteca",
+   "busquedas_mes": 2400,
+   "fecha": "2026-12-18"
+  },
+  {
+   "id": "plusvalia-municipal-espana",
+   "pais": "es",
+   "tema": "Plusvalía municipal (método real y objetivo)",
+   "prioridad": 107,
+   "motivo": "Keyword Planner ES: \"calculadora plusvalia municipal\" 1900/mes; necesita los coeficientes máximos vigentes del BOE",
+   "estado": "pendiente",
+   "nota": "",
+   "busqueda": "calculadora plusvalia municipal",
+   "busquedas_mes": 1900
+  },
+  {
+   "id": "vacaciones-espana",
+   "pais": "es",
+   "tema": "Vacaciones que corresponden y no disfrutadas",
+   "prioridad": 97,
+   "motivo": "Keyword Planner ES: \"calculadora vacaciones\" 1900/mes",
+   "estado": "pendiente",
+   "nota": "",
+   "busqueda": "calculadora vacaciones",
+   "busquedas_mes": 1900
+  },
+  {
+   "id": "salario-minimo-2027-mexico",
+   "pais": "mx",
+   "tema": "Guía: salario mínimo 2027 por día, semana, quincena y mes",
+   "prioridad": 106,
+   "motivo": "Keyword Planner MX: \"salario minimo 2027\" 3600/mes y \"salario minimo mensual\" 6600; pico en enero",
+   "estado": "pendiente",
+   "nota": "Guía, no calculadora. 348,12 general y 462,91 frontera (Presidencia); falta la resolución en el DOF",
+   "busqueda": "salario minimo 2027",
+   "busquedas_mes": 3600
   }
  ]
 }

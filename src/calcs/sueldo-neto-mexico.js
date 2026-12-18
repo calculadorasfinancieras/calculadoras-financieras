@@ -57,6 +57,10 @@
  ],
  "fuentes": [
   [
+   "Salario mínimo 2027: 348,12 pesos el general y 462,91 en la frontera (Presidencia de la República)",
+   "https://www.gob.mx/presidencia/prensa/salario-minimo-acumula-alza-historica-de-173-en-terminos-reales-en-2027-sera-de-348-12-pesos-el-general-y-462-91-en-frontera-presidenta"
+  ],
+  [
    "Anexo 8 de la RMF 2026: tarifa mensual del artículo 96 de la LISR (SAT)",
    "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo-8-RMF-2026_DOF-28122025.pdf"
   ],
@@ -83,7 +87,7 @@ PAGE*/
 {id:'sueldo-neto-mexico',name:'Sueldo neto (México)',desc:'Calcula tu sueldo neto mensual: ISR con la tarifa de 2026, subsidio para el empleo y cuotas obreras del IMSS.',
  f:[['s','Sueldo bruto mensual',15000,'$'],['a','Años en la empresa',1,'años']],
  run(v){const T=[[0.01,0,1.92],[844.6,16.22,6.4],[7168.52,420.95,10.88],[12598.03,1011.68,16],[14644.65,1339.14,17.92],[17533.65,1856.84,21.36],[35362.84,5665.16,23.52],[55736.69,10457.09,30],[106410.51,25659.23,32],[141880.67,37009.69,34],[425642,133488.54,35]];
-  const vac=y=>y<=5?12+2*(y-1):20+2*Math.floor((y-1)/5),a=Math.max(0,Math.floor(v.a)),fi=1+(15+vac(a+1)*0.25)/365,UMA=117.31,MIN=315.04*30.4;
+  const vac=y=>y<=5?12+2*(y-1):20+2*Math.floor((y-1)/5),a=Math.max(0,Math.floor(v.a)),fi=1+(15+vac(a+1)*0.25)/365,UMA=117.31,MIN=(new Date().getFullYear()>=2027?348.12:315.04)*30.4;
   const calc=s=>{if(s<=0)return{isr:0,sub:0,imss:0,neto:0};
    let r=T[0];for(const t of T)if(s>=t[0])r=t;const isr=r[1]+(s-r[0])*r[2]/100;
    const sub=s<=11492.66?535.65:0,mini=s<=MIN+0.005;const isrN=mini?0:Math.max(0,isr-sub);

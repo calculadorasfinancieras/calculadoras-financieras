@@ -18,7 +18,7 @@
   ],
   [
    "¿Qué salario se usa?",
-   "La indemnización de tres meses y los 20 días por año se calculan con el salario integrado del artículo 89: el salario diario más la parte proporcional de prestaciones como el aguinaldo y la prima vacacional. La calculadora usa las prestaciones mínimas de ley; si tu empresa da más, tu salario integrado será mayor. La prima de antigüedad tiene un tope: el salario para calcularla no puede ser mayor que el doble del salario mínimo (artículos 485 y 486). En 2026 ese tope es de 630,08 pesos diarios en la zona general y de 881,74 en la Zona Libre de la Frontera Norte."
+   "La indemnización de tres meses y los 20 días por año se calculan con el salario integrado del artículo 89: el salario diario más la parte proporcional de prestaciones como el aguinaldo y la prima vacacional. La calculadora usa las prestaciones mínimas de ley; si tu empresa da más, tu salario integrado será mayor. La prima de antigüedad tiene un tope: el salario para calcularla no puede ser mayor que el doble del salario mínimo (artículos 485 y 486). En 2026 ese tope es de 630,08 pesos diarios en la zona general y de 881,74 en la Zona Libre de la Frontera Norte; desde el 1 de enero de 2027 sube a 696,24 y 925,82, con el nuevo salario mínimo."
   ],
   [
    "¿Y los salarios vencidos?",
@@ -39,8 +39,8 @@
    "Sí, si te despiden. El requisito de 15 años solo se aplica cuando renuncias."
   ],
   [
-   "¿Cuál es el tope de la prima de antigüedad en 2026?",
-   "El doble del salario mínimo: 630,08 pesos diarios en la zona general y 881,74 en la Zona Libre de la Frontera Norte."
+   "¿Cuál es el tope de la prima de antigüedad en 2026 y en 2027?",
+   "El doble del salario mínimo. En 2026, 630,08 pesos diarios en la zona general y 881,74 en la Zona Libre de la Frontera Norte; en 2027, 696,24 y 925,82."
   ],
   [
    "¿La liquidación paga ISR?",
@@ -52,6 +52,10 @@
   ]
  ],
  "fuentes": [
+  [
+   "Salario mínimo 2027: 348,12 pesos el general y 462,91 en la frontera (Presidencia de la República)",
+   "https://www.gob.mx/presidencia/prensa/salario-minimo-acumula-alza-historica-de-173-en-terminos-reales-en-2027-sera-de-348-12-pesos-el-general-y-462-91-en-frontera-presidenta"
+  ],
   [
    "Ley Federal del Trabajo, artículos 48 a 50, 76, 80, 87, 89, 162, 485 y 486 (Cámara de Diputados)",
    "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
@@ -68,11 +72,11 @@ PAGE*/
  f:[['s','Sueldo mensual',15000,'$'],['a','Años de servicio',5,'años'],['dv','Días desde tu último aniversario en la empresa',120,'días'],['da','Días trabajados este año (desde el 1 de enero)',300,'días']],
  run(v){const sd=Math.max(0,v.s)/30,a=Math.max(0,v.a),dv=Math.min(365,Math.max(0,v.dv)),da=Math.min(365,Math.max(0,v.da));
   const vac=y=>y<=5?12+2*(y-1):20+2*Math.floor((y-1)/5),dvac=vac(Math.floor(a)+1),sdi=sd*(1+(15+dvac*0.25)/365);
-  const tres=90*sdi,pa=12*Math.min(sd,630.08)*a,veinte=20*sdi*a,ag=sd*15*da/365,va=sd*dvac*dv/365,pr=va*0.25,base=tres+pa+ag+va+pr;
+  const tres=90*sdi,pa=12*Math.min(sd,(new Date().getFullYear()>=2027?696.24:630.08))*a,veinte=20*sdi*a,ag=sd*15*da/365,va=sd*dvac*dv/365,pr=va*0.25,base=tres+pa+ag+va+pr;
   const rows=[['3 meses de salario (art. 48)','90 días integrados',tres],['Prima de antigüedad (art. 162)','12 días por año',pa],['Aguinaldo proporcional','15 × '+Math.round(da)+'/365 días',ag],['Vacaciones proporcionales',dvac+' × '+Math.round(dv)+'/365 días',va],['Prima vacacional','25 %',pr],['20 días por año (art. 50)','Si procede',veinte]];
-  const L=[],A=[],B=[];const top=Math.max(1,Math.min(40,Math.ceil(a)));for(let y=1;y<=top;y++){L.push(y);A.push(90*sdi+12*Math.min(sd,630.08)*y);B.push(20*sdi*y)}
+  const L=[],A=[],B=[];const top=Math.max(1,Math.min(40,Math.ceil(a)));for(let y=1;y<=top;y++){L.push(y);A.push(90*sdi+12*Math.min(sd,(new Date().getFullYear()>=2027?696.24:630.08))*y);B.push(20*sdi*y)}
   return{big:fm2(base),bigl:'Liquidación bruta estimada (sin 20 días por año)',
    stats:[['Con 20 días por año, si proceden',fm2(base+veinte)],['Salario diario',fm2(sd)],['Salario diario integrado',fm2(sdi)]],
    chart:{L,A,B,an:'3 meses + prima de antigüedad',bn:'20 días por año'},
    head:['Concepto','Cálculo','Importe'],rows,
-   note:'Salario integrado con las prestaciones mínimas de ley (aguinaldo de 15 días y prima vacacional del 25 %). Tope de la prima de antigüedad: doble del salario mínimo general de 2026 (630,08 al día; 881,74 en la Zona Libre de la Frontera Norte). No incluye salarios vencidos ni intereses de un juicio. Importes brutos.'}}}
+   note:'Salario integrado con las prestaciones mínimas de ley (aguinaldo de 15 días y prima vacacional del 25 %). Tope de la prima de antigüedad: doble del salario mínimo general (630,08 al día en 2026 y 696,24 en 2027). No incluye salarios vencidos ni intereses de un juicio. Importes brutos.'}}}

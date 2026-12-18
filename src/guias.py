@@ -40,6 +40,7 @@ GUIDES = [
 <p>En el mismo ejemplo (150.000 € al 3 % a 25 años), adelantar 3.000 € al año manteniendo la cuota liquida la hipoteca en unos 17 años en lugar de 25, y los intereses bajan de 63.395 € a unos 41.241 €. Antes de hacerlo, revisa si tu banco cobra comisión por amortización anticipada.</p>
 <h2>Lo que no incluye la cuota</h2>
 <p>A la cuota hay que sumar seguros (hogar y, a menudo, vida) si el banco los exige o bonifica el tipo, y en hipotecas variables la cuota cambia en cada revisión según el índice de referencia. Los gastos de compra (impuestos, notaría y registro) se pagan aparte, al firmar.</p>
+<p>Si más adelante adelantas dinero, la <a href="/amortizar-hipoteca/">calculadora para amortizar hipoteca</a> compara cuánto ahorras reduciendo cuota o plazo.</p>
 """},
  {
   "slug": "diferencia-tin-tae",
@@ -362,7 +363,7 @@ GUIDES = [
 <h2>Qué cambió respecto a 2025</h2>
 <p>Los límites de cada fila subieron porque la inflación acumulada desde la última actualización superó el 10 %, como pide el artículo 152 de la Ley del ISR; los porcentajes, del 1,92 % al 35 %, son los mismos. Con un mismo sueldo, la retención de 2026 es algo menor que la de 2025. El subsidio para el empleo pasó a ser el 15,02 % de la UMA mensual para sueldos de hasta 11.492,66 pesos.</p>
 <h2>Calcúlalo con tu sueldo</h2>
-<p>La <a href="/isr-mensual-mexico/">calculadora de ISR</a> hace estos pasos con la tarifa mensual, quincenal o semanal y te marca tu fila. Para ver también las cuotas del IMSS y lo que te llega a la cuenta, usa la <a href="/sueldo-neto-mexico/">calculadora de sueldo neto</a>; para el ajuste del año, la <a href="/impuesto-renta-anual-mexico/">calculadora de la declaración anual</a>, y para la parte exenta del aguinaldo, la <a href="/aguinaldo-mexico/">calculadora de aguinaldo</a>.</p>
+<p>La <a href="/isr-mensual-mexico/">calculadora de ISR</a> hace estos pasos con la tarifa mensual, quincenal o semanal y te marca tu fila. Para ver también las cuotas del IMSS y lo que te llega a la cuenta, usa la <a href="/sueldo-neto-mexico/">calculadora de sueldo neto</a>; para el ajuste del año, la <a href="/impuesto-renta-anual-mexico/">calculadora de la declaración anual</a>, y para la parte exenta del aguinaldo, la <a href="/aguinaldo-mexico/">calculadora de aguinaldo</a>. El <a href="/ptu-mexico/">reparto de utilidades</a> también tiene una parte exenta.</p>
 <p><small>Fuentes: SAT, Anexo 8 de la Resolución Miscelánea Fiscal para 2026 (DOF 28/12/2025); Decreto que modifica el diverso que otorga el subsidio para el empleo (DOF 31/12/2025). Revisado en diciembre de 2026.</small></p>
 """},
  {
@@ -390,9 +391,55 @@ GUIDES = [
 <li>SDI: 500 × 1,0521 = <b>526,03 pesos diarios</b>.</li>
 </ol>
 <h2>Límites del IMSS en 2026</h2>
-<p>El salario base de cotización no puede ser menor que el salario mínimo (315,04 pesos diarios en 2026 fuera de la zona libre de la frontera norte) ni mayor que 25 veces la UMA (artículo 28 de la Ley del Seguro Social). Con la UMA vigente desde el 1 de febrero de 2026, de 117,31 pesos diarios según el INEGI, el tope es de 2932,75 pesos diarios. El factor no cambia con el año: lo que cambia cada año son el salario mínimo (en enero) y la UMA (en febrero), y con ellos los límites.</p>
+<p>El salario base de cotización no puede ser menor que el salario mínimo (315,04 pesos diarios en 2026 fuera de la zona libre de la frontera norte, y 348,12 desde el 1 de enero de 2027) ni mayor que 25 veces la UMA (artículo 28 de la Ley del Seguro Social). Con la UMA vigente desde el 1 de febrero de 2026, de 117,31 pesos diarios según el INEGI, el tope es de 2932,75 pesos diarios. El factor no cambia con el año: lo que cambia cada año son el salario mínimo (en enero) y la UMA (en febrero), y con ellos los límites.</p>
 <h2>Calcúlalo con tu sueldo</h2>
-<p>La <a href="/salario-diario-integrado-mexico/">calculadora de salario diario integrado</a> hace la cuenta con tus días de aguinaldo, tu prima vacacional y otras prestaciones fijas, y aplica los límites del IMSS. El SDI también se usa para la <a href="/liquidacion-mexico/">liquidación por despido injustificado</a>; para el cálculo de tus días de descanso, usa la <a href="/vacaciones-mexico/">calculadora de vacaciones y prima vacacional</a>.</p>
+<p>La <a href="/salario-diario-integrado-mexico/">calculadora de salario diario integrado</a> hace la cuenta con tus días de aguinaldo, tu prima vacacional y otras prestaciones fijas, y aplica los límites del IMSS. El SDI también se usa para la <a href="/liquidacion-mexico/">liquidación por despido injustificado</a>; para el cálculo de tus días de descanso, usa la <a href="/vacaciones-mexico/">calculadora de vacaciones y prima vacacional</a>. También puedes calcular la <a href="/prima-antiguedad-mexico/">prima de antigüedad</a> y las <a href="/horas-extra-mexico/">horas extras</a>.</p>
 <p><small>Fuentes: Ley Federal del Trabajo, artículos 76, 80 y 87 (Cámara de Diputados); Ley del Seguro Social, artículos 27 y 28 (IMSS); INEGI, valor de la UMA 2026; CONASAMI, salarios mínimos 2026 (DOF). Revisado en diciembre de 2026.</small></p>
+"""},
+ {
+  "slug": "pensiones-2027",
+  "calc": "pension-jubilacion-espana",
+  "title": "Pensiones 2027: cuánto suben, máxima y mínimas (tabla)",
+  "desc": "Las pensiones de 2027 suben un 3,5 % y las mínimas entre un 8,8 % y un 14,2 %. Tabla con lo que cobrarás al mes, la pensión máxima y las cuantías mínimas.",
+  "h1": "Pensiones 2027: cuánto suben y cuánto vas a cobrar",
+  "intro": "Las pensiones contributivas suben un 3,5 % en 2027: una de 1.200 € pasa a 1.242 € al mes. La pensión máxima queda en 3.481 € al mes y las mínimas suben entre un 8,8 % y un 14,2 %. La subida se aplica desde el 1 de enero, sin que tengas que pedir nada.",
+  "body": """
+<h2>Tabla: cuánto cobrarás en 2027 según tu pensión actual</h2>
+<p>Pensión contributiva en euros brutos al mes, en 14 pagas, con la subida general del 3,5 %:</p>
+<div class="tblw"><table>
+<thead><tr><th>Pensión en 2026</th><th>Pensión en 2027</th><th>Más al mes</th><th>Más al año</th></tr></thead>
+<tbody>
+<tr><td>800,00</td><td>828,00</td><td>28,00</td><td>392,00</td></tr><tr><td>1.000,00</td><td>1.035,00</td><td>35,00</td><td>490,00</td></tr><tr><td>1.200,00</td><td>1.242,00</td><td>42,00</td><td>588,00</td></tr><tr><td>1.400,00</td><td>1.449,00</td><td>49,00</td><td>686,00</td></tr><tr><td>1.600,00</td><td>1.656,00</td><td>56,00</td><td>784,00</td></tr><tr><td>1.800,00</td><td>1.863,00</td><td>63,00</td><td>882,00</td></tr><tr><td>2.000,00</td><td>2.070,00</td><td>70,00</td><td>980,00</td></tr><tr><td>2.500,00</td><td>2.587,50</td><td>87,50</td><td>1.225,00</td></tr><tr><td>3.000,00</td><td>3.105,00</td><td>105,00</td><td>1.470,00</td></tr>
+</tbody></table></div>
+<p>Para otra cantidad, multiplica tu pensión por 1,035. Según el Ministerio, la pensión media de jubilación sube unos 774,50 € al año. La subida es bruta: si tu pensión paga IRPF, la retención también puede cambiar un poco.</p>
+<h2>Pensiones mínimas de 2027</h2>
+<p>Las mínimas suben más que el resto. En 14 pagas:</p>
+<div class="tblw"><table>
+<thead><tr><th>Pensión</th><th>Al mes (14 pagas)</th><th>Al año</th></tr></thead>
+<tbody>
+<tr><td>Jubilación, 65 años o más, sin cónyuge a cargo</td><td>1.019,00</td><td>14.266,00</td></tr><tr><td>Jubilación, 65 años o más, con cónyuge a cargo</td><td>1.434,90</td><td>20.088,60</td></tr><tr><td>Jubilación, menos de 65 años, sin cónyuge a cargo</td><td>953,40</td><td>13.347,60</td></tr><tr><td>Jubilación, menos de 65 años, con cónyuge a cargo</td><td>1.434,90</td><td>20.088,60</td></tr><tr><td>No contributiva de jubilación o invalidez</td><td>717,50</td><td>10.045,00</td></tr><tr><td>SOVI no concurrente</td><td>652,70</td><td>9.137,80</td></tr>
+</tbody></table></div>
+<p>La mínima de jubilación con 65 años o más y sin cónyuge a cargo era de 13.106,80 € al año en 2026: sube 1.159,20 €, 82,80 € más en cada paga. Con cónyuge a cargo pasa de 17.592,40 a 20.088,60 €, 178,30 € más por paga.</p>
+<h2>¿Quién cobra el complemento a mínimos?</h2>
+<p>Si tu pensión calculada no llega a la mínima, la Seguridad Social añade la diferencia, siempre que tus otros ingresos no pasen de un límite. En 2027 ese límite es de 9.773 € al año sin cónyuge a cargo y de 11.399 € con cónyuge a cargo. Por ejemplo, con una pensión propia de 850 € al mes, 65 años y sin cónyuge a cargo, el complemento sería de 169 € por paga hasta los 1.019 €.</p>
+<h2>Pensión máxima en 2027</h2>
+<p>El tope pasa de 3.359,60 a <b>3.481 € al mes</b>, 48.734 € al año en 14 pagas. Nadie cobra más de esa cifra en pensiones públicas, aunque por sus cotizaciones le saliera una cantidad mayor.</p>
+<h2>Otras cuantías que cambian</h2>
+<ul>
+<li>Ingreso Mínimo Vital y pensiones no contributivas: suben un 14,1 %.</li>
+<li>Complemento para reducir la brecha de género: 38,20 € al mes por cada hijo.</li>
+<li>Cotización al Mecanismo de Equidad Intergeneracional (MEI): sube al 1 %, un 0,83 % a cargo de la empresa y un 0,17 % del trabajador.</li>
+</ul>
+<h2>Si te jubilas en 2027</h2>
+<p>La subida del 3,5 % es para quien ya cobra una pensión. Si te jubilas el año que viene, cambian las reglas de cálculo: la edad ordinaria llega a los 67 años, o a los 65 si has cotizado al menos 38 años y 6 meses, y para cobrar el 100 % de la base reguladora hacen falta 37 años cotizados (en 2026 bastan 36 años y 6 meses). Con una base media de 2.200 € y 20 años cotizados, la pensión sería de 1.176,31 € al mes si te jubilas en 2026 y de 1.157,83 € en 2027. Puedes ver tu caso en la <a href="/pension-jubilacion-espana/">calculadora de pensión de jubilación</a>, que tiene los dos años.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Es definitiva la subida de las pensiones de 2027?</h3>
+<p>Está en vigor por el Real Decreto-ley 46/2026, publicado en el BOE el 16 de diciembre. Como todo decreto-ley, el Congreso tiene que convalidarlo en los 30 días hábiles siguientes a su publicación.</p>
+<h3>¿Tengo que hacer algún trámite?</h3>
+<p>No. La Seguridad Social aplica la subida de oficio y envía una carta con la cuantía nueva.</p>
+<h3>¿Sube también la paga extra?</h3>
+<p>Sí. Las 14 pagas suben igual, así que las de verano y Navidad de 2027 ya llevan la cantidad nueva.</p>
+<p>Si todavía trabajas, la <a href="/sueldo-neto-espana/">calculadora de sueldo neto</a> y la de <a href="/plan-pensiones-deduccion-espana/">planes de pensiones</a> te ayudan a planificar lo que te falta; si eres autónomo, tu base de cotización se elige al fijar la <a href="/cuota-autonomos-espana/">cuota de autónomos</a>.</p>
+<p><small>Fuentes: La Moncloa y Ministerio de Inclusión, Seguridad Social y Migraciones, revalorización de las pensiones en 2027 (17/12/2026); Real Decreto-ley 46/2026 (BOE 16/12/2026); Ley General de la Seguridad Social, artículos 205 y 210. Revisado en diciembre de 2026.</small></p>
 """},
 ]
