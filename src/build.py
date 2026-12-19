@@ -578,15 +578,30 @@ def sin_anuncios(page):
     return re.sub(r'\n?<script async src="https://pagead2\.googlesyndication\.com/[^"]*"[^>]*></script>', "", page)
 
 
-def guides_for(calc):
-    return [g for g in GUIDES if g["calc"] == calc]
+def pais_of(calc):
+    return EXTRAS.get(calc, {}).get("pais")
+
+
+def guides_for(calc, n=4):
+    """Guías para el bloque "Guías relacionadas": primero la de esta calculadora, luego las del mismo país
+    (o de calculadoras generales relacionadas), para que ninguna guía quede casi sin enlaces internos."""
+    pais = pais_of(calc)
+    rel = RELACIONADAS.get(calc, [])
+    exact = [g for g in GUIDES if g["calc"] == calc]
+    near = [g for g in GUIDES if g not in exact and (
+        (pais and pais_of(g["calc"]) == pais) or (not pais and g["calc"] in rel))]
+    return (exact + near)[:max(n, len(exact))]
 
 
 def render_guide(tpl, g):
     names = dict((i, n) for i, n, _ in calc_list(tpl))
     names.update({k: e["name"].split(" (")[0] for k, e in EXTRAS.items()})
     name = names.get(g["calc"], "la calculadora")
-    others = [o for o in GUIDES if o["slug"] != g["slug"]][:4]
+    pais = pais_of(g["calc"])
+    rest = [o for o in GUIDES if o["slug"] != g["slug"]]
+    cerca = [o for o in rest if (pais and pais_of(o["calc"]) == pais) or
+             (not pais and not pais_of(o["calc"]) and o["calc"] in RELACIONADAS.get(g["calc"], []) + [g["calc"]])]
+    others = (cerca + [o for o in rest if o not in cerca])[:5]
     body = (g["body"] +
             f'<div class="cta"><p><b>Haz tus propios números</b></p><p>Cambia los datos del ejemplo por los tuyos en la '
             f'<a href="/{g["calc"]}/">calculadora de {esc(name.lower())}</a>: gratis y sin registro.</p></div>'
@@ -646,7 +661,10 @@ def nav_html(tpl, key, root):
 # Las más buscadas (Google Ads Keyword Planner, búsquedas/mes): enlazadas desde todas las páginas.
 # La fábrica actualiza esta lista cuando mide volúmenes nuevos (FABRICA.md).
 TOP = ["sueldo-neto-espana", "plazo-fijo-argentina", "interes-compuesto", "prestamo", "letras-del-tesoro-espana",
-       "iva-espana", "prima-antiguedad-mexico", "finiquito-mexico", "iva-mexico", "cetes-mexico", "aguinaldo-mexico", "pension-jubilacion-espana"]
+       "iva-espana", "prima-antiguedad-mexico", "finiquito-mexico", "iva-mexico", "cetes-mexico", "aguinaldo-mexico", "pension-jubilacion-espana",
+       # 19/12/2026, Keyword Planner México: "calculadora isr" 22.200, "tabla isr 2026" 14.800, "calculadora prima vacacional" 5.400,
+       # "calculadora de sueldo neto" 3.600 al mes; ya salen en posiciones 4-12 y tenían pocos enlaces internos.
+       "isr-mensual-mexico", "guias/tabla-isr-2026", "vacaciones-mexico", "sueldo-neto-mexico"]
 
 
 # Calculadoras generales relacionadas para el bloque "Sigue calculando"
@@ -672,6 +690,7 @@ RELACIONADAS = {
 def top_html(tpl, root):
     names = {i: n for i, n, _ in calc_list(tpl)}
     names.update({k: e["name"] for k, e in EXTRAS.items()})
+    names.update({"guias/" + g["slug"]: g["h1"].split(":")[0] for g in GUIDES})
     return "".join(f'<a href="{root}{i}/">{esc(names[i])}</a>' for i in TOP if i in names)
 
 
@@ -710,7 +729,8 @@ def render(tpl, key, p, root):
         if otros:
             art += ("<h3>Esta calculadora en otros países</h3><ul>" +
                     "".join(f'<li><a href="{root}{e["id"]}/">{esc(e["h1"])}</a></li>' for e in otros) + "</ul>")
-        mas = [e for e in pais_calcs(ex["pais"]) if e["id"] != key][:6]
+        orden = {i: n for n, i in enumerate(TOP)}
+        mas = sorted([e for e in pais_calcs(ex["pais"]) if e["id"] != key], key=lambda e: orden.get(e["id"], 99))[:8]
         if mas:
             art += (f"<h3>Más calculadoras para {esc(PAISES[ex['pais']][0])}</h3><ul>" +
                     "".join(f'<li><a href="{root}{e["id"]}/">{esc(e["h1"])}</a></li>' for e in mas) + "</ul>")
