@@ -211,7 +211,7 @@ GUIDES = [
 <li><strong>Disciplina:</strong> alquilar solo gana si de verdad inviertes la diferencia.</li>
 </ul>
 <h2>Lo que no se mide en euros</h2>
-<p>Comprar da estabilidad y libertad para reformar; alquilar da flexibilidad para mudarte por trabajo o familia. Usa los números como una pieza más de la decisión.</p>
+<p>Comprar da estabilidad y libertad para reformar; alquilar da flexibilidad para mudarte por trabajo o familia. Usa los números como una pieza más de la decisión. Si ya tienes vivienda y piensas venderla en España, calcula antes la <a href="/plusvalia-municipal-espana/">plusvalía municipal</a> que cobra el ayuntamiento.</p>
 """},
  {
   "slug": "metodo-avalancha-bola-de-nieve-deudas",
@@ -280,7 +280,7 @@ GUIDES = [
 <h2>Retención: cuándo te la descuentan y cuándo no</h2>
 <p>En las cuentas y los depósitos el banco suele retener una parte de los intereses a cuenta del impuesto, que después se descuenta en la declaración. Las Letras del Tesoro son una excepción: el artículo 75.3 del Reglamento del IRPF las deja sin retención, así que cobras los intereses íntegros y pagas todo el impuesto en la declaración de la renta del año en que vencen o las vendes. Conviene apartar ese dinero para no llevarse una sorpresa en junio.</p>
 <h2>Cómo usarlo para comparar</h2>
-<p>Para comparar un depósito con una Letra del Tesoro o un fondo monetario, mira la rentabilidad neta: la TAE menos el impuesto de tu tramo. Con la <a href="/deposito/">calculadora de depósitos</a> ves los intereses brutos de cualquier plazo, y con esta tabla sabes qué parte se quedará Hacienda. Si lo que vendes son acciones o fondos, la <a href="/ganancia-patrimonial-espana/">calculadora de ganancia patrimonial</a> aplica estos tramos a tu venta con el método FIFO, y la <a href="/dividendos/">calculadora de dividendos</a> resta la retención a lo que cobras cada año.</p>
+<p>Para comparar un depósito con una Letra del Tesoro o un fondo monetario, mira la rentabilidad neta: la TAE menos el impuesto de tu tramo. Con la <a href="/deposito/">calculadora de depósitos</a> ves los intereses brutos de cualquier plazo, y con esta tabla sabes qué parte se quedará Hacienda. Si lo que vendes son acciones o fondos, la <a href="/ganancia-patrimonial-espana/">calculadora de ganancia patrimonial</a> aplica estos tramos a tu venta con el método FIFO, la <a href="/plusvalia-municipal-espana/">calculadora de plusvalía municipal</a> estima el impuesto del ayuntamiento si vendes un inmueble, y la <a href="/dividendos/">calculadora de dividendos</a> resta la retención a lo que cobras cada año.</p>
 <p><small>Fuentes: Agencia Tributaria, Manual práctico de Renta 2025 (gravamen estatal y autonómico de la base liquidable del ahorro, artículos 66.1 y 76 de la Ley 35/2006); Reglamento del IRPF, Real Decreto 439/2007, artículo 75.3. Revisado en diciembre de 2026.</small></p>
 """},
  {
@@ -363,7 +363,7 @@ GUIDES = [
 <h2>Qué cambió respecto a 2025</h2>
 <p>Los límites de cada fila subieron porque la inflación acumulada desde la última actualización superó el 10 %, como pide el artículo 152 de la Ley del ISR; los porcentajes, del 1,92 % al 35 %, son los mismos. Con un mismo sueldo, la retención de 2026 es algo menor que la de 2025. El subsidio para el empleo pasó a ser el 15,02 % de la UMA mensual para sueldos de hasta 11.492,66 pesos.</p>
 <h2>Calcúlalo con tu sueldo</h2>
-<p>La <a href="/isr-mensual-mexico/">calculadora de ISR</a> hace estos pasos con la tarifa mensual, quincenal o semanal y te marca tu fila. Para ver también las cuotas del IMSS y lo que te llega a la cuenta, usa la <a href="/sueldo-neto-mexico/">calculadora de sueldo neto</a>; para el ajuste del año, la <a href="/impuesto-renta-anual-mexico/">calculadora de la declaración anual</a>, y para la parte exenta del aguinaldo, la <a href="/aguinaldo-mexico/">calculadora de aguinaldo</a>. El <a href="/ptu-mexico/">reparto de utilidades</a> también tiene una parte exenta.</p>
+<p>La <a href="/isr-mensual-mexico/">calculadora de ISR</a> hace estos pasos con la tarifa mensual, quincenal o semanal y te marca tu fila. Para ver también las cuotas del IMSS y lo que te llega a la cuenta, usa la <a href="/sueldo-neto-mexico/">calculadora de sueldo neto</a>; para el ajuste del año, la <a href="/impuesto-renta-anual-mexico/">calculadora de la declaración anual</a>, y para la parte exenta del aguinaldo, la <a href="/aguinaldo-mexico/">calculadora de aguinaldo</a>. El <a href="/ptu-mexico/">reparto de utilidades</a> y la <a href="/prima-dominical-mexico/">prima dominical</a> también tienen una parte exenta. Si facturas por tu cuenta, usa la <a href="/honorarios-mexico/">calculadora de honorarios</a>.</p>
 <p><small>Fuentes: SAT, Anexo 8 de la Resolución Miscelánea Fiscal para 2026 (DOF 28/12/2025); Decreto que modifica el diverso que otorga el subsidio para el empleo (DOF 31/12/2025). Revisado en diciembre de 2026.</small></p>
 """},
  {
@@ -393,7 +393,7 @@ GUIDES = [
 <h2>Límites del IMSS en 2026</h2>
 <p>El salario base de cotización no puede ser menor que el salario mínimo (315,04 pesos diarios en 2026 fuera de la zona libre de la frontera norte, y 348,12 desde el 1 de enero de 2027) ni mayor que 25 veces la UMA (artículo 28 de la Ley del Seguro Social). Con la UMA vigente desde el 1 de febrero de 2026, de 117,31 pesos diarios según el INEGI, el tope es de 2932,75 pesos diarios. El factor no cambia con el año: lo que cambia cada año son el salario mínimo (en enero) y la UMA (en febrero), y con ellos los límites.</p>
 <h2>Calcúlalo con tu sueldo</h2>
-<p>La <a href="/salario-diario-integrado-mexico/">calculadora de salario diario integrado</a> hace la cuenta con tus días de aguinaldo, tu prima vacacional y otras prestaciones fijas, y aplica los límites del IMSS. El SDI también se usa para la <a href="/liquidacion-mexico/">liquidación por despido injustificado</a>; para el cálculo de tus días de descanso, usa la <a href="/vacaciones-mexico/">calculadora de vacaciones y prima vacacional</a>. También puedes calcular la <a href="/prima-antiguedad-mexico/">prima de antigüedad</a> y las <a href="/horas-extra-mexico/">horas extras</a>.</p>
+<p>La <a href="/salario-diario-integrado-mexico/">calculadora de salario diario integrado</a> hace la cuenta con tus días de aguinaldo, tu prima vacacional y otras prestaciones fijas, y aplica los límites del IMSS. El SDI también se usa para la <a href="/liquidacion-mexico/">liquidación por despido injustificado</a>; para el cálculo de tus días de descanso, usa la <a href="/vacaciones-mexico/">calculadora de vacaciones y prima vacacional</a>. También puedes calcular la <a href="/prima-antiguedad-mexico/">prima de antigüedad</a> y las <a href="/horas-extra-mexico/">horas extras</a>. Las cifras nuevas del mínimo están en la guía del <a href="/guias/salario-minimo-2027-mexico/">salario mínimo 2027</a>.</p>
 <p><small>Fuentes: Ley Federal del Trabajo, artículos 76, 80 y 87 (Cámara de Diputados); Ley del Seguro Social, artículos 27 y 28 (IMSS); INEGI, valor de la UMA 2026; CONASAMI, salarios mínimos 2026 (DOF). Revisado en diciembre de 2026.</small></p>
 """},
  {
@@ -441,5 +441,47 @@ GUIDES = [
 <p>Sí. Las 14 pagas suben igual, así que las de verano y Navidad de 2027 ya llevan la cantidad nueva.</p>
 <p>Si todavía trabajas, la <a href="/sueldo-neto-espana/">calculadora de sueldo neto</a> y la de <a href="/plan-pensiones-deduccion-espana/">planes de pensiones</a> te ayudan a planificar lo que te falta; si eres autónomo, tu base de cotización se elige al fijar la <a href="/cuota-autonomos-espana/">cuota de autónomos</a>.</p>
 <p><small>Fuentes: La Moncloa y Ministerio de Inclusión, Seguridad Social y Migraciones, revalorización de las pensiones en 2027 (17/12/2026); Real Decreto-ley 46/2026 (BOE 16/12/2026); Ley General de la Seguridad Social, artículos 205 y 210. Revisado en diciembre de 2026.</small></p>
+"""},
+ {
+  "slug": "salario-minimo-2027-mexico",
+  "calc": "sueldo-neto-mexico",
+  "title": "Salario mínimo 2027 en México: por día, semana, quincena y mes",
+  "desc": "El salario mínimo 2027 en México es de 348,12 pesos diarios y 462,91 en la frontera norte. Tabla por hora, semana, quincena y mes, y cómo cambia tu aguinaldo.",
+  "h1": "Salario mínimo 2027 en México: cuánto es por día, semana, quincena y mes",
+  "intro": "El salario mínimo 2027 en México es de 348,12 pesos diarios, unos 10.588 pesos al mes, desde el 1 de enero. En la Zona Libre de la Frontera Norte es de 462,91 pesos diarios. Sube un 10,5 % y un 5 % sobre 2026.",
+  "body": """
+<h2>Tabla del salario mínimo 2027</h2>
+<p>Cantidades en pesos. La columna de la derecha es lo que aumenta la zona general frente a 2026, cuando el mínimo es de 315,04 pesos diarios:</p>
+<div class="tblw"><table>
+<thead><tr><th>Periodo</th><th>Zona general</th><th>Frontera norte</th><th>Aumento, zona general</th></tr></thead>
+<tbody>
+<tr><td>Por hora (jornada de 8 horas)</td><td>43,52</td><td>57,86</td><td>4,13</td></tr><tr><td>Por día</td><td>348,12</td><td>462,91</td><td>33,08</td></tr><tr><td>Por semana (7 días)</td><td>2.436,84</td><td>3.240,37</td><td>231,56</td></tr><tr><td>Por catorcena (14 días)</td><td>4.873,68</td><td>6.480,74</td><td>463,12</td></tr><tr><td>Por quincena (15 días)</td><td>5.221,80</td><td>6.943,65</td><td>496,20</td></tr><tr><td>Por mes de 30 días</td><td>10.443,60</td><td>13.887,30</td><td>992,40</td></tr><tr><td>Promedio mensual (365 ÷ 12)</td><td>10.588,65</td><td>14.080,18</td><td>1.006,18</td></tr><tr><td>Por año (365 días)</td><td>127.063,80</td><td>168.962,15</td><td>12.074,20</td></tr>
+</tbody></table></div>
+<h2>¿Por qué unos dicen 10.443 y otros 10.588 pesos al mes?</h2>
+<p>Las dos cifras salen del mismo salario diario. Si se multiplica por 30 días dan 10.443,60 pesos, que es como se hace en la mayoría de las nóminas mensuales y en los cálculos de prestaciones. Si se reparten los 365 días del año en 12 meses, dan 10.588,65, el promedio que usa la CONASAMI en sus comunicados. Lo que la ley protege es el salario por día: nadie puede ganar menos de 348,12 pesos por jornada.</p>
+<h2>¿Cuándo empieza a pagarse?</h2>
+<p>El 1 de enero de 2027. La quincena o semana que incluya días de diciembre y de enero se paga con los dos valores: 315,04 pesos por cada día de 2026 y 348,12 por cada día de 2027. No tienes que pedirlo ni firmar nada. El anuncio y la tabla son de la Presidencia y de la CONASAMI; a 19 de diciembre no hemos localizado todavía la resolución en el Diario Oficial de la Federación, y añadiremos el enlace cuando esté.</p>
+<h2>Qué prestaciones suben con el mínimo</h2>
+<p>Para quien gana el salario mínimo, todo lo que se calcula con el salario diario sube en la misma proporción:</p>
+<div class="tblw"><table>
+<thead><tr><th>Prestación mínima</th><th>Zona general</th><th>Frontera norte</th></tr></thead>
+<tbody>
+<tr><td><a href="/aguinaldo-mexico/">Aguinaldo</a> de 15 días por un año completo</td><td>5.221,80</td><td>6.943,65</td></tr><tr><td>12 días de <a href="/vacaciones-mexico/">vacaciones</a> del primer año</td><td>4.177,44</td><td>5.554,92</td></tr><tr><td>Prima vacacional del 25 % de esos 12 días</td><td>1.044,36</td><td>1.388,73</td></tr><tr><td><a href="/prima-dominical-mexico/">Prima dominical</a> por domingo trabajado</td><td>87,03</td><td>115,73</td></tr><tr><td>Una <a href="/horas-extra-mexico/">hora extra</a> doble</td><td>87,03</td><td>115,73</td></tr><tr><td>Tope diario para la <a href="/prima-antiguedad-mexico/">prima de antigüedad</a> (2 salarios mínimos)</td><td>696,24</td><td>925,82</td></tr>
+</tbody></table></div>
+<p>El tope de la prima de antigüedad afecta también a quien gana más: si tu salario diario supera los 696,24 pesos, la prima se calcula con esa cifra desde enero.</p>
+<h2>Ejemplo: cuánto cobrarás por quincena</h2>
+<p>Ana gana el mínimo en la zona general. En diciembre cobra 4.725,60 pesos por quincena (315,04 × 15). Desde la primera quincena de enero serán 5.221,80 pesos (348,12 × 15): 496,20 más. Si además trabaja dos domingos, suma 174,06 pesos de prima dominical.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>¿El salario mínimo 2027 paga ISR?</h3>
+<p>No. A quien solo gana el salario mínimo no se le retiene ISR, y su cuota del IMSS la cubre el patrón. Si cobras más que el mínimo, calcula lo que te queda con la <a href="/sueldo-neto-mexico/">calculadora de sueldo neto</a>.</p>
+<h3>¿Me tienen que subir el sueldo si gano más que el mínimo?</h3>
+<p>La ley solo obliga a que nadie quede por debajo del mínimo nuevo. Si ganas, por ejemplo, 10.200 pesos por un mes de 30 días, tu sueldo quedaría por debajo de los 10.443,60 y te lo deben subir al menos hasta esa cantidad. Si ya ganas más, el aumento depende de tu contrato o de la empresa.</p>
+<h3>¿Cambia el salario mínimo de los oficios?</h3>
+<p>Sí. La CONASAMI fija además salarios mínimos profesionales para una lista de oficios, como albañilería, cocina o manejo de camiones, que son iguales o mayores que el general. Revisa el tuyo en su tabla.</p>
+<h3>¿Qué municipios cobran el salario mínimo de la frontera norte?</h3>
+<p>Según la resolución de 2026, los de la Zona Libre de la Frontera Norte: siete de Baja California (entre ellos Tijuana, Mexicali y Ensenada), once de Sonora (como Nogales y San Luis Río Colorado), ocho de Chihuahua (como Juárez y Ojinaga), ocho de Coahuila (como Piedras Negras y Acuña), Anáhuac en Nuevo León y diez de Tamaulipas (como Nuevo Laredo, Reynosa y Matamoros). Cuenta el lugar donde trabajas.</p>
+<h3>¿Las multas y los créditos suben igual?</h3>
+<p>No. Las multas, los topes del IMSS y muchas exenciones de impuestos se miden en UMA, no en salarios mínimos. La UMA de 2027 la publica el INEGI en enero y entra en vigor el 1 de febrero.</p>
+<p><small>Fuentes: <a href="https://www.gob.mx/presidencia/prensa/salario-minimo-acumula-alza-historica-de-173-en-terminos-reales-en-2027-sera-de-348-12-pesos-el-general-y-462-91-en-frontera-presidenta" rel="noopener">Presidencia de la República, salario mínimo 2027</a>; <a href="https://www.gob.mx/cms/uploads/attachment/file/1119691/Tabla_de_Salarios_Mi_nimos_2027.pdf" rel="noopener">CONASAMI, tabla de salarios mínimos vigentes a partir del 1 de enero de 2027</a>; CONASAMI, salarios mínimos 2026 (DOF 09/12/2025); Ley Federal del Trabajo, artículos 67, 71, 76, 80, 87, 162 y 486. Revisado en diciembre de 2026.</small></p>
 """},
 ]

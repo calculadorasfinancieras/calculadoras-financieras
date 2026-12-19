@@ -1,5 +1,5 @@
 {
- "actualizada": "2026-12-18",
+ "actualizada": "2026-12-19",
  "cola": [
   {
    "id": "iva-espana",
@@ -813,10 +813,11 @@
    "tema": "Plusvalía municipal (método real y objetivo)",
    "prioridad": 107,
    "motivo": "Keyword Planner ES: \"calculadora plusvalia municipal\" 1900/mes; necesita los coeficientes máximos vigentes del BOE",
-   "estado": "pendiente",
-   "nota": "",
+   "estado": "hecha",
+   "nota": "Coeficientes del RDL 29/2026 (BOE-A-2026-20823, art. 10), vigentes desde el 1/12/2026. Revisar si un decreto de fin de año los cambia",
    "busqueda": "calculadora plusvalia municipal",
-   "busquedas_mes": 1900
+   "busquedas_mes": 1900,
+   "fecha": "2026-12-19"
   },
   {
    "id": "vacaciones-espana",
@@ -824,10 +825,11 @@
    "tema": "Vacaciones que corresponden y no disfrutadas",
    "prioridad": 97,
    "motivo": "Keyword Planner ES: \"calculadora vacaciones\" 1900/mes",
-   "estado": "pendiente",
-   "nota": "",
+   "estado": "hecha",
+   "nota": "Distinta de finiquito-espana: días generados, laborables y pendientes",
    "busqueda": "calculadora vacaciones",
-   "busquedas_mes": 1900
+   "busquedas_mes": 1900,
+   "fecha": "2026-12-19"
   },
   {
    "id": "salario-minimo-2027-mexico",
@@ -835,10 +837,124 @@
    "tema": "Guía: salario mínimo 2027 por día, semana, quincena y mes",
    "prioridad": 106,
    "motivo": "Keyword Planner MX: \"salario minimo 2027\" 3600/mes y \"salario minimo mensual\" 6600; pico en enero",
-   "estado": "pendiente",
-   "nota": "Guía, no calculadora. 348,12 general y 462,91 frontera (Presidencia); falta la resolución en el DOF",
+   "estado": "hecha",
+   "nota": "Guía /guias/salario-minimo-2027-mexico/. PENDIENTE: añadir el enlace a la resolución del DOF cuando se publique",
    "busqueda": "salario minimo 2027",
-   "busquedas_mes": 3600
+   "busquedas_mes": 3600,
+   "fecha": "2026-12-19"
+  },
+  {
+   "id": "prima-dominical-mexico",
+   "pais": "mx",
+   "tema": "Prima dominical",
+   "prioridad": 110,
+   "motivo": "Keyword Planner MX: \"prima dominical\" 12100/mes, poca competencia de pago",
+   "estado": "hecha",
+   "fecha": "2026-12-19",
+   "busqueda": "prima dominical",
+   "busquedas_mes": 12100,
+   "nota": "\"como calcular la prima dominical\" 1300/mes"
+  },
+  {
+   "id": "honorarios-mexico",
+   "pais": "mx",
+   "tema": "Honorarios: IVA, retenciones y neto",
+   "prioridad": 105,
+   "motivo": "Keyword Planner MX: \"calculadora de honorarios\" 1000/mes",
+   "estado": "hecha",
+   "fecha": "2026-12-19",
+   "busqueda": "calculadora de honorarios",
+   "busquedas_mes": 1000,
+   "nota": "\"honorarios\" 8100, \"calculadora de retenciones\" 1600"
+  },
+  {
+   "id": "descuentos",
+   "pais": "",
+   "tema": "Descuentos y rebajas (general)",
+   "prioridad": 108,
+   "motivo": "Keyword Planner ES y MX; temporada de rebajas de enero",
+   "estado": "hecha",
+   "fecha": "2026-12-19",
+   "busqueda": "calculadora de descuentos",
+   "busquedas_mes": 7300,
+   "nota": "General; ES 1900 + MX 5400; \"calcular descuento\" 5400 + 2900"
+  },
+  {
+   "id": "porcentajes",
+   "pais": "",
+   "tema": "Calculadora de porcentajes (general)",
+   "prioridad": 109,
+   "motivo": "Keyword Planner: 33100/mes en ES y 14800 en MX; competencia alta, apuntar a variantes de dinero (subida de sueldo, propina, variación)",
+   "estado": "pendiente",
+   "nota": "",
+   "busqueda": "calculadora porcentajes",
+   "busquedas_mes": 47900
+  },
+  {
+   "id": "actualizar-alquiler-espana",
+   "pais": "es",
+   "tema": "Actualizar el alquiler con el IPC o el IRAV",
+   "prioridad": 103,
+   "motivo": "Keyword Planner ES: 1600/mes",
+   "estado": "pendiente",
+   "nota": "Índice mensual del INE: pedirlo como dato y enlazar a la fuente",
+   "busqueda": "actualizar alquiler ipc",
+   "busquedas_mes": 1600
+  },
+  {
+   "id": "intereses-de-demora-espana",
+   "pais": "es",
+   "tema": "Intereses de demora e interés legal del dinero",
+   "prioridad": 101,
+   "motivo": "Keyword Planner ES: 880/mes",
+   "estado": "pendiente",
+   "nota": "",
+   "busqueda": "calculadora intereses de demora",
+   "busquedas_mes": 880
+  },
+  {
+   "id": "modalidad-40-mexico",
+   "pais": "mx",
+   "tema": "Modalidad 40 del IMSS: cuota mensual",
+   "prioridad": 99,
+   "motivo": "Keyword Planner MX: 1000/mes; pensión +10",
+   "estado": "pendiente",
+   "nota": "Cuota de 2027 y UMA nueva en febrero",
+   "busqueda": "calculadora modalidad 40",
+   "busquedas_mes": 1000
+  },
+  {
+   "id": "embargo-nomina-espana",
+   "pais": "es",
+   "tema": "Embargo de nómina: parte inembargable",
+   "prioridad": 95,
+   "motivo": "Keyword Planner ES: 480/mes",
+   "estado": "pendiente",
+   "nota": "Depende del SMI; esperar al de 2027",
+   "busqueda": "calculadora embargo nomina",
+   "busquedas_mes": 480
+  },
+  {
+   "id": "credito-hipotecario-mexico",
+   "pais": "mx",
+   "tema": "Crédito hipotecario (pago mensual y CAT)",
+   "prioridad": 100,
+   "motivo": "Keyword Planner MX: 6600/mes; hipoteca +10",
+   "estado": "pendiente",
+   "nota": "Que no repita /prestamo/: CAT, seguros y enganche",
+   "busqueda": "simulador credito hipotecario",
+   "busquedas_mes": 6600
+  },
+  {
+   "id": "ipc-espana",
+   "pais": "es",
+   "tema": "Actualizar una cantidad con el IPC del INE",
+   "prioridad": 94,
+   "motivo": "Keyword Planner ES: 12100/mes",
+   "estado": "pendiente",
+   "nota": "Necesita la serie del IPC del INE; cambia cada mes",
+   "busqueda": "calculadora ipc",
+   "busquedas_mes": 12100
   }
  ]
 }
