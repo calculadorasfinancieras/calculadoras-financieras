@@ -272,7 +272,7 @@ const C=[
 {id:'inflacion',name:'Inflación',desc:'Cómo pierde valor tu dinero con el paso del tiempo si no lo inviertes.',
  f:[['x','Cantidad',1000,'$'],['pi','Inflación anual',3,'%'],['n','Plazo',20,'años']],
  run(v){const n=yrs(v.n),k=1+v.pi/100,rows=[];for(let y=1;y<=n;y++){const r=v.x/k**y;rows.push([y,r,v.x-r,v.x*k**y])}const [,real,,cost]=rows.at(-1);
-  return{big:fm(real),bigl:`Lo que podrás comprar con ${fm(v.x)} dentro de ${n} años`,
+  return{big:fm(real),bigl:`Lo que podrás comprar con ${fm(v.x)} dentro de ${n===1?'1 año':`${n} años`}`,
    stats:[['Pérdida de poder adquisitivo',pc(1-real/v.x,1)],['Para comprar lo mismo necesitarás',fm(cost)],['Rentabilidad mínima para no perder',`${String(v.pi).replace(".",",")} %`]],
    chart:rowsChart(rows,'Valor real','Pérdida'),head:['Año','Valor real','Pérdida','Coste equivalente'],rows,
    note:`Con una inflación del ${String(v.pi).replace(".",",")} % los precios se duplican en unos ${(72/Math.max(.1,v.pi)).toFixed(0)} años (regla del 72).`}}},
@@ -341,6 +341,13 @@ const C=[
    stats:[['Dividendo bruto el primer año',fm2(d1)],[`Dividendo neto en el año ${N}`,fm2(Dn)],['Al mes, ese año',fm2(Dn/12)],['Rentabilidad sobre lo aportado (yield on cost)',pc(ap>0?D/ap:0)],['Dividendos netos cobrados y reinvertidos',fm2(acc)],['Retenciones en total',fm2(accB-acc)],['Valor final de la cartera',fm2(V)]],
    chart:{L,A,B,an:'Dinero aportado',bn:'Ganancia (precio y dividendos)'},head:['Año','Aportado','Dividendo bruto','Dividendo neto','Valor de la cartera'],rows,
    note:'Rentabilidad por dividendo = dividendo anual por acción / precio. Cada año el dividendo por acción crece al ritmo indicado, el dividendo neto se reinvierte en más acciones al precio de final de año y la aportación se hace al principio de cada año desde el segundo. Las empresas pueden recortar o suprimir el dividendo: los resultados son una simulación, no una previsión.'}}},
+{id:'descuentos',name:'Descuentos y rebajas',desc:'Precio final con uno o dos descuentos seguidos, cuánto ahorras y cuál es el descuento real.',
+ f:[['p','Precio original',80,'$','El de la etiqueta antes de la rebaja, por unidad.'],['a','Descuento',20,'%'],['b','Segundo descuento',10,'%','Opcional: un cupón o un «10 % adicional». Se aplica sobre el precio ya rebajado.'],['u','Unidades',1,'','Cuántas compras iguales.'],['i','Impuesto que se añade al pagar',0,'%','Déjalo en 0 si el precio ya lleva el IVA. Úsalo si te lo suman en caja.'],['r','Precio rebajado de la etiqueta',0,'$','Opcional: si solo ves los dos precios, te dice qué porcentaje han bajado.']],
+ run(v){const cl=x=>Math.min(100,Math.max(0,x))/100,p=Math.max(0,v.p),a=cl(v.a),b=cl(v.b),u=Math.max(1,Math.round(v.u)||1),k=1+Math.max(0,v.i)/100,f=(1-a)*(1-b),o=p*u*k,t=o*f;
+  const L=[],A=[],B=[],rows=[];for(const d of [5,10,15,20,25,30,40,50,60,70]){const x=o*(1-d/100);L.push(`${d} %`);A.push(x);B.push(o-x);rows.push([`${d} %`,fm2(x),fm2(o-x),fm2(x*(1-b))])}
+  const st=[['Te ahorras',fm2(o-t)],['Descuento real total',pc(1-f)],['Precio tras el primer descuento',fm2(o*(1-a))],['Precio sin descuento',fm2(o)]];if(u>1)st.push(['Precio por unidad',fm2(t/u)]);if(v.r>0&&p>0&&v.r<=p)st.push(['Descuento de la etiqueta',pc(1-v.r/p)]);
+  return{big:fm2(t),bigl:'Precio final con descuento',stats:st,chart:{L,A,B,an:'Pagas',bn:'Ahorras'},head:['Descuento','Pagas','Ahorras','Con el segundo descuento'],rows,
+   note:'Precio final = precio × (1 − descuento 1) × (1 − descuento 2). Dos descuentos seguidos no se suman: un 20 % y un 10 % son un 28 %, no un 30 %.'}}},
 {id:'deudas',name:'Salir de deudas',desc:'Plan para pagar tarjetas y préstamos con el método avalancha: primero la deuda más cara.',
  f:[['s1','Deuda 1: saldo',3000,'$'],['r1','Deuda 1: interés anual',22,'%'],['c1','Deuda 1: pago mínimo',90,'$'],['s2','Deuda 2: saldo',8000,'$'],['r2','Deuda 2: interés anual',9,'%'],['c2','Deuda 2: pago mínimo',180,'$'],['s3','Deuda 3: saldo',1500,'$'],['r3','Deuda 3: interés anual',26,'%'],['c3','Deuda 3: pago mínimo',50,'$'],['x','Pago extra mensual',150,'$']],
  run(v){const sim=extra=>{const d=[1,2,3].map(j=>({s:Math.max(0,v['s'+j]),r:v['r'+j]/1200,c:Math.max(0,v['c'+j])})).filter(o=>o.s>0);
@@ -350,7 +357,7 @@ const C=[
     for(const o of [...d].sort((a,b)=>b.r-a.r)){const p=Math.min(o.s,pay);o.s-=p;pay-=p;yc+=p}
     if(m%12===0||!d.some(o=>o.s>.005)){rows.push([Math.ceil(m/12),yc-yi,yi,d.reduce((a,o)=>a+o.s,0)]);yi=0;yc=0}}
    return{m,ti,rows,ok:!d.some(o=>o.s>.005)}};
-  const A=sim(v.x),B=sim(0),fmt=m=>m>=600?'más de 50 años':m<12?`${m} meses`:`${Math.floor(m/12)} años y ${m%12} meses`;
+  const A=sim(v.x),B=sim(0),fmt=m=>{const a=Math.floor(m/12),b=m%12,M=b===1?'1 mes':`${b} meses`,Y=a===1?'1 año':`${a} años`;return m>=600?'más de 50 años':!a?M:b?`${Y} y ${M}`:Y};
   return{big:A.ok?fmt(A.m):'No se paga',bigl:'Hasta quedar libre de deudas',
    stats:[['Intereses que pagarás',fm(A.ti)],['Solo con los pagos mínimos',B.ok?fmt(B.m):'nunca'],['Te ahorras en intereses',B.ok?fm(B.ti-A.ti):'—']],
    chart:{L:A.rows.map(r=>r[0]),A:A.rows.map(r=>Math.max(0,r[1])),B:A.rows.map(r=>r[2]),an:'Capital',bn:'Intereses'},head:['Año','Capital pagado','Intereses','Deuda pendiente'],rows:A.rows,
