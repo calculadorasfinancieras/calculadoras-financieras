@@ -74,6 +74,7 @@ Cuentas: GA4 `569398550`, Search Console `sc-domain:calculadorasdefinanzas.com`,
 | Uso de cada calculadora | GAWA, filtro `eventName == calculator_use` | `pagePath,eventCount` | last_28_days |
 | Visitas por página y país | GAWA | `pagePath,country,screenPageViews` | last_28_days |
 | Ingresos | ADM | `date,earnings_eur,page_views,page_views_rpm` | last_28_days |
+| Visitas desde Bing (desde el 19/12/2026) | BW, cuenta `https://calculadorasdefinanzas.com/`, report_type `RankAndTrafficStats` | `date,impressions,clicks` | last_7_days_inc |
 
 `data_query` devuelve `data.data` como tabla (fila 0 = nombres); se mapea con `requested_field_ids`. Si `status` no es `completed`, `get_async_query_results`. Si aún no hay datos (web nueva), se sigue con la cola tal cual.
 
