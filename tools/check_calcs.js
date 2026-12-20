@@ -92,7 +92,7 @@ for (const id of mids) {
 // Fuentes del gobierno de cada país: cada calculadora por país cita al menos una fuente y todas
 // son webs oficiales (dominios .gob/.gov, boletines oficiales, agencias tributarias, seguridad social,
 // bancos centrales y supervisores). Una fuente no oficial bloquea la publicación.
-const OFICIAL = /(^|\.)(gob|gov)(\.[a-z]{2})?$|(^|\.)(boe\.es|seg-social\.es|cnmv\.es|bde\.es|tesoro\.es|sii\.cl|spensiones\.cl|bcentral\.cl|cmfchile\.cl|elperuano\.pe|inegi\.org\.mx|banxico\.org\.mx|condusef\.gob\.mx|irs\.gov|ssa\.gov|banrep\.gov\.co|bcrp\.gob\.pe)$/;
+const OFICIAL = /(^|\.)(gob|gov)(\.[a-z]{2})?$|(^|\.)(boe\.es|ine\.es|seg-social\.es|cnmv\.es|bde\.es|tesoro\.es|sii\.cl|spensiones\.cl|bcentral\.cl|cmfchile\.cl|elperuano\.pe|inegi\.org\.mx|banxico\.org\.mx|condusef\.gob\.mx|irs\.gov|ssa\.gov|banrep\.gov\.co|bcrp\.gob\.pe)$/;
 for (const id of mids) {
   const f = metas[id].fuentes || [];
   if (!f.length) { errors.push(`${id}: faltan las fuentes oficiales del gobierno del país en PAGE`); continue; }

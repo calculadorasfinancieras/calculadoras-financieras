@@ -428,6 +428,101 @@ PAGES = {
    ("¿El descuento se aplica antes o después del IVA?", "El precio final es el mismo: 100 € con un 10 % de descuento y un 21 % de IVA dan 108,90 € en los dos órdenes. En una factura, el descuento se resta de la base y el IVA se calcula sobre lo que queda."),
    ("¿Es mejor un 3x2 o un 30 % de descuento?", "Si vas a llevarte tres unidades, el 3x2, que equivale a un 33,33 %. Para una o dos, el 30 %."),
   ]},
+ "porcentajes": {
+  "title": "Calculadora de porcentajes: calcular, sumar, restar y comparar",
+  "desc": "Calculadora de porcentajes gratis: cuánto es un % de una cantidad, cómo sumarlo o restarlo, cuánto ha subido un precio y cuál era el valor original.",
+  "h1": "Calculadora de porcentajes",
+  "intro": "Para calcular un porcentaje, multiplica la cantidad por el porcentaje y divide entre 100: el 15 % de 200 es 200 × 15 ÷ 100 = 30. Esta calculadora de porcentajes hace a la vez las seis cuentas habituales: el tanto por ciento, sumarlo, restarlo, comparar dos cifras, saber qué parte es una de otra y volver al valor original.",
+  "art": [
+   ("¿Cómo se calcula el porcentaje de una cantidad?",
+    "Multiplica y divide entre 100, o mueve la coma dos lugares y multiplica: el 21 % es 0,21. Para hacerlo de cabeza, empieza por el 10 %, que es quitar un cero. Si el 10 % de 340 es 34, el 5 % es la mitad, 17, y el 15 %, la suma: 51. Otro atajo: el 8 % de 50 es igual que el 50 % de 8, o sea, 4."),
+   ("Sumar o restar un porcentaje",
+    "Sumar un 15 % es multiplicar por 1,15; restarlo, por 0,85. Con 200 salen 230 y 170. Para una subida de sueldo del 3,5 % sobre 1800 €, multiplica por 1,035: 1863 €, 63 € más al mes."),
+   ("Cuánto ha subido o bajado algo",
+    "Resta la cifra inicial a la final, divide entre la inicial y multiplica por 100. De 1500 a 1620 hay 120 de diferencia, y 120 ÷ 1500 es un 8 %. Siempre se divide entre el valor de partida: por eso pasar de 1620 a 1500 no es bajar un 8 %, sino un 7,41 %."),
+   ("Volver a la cifra original",
+    "Si un precio de 121 € ya lleva un 21 % sumado, antes era 121 ÷ 1,21 = 100 €. Restar el 21 % a 121 da 95,59 €, que es un error muy común al quitar impuestos. Si lo que tienes es un precio rebajado, divide entre lo que pagaste en tanto por uno: 45 € tras un 25 % de descuento son 45 ÷ 0,75 = 60 €."),
+   ("Puntos porcentuales y porcentajes no son lo mismo",
+    "Si una hipoteca pasa del 2 % al 3 %, el tipo sube un punto porcentual, pero los intereses suben un 50 %. Las noticias mezclan los dos a menudo. Pon 2 como valor inicial y 3 como valor final y verás la diferencia."),
+   ("Subidas y bajadas seguidas",
+    "Los porcentajes encadenados se multiplican. Dos subidas del 10 % son un 21 %, no un 20 %. Y si algo sube un 20 % y luego baja un 20 %, terminas con un 4 % menos: 100, 120 y 96. Después de perder un 50 % hace falta ganar un 100 % para recuperarlo."),
+   ("Ejemplo práctico",
+    "El alquiler de una oficina cuesta 1500 € y te proponen 1620 €. Escribe 1500 como valor inicial y 1620 como valor final: sube un 8 %. Si tu límite es un 3 %, pon 3 como porcentaje y 1500 como cantidad: son 45 €, y el alquiler quedaría en 1545 €."),
+  ],
+  "faq": [
+   ("¿Cuánto es el 20 % de 50?",
+    "10. Si lo sumas tienes 60, y si lo restas, 40."),
+   ("¿Cuánto es el 30 % de 1000?",
+    "300. Con ese 30 % sumado son 1300; restado, 700."),
+   ("¿Cómo saco el porcentaje entre dos números?",
+    "Divide la parte entre el total y multiplica por 100: 45 de 60 son 45 ÷ 60 × 100 = 75 %."),
+   ("¿Cómo se calcula un porcentaje en el móvil?",
+    "Escribe la cantidad, el signo de multiplicar, el porcentaje y la tecla %: 200 × 15 % = 30. Si tu calculadora no tiene esa tecla, multiplica por 0,15."),
+   ("¿Cómo se calcula un porcentaje en Excel?",
+    "Con la cantidad en A1 y el porcentaje en B1 escrito como 15 %, usa =A1*B1. Para sumarlo, =A1*(1+B1)."),
+  ]},
+ "margen-de-beneficio": {
+  "title": "Calculadora de margen de beneficio y precio de venta",
+  "desc": "Calcula el precio de venta para ganar el margen de beneficio que quieres, o el margen que deja un precio. Con IVA, descuentos, recargo y tabla por margen.",
+  "h1": "Calculadora de margen de beneficio",
+  "intro": "El margen de beneficio es lo que ganas dividido entre el precio de venta. Si algo te cuesta 60 € y lo vendes a 100 € sin IVA, ganas 40 € y tu margen es del 40 %. Para fijar el precio, divide el coste entre 1 menos el margen: 60 ÷ 0,60 = 100 €. La calculadora hace las dos cuentas y añade el IVA.",
+  "art": [
+   ("¿Cómo se calcula el precio de venta?",
+    "Coste ÷ (1 − margen). Para ganar un 30 % con un coste de 10 €, 10 ÷ 0,70 = 14,29 € sin IVA, 17,29 € con el 21 %. Trabaja siempre sin IVA, tanto en el coste como en el precio: ese impuesto lo cobras para Hacienda y no es ganancia."),
+   ("Margen y recargo: el error que sale caro",
+    "Sumar un 40 % al coste no da un margen del 40 %. Con un coste de 60 €, sumar el 40 % deja el precio en 84 €, y el beneficio de 24 € es solo el 28,57 % de lo que cobras. Para un margen del 40 % hay que subir el coste un 66,67 %. La última columna de la tabla te da el recargo equivalente a cada margen."),
+   ("Cuánto te cuesta hacer un descuento",
+    "Una rebaja sale entera de tu beneficio, porque el coste no baja. Con coste 60 € y precio 100 €, un 10 % de descuento reduce la ganancia de 40 a 30 €: un 25 % menos. Si vendías 100 unidades, necesitas vender 134 para ganar lo mismo. Con un 20 % de descuento tendrías que vender el doble."),
+   ("¿Qué es un buen margen?",
+    "No hay una cifra que valga para todos. Un negocio que vende mucho puede vivir con un margen bajo por unidad; uno que vende poco necesita uno alto. Lo que cuenta es si el beneficio de todas las ventas cubre el alquiler, los sueldos y los demás gastos fijos. Compruébalo con el punto de equilibrio."),
+   ("Qué meter en el coste",
+    "Todo lo que pagas por vender una unidad más: el producto, el envío que asumes, el embalaje, la comisión del banco o de la plataforma y una parte de las devoluciones. Si cobras con tarjeta y te quitan un 1,5 %, en una venta de 121 € se van 1,82 €. Olvidar estos gastos pequeños es la forma más fácil de creer que ganas más de lo que ganas."),
+   ("Ejemplo práctico",
+    "Una tienda compra un bolso por 60 € sin IVA y quiere un margen del 40 %. Lo tiene que vender a 100 €, 121 € con IVA. Gana 40 € por bolso y 4000 € si vende 100 al mes. En rebajas lo baja un 10 %: cobra 108,90 € con IVA, gana 30 € por unidad y su margen cae al 33,33 %."),
+  ],
+  "faq": [
+   ("¿Cómo se calcula el margen de beneficio en porcentaje?",
+    "(Precio − coste) ÷ precio × 100, con las dos cifras sin IVA. Con 90 € de precio y 60 € de coste, un 33,33 %."),
+   ("¿Cuál es la diferencia entre margen bruto y margen neto?",
+    "El bruto solo descuenta el coste de lo vendido. El neto resta también gastos fijos, intereses e impuestos. Esta calculadora da el bruto."),
+   ("¿Cuánto tengo que sumar para ganar un 50 %?",
+    "Para un margen del 50 % sobre el precio, duplica el coste. Si te refieres a un 50 % sobre el coste, multiplica por 1,5 y tu margen será del 33,33 %."),
+   ("¿El margen puede ser del 100 %?",
+    "No, porque el coste tendría que ser cero. El recargo sobre el coste sí puede pasar del 100 %."),
+   ("¿Puedo usarla para servicios?",
+    "Sí. Pon como coste lo que te cuesta la hora o el proyecto, con tu propio tiempo incluido."),
+  ]},
+ "punto-de-equilibrio": {
+  "title": "Punto de equilibrio: calculadora de unidades y ventas",
+  "desc": "Calcula el punto de equilibrio de tu negocio: unidades y ventas al mes para cubrir gastos, cuántas para ganar lo que quieres y tu margen de seguridad.",
+  "h1": "Calculadora de punto de equilibrio",
+  "intro": "El punto de equilibrio son las ventas con las que no ganas ni pierdes. Se calcula dividiendo los gastos fijos entre lo que deja cada unidad: con 3000 € de gastos al mes, un precio de 25 € y un coste de 10 €, son 3000 ÷ 15 = 200 unidades. A partir de la 201 empiezas a ganar.",
+  "art": [
+   ("La fórmula del punto de equilibrio",
+    "Gastos fijos ÷ (precio − coste variable). A lo que queda entre paréntesis se le llama margen de contribución: los euros que cada venta aporta para pagar el local y los sueldos. En dinero, multiplica las unidades por el precio: 200 × 25 = 5000 € de ventas al mes."),
+   ("Gastos fijos y variables: cómo separarlos",
+    "Pregúntate qué pagarías un mes sin ninguna venta. Alquiler, nóminas, seguros, gestoría, programas y cuota de autónomos son fijos. La materia prima, los envíos y las comisiones por venta son variables. La luz suele tener de los dos: pon como fija la factura de un mes flojo. Si no incluyes tu propio sueldo en los fijos, el resultado te dirá que cubres gastos cuando en realidad trabajas gratis."),
+   ("Subir el precio o recortar gastos",
+    "Con el ejemplo, subir el precio un 10 %, de 25 a 27,50 €, baja el punto de equilibrio de 200 a 172 unidades. Bajarlo un 10 % lo sube a 240. Un aumento de 2 € en el coste lo lleva a 231, y 600 € más de gastos fijos, a 240. Prueba los cuatro cambios con tus datos: casi siempre el precio es el que más mueve el resultado."),
+   ("Cuánto pueden caer las ventas",
+    "Si ya vendes 260 unidades y necesitas 200, puedes perder un 23,1 % de ventas antes de entrar en pérdidas. Es tu margen de seguridad. Con menos de un 10 %, un mes malo o un cliente que se va basta para perder dinero."),
+   ("Si vendes varios productos o servicios",
+    "Usa un ticket medio: divide las ventas del mes entre el número de ventas, y haz lo mismo con los costes variables. Un bar con un ticket de 12 € y 4 € de producto deja 8 € por cliente; con 6000 € de gastos fijos necesita 750 clientes al mes, 25 al día si abre los 30 días. En servicios, la unidad puede ser la hora."),
+   ("Ejemplo práctico",
+    "Irene abre un taller de cerámica. Paga 3000 € fijos al mes, vende cada pieza a 25 € sin IVA y gasta 10 € en material y envío. Necesita 200 piezas, 5000 € de ventas, para cubrir gastos. Con las 260 que vende ahora gana 900 € al mes. Para llegar a 1500 € tendría que vender 300."),
+  ],
+  "faq": [
+   ("¿Cuál es la fórmula del punto de equilibrio en euros?",
+    "Gastos fijos ÷ (1 − coste variable ÷ precio). Con 3000 € fijos y un coste de 10 sobre un precio de 25, 3000 ÷ 0,60 = 5000 €."),
+   ("¿Es lo mismo punto de equilibrio que punto muerto?",
+    "Sí. También se llama umbral de rentabilidad."),
+   ("¿Cómo calculo las unidades para ganar una cantidad?",
+    "Suma ese beneficio a los gastos fijos antes de dividir. Para ganar 1500 €, (3000 + 1500) ÷ 15 = 300 unidades."),
+   ("¿Qué pasa si el coste es mayor que el precio?",
+    "No existe punto de equilibrio: cada venta aumenta la pérdida. Hay que subir el precio o bajar el coste."),
+   ("¿Se calcula con IVA o sin IVA?",
+    "Sin IVA en precios y costes, salvo que tu actividad esté exenta y no puedas recuperar el IVA de tus compras. En ese caso, pon los costes con IVA."),
+  ]},
  "deudas": {
   "title": "Calculadora para salir de deudas: método avalancha",
   "desc": "Crea un plan para pagar tarjetas de crédito y préstamos. Calcula cuándo quedarás libre de deudas y cuántos intereses ahorras pagando un extra cada mes.",
@@ -664,7 +759,9 @@ TOP = ["sueldo-neto-espana", "plazo-fijo-argentina", "interes-compuesto", "prest
        "iva-espana", "prima-antiguedad-mexico", "finiquito-mexico", "iva-mexico", "cetes-mexico", "aguinaldo-mexico", "pension-jubilacion-espana",
        # 19/12/2026, Keyword Planner México: "calculadora isr" 22.200, "tabla isr 2026" 14.800, "calculadora prima vacacional" 5.400,
        # "calculadora de sueldo neto" 3.600 al mes; ya salen en posiciones 4-12 y tenían pocos enlaces internos.
-       "isr-mensual-mexico", "guias/tabla-isr-2026", "vacaciones-mexico", "sueldo-neto-mexico"]
+       "isr-mensual-mexico", "guias/tabla-isr-2026", "vacaciones-mexico", "sueldo-neto-mexico",
+       # 20/12/2026, Keyword Planner España: "smi 2026" 60.500 al mes y "smi 2027" 3.600 antes de que entre en vigor.
+       "guias/smi-2027"]
 
 
 # Calculadoras generales relacionadas para el bloque "Sigue calculando"
@@ -683,8 +780,34 @@ RELACIONADAS = {
     "cuenta-remunerada": ["deposito", "interes-compuesto", "objetivo", "inflacion"],
     "dividendos": ["rentabilidad", "interes-compuesto", "comisiones", "jubilacion"],
     "deudas": ["prestamo", "amortizar-hipoteca", "objetivo", "descuentos"],
-    "descuentos": ["objetivo", "inflacion", "deudas", "interes-compuesto"],
+    "descuentos": ["porcentajes", "margen-de-beneficio", "inflacion", "deudas"],
+    "porcentajes": ["descuentos", "margen-de-beneficio", "interes-compuesto", "inflacion"],
+    "margen-de-beneficio": ["punto-de-equilibrio", "porcentajes", "descuentos", "rentabilidad"],
+    "punto-de-equilibrio": ["margen-de-beneficio", "porcentajes", "prestamo", "rentabilidad"],
 }
+
+
+# Calculadoras de país que se enlazan primero entre sí (en los dos sentidos) en "Más calculadoras para…" y "Sigue calculando".
+# Sin esto, las páginas nuevas de un país con muchas calculadoras solo recibirían el enlace de su página de país.
+RELACIONADAS_PAIS = [
+    ("retencion-irpf-espana", "sueldo-neto-espana"), ("retencion-irpf-espana", "paga-extra-espana"),
+    ("embargo-nomina-espana", "sueldo-neto-espana"), ("embargo-nomina-espana", "retencion-irpf-espana"),
+    ("embargo-nomina-espana", "finiquito-espana"), ("embargo-nomina-espana", "intereses-de-demora-espana"),
+    ("iva-irpf-factura-espana", "iva-espana"), ("iva-irpf-factura-espana", "cuota-autonomos-espana"),
+    ("iva-irpf-factura-espana", "retencion-irpf-espana"), ("intereses-de-demora-espana", "iva-irpf-factura-espana"),
+    ("intereses-de-demora-espana", "tae-espana"), ("actualizar-alquiler-espana", "plusvalia-municipal-espana"),
+    ("actualizar-alquiler-espana", "ganancia-patrimonial-espana"), ("actualizar-alquiler-espana", "intereses-de-demora-espana"),
+    ("credito-hipotecario-mexico", "credito-automotriz-mexico"), ("credito-hipotecario-mexico", "sueldo-neto-mexico"),
+    ("credito-hipotecario-mexico", "impuesto-renta-anual-mexico"), ("credito-automotriz-mexico", "cetes-mexico"),
+    ("credito-automotriz-mexico", "iva-mexico"), ("credito-automotriz-mexico", "sueldo-neto-mexico"),
+]
+
+
+def orden_pais(key):
+    """Orden de las calculadoras del mismo país: primero las relacionadas con esta, luego las de TOP."""
+    cerca = {b if a == key else a for a, b in RELACIONADAS_PAIS if key in (a, b)}
+    top = {i: n for n, i in enumerate(TOP)}
+    return lambda e: (e["id"] not in cerca, top.get(e["id"], 99))
 
 
 def top_html(tpl, root):
@@ -729,8 +852,7 @@ def render(tpl, key, p, root):
         if otros:
             art += ("<h3>Esta calculadora en otros países</h3><ul>" +
                     "".join(f'<li><a href="{root}{e["id"]}/">{esc(e["h1"])}</a></li>' for e in otros) + "</ul>")
-        orden = {i: n for n, i in enumerate(TOP)}
-        mas = sorted([e for e in pais_calcs(ex["pais"]) if e["id"] != key], key=lambda e: orden.get(e["id"], 99))[:8]
+        mas = sorted([e for e in pais_calcs(ex["pais"]) if e["id"] != key], key=orden_pais(key))[:8]
         if mas:
             art += (f"<h3>Más calculadoras para {esc(PAISES[ex['pais']][0])}</h3><ul>" +
                     "".join(f'<li><a href="{root}{e["id"]}/">{esc(e["h1"])}</a></li>' for e in mas) + "</ul>")
@@ -778,7 +900,7 @@ def render(tpl, key, p, root):
         mes = ex["vigente"] if ex else UPDATED.split(" ", 2)[2]
         upd = f'<p class="upd">Actualizado: {esc(mes)} · {"cifras de fuentes oficiales" if ex else "fórmulas explicadas paso a paso"}</p>'
         if ex:
-            cand = sorted((e for e in pais_calcs(ex["pais"]) if e["id"] != key), key=lambda e: (e["id"] not in TOP, TOP.index(e["id"]) if e["id"] in TOP else 0))
+            cand = sorted((e for e in pais_calcs(ex["pais"]) if e["id"] != key), key=orden_pais(key))
             cards = [(e["id"], e["name"], e["cdesc"]) for e in cand[:4]]
         else:
             gl = {i: (n, d) for i, n, d in calc_list(tpl)}
