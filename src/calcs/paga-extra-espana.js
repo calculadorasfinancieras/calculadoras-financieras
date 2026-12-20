@@ -48,7 +48,7 @@
   ],
   [
    "¿Cuánto es la paga extra si cobro el salario mínimo?",
-   "Con el salario mínimo de 2026 (1221 euros al mes en 14 pagas) cada paga extra es de 1221 euros."
+   "Con el salario mínimo de 2026 (1221 euros al mes en 14 pagas) cada paga extra es de 1221 euros. En 2027 el mínimo sube a 1286 euros, y las pagas extra también."
   ]
  ],
  "fuentes": [

@@ -35,6 +35,14 @@
    "En 2026, 36 años y 6 meses. Desde 2027, 37 años."
   ],
   [
+   "Con 33 años cotizados, ¿cuánto me queda de pensión?",
+   "El 92,02 % de tu base reguladora si te jubilas en 2026 y el 91,04 % en 2027. Con una base de cotización media de 2200 euros son 1735,23 y 1716,75 euros al mes, a la edad ordinaria y en 14 pagas."
+  ],
+  [
+   "¿Cuál es la tabla de porcentajes de jubilación en 2027?",
+   "Con 15 años, el 50 %; con 20, el 61,4 %; con 25, el 72,8 %; con 30, el 84,2 %; con 35, el 95,6 %, y con 37 años o más, el 100 %."
+  ],
+  [
    "¿Cuál es la pensión máxima en 2026 y en 2027?",
    "En 2026, 3359,60 euros brutos al mes en 14 pagas (47.034,40 al año). Desde el 1 de enero de 2027, 3481 euros al mes (48.734 al año)."
   ],

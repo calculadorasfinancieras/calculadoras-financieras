@@ -484,4 +484,54 @@ GUIDES = [
 <p>No. Las multas, los topes del IMSS y muchas exenciones de impuestos se miden en UMA, no en salarios mínimos. La UMA de 2027 la publica el INEGI en enero y entra en vigor el 1 de febrero.</p>
 <p><small>Fuentes: <a href="https://www.gob.mx/presidencia/prensa/salario-minimo-acumula-alza-historica-de-173-en-terminos-reales-en-2027-sera-de-348-12-pesos-el-general-y-462-91-en-frontera-presidenta" rel="noopener">Presidencia de la República, salario mínimo 2027</a>; <a href="https://www.gob.mx/cms/uploads/attachment/file/1119691/Tabla_de_Salarios_Mi_nimos_2027.pdf" rel="noopener">CONASAMI, tabla de salarios mínimos vigentes a partir del 1 de enero de 2027</a>; CONASAMI, salarios mínimos 2026 (DOF 09/12/2025); Ley Federal del Trabajo, artículos 67, 71, 76, 80, 87, 162 y 486. Revisado en diciembre de 2026.</small></p>
 """},
+ {
+  "slug": "smi-2027",
+  "calc": "sueldo-neto-espana",
+  "title": "SMI 2027: salario mínimo al mes, al año y por jornada (tabla)",
+  "desc": "El SMI 2027 es de 1.286 € al mes en 14 pagas, 18.004 € al año. Tabla por jornada, cuánto queda neto, precio por hora y qué cambia en embargos y finiquitos.",
+  "h1": "SMI 2027: cuánto es el salario mínimo en España",
+  "intro": "El SMI 2027 es de 1.286 € brutos al mes en 14 pagas, o 1.500,33 € en 12. Son 18.004 € al año, 910 € más que en 2026 (un 5,3 %). Está en vigor desde el 1 de enero de 2027.",
+  "body": """
+<h2>Tabla del salario mínimo 2026 y 2027</h2>
+<p>Cantidades brutas en euros para una jornada completa:</p>
+<div class="tblw"><table>
+<thead><tr><th>Periodo</th><th>2026</th><th>2027</th><th>Diferencia</th></tr></thead>
+<tbody>
+<tr><td>Al día</td><td>40,70</td><td>42,87</td><td>2,17</td></tr><tr><td>Al mes, en 14 pagas</td><td>1.221,00</td><td>1.286,00</td><td>65,00</td></tr><tr><td>Al mes, en 12 pagas</td><td>1.424,50</td><td>1.500,33</td><td>75,83</td></tr><tr><td>Al año</td><td>17.094,00</td><td>18.004,00</td><td>910,00</td></tr>
+</tbody></table></div>
+<h2>SMI 2027 a media jornada y por horas semanales</h2>
+<p>Si trabajas menos horas cobras la parte proporcional. La tabla supone que la jornada completa de tu empresa es de 40 horas; si es menor, divide tus horas entre las de tu convenio.</p>
+<div class="tblw"><table>
+<thead><tr><th>Jornada semanal</th><th>Al mes, 14 pagas</th><th>Al mes, 12 pagas</th><th>Al año</th></tr></thead>
+<tbody>
+<tr><td>40 horas</td><td>1.286,00</td><td>1.500,33</td><td>18.004,00</td></tr><tr><td>35 horas</td><td>1.125,25</td><td>1.312,79</td><td>15.753,50</td></tr><tr><td>30 horas</td><td>964,50</td><td>1.125,25</td><td>13.503,00</td></tr><tr><td>25 horas</td><td>803,75</td><td>937,71</td><td>11.252,50</td></tr><tr><td>20 horas</td><td>643,00</td><td>750,17</td><td>9.002,00</td></tr><tr><td>15 horas</td><td>482,25</td><td>562,62</td><td>6.751,50</td></tr><tr><td>10 horas</td><td>321,50</td><td>375,08</td><td>4.501,00</td></tr>
+</tbody></table></div>
+<h2>¿Cuánto queda neto con el salario mínimo de 2027?</h2>
+<p>De la nómina se descuenta un 6,52 % de Seguridad Social: 1.173,86 € al año. La retención de IRPF desaparece a ese nivel de sueldo, porque el Real Decreto-ley 38/2026 la rebaja en hasta 1.033,58 € al año para quien gana 18.004 € o menos. Con un contrato indefinido a jornada completa quedan unos <b>16.830,14 € netos al año</b>:</p>
+<ul>
+<li>En 14 pagas, 1.188,18 € en cada nómina normal y 1.286 € en cada paga extra.</li>
+<li>En 12 pagas, 1.402,51 € todos los meses.</li>
+</ul>
+<h2>Salario mínimo por hora</h2>
+<p>El decreto solo da un precio por hora para las empleadas y empleados de hogar que trabajan por horas: <b>10,06 €</b>, con vacaciones y pagas extra ya incluidas. Los trabajadores eventuales y temporeros con contratos de hasta 120 días en una empresa cobran al menos 60,88 € por jornada. Para el resto, el valor de la hora sale de dividir 18.004 € entre las horas anuales del convenio: con 1.780 horas, 10,11 €.</p>
+<h2>¿Me tienen que subir el sueldo?</h2>
+<p>Suma todo lo que cobras en un año a jornada completa. Si no llega a 18.004 €, la empresa tiene que subirte hasta esa cifra. Si ya la superas, el decreto no te da derecho a un aumento, aunque tu salario base sea menor que 1.286 €: la norma permite compensar la subida con otros pagos que ya recibes.</p>
+<p>Ejemplo: Rosa cobra 1.240 € en 14 pagas, 17.360 € al año, sin complementos. Desde enero le faltan 644 € para el mínimo, así que su paga sube 46 €, hasta 1.286 €.</p>
+<h2>Qué más cambia con el SMI</h2>
+<ul>
+<li><b>Embargos.</b> La parte del sueldo que no se puede tocar pasa de 1.221 a 1.286 € al mes. Con 2.000 € netos, el máximo baja de 233,70 a 214,20 €: haz tu cuenta en la <a href="/embargo-nomina-espana/">calculadora de embargo de nómina</a>.</li>
+<li><b>Pagas extra.</b> Cada una es de 1.286 € si cobras el mínimo. Si te vas a mitad de año, la parte generada va en el <a href="/finiquito-espana/">finiquito</a>.</li>
+<li><b>IRPF.</b> Quien cobre hasta 23.171,89 € al año tendrá una retención menor. Puedes ver la de 2026 en la <a href="/retencion-irpf-espana/">calculadora de retención</a>.</li>
+</ul>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuánto es el SMI 2027 en 12 pagas?</h3>
+<p>1.500,33 € brutos al mes, que es el resultado de repartir 18.004 € en doce nóminas.</p>
+<h3>¿Desde cuándo se cobra?</h3>
+<p>Desde el 1 de enero de 2027. El Real Decreto 1013/2026 salió en el BOE el 19 de noviembre de 2026, así que no habrá atrasos: la nómina de enero ya tiene que llevar la cifra nueva.</p>
+<h3>¿Se paga el salario mínimo en un contrato de formación?</h3>
+<p>Sí, en proporción al tiempo de trabajo efectivo. Las horas dedicadas a formarse no cuentan para esa proporción.</p>
+<h3>¿Puede un convenio pagar menos?</h3>
+<p>No por la jornada completa de un año. Ningún sueldo puede quedar por debajo de 18.004 € al año, diga lo que diga el convenio.</p>
+<p><small>Fuentes: <a href="https://www.boe.es/boe/dias/2026/11/19/pdfs/BOE-A-2026-24189.pdf" rel="noopener">Real Decreto 1013/2026, salario mínimo interprofesional para 2027 (BOE)</a>; <a href="https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026/real-decreto-ley-38-2026.html" rel="noopener">Agencia Tributaria, novedades del Real Decreto-ley 38/2026</a>; Real Decreto-ley 46/2026, cotización al Mecanismo de Equidad Intergeneracional en 2027. Revisado en diciembre de 2026.</small></p>
+"""},
 ]

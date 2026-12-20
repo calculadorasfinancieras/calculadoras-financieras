@@ -39,6 +39,10 @@
    "Divide el total entre 1,16 para obtener el precio sin IVA; resta ese resultado del total y tendrás el IVA incluido."
   ],
   [
+   "¿Cómo se suma o se quita el IVA en una calculadora normal?",
+   "Para más IVA, escribe el precio y multiplica por 1.16. Para quitar el IVA, escribe el total y divide entre 1.16. Con 500 pesos: 580 con IVA agregado, o 431,03 de precio sin IVA si ya lo incluía."
+  ],
+  [
    "¿Qué diferencia hay entre tasa 0 % y exento?",
    "En la tasa 0 % la operación causa IVA a una tasa de cero y quien vende puede acreditar el IVA de sus compras. En las operaciones exentas no se causa el impuesto y tampoco se puede acreditar el IVA pagado en las compras relacionadas."
   ],

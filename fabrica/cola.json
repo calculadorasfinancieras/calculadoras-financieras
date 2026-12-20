@@ -1,5 +1,5 @@
 {
- "actualizada": "2026-12-19",
+ "actualizada": "2026-12-20",
  "cola": [
   {
    "id": "iva-espana",
@@ -885,10 +885,11 @@
    "tema": "Calculadora de porcentajes (general)",
    "prioridad": 109,
    "motivo": "Keyword Planner: 33100/mes en ES y 14800 en MX; competencia alta, apuntar a variantes de dinero (subida de sueldo, propina, variación)",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
    "busqueda": "calculadora porcentajes",
-   "busquedas_mes": 47900
+   "busquedas_mes": 47900,
+   "fecha": "2026-12-20"
   },
   {
    "id": "actualizar-alquiler-espana",
@@ -896,10 +897,11 @@
    "tema": "Actualizar el alquiler con el IPC o el IRAV",
    "prioridad": 103,
    "motivo": "Keyword Planner ES: 1600/mes",
-   "estado": "pendiente",
-   "nota": "Índice mensual del INE: pedirlo como dato y enlazar a la fuente",
+   "estado": "hecha",
+   "nota": "Tope del 2 % (RDL 29/2026, DF 6ª) hasta el 31/12/2027: vigilar si el nuevo Gobierno lo deroga o prorroga; \"irav\" 8100/mes. El índice por defecto (IRAV nov. 2026: 2,32 %) se actualiza cada mes.",
    "busqueda": "actualizar alquiler ipc",
-   "busquedas_mes": 1600
+   "busquedas_mes": 1600,
+   "fecha": "2026-12-20"
   },
   {
    "id": "intereses-de-demora-espana",
@@ -907,10 +909,11 @@
    "tema": "Intereses de demora e interés legal del dinero",
    "prioridad": 101,
    "motivo": "Keyword Planner ES: 880/mes",
-   "estado": "pendiente",
-   "nota": "",
+   "estado": "hecha",
+   "nota": "Tipo de facturas (10,40 %) vale hasta el 31/12/2026: actualizar en enero con la resolución del Tesoro; \"interes legal del dinero 2026\" 2400/mes.",
    "busqueda": "calculadora intereses de demora",
-   "busquedas_mes": 880
+   "busquedas_mes": 880,
+   "fecha": "2026-12-20"
   },
   {
    "id": "modalidad-40-mexico",
@@ -929,10 +932,11 @@
    "tema": "Embargo de nómina: parte inembargable",
    "prioridad": 95,
    "motivo": "Keyword Planner ES: 480/mes",
-   "estado": "pendiente",
-   "nota": "Depende del SMI; esperar al de 2027",
+   "estado": "hecha",
+   "nota": "Escala del art. 607 LEC comprobada en resolución del TEAC; volver a abrir el artículo en el BOE (no respondía el 20/12/2026).",
    "busqueda": "calculadora embargo nomina",
-   "busquedas_mes": 480
+   "busquedas_mes": 720,
+   "fecha": "2026-12-20"
   },
   {
    "id": "credito-hipotecario-mexico",
@@ -940,10 +944,11 @@
    "tema": "Crédito hipotecario (pago mensual y CAT)",
    "prioridad": 100,
    "motivo": "Keyword Planner MX: 6600/mes; hipoteca +10",
-   "estado": "pendiente",
-   "nota": "Que no repita /prestamo/: CAT, seguros y enganche",
+   "estado": "hecha",
+   "nota": "",
    "busqueda": "simulador credito hipotecario",
-   "busquedas_mes": 6600
+   "busquedas_mes": 6600,
+   "fecha": "2026-12-20"
   },
   {
    "id": "ipc-espana",
@@ -955,6 +960,165 @@
    "nota": "Necesita la serie del IPC del INE; cambia cada mes",
    "busqueda": "calculadora ipc",
    "busquedas_mes": 12100
+  },
+  {
+   "id": "iva-irpf-factura-espana",
+   "prioridad": 100,
+   "motivo": "Keyword Planner 20/12/2026 ES: \"calculadora iva irpf\" 1600, \"calculadora factura\" 880",
+   "pais": "es",
+   "tema": "Factura de autónomo con IVA e IRPF",
+   "estado": "hecha",
+   "fecha": "2026-12-20",
+   "busqueda": "calculadora iva irpf",
+   "busquedas_mes": 1600,
+   "nota": ""
+  },
+  {
+   "id": "retencion-irpf-espana",
+   "prioridad": 110,
+   "motivo": "Keyword Planner 20/12/2026 ES: \"calcular retencion irpf\" 4400, \"calcular irpf nomina\" 3600",
+   "pais": "es",
+   "tema": "Retención de IRPF en nómina",
+   "estado": "hecha",
+   "fecha": "2026-12-20",
+   "busqueda": "calcular retencion irpf",
+   "busquedas_mes": 4400,
+   "nota": "Pasar al algoritmo de 2027 de la AEAT en cuanto se publique (RDL 38/2026)."
+  },
+  {
+   "id": "credito-automotriz-mexico",
+   "prioridad": 100,
+   "motivo": "Keyword Planner 20/12/2026 MX: 1900 y 1600/mes; crédito +10",
+   "pais": "mx",
+   "tema": "Crédito automotriz",
+   "estado": "hecha",
+   "fecha": "2026-12-20",
+   "busqueda": "simulador de credito automotriz",
+   "busquedas_mes": 1900,
+   "nota": ""
+  },
+  {
+   "id": "margen-de-beneficio",
+   "prioridad": 85,
+   "motivo": "Keyword Planner 20/12/2026: 210 ES y 320 MX (\"margen de ganancia\")",
+   "pais": "",
+   "tema": "Margen de beneficio y precio de venta (general)",
+   "estado": "hecha",
+   "fecha": "2026-12-20",
+   "busqueda": "calculadora margen de beneficio",
+   "busquedas_mes": 530,
+   "nota": ""
+  },
+  {
+   "id": "punto-de-equilibrio",
+   "prioridad": 85,
+   "motivo": "Keyword Planner 20/12/2026: 480 ES y 320 MX",
+   "pais": "",
+   "tema": "Punto de equilibrio (general)",
+   "estado": "hecha",
+   "fecha": "2026-12-20",
+   "busqueda": "punto de equilibrio",
+   "busquedas_mes": 800,
+   "nota": ""
+  },
+  {
+   "id": "revision-hipoteca-espana",
+   "pais": "es",
+   "tema": "Revisión de hipoteca variable con el euríbor",
+   "prioridad": 106,
+   "motivo": "Keyword Planner 20/12/2026 ES: \"simulador revisión hipoteca\" 880; hipoteca +10",
+   "estado": "pendiente",
+   "nota": "Pedir el euríbor como dato y enlazar al Banco de España",
+   "busquedas_mes": 880,
+   "busqueda": "simulador revisión hipoteca"
+  },
+  {
+   "id": "jubilacion-anticipada-espana",
+   "pais": "es",
+   "tema": "Jubilación anticipada voluntaria y forzosa",
+   "prioridad": 106,
+   "motivo": "Keyword Planner 20/12/2026 ES: 1300",
+   "estado": "pendiente",
+   "nota": "Falta leer en el BOE la tabla del art. 207 LGSS (48 meses); el BOE y seg-social.es no respondían el 20/12/2026. Que no repita /pension-jubilacion-espana/",
+   "busquedas_mes": 1300,
+   "busqueda": "calculadora jubilacion anticipada"
+  },
+  {
+   "id": "pension-viudedad-espana",
+   "pais": "es",
+   "tema": "Pensión de viudedad",
+   "prioridad": 100,
+   "motivo": "Keyword Planner 20/12/2026 ES: \"calcular pension viudedad\" 880, \"cuantía\" 720",
+   "estado": "pendiente",
+   "nota": "",
+   "busquedas_mes": 880,
+   "busqueda": "calcular pension viudedad"
+  },
+  {
+   "id": "nomina-mexico",
+   "pais": "mx",
+   "tema": "Cálculo de nómina quincenal o semanal",
+   "prioridad": 100,
+   "motivo": "Keyword Planner 20/12/2026 MX: \"calculo de nomina\" 3600, \"calculadora nomina\" 1600",
+   "estado": "pendiente",
+   "nota": "Que no repita /sueldo-neto-mexico/: por periodo, días trabajados, horas extra y faltas",
+   "busquedas_mes": 3600,
+   "busqueda": "calculo de nomina"
+  },
+  {
+   "id": "isr-aguinaldo-mexico",
+   "pais": "mx",
+   "tema": "ISR del aguinaldo",
+   "prioridad": 84,
+   "motivo": "Keyword Planner 20/12/2026 MX: \"isr aguinaldo\" 880, \"calculadora isr aguinaldo\" 590",
+   "estado": "pendiente",
+   "nota": "Revisar si basta con ampliar /aguinaldo-mexico/; temporada noviembre-diciembre",
+   "busquedas_mes": 880,
+   "busqueda": "isr aguinaldo"
+  },
+  {
+   "id": "van-tir",
+   "pais": "",
+   "tema": "VAN y TIR de una inversión (general)",
+   "prioridad": 95,
+   "motivo": "Keyword Planner 20/12/2026: \"van y tir\" 480 y \"calculadora tir\" 320 ES, 210 MX",
+   "estado": "pendiente",
+   "nota": "",
+   "busquedas_mes": 800,
+   "busqueda": "calculadora tir"
+  },
+  {
+   "id": "baja-laboral-espana",
+   "pais": "es",
+   "tema": "Baja laboral: cuánto se cobra",
+   "prioridad": 88,
+   "motivo": "Keyword Planner 20/12/2026 ES: 320",
+   "estado": "pendiente",
+   "nota": "",
+   "busquedas_mes": 320,
+   "busqueda": "calculadora baja laboral"
+  },
+  {
+   "id": "interes-simple",
+   "pais": "",
+   "tema": "Interés simple (general)",
+   "prioridad": 84,
+   "motivo": "Keyword Planner 20/12/2026: 590 y 170 ES, 140 MX",
+   "estado": "pendiente",
+   "nota": "Que no repita /interes-compuesto/",
+   "busquedas_mes": 590,
+   "busqueda": "interes simple"
+  },
+  {
+   "id": "leasing-espana",
+   "pais": "",
+   "tema": "Leasing: cuota y valor residual (general)",
+   "prioridad": 88,
+   "motivo": "Keyword Planner 20/12/2026 ES: 480; financiación +10",
+   "estado": "pendiente",
+   "nota": "",
+   "busquedas_mes": 480,
+   "busqueda": "calculadora leasing"
   }
  ]
 }

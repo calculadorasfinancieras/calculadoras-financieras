@@ -55,12 +55,16 @@
    "No exactamente. La retención es un pago a cuenta: en la declaración de la renta se calcula el impuesto definitivo, con la escala de tu comunidad autónoma y tus deducciones, y sale a pagar o a devolver la diferencia."
   ],
   [
+   "¿Cuánto sube el neto por tener hijos?",
+   "Con 30.000 euros brutos y dos hijos que también se aplica el otro progenitor, la retención baja del 16,42 al 14,8 %: 486 euros más netos al año. Si los hijos solo están a tu cargo, pon un 0 en «Los hijos se reparten» para aplicar el mínimo entero."
+  ],
+  [
    "¿Puedo pedir que me retengan más?",
    "Sí. Puedes pedir a tu empresa un tipo de retención superior al calculado, pero no inferior."
   ],
   [
    "¿Cambia algo en 2027?",
-   "Sí. La cotización del trabajador al Mecanismo de Equidad Intergeneracional sube del 0,15 % al 0,17 % (Real Decreto-ley 46/2026): unos 6 euros menos al año con un sueldo de 30.000. Además, el Real Decreto-ley 38/2026 introduce desde enero de 2027 una rebaja de la retención para sueldos cercanos al salario mínimo. Actualizaremos la calculadora cuando la Agencia Tributaria publique el algoritmo de 2027."
+   "Sí. La cotización del trabajador al Mecanismo de Equidad Intergeneracional sube del 0,15 % al 0,17 % (Real Decreto-ley 46/2026): unos 6 euros menos al año con un sueldo de 30.000. Además, el Real Decreto-ley 38/2026 introduce desde enero de 2027 una rebaja de la retención para sueldos cercanos al salario mínimo. La rebaja es de hasta 1033,58 euros al año para quien gana 18.004 euros o menos y desaparece a partir de 23.171,89. Actualizaremos la calculadora cuando la Agencia Tributaria publique el algoritmo de 2027."
   ]
  ],
  "fuentes": [
@@ -85,7 +89,7 @@
 }
 PAGE*/
 {id:'sueldo-neto-espana',name:'Sueldo neto (España)',desc:'Pasa de sueldo bruto a neto: cotizaciones a la Seguridad Social y retención de IRPF de 2026.',
- f:[['b','Sueldo bruto anual',30000,'$','El de tu contrato o tu nómina, antes de impuestos.'],['p','Número de pagas',14,'pagas','12 si tienes las pagas extra prorrateadas; 14 si las cobras aparte.'],['h','Hijos menores de 25 años que conviven contigo',0,'hijos','Bajan la retención de IRPF. Pon 0 si no tienes.']],
+ f:[['b','Sueldo bruto anual',30000,'$','El de tu contrato o tu nómina, antes de impuestos.'],['p','Número de pagas',14,'pagas','12 si tienes las pagas extra prorrateadas; 14 si las cobras aparte.'],['h','Hijos menores de 25 años que conviven contigo',0,'hijos','Bajan la retención de IRPF. Pon 0 si no tienes.'],['m','Los hijos se reparten con el otro progenitor: 1 sí, 0 no',1,'','1 es lo normal en pareja: cada uno aplica la mitad del mínimo por hijos.']],
  run(v){const b=Math.max(0,v.b),p=Math.min(16,Math.max(12,Math.round(v.p))),h=Math.min(10,Math.max(0,Math.floor(v.h)));
   const esc=x=>{let c=0,prev=0;for(const[l,r]of[[12450,.19],[20200,.24],[35200,.30],[60000,.37],[300000,.45],[Infinity,.47]]){if(x>prev)c+=(Math.min(x,l)-prev)*r;prev=l}return c};
   const calc=b=>{const m=b/12,base=Math.min(m,5101.2);
@@ -93,7 +97,7 @@ PAGE*/
    const ss=(base*0.065+sol)*12,rnt=Math.max(0,b-ss),gastos=Math.min(2000,rnt);
    const red=rnt<=14852?7302:rnt<=17673.52?7302-1.75*(rnt-14852):rnt<=19747.5?2364.34-1.14*(rnt-17673.52):0;
    const bas=Math.max(0,rnt-gastos-Math.max(0,red)-(h>2?600:0));
-   let mf=5550;for(let i=0;i<h;i++)mf+=[2400,2700,4000][i]??4500;
+   let mf=5550;for(let i=0;i<h;i++)mf+=([2400,2700,4000][i]??4500)*(Math.round(v.m)>=1?.5:1);
    let cuota=Math.max(0,esc(bas)-esc(mf));const lim=h===0?15876:h===1?16342:16867;
    if(b<=lim)cuota=0;if(b<=35200)cuota=Math.min(cuota,Math.max(0,0.43*(b-lim)));
    const tipo=b>0?Math.floor(cuota/b*10000+1e-6)/100:0,irpf=Math.round(b*tipo)/100;

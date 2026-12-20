@@ -35,6 +35,14 @@
    "Entre el 18 % y el 19 % aproximadamente en cotizaciones (AFP, salud y cesantía), más el impuesto único si la renta tributable supera 13,5 UTM."
   ],
   [
+   "¿Cuál es el sueldo bruto en Chile y en qué se diferencia del líquido?",
+   "El sueldo bruto es todo lo que figura en tu liquidación antes de descuentos; el líquido, lo que te depositan. La parte del bruto que paga cotizaciones se llama sueldo imponible o total imponible: deja fuera la colación y la movilización."
+  ],
+  [
+   "¿Cómo paso de sueldo líquido a bruto?",
+   "Divide el líquido entre 0,8113 si no pagas impuesto único, con una comisión de AFP del 1,27 % y contrato indefinido. Para recibir 800.000 pesos necesitas unos 986.072 de sueldo imponible. Comprueba el resultado escribiéndolo en la calculadora."
+  ],
+  [
    "¿Cuánto es la comisión de mi AFP?",
    "En 2026: Uno 0,46 %, Modelo 0,58 %, PlanVital 1,16 %, Habitat 1,27 %, Capital 1,44 %, Cuprum 1,44 % y ProVida 1,45 %."
   ],
