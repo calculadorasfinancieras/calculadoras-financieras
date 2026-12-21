@@ -1,0 +1,25 @@
+{
+ "revisiones": [
+  {
+   "id": "isr-mensual-mexico",
+   "fecha": "2026-12-21",
+   "busqueda": "calculadora isr",
+   "competidores": [
+    "https://calcuris.com/es/mexico/finanzas/calculadora-isr/",
+    "https://cotizadorhipotecario.mx/impuestos/calculadora-isr",
+    "https://elcontribuyente.mx/calculadora/isr/",
+    "https://facturama.mx/calculadoras/isr",
+    "https://cuantomecuesta.com/mx/isr/"
+   ],
+   "nos_faltaba": [
+    "Cálculo inverso: sueldo bruto necesario para cobrar un neto (lo tienen cotizadorhipotecario.mx y otros)",
+    "ISR total en el año"
+   ],
+   "les_falta": [
+    "Algunos (cotizadorhipotecario.mx, cuantomecuesta.com) muestran la tarifa anterior a 2026 con el último tramo desde 375.975,62; la nuestra es la del Anexo 8 de la RMF 2026",
+    "Tramo marcado en la tabla y cálculo paso a paso en la misma página"
+   ],
+   "hecho": "Campo nuevo 'La cantidad es: 0 bruto, 1 neto' con búsqueda del bruto necesario; dato del ISR en un año; pregunta frecuente sobre neto a bruto."
+  }
+ ]
+}

@@ -44,6 +44,17 @@ Cada página se construye y se mejora para ganar **una búsqueda concreta** (la 
    - Sin aparecer tras 4 semanas: revisar si la búsqueda elegida era demasiado difícil y cambiar a una variante más concreta.
    Anotar en el informe las 5 búsquedas que más han subido y las 5 que más cerca están del top 3.
 
+## Revisión de la competencia (decisión del dueño del 21/12/2026)
+
+Además de analizar los 3 primeros resultados al crear una página (punto 3 de arriba), **cada tanda revisa 2 páginas ya publicadas** frente a su competencia y las mejora. No cuenta para el límite de calculadoras nuevas del escalón.
+
+1. **Qué páginas:** primero las de más búsquedas al mes (Keyword Planner) que están en posiciones 4–40 de su búsqueda objetivo; después el resto, por turnos, sin repetir una página revisada hace menos de 6 semanas. `fabrica/competencia.json` guarda el historial.
+2. **Con quién se compara:** los 3–5 primeros resultados de Google para la búsqueda objetivo (WebSearch y WebFetch), dejando fuera ministerios y bancos si no son calculadoras.
+3. **Qué se mira**, en una lista: qué datos piden, qué resultados dan (desglose, tabla, gráfico, paso a paso), opciones que nosotros no tenemos (periodos, regímenes, cálculo inverso de neto a bruto, comparación con el año anterior, cálculo anual), qué preguntas responden, si sus cifras están al día y cómo se ve en el móvil.
+4. **Qué se hace:** añadir a nuestra página lo que les sirve a los usuarios y nos falta (una opción nueva en la calculadora, una pregunta frecuente, una tabla, un ejemplo), con cifras de fuente oficial y sin copiar textos. Si un competidor tiene cifras viejas o un error, no se dice en la página: se apunta en `competencia.json` como ventaja nuestra y se refuerza en la `intro` que nuestras cifras son las vigentes.
+5. **Pruebas:** la opción nueva se prueba a mano con varios valores (también los extremos) además de `check_calcs.js` y `smoke.py`, y el ejemplo práctico tiene que seguir cuadrando.
+6. **Registro:** una entrada por página en `fabrica/competencia.json` (`id`, `fecha`, `busqueda`, `competidores` (URL), `nos_faltaba`, `les_falta`, `hecho`), y una línea en el resumen al dueño.
+
 ## Cambio de año (decisión del dueño del 17/12/2026, prioridad máxima en diciembre, enero y febrero)
 
 Los títulos dicen el año en curso (`{año}`), así que el 1 de enero todas las páginas pasan a decir "2027". Si las cifras siguen siendo las de 2026, la página engaña y pierde puestos frente a la competencia que ya ha actualizado. `fabrica/temporadas.json` → `cambio_de_anio` dice qué cambia en cada país, quién lo publica y qué páginas afecta.

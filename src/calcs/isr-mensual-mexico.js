@@ -43,6 +43,10 @@
    "Solo la parte que supera la exención: 30 UMA del aguinaldo y 15 UMA de la prima vacacional. Lo gravado se suma al sueldo del mes en que se paga o se calcula con el procedimiento opcional del reglamento."
   ],
   [
+   "¿Qué sueldo bruto necesito para recibir una cantidad neta?",
+   "Escribe el neto que quieres cobrar y pon 1 en el campo de la cantidad: la calculadora busca el bruto cuya retención te deja justo ese neto. Por ejemplo, para que te queden 13.597,18 pesos al mes después del ISR necesitas un sueldo bruto de 15.000 pesos. Las cuotas del IMSS no están incluidas."
+  ],
+  [
    "¿Cada cuánto cambia la tabla del ISR?",
    "Se actualiza cuando la inflación acumulada supera el 10 %. La de 2026 se publicó en el Diario Oficial el 28 de diciembre de 2025, en el Anexo 8 de la Resolución Miscelánea Fiscal."
   ]
@@ -69,7 +73,7 @@
 }
 PAGE*/
 {id:'isr-mensual-mexico',name:'ISR de sueldos (México)',desc:'Calcula el ISR que te retienen del sueldo con la tarifa 2026 del SAT: mensual, quincenal o semanal.',
- f:[['s','Sueldo bruto del periodo',15000,'$','Lo que cobras en el mes, la quincena o la semana, antes de descuentos.'],['d','Días del periodo de pago',30,'días','30 si te pagan al mes, 15 por quincena, 7 por semana.']],
+ f:[['s','Sueldo del periodo',15000,'$','Lo que cobras en el mes, la quincena o la semana, antes de descuentos (o el neto que quieres recibir si pones 1 en el último campo).'],['d','Días del periodo de pago',30,'días','30 si te pagan al mes, 15 por quincena, 7 por semana.'],['m','La cantidad es: 0 el sueldo bruto, 1 el neto que quieres recibir',0,'','Pon 1 para saber qué sueldo bruto necesitas para que te queden esos pesos después del ISR.']],
  run(v){
   const TM=[[0.01,844.59,0,1.92],[844.6,7168.51,16.22,6.4],[7168.52,12598.02,420.95,10.88],[12598.03,14644.64,1011.68,16],[14644.65,17533.64,1339.14,17.92],[17533.65,35362.83,1856.84,21.36],[35362.84,55736.68,5665.16,23.52],[55736.69,106410.5,10457.09,30],[106410.51,141880.66,25659.23,32],[141880.67,425641.99,37009.69,34],[425642,Infinity,133488.54,35]];
   const TQ=[[0.01,416.7,0,1.92],[416.71,3537.15,7.95,6.4],[3537.16,6216.15,207.75,10.88],[6216.16,7225.95,499.2,16],[7225.96,8651.4,660.75,17.92],[8651.41,17448.75,916.2,21.36],[17448.76,27501.6,2795.25,23.52],[27501.61,52505.25,5159.7,30],[52505.26,70006.95,12660.75,32],[70006.96,210020.7,18261.3,34],[210020.71,Infinity,65866.05,35]];
@@ -80,12 +84,14 @@ PAGE*/
    const r=T[i],isr=r[2]+(s-r[0])*r[3]/100,mes=s/dias*30.4;
    const sb=mes<=LIM?(dias===30?SUB:Math.min(SUB,SUB/30.4*dias)):0,mini=s/dias<=MIN+0.005;
    const ret=mini?0:Math.max(0,isr-sb);return{isr,sub:mini?0:Math.min(sb,isr),ret,i,mini}};
-  const s=Math.max(0,v.s),r=calc(s),t=T[r.i];
+  const q0=Math.max(0,v.s),inv=v.m>=0.5;let s=q0;
+  if(inv&&q0>0){let lo=q0,hi=q0*2+1000;for(let k=0;k<80;k++){const mid=(lo+hi)/2;if(mid-calc(mid).ret<q0)lo=mid;else hi=mid}s=Math.round(hi*100)/100}
+  const r=calc(s),t=T[r.i],nper=dias===7?52:dias===15?24:12;
   const L=[],A=[],B=[];
   for(const m of [...new Set([8000,11492.66,15000,20000,30000,50000,80000].map(x=>Math.round(x/30.4*dias*100)/100).concat([s]))].sort((a,b)=>a-b)){const q=calc(m);L.push(fm(m));A.push(m-q.ret);B.push(q.ret)}
   const rows=T.map((x,k)=>[fm2(x[0]),x[1]===Infinity?'En adelante':fm2(x[1]),fm2(x[2]),`${String(x[3]).replace('.',',')} %${k===r.i&&s>0?' ← tu tramo':''}`]);
-  return{big:fm2(r.ret),bigl:`ISR a retener (pago ${per})`,
-   stats:[['Excedente sobre el límite inferior',fm2(Math.max(0,s-t[0]))],[`Impuesto marginal (${String(t[3]).replace('.',',')} %)`,fm2(Math.max(0,s-t[0])*t[3]/100)],['Cuota fija',fm2(t[2])],['ISR según tarifa',fm2(r.isr)],['Subsidio para el empleo',fm2(r.sub)],['Sueldo después del ISR',fm2(s-r.ret)],['Tasa efectiva',s>0?pc(r.ret/s):'0 %']],
+  return{big:inv?fm2(s):fm2(r.ret),bigl:inv?`Sueldo bruto ${per} que necesitas para recibir ${fm2(q0)}`:`ISR a retener (pago ${per})`,
+   stats:[...(inv?[['ISR a retener',fm2(r.ret)]]:[]),['Excedente sobre el límite inferior',fm2(Math.max(0,s-t[0]))],[`Impuesto marginal (${String(t[3]).replace('.',',')} %)`,fm2(Math.max(0,s-t[0])*t[3]/100)],['Cuota fija',fm2(t[2])],['ISR según tarifa',fm2(r.isr)],['Subsidio para el empleo',fm2(r.sub)],['Sueldo después del ISR',fm2(s-r.ret)],['Tasa efectiva',s>0?pc(r.ret/s):'0 %'],[`ISR en un año (${nper} pagos iguales)`,fm2(r.ret*nper)]],
    chart:{L,A,B,an:'Sueldo después del ISR',bn:'ISR retenido'},
    head:['Límite inferior','Límite superior','Cuota fija','% sobre excedente'],rows,
    note:`Tarifa ${per} 2026 del Anexo 8 de la RMF (artículo 96 de la LISR). Con 7 días se usa la tarifa semanal, con 15 la quincenal y con 30 la mensual; otros valores se redondean a la más cercana. Subsidio para el empleo de 2026: 535,65 pesos al mes (o la parte proporcional por días) si el ingreso mensual no pasa de 11.492,66 pesos. Sin retención para el salario mínimo general (315,04 pesos diarios); en la zona libre de la frontera norte el mínimo es mayor. No incluye las cuotas del IMSS.`}}}
