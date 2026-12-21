@@ -2,12 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://calculadorasdefinanzas.com/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/interes-compuesto/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://calculadorasdefinanzas.com/interes-simple/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/prestamo/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/amortizar-hipoteca/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/objetivo/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/jubilacion/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/inflacion/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/rentabilidad/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://calculadorasdefinanzas.com/van-tir/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/comisiones/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/cuanta-hipoteca/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/alquilar-o-comprar/</loc><lastmod>2026-12-21</lastmod></url>
@@ -22,6 +24,7 @@
   <url><loc>https://calculadorasdefinanzas.com/actualizar-alquiler-espana/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/aguinaldo-argentina/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/aguinaldo-mexico/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://calculadorasdefinanzas.com/baja-laboral-espana/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/cesantias-colombia/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/cetes-mexico/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/credito-automotriz-mexico/</loc><lastmod>2026-12-21</lastmod></url>
@@ -37,6 +40,7 @@
   <url><loc>https://calculadorasdefinanzas.com/horas-extra-mexico/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/igv-peru/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/impuesto-renta-anual-mexico/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://calculadorasdefinanzas.com/indemnizacion-despido-argentina/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/indemnizacion-despido-espana/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/intereses-de-demora-espana/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/isr-mensual-mexico/</loc><lastmod>2026-12-21</lastmod></url>
@@ -46,10 +50,15 @@
   <url><loc>https://calculadorasdefinanzas.com/iva-espana/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/iva-irpf-factura-espana/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/iva-mexico/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://calculadorasdefinanzas.com/jubilacion-anticipada-espana/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/letras-del-tesoro-espana/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/liquidacion-mexico/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://calculadorasdefinanzas.com/modalidad-40-mexico/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://calculadorasdefinanzas.com/nomina-mexico/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/paga-extra-espana/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://calculadorasdefinanzas.com/pension-imss-ley-73-mexico/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/pension-jubilacion-espana/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://calculadorasdefinanzas.com/pension-viudedad-espana/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/plan-pensiones-deduccion-espana/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/plazo-fijo-argentina/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/plusvalia-municipal-espana/</loc><lastmod>2026-12-21</lastmod></url>
@@ -59,6 +68,7 @@
   <url><loc>https://calculadorasdefinanzas.com/ptu-mexico/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/resico-mexico/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/retencion-irpf-espana/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://calculadorasdefinanzas.com/revision-hipoteca-espana/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/salario-diario-integrado-mexico/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/sueldo-liquido-chile/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/sueldo-neto-colombia/</loc><lastmod>2026-12-21</lastmod></url>
@@ -92,6 +102,7 @@
   <url><loc>https://calculadorasdefinanzas.com/guias/pensiones-2027/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/guias/salario-minimo-2027-mexico/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/guias/smi-2027/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://calculadorasdefinanzas.com/guias/coeficientes-reductores-jubilacion-anticipada/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/sobre-nosotros/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/contacto/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://calculadorasdefinanzas.com/aviso-legal/</loc><lastmod>2026-12-21</lastmod></url>

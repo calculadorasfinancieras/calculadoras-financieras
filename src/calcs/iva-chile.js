@@ -3,10 +3,10 @@
  "pais": "cl",
  "tema": "iva",
  "busqueda": "calculadora iva",
- "title": "Calculadora de IVA Chile {año}: agregar o sacar el 19 %",
- "desc": "Calcula el IVA en Chile: agrega el 19 % a un monto neto o saca el IVA de un precio con IVA incluido. Con impuestos adicionales a bebidas y lujo.",
+ "title": "Calculadora de IVA Chile {año}: cuánto es el IVA y cómo sacarlo",
+ "desc": "El IVA en Chile es del 19 %. Calcula gratis el IVA de un monto neto o saca el neto de un precio con IVA incluido, con impuestos adicionales.",
  "h1": "Calculadora de IVA (Chile)",
- "intro": "Escribe un monto y verás el IVA del 19 % que hay que agregar o, si el precio ya lo incluye, cuánto es neto y cuánto impuesto. Si el producto paga un impuesto adicional (bebidas, licores o artículos de lujo), agrégalo en su campo y la calculadora lo suma sobre la misma base.",
+ "intro": "El IVA en Chile es del 19 % (tasa vigente, artículo 14 de la Ley sobre Impuesto a las Ventas y Servicios): para agregarlo, multiplica el neto por 1,19; para sacarlo de un precio con IVA, divide entre 1,19. Con esta calculadora IVA eliges la operación (0 agregar, 1 sacar) y ves al instante el neto, el IVA y el total. Si el producto paga un impuesto adicional (bebidas, licores o artículos de lujo), agrégalo en su campo y se suma sobre la misma base.",
  "art": [
   [
    "¿Cuál es la tasa del IVA en Chile?",
@@ -26,10 +26,14 @@
   ],
   [
    "Ejemplo práctico",
-   "Con un monto neto de 100.000 pesos al 19 %, el IVA es de 19.000 pesos y el total, 119.000. Si esos 100.000 pesos ya incluyen IVA, el neto es de 84.034 pesos y el IVA, 15.966. Para una bebida azucarada de 100.000 pesos netos, al 19 % de IVA se suma un 18 % de impuesto adicional y el total sube a 137.000 pesos."
+   "Con un monto neto de 100.000 pesos al 19 % y la operación 0 (agregar), el IVA es de 19.000 pesos y el total, 119.000. Con la operación 1 (sacar), si esos 100.000 pesos ya incluyen IVA, el neto es de 84.034 pesos y el IVA, 15.966. Para una bebida azucarada de 100.000 pesos netos, al 19 % de IVA se suma un 18 % de impuesto adicional y el total sube a 137.000 pesos."
   ]
  ],
  "faq": [
+  [
+   "¿Cuánto es el IVA en Chile?",
+   "El 19 % del monto neto, la tasa vigente. En un precio con IVA incluido, el IVA es el 15,97 % del precio (19 dividido entre 119)."
+  ],
   [
    "¿Cómo calculo el IVA de un monto en Chile?",
    "Multiplica el monto neto por 0,19 para obtener el IVA y por 1,19 para obtener el total."
@@ -47,6 +51,14 @@
    "Sí. Los servicios digitales de proveedores extranjeros pagan el 19 % y, desde octubre de 2025, también los bienes de hasta 500 dólares comprados a vendedores extranjeros por internet."
   ],
   [
+   "¿Las boletas de honorarios llevan IVA?",
+   "No. Llevan una retención de impuesto a la renta que sube cada año: 15,25 % en 2026 y 16 % desde el 1 de enero de 2027, según el calendario del SII."
+  ],
+  [
+   "¿Cómo se calcula el IVA a pagar en el F29?",
+   "Se resta al IVA de tus ventas (débito fiscal) el IVA de las facturas de tus compras del giro (crédito fiscal) y el remanente del mes anterior. Si sale positivo, se paga; si sale negativo, queda como remanente."
+  ],
+  [
    "¿El impuesto adicional se calcula sobre el precio con IVA?",
    "No. Se calcula sobre la misma base neta que el IVA, y los dos se suman al neto."
   ]
@@ -61,6 +73,10 @@
    "https://www.sii.cl/destacados/iva_prestacion_servicios/"
   ],
   [
+   "Aumento gradual de la retención de boletas de honorarios (SII)",
+   "https://www.sii.cl/destacados/boletas_honorarios/aumento_gradual.html"
+  ],
+  [
    "Boleta y factura: cuándo corresponde cada una (SII)",
    "https://www.sii.cl/noticias/2024/191224noti01smn.htm"
   ]
@@ -69,12 +85,12 @@
 }
 PAGE*/
 {id:'iva-chile',name:'IVA (Chile)',desc:'Agrega el 19 % de IVA a un monto neto o desglosa el IVA de un precio con IVA incluido.',
- f:[['x','Monto',100000,'$'],['t','Tasa de IVA',19,'%'],['a','Impuesto adicional (si aplica)',0,'%']],
- run(v){const x=Math.max(0,v.x),t=Math.max(0,v.t)/100,a=Math.max(0,v.a)/100,base=x/(1+t+a);
+ f:[['x','Monto',100000,'$','El monto neto (sin IVA) o el precio final con IVA incluido, según elijas abajo.'],['o','Operación: 0 agregar IVA al neto; 1 sacar el IVA de un precio con IVA',0,'','0 si tienes el neto de una factura o cotización; 1 si tienes el precio de una boleta o etiqueta.'],['t','Tasa de IVA',19,'%','La tasa general en Chile es 19 %.'],['a','Impuesto adicional (si aplica)',0,'%','10 % bebidas sin alcohol, 18 % azucaradas, 20,5 % vinos y cervezas, 31,5 % licores, 15 % artículos de lujo. 0 si no aplica.']],
+ run(v){const x=Math.max(0,v.x),o=Math.round(v.o||0)===1?1:0,t=Math.max(0,v.t)/100,a=Math.max(0,v.a)/100,net=o?x/(1+t+a):x,iva=net*t,ad=net*a,tot=net+iva+ad;
   const cases=[['Solo IVA',0],['Sin alcohol',10],['Azucaradas',18],['Lujo',15],['Vino y cerveza',20.5],['Licores',31.5]];
-  const rows=cases.map(([n,r])=>[`${n} (${String(r).replace('.',',')} %)`,x,x*0.19,x*r/100,x*(1.19+r/100)]);
-  return{big:fm(x*(1+t+a)),bigl:'Total con impuestos',
-   stats:[['IVA',fm(x*t)],['Impuesto adicional',fm(x*a)],['Si el monto ya incluye impuestos: neto',fm(base)],['Si el monto ya incluye impuestos: IVA',fm(base*t)]],
+  const rows=cases.map(([n,r])=>{const b=o?x/(1.19+r/100):x;return[`${n} (${String(r).replace('.',',')} %)`,b,b*0.19,b*r/100,b*(1.19+r/100)]});
+  return{big:o?fm(net):fm(tot),bigl:o?'Monto neto (sin IVA)':'Total con IVA',
+   stats:[['Neto',fm(net)],[`IVA (${String(Math.round(t*10000)/100).replace('.',',')} %)`,fm(iva)],['Impuesto adicional',fm(ad)],['Total con impuestos',fm(tot)],[o?'Si ese monto fuera neto, el total sería':'Si ese monto ya incluyera IVA, el neto sería',o?fm(x*(1+t+a)):fm(x/(1+t+a))]],
    chart:{L:cases.map(c=>c[0]),A:rows.map(r=>r[2]),B:rows.map(r=>r[3]),an:'IVA (19 %)',bn:'Impuesto adicional'},
    head:['Producto','Neto','IVA 19 %','Adicional','Total'],rows,
-   note:'IVA del 19 % (DL 825, art. 14). Los impuestos adicionales de los artículos 37 y 42 se calculan sobre la misma base que el IVA y se suman a él. Los montos se redondean a pesos.'}}}
+   note:'IVA del 19 % (DL 825, art. 14). Para agregarlo se multiplica el neto por 1,19; para sacarlo, se divide el precio con IVA entre 1,19. Los impuestos adicionales de los artículos 37 y 42 se calculan sobre la misma base que el IVA y se suman a él. Los montos se redondean a pesos.'}}}

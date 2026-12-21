@@ -6,7 +6,7 @@
  "title": "Calculadora de prima de servicios {año} (Colombia)",
  "desc": "Calcula tu prima de servicios de junio o diciembre en Colombia: 15 días de salario por semestre con auxilio de transporte, completa o proporcional.",
  "h1": "Calculadora de prima de servicios (Colombia)",
- "intro": "Escribe tu salario mensual y los días que trabajaste en el semestre: verás la prima de servicios que te corresponde, con el auxilio de transporte incluido si ganas hasta dos salarios mínimos.",
+ "intro": "Escribe tu salario mensual y los días que trabajaste en el semestre: verás la prima de servicios que te corresponde, con el auxilio de transporte incluido si ganas hasta dos salarios mínimos. Cambio de año: el 15 de diciembre de 2026 el Gobierno, los empresarios y los sindicatos anunciaron un acuerdo sobre el salario mínimo y el auxilio de transporte de 2027, pero a 21 de diciembre el decreto todavía no se ha publicado, así que aquí se usan las cifras de 2026 (1.750.905 y 249.095 pesos). La prima de diciembre de 2026 se liquida con ellas; para la de junio de 2027, escribe tu salario de 2027 cuando lo conozcas.",
  "art": [
   [
    "¿Qué es la prima de servicios?",

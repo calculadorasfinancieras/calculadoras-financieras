@@ -6,7 +6,7 @@
  "title": "Calculadora de sueldo líquido Chile {año}: de bruto a líquido",
  "desc": "Calcula tu sueldo líquido en Chile: AFP con la comisión de tu administradora, salud 7 %, seguro de cesantía e impuesto único con la UTM del mes.",
  "h1": "Calculadora de sueldo líquido (Chile)",
- "intro": "Escribe tu sueldo bruto imponible y la comisión de tu AFP: verás cuánto se descuenta por pensión, salud, seguro de cesantía e impuesto único, y el sueldo líquido que recibes. Los valores de la UF y la UTM vienen con los de diciembre de 2026 y puedes cambiarlos.",
+ "intro": "Escribe tu sueldo bruto imponible y la comisión de tu AFP: verás cuánto se descuenta por pensión, salud, seguro de cesantía e impuesto único, y el sueldo líquido que recibes. Cambio de año: la calculadora usa la UTM de diciembre de 2026 (72.802 pesos), que es la vigente hoy; el SII ya publicó la de enero de 2027, 73.239 pesos, que debes escribir en su campo para el sueldo de enero. Con ella el tramo exento del impuesto único sube a 988.727 pesos de renta tributable. La UF también se puede cambiar.",
  "art": [
   [
    "¿Qué descuentos tiene el sueldo en Chile?",
@@ -48,11 +48,15 @@
   ],
   [
    "¿Desde qué sueldo se paga impuesto único?",
-   "Cuando la renta tributable mensual supera 13,5 UTM, unos 982.827 pesos con la UTM de diciembre de 2026."
+   "Cuando la renta tributable mensual supera 13,5 UTM: 982.827 pesos con la UTM de diciembre de 2026 y 988.727 con la de enero de 2027 (73.239 pesos)."
   ],
   [
    "¿El seguro de cesantía se descuenta con contrato a plazo fijo?",
    "No. En los contratos a plazo fijo, por obra o faena, el 3 % lo paga entero el empleador."
+  ],
+  [
+   "¿Cuánto es el sueldo mínimo líquido en Chile?",
+   "El ingreso mínimo mensual es de 553.553 pesos brutos desde el 1 de mayo de 2026 (Ley 21.830). Con AFP Habitat (1,27 %), Fonasa y contrato indefinido, el líquido es de 449.098 pesos. El 1 de enero de 2027 se reajusta según el IPC de mayo a diciembre de 2026, con un decreto que debe publicarse a más tardar el 15 de enero."
   ],
   [
    "¿Cuál es el tope imponible en 2026?",
@@ -67,6 +71,18 @@
   [
    "Valor de la UTM 2026 (SII)",
    "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm"
+  ],
+  [
+   "Valor de la UTM 2027: enero, 73.239 pesos (SII)",
+   "https://www.sii.cl/valores_y_fechas/utm/utm2027.htm"
+  ],
+  [
+   "Ingreso mínimo mensual vigente, Ley 21.830 (Dirección del Trabajo)",
+   "https://www.dt.gob.cl/portal/1628/w3-article-60141.html"
+  ],
+  [
+   "Ley 21.830: reajuste del ingreso mínimo desde el 1 de enero de 2027 (Diario Oficial)",
+   "https://www.diariooficial.interior.gob.cl/publicaciones/2026/06/22/44481-B/01/2829298.pdf"
   ],
   [
    "Valor de la UF 2026 (SII)",
@@ -89,7 +105,7 @@
 }
 PAGE*/
 {id:'sueldo-liquido-chile',name:'Sueldo líquido (Chile)',desc:'Pasa de sueldo bruto a líquido: AFP con comisión, salud 7 %, seguro de cesantía e impuesto único de segunda categoría.',
- f:[['s','Sueldo bruto imponible mensual',1200000,'$'],['c','Comisión de tu AFP',1.27,'%'],['sc','Seguro de cesantía (0,6 indefinido; 0 plazo fijo)',0.6,'%'],['uf','Valor de la UF',41525.97,'$'],['utm','Valor de la UTM del mes',72802,'$']],
+ f:[['s','Sueldo bruto imponible mensual',1200000,'$','El total imponible de tu liquidación: sin colación ni movilización. El mínimo es 553.553.'],['c','Comisión de tu AFP',1.27,'%'],['sc','Seguro de cesantía (0,6 indefinido; 0 plazo fijo)',0.6,'%'],['uf','Valor de la UF',41525.97,'$'],['utm','Valor de la UTM del mes',72802,'$','72.802 en diciembre de 2026; 73.239 en enero de 2027 (SII).']],
  run(v){const uf=Math.max(1,v.uf),utm=Math.max(1,v.utm),c=Math.max(0,v.c),sc=Math.max(0,v.sc);
   const T=[[13.5,0,0],[30,.04,.54],[50,.08,1.74],[70,.135,4.49],[90,.23,11.14],[120,.304,17.8],[310,.35,23.32],[Infinity,.4,38.82]];
   const calc=s=>{const b=Math.min(s,90*uf),afp=b*(10+c)/100,sal=b*0.07,ces=Math.min(s,135.2*uf)*sc/100,rt=Math.max(0,s-afp-sal-ces);

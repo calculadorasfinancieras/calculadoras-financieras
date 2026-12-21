@@ -6,7 +6,7 @@
  "title": "Calculadora de cesantías e intereses {año} (Colombia)",
  "desc": "Calcula tus cesantías en Colombia (un mes de salario por año) y los intereses del 12 % anual, completos o proporcionales, con auxilio de transporte.",
  "h1": "Calculadora de cesantías e intereses (Colombia)",
- "intro": "Para calcular las cesantías se multiplica el salario mensual (más el auxilio de transporte si lo recibes) por los días trabajados y se divide entre 360. Con el salario mínimo de 2026 y el año completo, son 2.000.000 de pesos de cesantías y 240.000 de intereses. Escribe tu salario y los días trabajados: verás las cesantías que el empleador debe consignar en tu fondo antes del 15 de febrero y los intereses del 12 % que te paga directamente en enero.",
+ "intro": "Para calcular las cesantías se multiplica el salario mensual (más el auxilio de transporte si lo recibes) por los días trabajados y se divide entre 360. Con el salario mínimo de 2026 y el año completo, son 2.000.000 de pesos de cesantías y 240.000 de intereses. Escribe tu salario y los días trabajados: verás las cesantías que el empleador debe consignar en tu fondo antes del 15 de febrero y los intereses del 12 % que te paga directamente en enero. Cambio de año: el 15 de diciembre de 2026 el Gobierno, los empresarios y los sindicatos anunciaron un acuerdo sobre el salario mínimo y el auxilio de transporte de 2027, pero a 21 de diciembre el decreto todavía no se ha publicado, así que aquí se usan las cifras de 2026 (1.750.905 y 249.095 pesos). Las cesantías de 2026, que se consignan en febrero de 2027, se liquidan con el salario de 2026 de todos modos.",
  "art": [
   [
    "¿Qué son las cesantías?",

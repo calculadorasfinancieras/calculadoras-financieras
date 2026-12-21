@@ -6,7 +6,7 @@
  "title": "Calculadora de gratificación {año}: julio y diciembre (Perú)",
  "desc": "Calcula tu gratificación de julio o diciembre en Perú, completa o trunca, con la bonificación extraordinaria del 9 % (EsSalud) o 6,75 % (EPS).",
  "h1": "Calculadora de gratificación (Perú)",
- "intro": "Escribe tu remuneración mensual y los meses completos que trabajaste en el semestre: verás la gratificación que te corresponde y la bonificación extraordinaria que se suma a ella.",
+ "intro": "Escribe tu remuneración mensual y los meses completos que trabajaste en el semestre: verás la gratificación que te corresponde y la bonificación extraordinaria que se suma a ella. Cambio de año: la remuneración mínima vital sigue en 1230 soles (asignación familiar de 123) hasta que se publique el decreto del segundo tramo, que la subirá a 1300 soles durante el primer semestre de 2027 (D. S. 015-2026-TR); a 21 de diciembre de 2026 aún no ha salido.",
  "art": [
   [
    "¿Qué es la gratificación?",
@@ -44,7 +44,7 @@
   ],
   [
    "¿La asignación familiar entra en la gratificación?",
-   "Sí, forma parte de la remuneración computable."
+   "Sí, forma parte de la remuneración computable. Es el 10 % de la remuneración mínima vital: 123 soles ahora y 130 cuando entre en vigor la RMV de 1300 soles en 2027."
   ],
   [
    "¿Qué meses cuentan para la gratificación de diciembre?",
@@ -73,7 +73,7 @@
 }
 PAGE*/
 {id:'gratificacion-peru',name:'Gratificación (Perú)',desc:'Calcula tu gratificación de julio o diciembre, completa o trunca, con la bonificación extraordinaria del 9 % o 6,75 %.',
- f:[['r','Remuneración mensual',2000,'$'],['af','Asignación familiar (123 si tienes hijos)',0,'$'],['m','Meses completos trabajados en el semestre',6,'meses'],['b','Bonificación extraordinaria (9 EsSalud; 6,75 EPS)',9,'%']],
+ f:[['r','Remuneración mensual',2000,'$'],['af','Asignación familiar (123 si tienes hijos)',0,'$','El 10 % de la RMV: 123 soles con la RMV de 1230; 130 cuando rija la de 1300 en 2027.'],['m','Meses completos trabajados en el semestre',6,'meses'],['b','Bonificación extraordinaria (9 EsSalud; 6,75 EPS)',9,'%']],
  run(v){const r=Math.max(0,v.r)+Math.max(0,v.af),m=Math.min(6,Math.max(0,Math.floor(v.m))),b=Math.max(0,v.b)/100,g=r*m/6;
   const L=[],A=[],B=[],rows=[];for(let k=1;k<=6;k++){const x=r*k/6;L.push(k);A.push(x);B.push(x*b);rows.push([`${k} ${k===1?'mes':'meses'}`,x,x*b,x*(1+b)])}
   return{big:fm2(g*(1+b)),bigl:'Gratificación + bonificación extraordinaria',

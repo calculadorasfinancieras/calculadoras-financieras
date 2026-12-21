@@ -1,5 +1,5 @@
 {
- "actualizada": "2026-12-20",
+ "actualizada": "2026-12-21",
  "cola": [
   {
    "id": "iva-espana",
@@ -450,9 +450,11 @@
    "tema": "Indemnización por despido (Argentina)",
    "prioridad": 84,
    "motivo": "Volumen medido en Google Ads",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
-   "busquedas_mes": 12100
+   "busquedas_mes": 5400,
+   "fecha": "2026-12-21",
+   "busqueda": "calculadora indemnizacion por despido"
   },
   {
    "id": "sueldo-neto-argentina",
@@ -744,10 +746,12 @@
    "tema": "Pensión IMSS Ley 73",
    "prioridad": 96,
    "motivo": "Keyword Planner MX: \"calculadora pension imss\" 1900/mes, \"calcular pension imss ley 73\" 1300; pensión +10",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
    "id": "pension-imss-ley-73-mexico",
-   "busquedas_mes": 1900
+   "busquedas_mes": 1900,
+   "fecha": "2026-12-21",
+   "busqueda": "calculadora pension imss"
   },
   {
    "pais": "mx",
@@ -921,10 +925,11 @@
    "tema": "Modalidad 40 del IMSS: cuota mensual",
    "prioridad": 99,
    "motivo": "Keyword Planner MX: 1000/mes; pensión +10",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "Cuota de 2027 y UMA nueva en febrero",
    "busqueda": "calculadora modalidad 40",
-   "busquedas_mes": 1000
+   "busquedas_mes": 1000,
+   "fecha": "2026-12-21"
   },
   {
    "id": "embargo-nomina-espana",
@@ -1027,10 +1032,11 @@
    "tema": "Revisión de hipoteca variable con el euríbor",
    "prioridad": 106,
    "motivo": "Keyword Planner 20/12/2026 ES: \"simulador revisión hipoteca\" 880; hipoteca +10",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "Pedir el euríbor como dato y enlazar al Banco de España",
    "busquedas_mes": 880,
-   "busqueda": "simulador revisión hipoteca"
+   "busqueda": "simulador revisión hipoteca",
+   "fecha": "2026-12-21"
   },
   {
    "id": "jubilacion-anticipada-espana",
@@ -1038,10 +1044,11 @@
    "tema": "Jubilación anticipada voluntaria y forzosa",
    "prioridad": 106,
    "motivo": "Keyword Planner 20/12/2026 ES: 1300",
-   "estado": "pendiente",
-   "nota": "Falta leer en el BOE la tabla del art. 207 LGSS (48 meses); el BOE y seg-social.es no respondían el 20/12/2026. Que no repita /pension-jubilacion-espana/",
+   "estado": "hecha",
+   "nota": "21/12/2026: hecha con la guía de coeficientes reductores (\"coeficientes reductores jubilacion anticipada\" 3600/mes)",
    "busquedas_mes": 1300,
-   "busqueda": "calculadora jubilacion anticipada"
+   "busqueda": "calculadora jubilacion anticipada",
+   "fecha": "2026-12-21"
   },
   {
    "id": "pension-viudedad-espana",
@@ -1049,10 +1056,11 @@
    "tema": "Pensión de viudedad",
    "prioridad": 100,
    "motivo": "Keyword Planner 20/12/2026 ES: \"calcular pension viudedad\" 880, \"cuantía\" 720",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
    "busquedas_mes": 880,
-   "busqueda": "calcular pension viudedad"
+   "busqueda": "calcular pension viudedad",
+   "fecha": "2026-12-21"
   },
   {
    "id": "nomina-mexico",
@@ -1060,10 +1068,11 @@
    "tema": "Cálculo de nómina quincenal o semanal",
    "prioridad": 100,
    "motivo": "Keyword Planner 20/12/2026 MX: \"calculo de nomina\" 3600, \"calculadora nomina\" 1600",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "Que no repita /sueldo-neto-mexico/: por periodo, días trabajados, horas extra y faltas",
    "busquedas_mes": 3600,
-   "busqueda": "calculo de nomina"
+   "busqueda": "calculo de nomina",
+   "fecha": "2026-12-21"
   },
   {
    "id": "isr-aguinaldo-mexico",
@@ -1072,7 +1081,7 @@
    "prioridad": 84,
    "motivo": "Keyword Planner 20/12/2026 MX: \"isr aguinaldo\" 880, \"calculadora isr aguinaldo\" 590",
    "estado": "pendiente",
-   "nota": "Revisar si basta con ampliar /aguinaldo-mexico/; temporada noviembre-diciembre",
+   "nota": "21/12/2026: /aguinaldo-mexico/ ya calcula el ISR del aguinaldo; solo si se enfoca en el art. 174 RLISR sin repetir",
    "busquedas_mes": 880,
    "busqueda": "isr aguinaldo"
   },
@@ -1082,10 +1091,11 @@
    "tema": "VAN y TIR de una inversión (general)",
    "prioridad": 95,
    "motivo": "Keyword Planner 20/12/2026: \"van y tir\" 480 y \"calculadora tir\" 320 ES, 210 MX",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
    "busquedas_mes": 800,
-   "busqueda": "calculadora tir"
+   "busqueda": "calculadora tir",
+   "fecha": "2026-12-21"
   },
   {
    "id": "baja-laboral-espana",
@@ -1093,21 +1103,23 @@
    "tema": "Baja laboral: cuánto se cobra",
    "prioridad": 88,
    "motivo": "Keyword Planner 20/12/2026 ES: 320",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
    "busquedas_mes": 320,
-   "busqueda": "calculadora baja laboral"
+   "busqueda": "calculadora baja laboral",
+   "fecha": "2026-12-21"
   },
   {
    "id": "interes-simple",
    "pais": "",
    "tema": "Interés simple (general)",
    "prioridad": 84,
-   "motivo": "Keyword Planner 20/12/2026: 590 y 170 ES, 140 MX",
-   "estado": "pendiente",
+   "motivo": "Keyword Planner 20/12/2026: 590 y 170 ES, 140 MX; 21/12/2026 MX: \"interes simple\" 3600",
+   "estado": "hecha",
    "nota": "Que no repita /interes-compuesto/",
-   "busquedas_mes": 590,
-   "busqueda": "interes simple"
+   "busquedas_mes": 3600,
+   "busqueda": "interes simple",
+   "fecha": "2026-12-21"
   },
   {
    "id": "leasing-espana",

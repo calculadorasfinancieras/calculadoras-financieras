@@ -6,7 +6,7 @@
  "title": "Calculadora de sueldo neto Perú {año}: AFP, ONP y quinta",
  "desc": "Calcula tu sueldo neto mensual en Perú con la UIT de {año}: descuento de ONP o AFP y retención de renta de quinta categoría. Incluye gratificaciones. Gratis.",
  "h1": "Calculadora de sueldo neto (Perú)",
- "intro": "Escribe tu remuneración bruta mensual y el porcentaje que te descuentan para pensiones: la calculadora proyecta tus ingresos del año con las dos gratificaciones y la bonificación extraordinaria, calcula el impuesto a la renta de quinta categoría con la UIT de 2026 y te dice cuánto llega a tu cuenta cada mes.",
+ "intro": "Aviso de cambio de año: a 21 de diciembre de 2026 el MEF aún no ha publicado en El Peruano la UIT de 2027, así que la calculadora usa la de 2026 (5500 soles); en cuanto salga el decreto, escríbela en el campo de la UIT. Escribe tu remuneración bruta mensual y el porcentaje que te descuentan para pensiones: la calculadora proyecta tus ingresos del año con las dos gratificaciones y la bonificación extraordinaria, calcula el impuesto a la renta de quinta categoría con la UIT que elijas y te dice cuánto llega a tu cuenta cada mes.",
  "art": [
   [
    "¿Qué descuentos aparecen en la boleta de pago?",
@@ -31,8 +31,8 @@
    "Desde unos 2715 soles brutos al mes. Con 14 remuneraciones más la bonificación, por debajo de esa cifra la renta del año no pasa de 7 UIT (38.500 soles)."
   ],
   [
-   "¿Cuánto vale la UIT en 2026?",
-   "5500 soles, según el Decreto Supremo 301-2025-EF."
+   "¿Cuánto vale la UIT en 2027?",
+   "Todavía no se ha publicado: el MEF la fija por decreto supremo, normalmente en la segunda quincena de diciembre. La de 2026 es de 5500 soles (Decreto Supremo 301-2025-EF) y es la que se usa para las retenciones hasta que salga la nueva."
   ],
   [
    "¿Qué porcentaje pongo si estoy en una AFP?",
@@ -68,9 +68,9 @@
  "vigente": "diciembre de 2026"
 }
 PAGE*/
-{id:'sueldo-neto-peru',name:'Sueldo neto (Perú)',desc:'Calcula tu sueldo neto mensual con el descuento de ONP o AFP y la retención de quinta categoría con la UIT de 2026.',
- f:[['s','Remuneración bruta mensual',4000,'$'],['p','Descuento de pensión (ONP 13 %; AFP, el total de tu boleta)',13,'%']],
- run(v){const UIT=5500,T=[[0,8],[5*UIT,14],[20*UIT,17],[35*UIT,20],[45*UIT,30]];
+{id:'sueldo-neto-peru',name:'Sueldo neto (Perú)',desc:'Calcula tu sueldo neto mensual con el descuento de ONP o AFP y la retención de quinta categoría con la UIT del año.',
+ f:[['s','Remuneración bruta mensual',4000,'$'],['p','Descuento de pensión (ONP 13 %; AFP, el total de tu boleta)',13,'%'],['uit','Valor de la UIT',5500,'$','5500 soles en 2026. La de 2027 aún no se ha publicado: cuando salga en El Peruano, escríbela aquí.']],
+ run(v){const UIT=Math.max(1,v.uit||5500),T=[[0,8],[5*UIT,14],[20*UIT,17],[35*UIT,20],[45*UIT,30]];
   const tax=x=>{let t=0;for(let i=0;i<T.length;i++){const hi=i+1<T.length?T[i+1][0]:Infinity;if(x>T[i][0])t+=(Math.min(x,hi)-T[i][0])*T[i][1]/100}return t};
   const calc=(s,p)=>{const anual=s*14+s*2*0.09,base=Math.max(0,anual-7*UIT),ir=tax(base),pen=s*Math.min(100,p)/100;
    return{anual,base,ir,pen,ret:ir/12,neto:s-pen-ir/12,netoA:anual-12*pen-ir}};
@@ -81,4 +81,4 @@ PAGE*/
    stats:[['Descuento de pensión al mes',fm2(r.pen)],['Retención de quinta categoría al mes (promedio)',fm2(r.ret)],['Renta bruta proyectada del año',fm2(r.anual)],['Renta neta (después de 7 UIT)',fm2(r.base)],['Impuesto a la renta del año',fm2(r.ir)],['Neto total del año con gratificaciones',fm2(r.netoA)]],
    chart:{L,A,B,an:'Sueldo neto mensual',bn:'Pensión + quinta'},
    head:['Remuneración','Pensión','Quinta categoría','Neto mensual','Neto del año'],rows,
-   note:'UIT de 2026: 5500 soles (D. S. 301-2025-EF). Renta proyectada: 14 remuneraciones más la bonificación extraordinaria del 9 % sobre las dos gratificaciones; deducción de 7 UIT y escala de 8 %, 14 %, 17 %, 20 % y 30 %. La retención mensual es el promedio (impuesto del año / 12). Las gratificaciones no pagan aporte de pensión (Ley 30334). No incluye las 3 UIT de gastos deducibles que se aplican en la declaración anual.'}}}
+   note:`UIT usada: ${fm(UIT)} (la de 2026 es 5500 soles, D. S. 301-2025-EF; la de 2027 aún no se ha publicado). Renta proyectada: 14 remuneraciones más la bonificación extraordinaria del 9 % sobre las dos gratificaciones; deducción de 7 UIT y escala de 8 %, 14 %, 17 %, 20 % y 30 %. La retención mensual es el promedio (impuesto del año / 12). Las gratificaciones no pagan aporte de pensión (Ley 30334). No incluye las 3 UIT de gastos deducibles que se aplican en la declaración anual.`}}}

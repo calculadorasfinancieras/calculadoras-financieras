@@ -20,6 +20,54 @@
     "Tramo marcado en la tabla y cálculo paso a paso en la misma página"
    ],
    "hecho": "Campo nuevo 'La cantidad es: 0 bruto, 1 neto' con búsqueda del bruto necesario; dato del ISR en un año; pregunta frecuente sobre neto a bruto."
+  },
+  {
+   "id": "sueldo-neto-mexico",
+   "fecha": "2026-12-21",
+   "busqueda": "calculadora sueldo neto",
+   "competidores": [
+    "https://facturama.mx/calculadoras/sueldo",
+    "https://www.buk.mx/recursos/calculadora/calculadora-de-sueldos",
+    "https://runahr.com/mx/calculadora-salario-neto-o-bruto/",
+    "https://calcforlife.com/es/calculadora-de-sueldo-bruto-a-neto/"
+   ],
+   "nos_faltaba": [
+    "Periodo de pago quincenal y semanal con su tarifa",
+    "Cálculo inverso de neto a bruto",
+    "Neto en un año y porcentaje de descuentos sobre el bruto",
+    "Preguntas con la forma de las búsquedas: cómo calcular el salario neto, bruto necesario para un neto, neto quincenal, cuánto queda después de impuestos"
+   ],
+   "les_falta": [
+    "buk.mx cita un subsidio para el empleo viejo (11,82 % de la UMA); el de 2026 es 15,02 % de la UMA hasta 11.492,66",
+    "buk.mx solo calcula de bruto a neto; calcforlife solo mensual",
+    "Tabla comparativa de sueldos y gráfico en la misma página, salario mínimo 2027 ya previsto"
+   ],
+   "hecho": "Campos nuevos 'Días del periodo de pago' (tarifa mensual, quincenal o semanal) y 'La cantidad es: 0 bruto, 1 neto'; total de descuentos y neto en un año; intro con el dato clave; ejemplo ampliado; preguntas frecuentes nuevas."
+  },
+  {
+   "id": "vacaciones-mexico",
+   "fecha": "2026-12-21",
+   "busqueda": "calcular prima vacacional",
+   "competidores": [
+    "https://facturama.mx/calculadoras/prima-vacacional",
+    "https://www.buk.mx/recursos/calculadora/calculadora-de-vacaciones-y-prima",
+    "https://runahr.com/mx/recursos/nomina/calculadora-prima-vacacional/",
+    "https://calcforlife.com/es/calculadora-de-vacaciones-y-prima-vacacional/",
+    "https://calculoseguro.mx/calculadora-prima-vacacional"
+   ],
+   "nos_faltaba": [
+    "Parte exenta de ISR (15 UMA, 1759,65 pesos) y parte gravada",
+    "La prima vacacional como resultado principal",
+    "Prima proporcional si no se ha cumplido un año",
+    "Total de vacaciones más prima"
+   ],
+   "les_falta": [
+    "calculoseguro.mx usa la UMA de 2025 (113,14) y una exención de 1697,10",
+    "calculoseguro.mx estima el ISR con un 20 % fijo",
+    "buk.mx y calcforlife no calculan la parte exenta",
+    "Tabla de días y prima por antigüedad hasta 35 años y gráfico"
+   ],
+   "hecho": "Resultado principal = prima vacacional; parte exenta, gravada y vacaciones más prima; apartado sobre el ISR de la prima; preguntas sobre la exención de 2026 y la prima proporcional; fuentes SAT e INEGI. Título sin tocar por ser mes de pico (propuesta para enero: 'Calculadora de prima vacacional y vacaciones México {año}')."
   }
  ]
 }

@@ -133,6 +133,30 @@ PAGES = {
    ("¿El interés compuesto funciona con un depósito?", "Solo si los intereses se reinvierten. En la mayoría de depósitos a plazo los intereses se pagan aparte; para que se compongan tienes que volver a invertirlos. En fondos de acumulación la reinversión es automática."),
    ("¿Se pagan impuestos por los intereses?", "Sí, en la mayoría de países los intereses y las ganancias tributan. Esta calculadora muestra el resultado antes de impuestos; en España, por ejemplo, tributan en la base del ahorro del IRPF."),
   ]},
+ "interes-simple": {
+  "title": "Calculadora de interés simple: fórmula, días, meses y años",
+  "desc": "Calcula el interés simple de un capital por días, meses o años, con base 360 o 365, y qué tasa, capital o plazo necesitas. Comparado con el compuesto.",
+  "h1": "Calculadora de interés simple",
+  "intro": "El interés simple se calcula con I = C · i · t: 10.000 al 10 % anual durante 18 meses generan 1.500 de intereses y un capital final de 11.500, en euros, pesos o la moneda que elijas. Escribe el capital, la tasa anual y el plazo en días, meses o años; si quieres llegar a una cifra, te decimos qué tasa, qué capital o cuánto tiempo necesitas.",
+  "art": [
+   ("Fórmula del interés simple",
+    "Los intereses se calculan siempre sobre el capital inicial: I = C · i · t, donde C es el capital, i la tasa anual en decimal y t el tiempo en años. El capital final o monto es M = C · (1 + i · t). Si el plazo va en meses, t = meses / 12; si va en días, t = días / 360 o días / 365. La tasa y el tiempo tienen que estar en la misma unidad: con una tasa mensual, el tiempo va en meses."),
+   ("Base 360 o 365 días",
+    "Con un plazo en días hay que elegir cuántos días tiene el año. El año comercial de 360 días lo usan muchos préstamos, pagarés, letras y cuentas bancarias porque da algo más de interés a quien cobra; el año natural de 365 es el habitual en muchos depósitos y cuando el contrato no dice otra cosa. A 10.000 al 10 % durante 90 días salen 250 de intereses con base 360 y 246,58 con base 365. Si dudas, mira qué base dice el contrato."),
+   ("Cálculo inverso: tasa, capital o plazo",
+    "Despejando la misma fórmula se obtiene cualquier dato que falte. Tasa necesaria: i = (M / C − 1) / t. Capital necesario: C = M / (1 + i · t). Plazo necesario: t = (M / C − 1) / i. Rellena el campo de capital final que quieres alcanzar y la calculadora hace las tres cuentas a la vez."),
+   ("¿Cuándo se usa el interés simple?",
+    "En operaciones a menos de un año en las que los intereses se cobran al final o se pagan aparte: depósitos y plazos fijos cortos, pagarés, letras, préstamos entre particulares, recargos por pagar tarde y muchos ejercicios de matemática financiera. Cuando los intereses se suman al capital y vuelven a generar intereses, se usa el interés compuesto, que a largo plazo da bastante más."),
+   ("Ejemplo práctico",
+    "Inviertes 10.000 al 10 % anual durante 18 meses. Los intereses son 10.000 × 0,10 × 18 / 12 = 1.500 y el capital final, 11.500: unos 83,33 al mes. Con interés compuesto capitalizado cada mes tendrías 11.611,12, es decir, 111,12 más. Para llegar a 12.000 en el mismo plazo necesitarías una tasa del 13,33 % anual, un capital inicial de 10.434,78 al 10 %, o esperar 24 meses en lugar de 18."),
+  ],
+  "faq": [
+   ("¿Cómo se calcula el interés simple paso a paso?", "Pasa la tasa a decimal (10 % = 0,10), pasa el plazo a años (18 meses = 1,5) y multiplica: capital × tasa × tiempo. 10.000 × 0,10 × 1,5 = 1.500. Suma ese interés al capital y tienes el monto final: 11.500."),
+   ("¿Cuál es la diferencia entre interés simple y compuesto?", "Con interés simple solo genera intereses el capital inicial, así que cada periodo cobras lo mismo. Con interés compuesto los intereses se suman al capital y también generan intereses. En plazos de meses la diferencia es pequeña; en 10 o 20 años es enorme."),
+   ("¿Cómo calculo el interés simple de un préstamo de 50.000 pesos al 24 % anual por 6 meses?", "50.000 × 0,24 × 6 / 12 = 6.000 pesos de intereses, y devolverías 56.000. Si la tasa te la dan mensual (2 % al mes), el resultado es el mismo: 50.000 × 0,02 × 6."),
+   ("¿Cómo saco la tasa de interés simple si sé el capital y el monto final?", "Divide el monto entre el capital, réstale 1 y divide entre el tiempo en años: i = (M / C − 1) / t. Si 10.000 se convierten en 12.000 en 18 meses, la tasa es (1,2 − 1) / 1,5 = 13,33 % anual."),
+   ("¿Uso 360 o 365 días?", "Lo que diga el contrato o la oferta: la base de cálculo debe aparecer en las condiciones. En ejercicios de clase, si no lo indican, se usa el año comercial de 360 días."),
+  ]},
  "prestamo": {
   "title": "Simulador de hipoteca y préstamos: calcula tu cuota mensual",
   "desc": "Calcula la cuota mensual de tu hipoteca o préstamo personal, los intereses totales y el cuadro de amortización (sistema francés). Con amortización anticipada.",
@@ -268,6 +292,30 @@ PAGES = {
    ("¿Por qué no divido el 71 % entre 5 años?", "Porque la rentabilidad se acumula: el 14,2 % anual de la división simple sobrestima lo que has ganado cada año. El CAGR tiene en cuenta que cada año ganas sobre lo ganado antes."),
    ("¿Y si hice aportaciones durante esos años?", "Esta calculadora supone una sola inversión inicial. Con aportaciones en distintas fechas, la medida correcta es la rentabilidad ponderada por el dinero (TIR), que tiene en cuenta cuándo entró cada euro."),
    ("¿Cuenta la inflación?", "No: el resultado es una rentabilidad nominal. Para saber cuánto has ganado en poder de compra, resta aproximadamente la inflación media de esos años."),
+  ]},
+ "van-tir": {
+  "title": "Calculadora TIR y VAN: calcula la rentabilidad de una inversión",
+  "desc": "Calculadora de TIR y VAN gratis: inversión inicial, flujos de caja con crecimiento o año a año, valor residual y tasa de descuento. Payback y tabla anual.",
+  "h1": "Calculadora de TIR y VAN",
+  "intro": "Una inversión de 50.000 que deja 12.000 el primer año, sube un 3 % al año durante 6 años y se vende por 10.000 al final tiene una TIR del 16,8 % y un VAN de 15.712 al 8 %: conviene. Escribe tu inversión, los flujos de caja y la tasa que le exiges para calcular la TIR, el VAN, en cuánto tiempo recuperas el dinero y la tabla año a año.",
+  "art": [
+   ("¿Qué es el VAN?",
+    "El valor actual neto suma todos los flujos de caja de la inversión traídos a hoy y le resta lo que pones al principio: VAN = −I + Σ Fₜ / (1 + k)ᵗ, donde Fₜ es el flujo del año t y k la tasa de descuento. Un euro o un peso dentro de cinco años vale menos que hoy, porque mientras tanto podrías haberlo invertido en otra cosa. Si el VAN es positivo, la inversión gana más que esa alternativa; si es negativo, gana menos aunque al final recuperes más dinero del que pusiste."),
+   ("¿Qué es la TIR y cómo se calcula?",
+    "La tasa interna de retorno es la rentabilidad anual que da la inversión por sí sola: la tasa con la que el VAN queda exactamente en cero. No hay una fórmula directa para despejarla cuando hay más de dos flujos, así que se busca por tanteo, igual que hace la función TIR de una hoja de cálculo. Esta calculadora prueba tasas desde −99 % hasta 1.000 % y afina el resultado; si los flujos no cambian nunca de signo, avisa de que no existe."),
+   ("Qué tasa de descuento poner",
+    "La rentabilidad mínima que le pedirías al proyecto: el tipo de interés del préstamo con el que lo financias, lo que ganarías en una inversión de riesgo parecido o el coste de capital de la empresa. Cuanto más arriesgado es el proyecto, más alta debe ser. La TIR no depende de esta tasa; el VAN sí, y por eso conviene probar dos o tres tasas distintas."),
+   ("VAN, TIR y periodo de recuperación juntos",
+    "El VAN dice cuánto valor crea la inversión en dinero de hoy; la TIR, qué rentabilidad anual da; el periodo de recuperación (payback), cuántos años tardas en recuperar lo invertido. El payback descontado hace lo mismo con los flujos traídos a hoy y siempre es más largo. El índice de rentabilidad divide el valor actual de los flujos entre la inversión: por encima de 1, el proyecto crea valor. Para comparar dos proyectos de distinto tamaño, manda el VAN; la TIR puede engañar."),
+   ("Ejemplo práctico",
+    "Compras una máquina por 50.000. El primer año deja 12.000 netos y cada año un 3 % más; a los 6 años la vendes por 10.000, así que el último flujo es 23.911,29. Con una tasa de descuento del 8 %, el VAN es 15.712,38 y la TIR, 16,8 %: supera tu tasa en 8,8 puntos. Recuperas la inversión en 4 años (4 años y 11 meses con flujos descontados), el índice de rentabilidad es 1,31 y, sin descontar, ganas 37.620,92."),
+  ],
+  "faq": [
+   ("¿Qué diferencia hay entre VAN y TIR?", "El VAN es una cantidad de dinero (cuánto gana la inversión por encima de tu tasa, en valor de hoy) y la TIR es un porcentaje (la rentabilidad anual del proyecto). Si la TIR es mayor que tu tasa de descuento, el VAN es positivo, y al revés."),
+   ("¿Cómo se calcula la TIR con flujos distintos cada año?", "Rellena los campos de flujo distinto del año 1 al 6; sustituyen al flujo constante y al crecimiento. Por ejemplo, invirtiendo 1.000 y cobrando 500, 400 y 300 en tres años, la TIR es del 10,65 % y el VAN al 10 % es de 10,52."),
+   ("¿Qué TIR es buena?", "No hay una cifra fija: es buena si supera la rentabilidad que podrías conseguir con un riesgo parecido o lo que te cuesta financiarte. Una TIR del 12 % es poco para un negocio arriesgado y mucho para una inversión casi segura."),
+   ("¿Por qué no sale la TIR o salen dos?", "Si todos los flujos tienen el mismo signo (todo cobros o todo pagos), ninguna tasa hace el VAN cero y no hay TIR. Si los flujos cambian de signo más de una vez, puede haber varias: invertir 100, cobrar 230 y pagar 132 da una TIR del 10 % y otra del 20 %. En esos casos decide con el VAN."),
+   ("¿Un VAN negativo significa que pierdo dinero?", "No necesariamente. Significa que la inversión rinde menos que la tasa de descuento que has puesto. Puedes recuperar todo lo invertido y aun así tener un VAN negativo, porque habrías ganado más en la alternativa."),
   ]},
  "comisiones": {
   "title": "Calculadora de comisiones de fondos de inversión",
@@ -766,17 +814,17 @@ TOP = ["sueldo-neto-espana", "plazo-fijo-argentina", "interes-compuesto", "prest
 
 # Calculadoras generales relacionadas para el bloque "Sigue calculando"
 RELACIONADAS = {
-    "interes-compuesto": ["objetivo", "jubilacion", "comisiones", "dividendos"],
+    "interes-compuesto": ["interes-simple", "objetivo", "jubilacion", "comisiones", "dividendos"],
     "prestamo": ["amortizar-hipoteca", "cuanta-hipoteca", "alquilar-o-comprar", "deudas", "interes-compuesto"],
     "amortizar-hipoteca": ["prestamo", "cuanta-hipoteca", "deudas", "interes-compuesto"],
     "objetivo": ["interes-compuesto", "cuenta-remunerada", "deposito", "inflacion"],
     "jubilacion": ["interes-compuesto", "comisiones", "objetivo", "inflacion"],
     "inflacion": ["interes-compuesto", "descuentos", "deposito", "cuenta-remunerada"],
-    "rentabilidad": ["interes-compuesto", "dividendos", "comisiones", "inflacion"],
+    "rentabilidad": ["van-tir", "interes-compuesto", "dividendos", "comisiones", "inflacion"],
     "comisiones": ["interes-compuesto", "rentabilidad", "jubilacion", "dividendos"],
     "cuanta-hipoteca": ["prestamo", "amortizar-hipoteca", "alquilar-o-comprar", "objetivo"],
     "alquilar-o-comprar": ["cuanta-hipoteca", "prestamo", "interes-compuesto", "inflacion"],
-    "deposito": ["cuenta-remunerada", "interes-compuesto", "inflacion", "objetivo"],
+    "deposito": ["cuenta-remunerada", "interes-simple", "interes-compuesto", "inflacion", "objetivo"],
     "cuenta-remunerada": ["deposito", "interes-compuesto", "objetivo", "inflacion"],
     "dividendos": ["rentabilidad", "interes-compuesto", "comisiones", "jubilacion"],
     "deudas": ["prestamo", "amortizar-hipoteca", "objetivo", "descuentos"],
@@ -784,6 +832,8 @@ RELACIONADAS = {
     "porcentajes": ["descuentos", "margen-de-beneficio", "interes-compuesto", "inflacion"],
     "margen-de-beneficio": ["punto-de-equilibrio", "porcentajes", "descuentos", "rentabilidad"],
     "punto-de-equilibrio": ["margen-de-beneficio", "porcentajes", "prestamo", "rentabilidad"],
+    "interes-simple": ["interes-compuesto", "deposito", "prestamo", "porcentajes"],
+    "van-tir": ["rentabilidad", "punto-de-equilibrio", "margen-de-beneficio", "interes-compuesto"],
 }
 
 
@@ -800,6 +850,14 @@ RELACIONADAS_PAIS = [
     ("credito-hipotecario-mexico", "credito-automotriz-mexico"), ("credito-hipotecario-mexico", "sueldo-neto-mexico"),
     ("credito-hipotecario-mexico", "impuesto-renta-anual-mexico"), ("credito-automotriz-mexico", "cetes-mexico"),
     ("credito-automotriz-mexico", "iva-mexico"), ("credito-automotriz-mexico", "sueldo-neto-mexico"),
+    # 21/12/2026: calculadoras nuevas de la tanda
+    ("nomina-mexico", "sueldo-neto-mexico"), ("nomina-mexico", "isr-mensual-mexico"), ("nomina-mexico", "horas-extra-mexico"),
+    ("pension-imss-ley-73-mexico", "modalidad-40-mexico"), ("pension-imss-ley-73-mexico", "salario-diario-integrado-mexico"),
+    ("modalidad-40-mexico", "salario-diario-integrado-mexico"),
+    ("jubilacion-anticipada-espana", "pension-jubilacion-espana"), ("pension-viudedad-espana", "pension-jubilacion-espana"),
+    ("pension-viudedad-espana", "jubilacion-anticipada-espana"), ("baja-laboral-espana", "sueldo-neto-espana"),
+    ("baja-laboral-espana", "finiquito-espana"), ("revision-hipoteca-espana", "tae-espana"),
+    ("indemnizacion-despido-argentina", "aguinaldo-argentina"),
 ]
 
 

@@ -6,7 +6,7 @@
  "title": "Calculadora de salario neto Colombia {año}: aportes y retención",
  "desc": "Calcula tu salario neto mensual en Colombia: salud 4 %, pensión 4 %, Fondo de Solidaridad Pensional y retención en la fuente con la UVT de {año}.",
  "h1": "Calculadora de salario neto (Colombia)",
- "intro": "Escribe tu salario mensual: verás los aportes a salud y pensión, el Fondo de Solidaridad Pensional, la retención en la fuente y el salario neto que recibes, con el auxilio de transporte si te corresponde.",
+ "intro": "Escribe tu salario mensual: verás los aportes a salud y pensión, el Fondo de Solidaridad Pensional, la retención en la fuente y el salario neto que recibes, con el auxilio de transporte si te corresponde. Cambio de año: el 15 de diciembre de 2026 el Gobierno, los empresarios y los sindicatos anunciaron un acuerdo sobre el salario mínimo y el auxilio de transporte de 2027, pero a 21 de diciembre el decreto todavía no se ha publicado, así que aquí se usan las cifras de 2026 (1.750.905 y 249.095 pesos). La UVT de 2027 está en proyecto de resolución de la DIAN (55.673 pesos); hasta que sea definitiva se usa la de 2026, 52.374, y puedes cambiarla en su campo.",
  "art": [
   [
    "¿Qué se descuenta del salario en Colombia?",
@@ -21,8 +21,8 @@
    "Quienes ganan hasta dos salarios mínimos (3.501.810 pesos en 2026) reciben además un auxilio de transporte de 249.095 pesos al mes. No es salario para los aportes a salud y pensión, pero sí cuenta para liquidar la prima y las cesantías. La calculadora lo suma al neto cuando corresponde."
   ],
   [
-   "¿Cambiará en 2027?",
-   "La reforma pensional (Ley 2381 de 2024) no está en vigor en diciembre de 2026, así que se aplica la escala del Fondo de Solidaridad de la Ley 797 de 2003. Además, el Congreso tramita un proyecto de ley que cambiaría la tabla de retención y la renta exenta desde 2027. Si alguna de las dos normas entra en vigor, actualizaremos la calculadora."
+   "¿Qué cambia en 2027?",
+   "Tres cosas están pendientes a 21 de diciembre de 2026. El salario mínimo y el auxilio de transporte de 2027 se acordaron el 15 de diciembre, pero falta el decreto; cuando se publique cambiarán el límite de dos mínimos para el auxilio y el de cuatro mínimos para el Fondo de Solidaridad. La DIAN publicó el 25 de noviembre el proyecto de resolución con la UVT de 2027, 55.673 pesos, que sube un 6,3 % los tramos de retención. Y el Congreso tramita un proyecto de ley que cambiaría la tabla de retención y el tope de la renta exenta. La reforma pensional (Ley 2381 de 2024) tampoco está en vigor, así que se aplica la escala del Fondo de Solidaridad de la Ley 797 de 2003. Actualizaremos la calculadora en cuanto cada norma sea oficial."
   ],
   [
    "Ejemplo práctico",
@@ -43,8 +43,8 @@
    "Sin deducciones adicionales, a partir de unos 7,3 millones de pesos de salario mensual."
   ],
   [
-   "¿Cuánto vale la UVT en 2026?",
-   "52.374 pesos (Resolución DIAN 000238 de 2025)."
+   "¿Cuánto vale la UVT en 2027?",
+   "La DIAN propuso 55.673 pesos en su proyecto de resolución del 25 de noviembre de 2026; la resolución definitiva aún no se ha publicado. La de 2026 es de 52.374 pesos (Resolución DIAN 000238 de 2025)."
   ],
   [
    "¿Cómo puedo bajar la retención?",
@@ -73,6 +73,10 @@
    "https://normograma.dian.gov.co/dian/compilacion/docs/resolucion_dian_0238_2025.htm"
   ],
   [
+   "Proyecto de resolución DIAN del 25 de noviembre de 2026: UVT 2027",
+   "https://www.dian.gov.co/normatividad/Proyectosnormas/Proyecto-Resolucion-000000-de-25-11-2026.pdf"
+  ],
+  [
    "Ley 2381 de 2024, reforma pensional y su vigencia (Colpensiones)",
    "https://normativa.colpensiones.gov.co/colpens/compilacion/docs/ley_2381_2024.htm"
   ]
@@ -81,8 +85,8 @@
 }
 PAGE*/
 {id:'sueldo-neto-colombia',name:'Salario neto (Colombia)',desc:'Calcula tu salario neto mensual: aportes a salud y pensión, Fondo de Solidaridad Pensional y retención en la fuente.',
- f:[['s','Salario mensual',5000000,'$']],
- run(v){const SM=1750905,AUX=249095,UVT=52374;
+ f:[['s','Salario mensual',5000000,'$','Salario básico mensual, antes de descuentos, sin el auxilio de transporte.'],['uvt','Valor de la UVT',52374,'$','52.374 pesos en 2026. La DIAN propone 55.673 para 2027: cámbialo cuando la resolución sea definitiva.']],
+ run(v){const SM=1750905,AUX=249095,UVT=Math.max(1,v.uvt||52374);
   const ret=x=>x<=95?0:x<=150?(x-95)*.19:x<=360?(x-150)*.28+10:x<=640?(x-360)*.33+69:x<=945?(x-640)*.35+162:x<=2300?(x-945)*.37+268:(x-2300)*.39+770;
   const calc=s=>{const aux=s>0&&s<=2*SM?AUX:0,ibc=Math.min(s,25*SM),k=ibc/SM;
    const fs=k>=20?.02:k>=19?.018:k>=18?.016:k>=17?.014:k>=16?.012:k>=4?.01:0;
@@ -95,4 +99,4 @@ PAGE*/
    stats:[['Salud (4 %)',fm(q.sal)],['Pensión (4 %)',fm(q.pen)],['Fondo de Solidaridad Pensional',fm(q.fsp)],['Retención en la fuente',fm(q.r)],['Auxilio de transporte',q.aux?fm(q.aux):'No aplica']],
    chart:{L,A,B,an:'Salario neto',bn:'Aportes y retención'},
    head:['Salario','Salud y pensión','Solidaridad','Retención','Neto'],rows,
-   note:'Retención por el procedimiento 1 (art. 383 del Estatuto Tributario) con renta exenta del 25 % (tope de 790 UVT al año) y UVT de 52.374. No incluye deducciones por dependientes, intereses de vivienda, medicina prepagada ni aportes voluntarios, que bajan la retención. Fondo de Solidaridad Pensional según la Ley 797 de 2003.'}}}
+   note:'Retención por el procedimiento 1 (art. 383 del Estatuto Tributario) con renta exenta del 25 % (tope de 790 UVT al año) y UVT de '+fm(UVT)+' (52.374 en 2026). No incluye deducciones por dependientes, intereses de vivienda, medicina prepagada ni aportes voluntarios, que bajan la retención. Fondo de Solidaridad Pensional según la Ley 797 de 2003.'}}}

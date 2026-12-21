@@ -6,7 +6,7 @@
  "title": "Calculadora de CTS {año}: depósito de mayo y noviembre (Perú)",
  "desc": "Calcula tu CTS en Perú: remuneración computable con un sexto de la gratificación y depósito por meses y días trabajados en mayo o noviembre.",
  "h1": "Calculadora de CTS (Perú)",
- "intro": "Escribe tu remuneración, tu asignación familiar y tu última gratificación: verás la remuneración computable y el depósito de CTS que corresponde por los meses y días trabajados en el periodo.",
+ "intro": "Escribe tu remuneración, tu asignación familiar y tu última gratificación: verás la remuneración computable y el depósito de CTS que corresponde por los meses y días trabajados en el periodo. Cambio de año: la remuneración mínima vital sigue en 1230 soles (asignación familiar de 123) hasta que se publique el decreto que la subirá a 1300 en el primer semestre de 2027, y el retiro libre del 100 % de la CTS de la Ley 32322 vence el 31 de diciembre de 2026.",
  "art": [
   [
    "¿Qué es la CTS?",
@@ -43,8 +43,8 @@
    "Sí, forma parte de la remuneración computable. Desde octubre de 2026 es de 123 soles."
   ],
   [
-   "¿Puedo retirar toda mi CTS en 2026?",
-   "Sí, la Ley 32322 permite disponer del 100 % hasta el 31 de diciembre de 2026."
+   "¿Puedo retirar mi CTS en 2027?",
+   "La Ley 32322 permite disponer del 100 % solo hasta el 31 de diciembre de 2026. Desde 2027 deja de aplicarse salvo que se apruebe una nueva ley: en noviembre de 2026 se presentó en el Congreso una propuesta para ampliarla hasta 2028, que a 21 de diciembre aún no se ha aprobado."
   ],
   [
    "¿Qué pasa si el empleador no deposita la CTS?",
@@ -63,13 +63,21 @@
   [
    "CTS de noviembre y aumento de la RMV (El Peruano, diario oficial)",
    "https://elperuano.pe/noticia/307480-cts-de-noviembre-como-influye-el-aumento-de-la-rmv-en-el-calculo-de-este-beneficio-laboral"
+  ],
+  [
+   "Decreto Supremo 015-2026-TR, remuneración mínima vital en dos tramos (El Peruano)",
+   "https://busquedas.elperuano.pe/dispositivo/EX/2559163-1"
+  ],
+  [
+   "Propuesta para ampliar la libre disposición de la CTS hasta 2028 (El Peruano, diario oficial)",
+   "https://elperuano.pe/noticia/308663--congreso-proponen-ampliar-libre-disposicion-de-la-cts-hasta-diciembre-de-2028"
   ]
  ],
  "vigente": "diciembre de 2026"
 }
 PAGE*/
 {id:'cts-peru',name:'CTS (Perú)',desc:'Calcula tu depósito de CTS de mayo o noviembre: remuneración computable con 1/6 de la gratificación, por meses y días.',
- f:[['r','Remuneración mensual',2000,'$'],['af','Asignación familiar (123 si tienes hijos)',0,'$'],['g','Última gratificación recibida',2000,'$'],['m','Meses completos del periodo',6,'meses'],['d','Días adicionales',0,'días']],
+ f:[['r','Remuneración mensual',2000,'$'],['af','Asignación familiar (123 si tienes hijos)',0,'$','El 10 % de la RMV: 123 soles con la RMV de 1230; 130 cuando rija la de 1300 en 2027.'],['g','Última gratificación recibida',2000,'$'],['m','Meses completos del periodo',6,'meses'],['d','Días adicionales',0,'días']],
  run(v){const rc=Math.max(0,v.r)+Math.max(0,v.af)+Math.max(0,v.g)/6,m=Math.min(6,Math.max(0,Math.floor(v.m))),d=Math.min(29,Math.max(0,Math.round(v.d))),cts=rc/12*m+rc/360*d;
   const L=[],A=[],B=[],rows=[];const base=Math.max(0,v.r)+Math.max(0,v.af),sx=Math.max(0,v.g)/6;
   for(let k=1;k<=6;k++){L.push(k);A.push(base/12*k);B.push(sx/12*k);rows.push([`${k} ${k===1?'mes':'meses'}`,base/12*k,sx/12*k,rc/12*k])}
