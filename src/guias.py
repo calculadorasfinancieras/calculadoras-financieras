@@ -587,4 +587,51 @@ GUIDES = [
 <p>No. Se aplica sobre la pensión ya calculada con el porcentaje de tus años cotizados; en la voluntaria, si esa pensión supera la máxima, se aplica sobre la máxima con el coeficiente reducido del año.</p>
 <p><small>Fuentes: <a href="https://boe.es/buscar/pdf/2015/BOE-A-2015-11724-consolidado.pdf" rel="noopener">Ley General de la Seguridad Social, artículos 207, 208 y 210 (BOE, texto consolidado)</a>; <a href="https://boe.es/buscar/pdf/2021/BOE-A-2021-21652-consolidado.pdf" rel="noopener">Ley 21/2021, tablas de coeficientes y disposición transitoria trigésima cuarta (BOE)</a>; Ley 27/2011, calendario de la edad ordinaria (BOE); La Moncloa, pensión máxima de 2026 y de 2027 (Real Decreto-ley 46/2026). Revisado en diciembre de 2026.</small></p>
 """},
+ {
+  "slug": "iprem-2026",
+  "calc": "paro-espana",
+  "title": "IPREM 2026: 600 € al mes, 8.400 € al año (tabla y usos)",
+  "desc": "El IPREM 2026 es de 600 € al mes, 20 € al día y 8.400 € al año con pagas extra. Tabla de múltiplos, topes del paro que salen de él y qué pasa en 2027.",
+  "h1": "IPREM 2026: cuánto es y para qué sirve",
+  "intro": "El IPREM 2026 es de 600 € al mes, 20 € al día y 7.200 € al año, o 8.400 € si la norma que lo usa cuenta las pagas extra. Es la misma cifra que en 2023, 2024 y 2025, porque sigue en vigor la que fijó la Ley de Presupuestos de 2023. Para 2027 todavía no hay una cifra nueva publicada.",
+  "body": """
+<h2>Tabla del IPREM 2026</h2>
+<div class="tblw"><table>
+<thead><tr><th>Periodo</th><th>IPREM 2026</th></tr></thead>
+<tbody>
+<tr><td>Diario</td><td>20,00 €</td></tr><tr><td>Mensual</td><td>600,00 €</td></tr><tr><td>Anual (12 pagas)</td><td>7.200,00 €</td></tr><tr><td>Anual (14 pagas)</td><td>8.400,00 €</td></tr>
+</tbody></table></div>
+<p>¿Cuál de las dos cifras anuales vale? La que diga la ayuda o la norma concreta. Cuando una ley se refería antes al salario mínimo y ahora se remite al IPREM sin aclarar nada, se usa la de 14 pagas, 8.400 €. Si la ley excluye expresamente las pagas extra, la de 7.200 €.</p>
+<h2>Múltiplos del IPREM más usados</h2>
+<p>Muchas ayudas, becas, la justicia gratuita o el acceso a vivienda protegida ponen el límite de ingresos en "veces el IPREM". Esta tabla te ahorra la cuenta:</p>
+<div class="tblw"><table>
+<thead><tr><th>Veces el IPREM</th><th>Al mes</th><th>Al año (12 pagas)</th><th>Al año (14 pagas)</th></tr></thead>
+<tbody>
+<tr><td>0,5</td><td>300</td><td>3.600</td><td>4.200</td></tr><tr><td>1</td><td>600</td><td>7.200</td><td>8.400</td></tr><tr><td>1,5</td><td>900</td><td>10.800</td><td>12.600</td></tr><tr><td>2</td><td>1.200</td><td>14.400</td><td>16.800</td></tr><tr><td>2,5</td><td>1.500</td><td>18.000</td><td>21.000</td></tr><tr><td>3</td><td>1.800</td><td>21.600</td><td>25.200</td></tr><tr><td>4</td><td>2.400</td><td>28.800</td><td>33.600</td></tr><tr><td>5</td><td>3.000</td><td>36.000</td><td>42.000</td></tr>
+</tbody></table></div>
+<p>Antes de dar por hecho que cumples, mira en las bases de la ayuda si cuentan los ingresos de toda la unidad familiar o solo los tuyos, y si son brutos o netos: cada convocatoria lo define a su manera.</p>
+<h2>El IPREM y el paro: los topes de 2026</h2>
+<p>La prestación contributiva por desempleo tiene un mínimo y un máximo que salen del IPREM incrementado en una sexta parte (700 € al mes), según el artículo 270 de la Ley General de la Seguridad Social:</p>
+<div class="tblw"><table>
+<thead><tr><th>Situación</th><th>Porcentaje</th><th>Al mes en 2026</th></tr></thead>
+<tbody>
+<tr><td>Mínimo sin hijos</td><td>80 %</td><td>560 €</td></tr><tr><td>Mínimo con hijos a cargo</td><td>107 %</td><td>749 €</td></tr><tr><td>Máximo sin hijos</td><td>175 %</td><td>1.225 €</td></tr><tr><td>Máximo con un hijo</td><td>200 %</td><td>1.400 €</td></tr><tr><td>Máximo con dos o más hijos</td><td>225 %</td><td>1.575 €</td></tr>
+</tbody></table></div>
+<p>Ejemplo: con una base media de 1.800 € al mes, el 70 % de los primeros seis meses serían 1.260 €, pero sin hijos el paro se queda en el máximo de 1.225 €. Con una base de 1.000 € no hay tope que aplicar: 700 € los seis primeros meses y 600 € después. Con un hijo a cargo, esa misma persona cobraría el mínimo de 749 €. Calcula tu caso, con la duración y el neto, en la <a href="/paro-espana/">calculadora de paro</a>.</p>
+<p>Si trabajabas a tiempo parcial, los topes se reducen en la misma proporción que tu jornada.</p>
+<h2>IPREM 2027: qué se sabe</h2>
+<p>El IPREM lo fija cada año la Ley de Presupuestos Generales del Estado o, si no hay presupuestos nuevos, una norma con rango de ley. Los presupuestos de 2023 siguen prorrogados y no se ha aprobado otra cifra, así que el IPREM sigue en 600 €. A 22 de diciembre de 2026 no hay ninguna norma publicada que lo cambie para 2027: si no se aprueba, en enero seguirá valiendo 600 € y los topes del paro serán los mismos. Actualizaremos esta página en cuanto el BOE publique una cifra nueva.</p>
+<h2>IPREM y salario mínimo no son lo mismo</h2>
+<p>El salario mínimo (SMI) es lo menos que puede cobrar un trabajador: 1.221 € al mes en 14 pagas en 2026 y 1.286 € en 2027. El IPREM nació en 2004 precisamente para separar las ayudas públicas del salario mínimo, de modo que subir el sueldo mínimo no encareciera automáticamente todas las prestaciones. Por eso el SMI sube casi todos los años y el IPREM sigue desde 2023 en la misma cifra. Tienes los detalles del sueldo mínimo en la guía del <a href="/guias/smi-2027/">SMI 2027</a>.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuánto es el IPREM mensual en 2026?</h3>
+<p>600 € al mes. Es la cifra que usa la mayoría de ayudas cuando hablan del IPREM "mensual".</p>
+<h3>¿Cuánto es 1,5 veces el IPREM en 2026?</h3>
+<p>900 € al mes, 10.800 € al año en 12 pagas o 12.600 € en 14 pagas.</p>
+<h3>¿Cuánto es el IPREM anual con pagas extra?</h3>
+<p>8.400 €, es decir, 600 € por 14 pagas.</p>
+<h3>¿Ha subido el IPREM en 2026?</h3>
+<p>No. Es el mismo que en 2023, 2024 y 2025, porque no se han aprobado unos presupuestos nuevos que lo cambien.</p>
+<p><small>Fuentes: <a href="https://www.hacienda.gob.es/DocLeyes/repositorio%20normativa/80884.htm" rel="noopener">Ley 31/2022, de Presupuestos Generales del Estado para 2023, disposición adicional nonagésima (Ministerio de Hacienda)</a>; <a href="https://www.exteriores.gob.es/Consulados/losangeles/en/ServiciosConsulares/Documents/IPREM.pdf" rel="noopener">Ministerio de Asuntos Exteriores, tabla del IPREM</a>; <a href="https://www.hacienda.gob.es/Documentacion/Boletines/2015/47318.pdf" rel="noopener">Ley General de la Seguridad Social, artículo 270 (Ministerio de Hacienda)</a>. Revisado en diciembre de 2026.</small></p>
+"""},
 ]
