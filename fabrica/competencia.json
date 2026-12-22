@@ -68,6 +68,57 @@
     "Tabla de días y prima por antigüedad hasta 35 años y gráfico"
    ],
    "hecho": "Resultado principal = prima vacacional; parte exenta, gravada y vacaciones más prima; apartado sobre el ISR de la prima; preguntas sobre la exención de 2026 y la prima proporcional; fuentes SAT e INEGI. Título sin tocar por ser mes de pico (propuesta para enero: 'Calculadora de prima vacacional y vacaciones México {año}')."
+  },
+  {
+   "id": "iva-mexico",
+   "fecha": "2026-12-22",
+   "busqueda": "calculadora iva",
+   "competidores": [
+    "https://www.omnicalculator.com/es/finanzas/calculadora-de-iva-en-mexico",
+    "https://facturama.mx/calculadoras/iva",
+    "https://calcforlife.com/es/calculadora-de-iva-mexico-suma-o-resta-el-16/",
+    "https://cotizadorhipotecario.mx/impuestos/calculadora-iva"
+   ],
+   "nos_faltaba": [
+    "Elegir si el importe ya incluye IVA y que el resultado principal responda a eso",
+    "Cálculo paso a paso (× 1,16 / ÷ 1,16)",
+    "IVA como porcentaje del total",
+    "Tasa propia en la tabla comparativa",
+    "Preguntas: IVA de 20.000 pesos, IVA en RESICO, retención de dos tercios en honorarios y arrendamiento, vigencia del 8 % fronterizo"
+   ],
+   "les_falta": [
+    "omnicalculator: fórmulas con errores (× 0.138, ejemplo con el 21 %)",
+    "cotizadorhipotecario: retención de IVA de honorarios mal calculada",
+    "Ninguno dice que el 8 % fronterizo es un estímulo con fecha de fin (31/12/2026 en el último decreto del DOF)",
+    "Ninguno compara las tres tasas en una tabla"
+   ],
+   "hecho": "Campo 'el importe ya incluye IVA', paso a paso, % del IVA en el total, tasa propia en la tabla, apartado sobre la vigencia del 8 %, 4 preguntas nuevas y fuente del DOF del estímulo fronterizo. Title sin cambios."
+  },
+  {
+   "id": "finiquito-mexico",
+   "fecha": "2026-12-22",
+   "busqueda": "calculadora finiquito",
+   "competidores": [
+    "https://facturama.mx/calculadoras/finiquito",
+    "https://www.elcontribuyente.mx/calculadoras/finiquitos/",
+    "https://runahr.com/mx/recursos/nomina/calculadora-finiquito/",
+    "https://www.buk.mx/recursos/calculadora/calculadora-de-finiquito-y-liquidacion"
+   ],
+   "nos_faltaba": [
+    "Vacaciones de años anteriores pendientes",
+    "Días de aguinaldo configurables",
+    "Zona libre de la frontera norte para el tope de la prima de antigüedad",
+    "Parte exenta y gravada de ISR (art. 93 LISR)",
+    "Salario mínimo como piso de la prima de antigüedad (art. 485 LFT)",
+    "Preguntas sobre renuncia voluntaria, renunciar en enero y la frontera"
+   ],
+   "les_falta": [
+    "elcontribuyente: salarios mínimos de 2026 y sin resultado en la página",
+    "buk: tope de la prima de antigüedad en '2 UMA' (son 2 salarios mínimos)",
+    "runahr: título con 2027 sin cifras de 2027",
+    "Ninguno trae el salario mínimo de 2027 (348,12 / 462,91, DOF 21/12/2026)"
+   ],
+   "hecho": "Campos de vacaciones pendientes, días de aguinaldo y zona; parte exenta y gravada de ISR; salario mínimo 2027 desde el 1/1/2027 en el tope; 2 apartados y 3 preguntas nuevas; title 'Calculadora de finiquito México {año}: renuncia voluntaria e ISR' (mes de preparar)."
   }
  ]
 }
