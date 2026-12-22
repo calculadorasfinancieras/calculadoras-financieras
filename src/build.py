@@ -317,6 +317,58 @@ PAGES = {
    ("¿Por qué no sale la TIR o salen dos?", "Si todos los flujos tienen el mismo signo (todo cobros o todo pagos), ninguna tasa hace el VAN cero y no hay TIR. Si los flujos cambian de signo más de una vez, puede haber varias: invertir 100, cobrar 230 y pagar 132 da una TIR del 10 % y otra del 20 %. En esos casos decide con el VAN."),
    ("¿Un VAN negativo significa que pierdo dinero?", "No necesariamente. Significa que la inversión rinde menos que la tasa de descuento que has puesto. Puedes recuperar todo lo invertido y aun así tener un VAN negativo, porque habrías ganado más en la alternativa."),
   ]},
+ "leasing": {
+  "title": "Calculadora leasing: cuota, opción de compra, IVA y amortización",
+  "desc": "Calculadora de leasing gratis: cuota prepagable o pospagable, valor residual u opción de compra, IVA, cuadro por años y comparación con un préstamo.",
+  "h1": "Calculadora de leasing",
+  "intro": "Un leasing de 30.000 € a 60 meses con un TIN del 6 % y una opción de compra del 10 % tiene una cuota de 534,31 € al mes sin IVA, 646,52 € con un IVA del 21 %, si las cuotas son prepagables. Escribe el valor del bien, la entrada, el tipo, el plazo y el valor residual para ver la cuota con y sin IVA, lo que pagas en total, los intereses año a año y cuánto te costaría lo mismo con un préstamo normal.",
+  "art": [
+   ("¿Cómo se calcula la cuota de un leasing?",
+    "El leasing financiero es un préstamo disfrazado de alquiler: la entidad compra el bien, tú lo usas a cambio de una cuota mensual y al final puedes quedártelo pagando el valor residual. La cuota se obtiene igual que la de un préstamo francés, pero descontando antes el valor actual de esa opción de compra: cuota = (importe financiado − valor residual / (1 + i)^n) / factor de la renta, con i el TIN dividido entre 12 y n el número de cuotas. El factor es (1 − (1 + i)^−n) / i si pagas a final de mes y ese mismo número multiplicado por (1 + i) si pagas por adelantado."),
+   ("Leasing prepagable o pospagable",
+    "En un leasing prepagable la primera cuota se paga el día de la firma y las demás al principio de cada mes; en uno pospagable, al final de cada mes, como en un préstamo. En leasing es la modalidad más habitual. Como el dinero se devuelve un mes antes, la primera cuota no lleva intereses y todas salen un poco más baratas: en el ejemplo de 30.000 €, 534,31 € prepagable frente a 536,99 € pospagable, y 5.058,84 € de intereses frente a 5.219,14 €."),
+   ("Cuánto pesa el valor residual",
+    "Cuanto más alta es la opción de compra, más baja es la cuota, pero más intereses pagas, porque esa parte del capital sigue pendiente hasta el último mes. Con los mismos 30.000 € a 60 meses y al 6 %, sin valor residual la cuota es de 577,10 € y los intereses, 4.625,91 €; con un 10 %, 534,31 € y 5.058,84 €; con un 20 %, 491,53 € y 5.491,78 €. Muchos contratos fijan la opción de compra igual a una cuota más."),
+   ("El IVA de las cuotas",
+    "El IVA se suma a cada cuota, a la entrada y a la opción de compra, no al precio del bien de una vez. Por eso el campo viene en el 21 %, que es el tipo general del IVA en España según la Agencia Tributaria (artículo 90 de la Ley 37/1992); cámbialo por el de tu país o déjalo en 0 si no te lo cobran. Si eres empresa o autónomo y el bien se usa en tu actividad, el IVA que soportas normalmente se puede deducir en las condiciones que marque la ley de tu país, y entonces el coste real es la cuota sin IVA."),
+   ("Leasing, préstamo o renting",
+    "Con un préstamo compras el bien desde el primer día y lo pagas en cuotas; con un leasing es de la entidad hasta que ejerces la opción de compra; con un renting nunca es tuyo y la cuota suele incluir mantenimiento y seguro, así que su precio no sale de una fórmula financiera. Al mismo tipo de interés, el leasing con valor residual tiene una cuota más baja que el préstamo, pero suma algo más de intereses: la calculadora te lo compara con un préstamo del mismo importe y plazo."),
+   ("Ejemplo práctico",
+    "Una empresa financia una furgoneta de 30.000 € sin IVA, sin entrada, a 60 meses, con un TIN del 6 % y una opción de compra del 10 % (3.000 €), con cuotas prepagables. La cuota es de 534,31 € más 112,21 € de IVA: 646,52 € al mes. Entre cuotas y opción de compra paga 35.058,84 € sin IVA, de los que 5.058,84 € son intereses; con IVA, 42.421,20 €. Un préstamo normal de 30.000 € al mismo 6 % y 60 meses tendría una cuota de 579,98 € y 4.799,04 € de intereses: el leasing cuesta 259,80 € más en intereses a cambio de pagar 45,67 € menos cada mes."),
+  ],
+  "faq": [
+   ("¿Cómo calculo la cuota de un leasing en Excel?", "Con la función PAGO: =PAGO(TIN/12; número de cuotas; −importe financiado; valor residual; 1). El último 1 indica que las cuotas son prepagables; pon 0 si son pospagables. Para 30.000 € al 6 % en 60 meses con 3.000 € de valor residual da 534,31 €, lo mismo que esta calculadora."),
+   ("¿Qué es mejor, leasing o renting?", "Depende de si quieres quedarte con el bien. El leasing es financiación: pagas el bien con intereses y al final puedes comprarlo por el valor residual. El renting es un alquiler a largo plazo con servicios incluidos y sin opción de compra. Para comparar, suma todo lo que pagarías en cada caso y réstale lo que valdría el bien al final si te lo quedas."),
+   ("¿Por qué el leasing paga más intereses que un préstamo al mismo tipo?", "Porque el valor residual no se devuelve hasta el último mes y genera intereses todo el plazo. En el ejemplo, la opción de compra del 10 % añade 432,93 € de intereses frente a un leasing sin valor residual; pagar por adelantado ahorra una parte y la diferencia con el préstamo queda en 259,80 €. Si pones el valor residual a 0 y las cuotas prepagables, el leasing sale incluso algo más barato que el préstamo."),
+   ("¿La entrada de un leasing lleva IVA?", "Sí, la entrada o cuota inicial es un pago más al arrendador y lleva el mismo IVA que las cuotas. La calculadora la resta del importe financiado y la suma en el total del primer año de la tabla."),
+   ("¿Qué pasa si no ejerzo la opción de compra?", "Devuelves el bien al final del contrato y no pagas el valor residual. En ese caso tu coste total son la entrada y las cuotas; mira en tu contrato si hay penalización o gastos por devolverlo."),
+   ("¿Un particular puede hacer un leasing?", "Lo habitual es que el leasing se ofrezca a empresas y autónomos para bienes que usan en su trabajo, porque su ventaja está en el tratamiento fiscal de las cuotas. Un particular suele elegir un préstamo o un renting, aunque la cuenta de la cuota es la misma."),
+  ]},
+ "fondo-indexado": {
+  "title": "Calculadora fondo indexado: cuánto tendrás con aportaciones y TER",
+  "desc": "Calculadora de fondo indexado: aportación inicial y mensual, rentabilidad esperada, comisión TER e inflación. Capital final, coste de comisiones y escenarios.",
+  "h1": "Calculadora de fondo indexado",
+  "intro": "Con 10.000 € al empezar y 200 € al mes en un fondo indexado durante 20 años, suponiendo un 5 % anual y una comisión del 0,2 %, tendrías unos 104.803 €: 58.000 € puestos por ti y 46.803 € de ganancia, o 70.530 € en dinero de hoy con un 2 % de inflación. Cambia la aportación, el plazo, la rentabilidad y el TER de tu fondo para ver tu proyección, lo que se lleva la comisión y qué pasa si el mercado rinde dos puntos más o menos.",
+  "art": [
+   ("Qué rentabilidad poner en la calculadora",
+    "Nadie sabe cuánto dará un índice en los próximos 20 años, así que la rentabilidad es una hipótesis tuya. La calculadora parte de un 5 % anual antes de comisiones, una cifra prudente para una cartera de acciones mundial a largo plazo, pero un fondo de renta fija o una cartera mixta deberían ir con menos. Un fondo indexado copia el índice con sus subidas y sus caídas: hay años de −20 % o −30 % y otros de +25 %. Por eso el resultado muestra también el capital si el índice diera dos puntos menos o dos más: en el ejemplo, entre 81.313 € y 136.256 €."),
+   ("Lo que se lleva la comisión de tu fondo",
+    "El TER o gastos corrientes es la comisión total anual del fondo y sale cada día del valor de la participación, no de tu cuenta. La calculadora separa dos efectos: lo que el fondo cobra de verdad y la rentabilidad que ese dinero ya no genera. Con un TER del 0,2 % el ejemplo pierde 2.890 € en 20 años: 2.005 € cobrados y 886 € de crecimiento perdido. Con un 0,5 % serían 7.054 €. Si quieres comparar un indexado con un fondo de gestión activa, usa la calculadora del coste de las comisiones."),
+   ("El capital en dinero de hoy",
+    "Dentro de 20 años los precios serán más altos y 104.803 € comprarán menos que hoy. El dato en dinero de hoy divide el capital entre la inflación acumulada: con un 2 % anual, que es el objetivo de inflación del Banco Central Europeo, equivalen a 70.530 € actuales. Así sabes qué poder de compra tendrás de verdad."),
+   ("Por qué el tiempo pesa más que la rentabilidad",
+    "Con los mismos 10.000 € y 200 € al mes, a los 10 años tendrías 46.510 €; a los 30, 197.877 €, y a los 40, 346.481 €. Al principio casi todo el saldo es lo que has metido; en este ejemplo la ganancia supera a lo aportado a partir del año 24. A diferencia de la calculadora de interés compuesto, que trabaja con un tipo nominal y elige la capitalización, aquí la rentabilidad es anual efectiva, como la que publica un índice, y la comisión se descuenta mes a mes."),
+   ("Ejemplo práctico",
+    "Inviertes 10.000 € en un fondo indexado y añades 200 € cada mes durante 20 años. Si el índice da un 5 % anual y el fondo cobra un 0,2 %, tu rentabilidad neta es del 4,79 % y llegas a 104.803 €: 58.000 € aportados y 46.803 € de ganancia. Sin comisión tendrías 107.694 €, así que el fondo te cuesta 2.890 €, un 2,7 % del resultado. Con una inflación del 2 %, tu capital equivale a 70.530 € de hoy. Si el índice diera un 3 % llegarías a 81.313 €, y con un 7 %, a 136.256 €."),
+  ],
+  "faq": [
+   ("¿Cuánto tendré si invierto 300 € al mes en un fondo indexado?", "Empezando desde cero, con 300 € al mes durante 25 años, un 5 % anual y un TER del 0,2 %, unos 170.564 €, de los que 90.000 € son aportaciones. Es una estimación: con un 3 % o un 7 % el resultado cambia mucho, y la calculadora te muestra los dos casos."),
+   ("¿Cuánto rinde un fondo indexado al año?", "Lo mismo que su índice menos la comisión, año a año. No hay una rentabilidad fija: depende del índice que siga (acciones de todo el mundo, de un país, bonos…) y del periodo. Lo que ha pasado en el pasado no garantiza lo que pasará, por eso conviene probar con una cifra prudente y con un escenario malo."),
+   ("¿La rentabilidad histórica de un fondo ya descuenta el TER?", "Sí: la rentabilidad publicada por un fondo es la de su valor liquidativo, que ya lleva restados sus gastos. Si usas ese dato en la calculadora, pon la comisión a 0 para no restarla dos veces; si usas la rentabilidad del índice, pon el TER del fondo."),
+   ("¿Sirve para un ETF?", "Sí. Un ETF indexado se calcula igual: pon su TER y súmale lo que te cobre el bróker por custodia si es un porcentaje anual. Las comisiones por cada compra no se incluyen; si son importantes, réstalas de tu aportación mensual."),
+   ("¿Qué pasa si la bolsa cae justo antes de retirar el dinero?", "Que el capital puede quedar muy por debajo de la proyección, porque la calculadora supone que el fondo sube lo mismo cada año. Por eso mucha gente pasa poco a poco a activos menos volátiles cuando se acerca la fecha en la que necesita el dinero."),
+   ("¿Se pagan impuestos?", "En la mayoría de países la ganancia de un fondo tributa cuando vendes las participaciones. Esta calculadora muestra el resultado antes de impuestos; consulta las normas de tu país para saber cuánto te quedaría neto."),
+  ]},
  "comisiones": {
   "title": "Calculadora de comisiones de fondos de inversión",
   "desc": "Calcula cuánto dinero pierdes por las comisiones de un fondo de inversión o plan de pensiones a largo plazo, comparado con no pagarlas.",
@@ -821,7 +873,7 @@ RELACIONADAS = {
     "jubilacion": ["interes-compuesto", "comisiones", "objetivo", "inflacion"],
     "inflacion": ["interes-compuesto", "descuentos", "deposito", "cuenta-remunerada"],
     "rentabilidad": ["van-tir", "interes-compuesto", "dividendos", "comisiones", "inflacion"],
-    "comisiones": ["interes-compuesto", "rentabilidad", "jubilacion", "dividendos"],
+    "comisiones": ["fondo-indexado", "interes-compuesto", "rentabilidad", "jubilacion", "dividendos"],
     "cuanta-hipoteca": ["prestamo", "amortizar-hipoteca", "alquilar-o-comprar", "objetivo"],
     "alquilar-o-comprar": ["cuanta-hipoteca", "prestamo", "interes-compuesto", "inflacion"],
     "deposito": ["cuenta-remunerada", "interes-simple", "interes-compuesto", "inflacion", "objetivo"],
@@ -834,6 +886,8 @@ RELACIONADAS = {
     "punto-de-equilibrio": ["margen-de-beneficio", "porcentajes", "prestamo", "rentabilidad"],
     "interes-simple": ["interes-compuesto", "deposito", "prestamo", "porcentajes"],
     "van-tir": ["rentabilidad", "punto-de-equilibrio", "margen-de-beneficio", "interes-compuesto"],
+    "leasing": ["prestamo", "interes-simple", "punto-de-equilibrio", "margen-de-beneficio"],
+    "fondo-indexado": ["comisiones", "interes-compuesto", "inflacion", "jubilacion", "objetivo"],
 }
 
 
@@ -858,6 +912,15 @@ RELACIONADAS_PAIS = [
     ("pension-viudedad-espana", "jubilacion-anticipada-espana"), ("baja-laboral-espana", "sueldo-neto-espana"),
     ("baja-laboral-espana", "finiquito-espana"), ("revision-hipoteca-espana", "tae-espana"),
     ("indemnizacion-despido-argentina", "aguinaldo-argentina"),
+    # 22/12/2026: cuotas IMSS e IEPS
+    ("cuotas-imss-mexico", "salario-diario-integrado-mexico"), ("cuotas-imss-mexico", "nomina-mexico"),
+    ("ieps-mexico", "iva-mexico"),
+    ("isr-aguinaldo-mexico", "aguinaldo-mexico"), ("isr-aguinaldo-mexico", "isr-mensual-mexico"),
+    ("credito-fonacot-mexico", "credito-automotriz-mexico"), ("credito-fonacot-mexico", "sueldo-neto-mexico"),
+    ("coste-empresa-trabajador-espana", "sueldo-neto-espana"), ("coste-empresa-trabajador-espana", "retencion-irpf-espana"),
+    ("paro-espana", "finiquito-espana"), ("paro-espana", "indemnizacion-despido-espana"), ("paro-espana", "baja-laboral-espana"),
+    ("rentabilidad-alquiler-espana", "actualizar-alquiler-espana"), ("rentabilidad-alquiler-espana", "revision-hipoteca-espana"),
+    ("credito-uva-argentina", "plazo-fijo-argentina"),
 ]
 
 

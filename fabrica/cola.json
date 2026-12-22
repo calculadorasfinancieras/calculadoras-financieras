@@ -1,5 +1,5 @@
 {
- "actualizada": "2026-12-21",
+ "actualizada": "2026-12-22",
  "cola": [
   {
    "id": "iva-espana",
@@ -403,10 +403,11 @@
    "tema": "Prestación por desempleo (paro)",
    "prioridad": 92,
    "motivo": "Tema de alto valor en España",
-   "estado": "bloqueada",
-   "nota": "15/12/2026: no se pudo leer en fuente oficial el IPREM de 2026 ni los topes de la prestación (sepe.es bloquea la lectura automática y el BOE no respondió); reintentar",
+   "estado": "hecha",
+   "nota": "Desbloqueada 22/12/2026: IPREM 2026 (600 €) verificado en la Ley 31/2022 (hacienda.gob.es) y exteriores.gob.es",
    "busquedas_mes": 12100,
-   "busqueda": "calculadora paro"
+   "busqueda": "calculadora paro",
+   "fecha": "2026-12-22"
   },
   {
    "id": "isr-mensual-mexico",
@@ -484,9 +485,11 @@
    "tema": "Crédito UVA",
    "prioridad": 81,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": "",
-   "busquedas_mes": 1900
+   "estado": "hecha",
+   "nota": "Actualizar el valor UVA (BCRA) cada mes; \"credito uva\" 1900/mes",
+   "busquedas_mes": 210,
+   "fecha": "2026-12-22",
+   "busqueda": "simulador credito uva"
   },
   {
    "id": "credito-infonavit-mexico",
@@ -758,10 +761,12 @@
    "tema": "Cuotas IMSS obrero-patronales",
    "prioridad": 88,
    "motivo": "Keyword Planner MX: \"calculadora imss\" 2400/mes; enlaza con SDI",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
    "id": "cuotas-imss-mexico",
-   "busquedas_mes": 2400
+   "busquedas_mes": 2400,
+   "fecha": "2026-12-22",
+   "busqueda": "calculadora imss"
   },
   {
    "pais": "mx",
@@ -1080,10 +1085,11 @@
    "tema": "ISR del aguinaldo",
    "prioridad": 84,
    "motivo": "Keyword Planner 20/12/2026 MX: \"isr aguinaldo\" 880, \"calculadora isr aguinaldo\" 590",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "21/12/2026: /aguinaldo-mexico/ ya calcula el ISR del aguinaldo; solo si se enfoca en el art. 174 RLISR sin repetir",
    "busquedas_mes": 880,
-   "busqueda": "isr aguinaldo"
+   "busqueda": "isr aguinaldo",
+   "fecha": "2026-12-22"
   },
   {
    "id": "van-tir",
@@ -1127,10 +1133,104 @@
    "tema": "Leasing: cuota y valor residual (general)",
    "prioridad": 88,
    "motivo": "Keyword Planner 20/12/2026 ES: 480; financiación +10",
+   "estado": "hecha",
+   "nota": "Publicada como calculadora general /leasing/",
+   "busquedas_mes": 480,
+   "busqueda": "calculadora leasing",
+   "fecha": "2026-12-22"
+  },
+  {
+   "id": "ieps-mexico",
+   "pais": "mx",
+   "tema": "IEPS",
+   "prioridad": 0,
+   "motivo": "Keyword Planner 22/12/2026: \"calculadora ieps\" 210/mes",
+   "estado": "hecha",
+   "nota": "Sin cigarros: la base (precio al detallista) no se pudo confirmar en fuente oficial; cuota por litro 2027 pendiente del DOF",
+   "fecha": "2026-12-22",
+   "busqueda": "calculadora ieps",
+   "busquedas_mes": 210
+  },
+  {
+   "id": "credito-fonacot-mexico",
+   "pais": "mx",
+   "tema": "Crédito Fonacot",
+   "prioridad": 0,
+   "motivo": "Keyword Planner 22/12/2026: \"simulador credito fonacot\" 590/mes",
+   "estado": "hecha",
+   "nota": "Tasas de la ficha oficial del Instituto (sin fecha de vigencia): revisar si publica una nueva",
+   "fecha": "2026-12-22",
+   "busqueda": "simulador credito fonacot",
+   "busquedas_mes": 590
+  },
+  {
+   "id": "coste-empresa-trabajador-espana",
+   "pais": "es",
+   "tema": "Coste empresa de un trabajador",
+   "prioridad": 0,
+   "motivo": "Keyword Planner 22/12/2026: \"calculadora coste empresa trabajador\" 260/mes",
+   "estado": "hecha",
+   "nota": "2027 con cifras deducidas de la ley hasta que salga la orden de cotización 2027",
+   "fecha": "2026-12-22",
+   "busqueda": "calculadora coste empresa trabajador",
+   "busquedas_mes": 260
+  },
+  {
+   "id": "rentabilidad-alquiler-espana",
+   "pais": "es",
+   "tema": "Rentabilidad del alquiler",
+   "prioridad": 0,
+   "motivo": "Keyword Planner 22/12/2026: \"calculadora rentabilidad alquiler\" 880/mes",
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-22",
+   "busqueda": "calculadora rentabilidad alquiler",
+   "busquedas_mes": 880
+  },
+  {
+   "id": "fondo-indexado",
+   "pais": "",
+   "tema": "Fondo indexado",
+   "prioridad": 0,
+   "motivo": "Keyword Planner 22/12/2026: \"calculadora fondo indexado\" 2400/mes",
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-22",
+   "busqueda": "calculadora fondo indexado",
+   "busquedas_mes": 2400
+  },
+  {
+   "id": "sueldo-neto-autonomo-espana",
+   "pais": "es",
+   "tema": "Sueldo neto de autónomo",
+   "prioridad": 105,
+   "motivo": "Keyword Planner 22/12/2026 ES: 320/mes, CPC alto; sueldo neto +10, España +15",
    "estado": "pendiente",
    "nota": "",
-   "busquedas_mes": 480,
-   "busqueda": "calculadora leasing"
+   "busqueda": "calculadora sueldo neto autonomo",
+   "busquedas_mes": 320
+  },
+  {
+   "id": "ingreso-minimo-vital-espana",
+   "pais": "es",
+   "tema": "Ingreso mínimo vital",
+   "prioridad": 95,
+   "motivo": "Keyword Planner 22/12/2026 ES: 390/mes; España +15",
+   "estado": "pendiente",
+   "nota": "",
+   "busqueda": "calculadora ingreso minimo vital",
+   "busquedas_mes": 390
+  },
+  {
+   "id": "horas-extra-espana",
+   "pais": "es",
+   "tema": "Horas extra",
+   "prioridad": 93,
+   "motivo": "Keyword Planner 22/12/2026 ES: 260/mes; sin recargo legal fijo: solo si aporta (convenio, cotización, límite de 80 h)",
+   "estado": "pendiente",
+   "nota": "",
+   "busqueda": "calculadora horas extra",
+   "busquedas_mes": 260
   }
  ]
 }
