@@ -119,6 +119,45 @@
     "Ninguno trae el salario mínimo de 2027 (348,12 / 462,91, DOF 21/12/2026)"
    ],
    "hecho": "Campos de vacaciones pendientes, días de aguinaldo y zona; parte exenta y gravada de ISR; salario mínimo 2027 desde el 1/1/2027 en el tope; 2 apartados y 3 preguntas nuevas; title 'Calculadora de finiquito México {año}: renuncia voluntaria e ISR' (mes de preparar)."
+  },
+  {
+   "id": "finiquito-espana",
+   "fecha": "2026-12-23",
+   "busqueda": "calcular finiquito baja voluntaria",
+   "competidores": [
+    "https://payfit.com/es/contenido-practico/finiquito-baja-voluntaria/",
+    "https://www.grupo2000.es/como-calcular-un-despido-por-baja-voluntaria/",
+    "https://www.campmanyabogados.com/blog/finiquito-baja-voluntaria"
+   ],
+   "nos_faltaba": [
+    "Calcular las vacaciones generadas a partir de la fecha de baja y los días ya disfrutados, en vez de pedir el saldo de días ya calculado",
+    "Pregunta sobre cuántos días de vacaciones corresponden en el finiquito"
+   ],
+   "les_falta": [
+    "Ninguno tiene calculadora con desglose ni comparación baja voluntaria / sin preaviso / fin de contrato temporal",
+    "Errores en sus ejemplos (vacaciones 201×30/360 dadas como 16,41 en vez de 16,75)",
+    "No explican el IRPF ni el paro tras la baja con su artículo"
+   ],
+   "hecho": "Campos nuevos opcionales: mes del último día, días naturales de vacaciones al año y días disfrutados; la calculadora cuenta las vacaciones generadas desde el 1 de enero y las pendientes (probado con 11/30/20, 22 días, enero sin días y saldo negativo). Pregunta frecuente nueva con el ejemplo de baja el 15 de noviembre (6,22 días, 408,93 €). El ejemplo práctico no cambia."
+  },
+  {
+   "id": "liquidacion-mexico",
+   "fecha": "2026-12-23",
+   "busqueda": "calculadora liquidacion",
+   "competidores": [
+    "https://facturama.mx/calculadoras/liquidacion",
+    "https://cotizadorhipotecario.mx/laboral/calculadora-liquidacion",
+    "https://hacecuentas.com/mx/calculadora-liquidacion-despido-mexico-3-meses-12-dias"
+   ],
+   "nos_faltaba": [
+    "Días de aguinaldo y prima vacacional del contrato por encima del mínimo de ley (cambian el salario integrado)",
+    "Días de sueldo pendientes de pago"
+   ],
+   "les_falta": [
+    "cotizadorhipotecario.mx usa la UMA de 2025 (113,14) y el salario mínimo de 2025 (278,80) y pone el tope de la prima de antigüedad en 2 UMA en vez de 2 salarios mínimos; nuestras cifras son las de 2026 y 2027",
+    "Ninguno da el tope de 2027 ni la tabla por años de antigüedad"
+   ],
+   "hecho": "Campos nuevos: días de sueldo que te deben, días de aguinaldo del contrato (15 a 90) y prima vacacional del contrato (25 % a 100 %), que entran en el salario integrado, el aguinaldo, la prima y la tabla por años. Probado con 30 días y 50 % (SDI 557,53, liquidación 131.924,66) y con los valores por defecto (sin cambios: 118.684,93)."
   }
  ]
 }

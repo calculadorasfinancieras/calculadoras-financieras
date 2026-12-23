@@ -1,5 +1,5 @@
 {
- "actualizada": "2026-12-22",
+ "actualizada": "2026-12-23",
  "cola": [
   {
    "id": "iva-espana",
@@ -343,10 +343,13 @@
    "id": "aportaciones-o-todo-de-golpe",
    "pais": "",
    "tema": "Aportaciones periódicas (DCA) o invertir todo de golpe (general)",
-   "prioridad": 104,
+   "prioridad": 0,
    "motivo": "Inversión: tema global muy buscado",
-   "estado": "pendiente",
-   "nota": "15/12/2026: sin volumen medible en Keyword Planner (ES); \"dollar cost averaging\" 390/mes"
+   "estado": "hecha",
+   "nota": "15/12/2026: sin volumen medible en Keyword Planner (ES); \"dollar cost averaging\" 390/mes",
+   "fecha": "2026-12-23",
+   "busqueda": "calculadora dca",
+   "busquedas_mes": 50
   },
   {
    "id": "gastos-compra-vivienda-espana",
@@ -382,11 +385,13 @@
    "id": "regla-del-72",
    "pais": "",
    "tema": "Regla del 72: años para duplicar el dinero (general)",
-   "prioridad": 98,
+   "prioridad": 0,
    "motivo": "Inversión: búsqueda frecuente",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
-   "busquedas_mes": 140
+   "busquedas_mes": 140,
+   "fecha": "2026-12-23",
+   "busqueda": "regla del 72"
   },
   {
    "id": "bonos-tir",
@@ -498,7 +503,7 @@
    "prioridad": 92,
    "motivo": "Keyword Planner MX: \"simulador credito infonavit\" 2400/mes; crédito +10",
    "estado": "pendiente",
-   "nota": "",
+   "nota": "23/12/2026: aplazada; el monto depende del precalificador del Infonavit (edad, salario, puntos) y no se puede reproducir solo con fuentes oficiales públicas.",
    "busquedas_mes": 2400
   },
   {
@@ -1203,34 +1208,140 @@
    "id": "sueldo-neto-autonomo-espana",
    "pais": "es",
    "tema": "Sueldo neto de autónomo",
-   "prioridad": 105,
+   "prioridad": 0,
    "motivo": "Keyword Planner 22/12/2026 ES: 320/mes, CPC alto; sueldo neto +10, España +15",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
    "busqueda": "calculadora sueldo neto autonomo",
-   "busquedas_mes": 320
+   "busquedas_mes": 320,
+   "fecha": "2026-12-23"
   },
   {
    "id": "ingreso-minimo-vital-espana",
    "pais": "es",
    "tema": "Ingreso mínimo vital",
-   "prioridad": 95,
+   "prioridad": 0,
    "motivo": "Keyword Planner 22/12/2026 ES: 390/mes; España +15",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
-   "busqueda": "calculadora ingreso minimo vital",
-   "busquedas_mes": 390
+   "busqueda": "simulador ingreso minimo vital",
+   "busquedas_mes": 8100,
+   "fecha": "2026-12-23"
   },
   {
    "id": "horas-extra-espana",
    "pais": "es",
    "tema": "Horas extra",
-   "prioridad": 93,
+   "prioridad": 0,
    "motivo": "Keyword Planner 22/12/2026 ES: 260/mes; sin recargo legal fijo: solo si aporta (convenio, cotización, límite de 80 h)",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
    "busqueda": "calculadora horas extra",
-   "busquedas_mes": 260
+   "busquedas_mes": 260,
+   "fecha": "2026-12-23"
+  },
+  {
+   "id": "prestacion-nacimiento-espana",
+   "pais": "es",
+   "tema": "Prestación por nacimiento (baja maternidad y paternidad)",
+   "prioridad": 0,
+   "motivo": "Keyword Planner 23/12/2026 ES: \"calculadora baja maternidad\" 590/mes; RDL 42/2026 (20 semanas)",
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-23",
+   "busqueda": "calculadora baja maternidad",
+   "busquedas_mes": 590
+  },
+  {
+   "id": "retiro-desempleo-afore-mexico",
+   "pais": "mx",
+   "tema": "Retiro por desempleo de la Afore",
+   "prioridad": 0,
+   "motivo": "Keyword Planner 23/12/2026 MX: \"retiro por desempleo afore\" 12.100/mes",
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-23",
+   "busqueda": "retiro por desempleo afore",
+   "busquedas_mes": 12100
+  },
+  {
+   "id": "incapacidad-imss-mexico",
+   "pais": "mx",
+   "tema": "Incapacidad del IMSS",
+   "prioridad": 0,
+   "motivo": "Keyword Planner 23/12/2026 MX: \"cuanto paga el imss por incapacidad\" 590/mes",
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-23",
+   "busqueda": "cuanto paga el imss por incapacidad",
+   "busquedas_mes": 590
+  },
+  {
+   "id": "horas-trabajadas",
+   "pais": "",
+   "tema": "Horas trabajadas (general)",
+   "prioridad": 0,
+   "motivo": "Keyword Planner 23/12/2026: \"calculadora horas trabajadas\" 1300/mes ES y 480 MX",
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-23",
+   "busqueda": "calculadora horas trabajadas",
+   "busquedas_mes": 1300
+  },
+  {
+   "id": "calculadora-afore-mexico",
+   "pais": "mx",
+   "tema": "Proyección del ahorro en la Afore (cuotas de la reforma de 2020)",
+   "prioridad": 96,
+   "motivo": "Keyword Planner 23/12/2026 MX: \"calculadora afore\" 1000/mes, \"simulador afore\" 110; inversión/pensión +10, México +5",
+   "estado": "pendiente",
+   "nota": "",
+   "busqueda": "calculadora afore",
+   "busquedas_mes": 1000
+  },
+  {
+   "id": "pension-ley-97-mexico",
+   "pais": "mx",
+   "tema": "Pensión Ley 97 (cuenta individual y pensión garantizada)",
+   "prioridad": 95,
+   "motivo": "Keyword Planner 23/12/2026 MX: \"calculadora pension ley 97\" 210/mes",
+   "estado": "pendiente",
+   "nota": "",
+   "busqueda": "calculadora pension ley 97",
+   "busquedas_mes": 210
+  },
+  {
+   "id": "calculadora-de-horas",
+   "pais": "",
+   "tema": "Sumar y restar horas y minutos (general)",
+   "prioridad": 95,
+   "motivo": "Keyword Planner 23/12/2026 ES: \"calculadora de horas\" 9900/mes, \"calculadora horas\" 8100; enlaza con horas trabajadas",
+   "estado": "pendiente",
+   "nota": "",
+   "busqueda": "calculadora de horas",
+   "busquedas_mes": 9900
+  },
+  {
+   "id": "impuesto-sobre-nomina-mexico",
+   "pais": "mx",
+   "tema": "Impuesto sobre nómina por estado",
+   "prioridad": 85,
+   "motivo": "Keyword Planner 23/12/2026 MX: \"calculadora impuesto sobre nomina\" 170/mes; tasa distinta en cada estado (leyes estatales)",
+   "estado": "pendiente",
+   "nota": "",
+   "busqueda": "calculadora impuesto sobre nomina",
+   "busquedas_mes": 170
+  },
+  {
+   "id": "pension-no-contributiva-espana",
+   "pais": "es",
+   "tema": "Pensión no contributiva (jubilación e invalidez)",
+   "prioridad": 95,
+   "motivo": "Keyword Planner 23/12/2026 ES: \"calculadora pension no contributiva\" 50/mes; cuantía 2027 en el RDL 46/2026 (10.045 €/año)",
+   "estado": "pendiente",
+   "nota": "",
+   "busqueda": "calculadora pension no contributiva",
+   "busquedas_mes": 50
   }
  ]
 }
