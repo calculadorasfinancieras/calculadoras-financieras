@@ -634,4 +634,52 @@ GUIDES = [
 <p>No. Es el mismo que en 2023, 2024 y 2025, porque no se han aprobado unos presupuestos nuevos que lo cambien.</p>
 <p><small>Fuentes: <a href="https://www.hacienda.gob.es/DocLeyes/repositorio%20normativa/80884.htm" rel="noopener">Ley 31/2022, de Presupuestos Generales del Estado para 2023, disposición adicional nonagésima (Ministerio de Hacienda)</a>; <a href="https://www.exteriores.gob.es/Consulados/losangeles/en/ServiciosConsulares/Documents/IPREM.pdf" rel="noopener">Ministerio de Asuntos Exteriores, tabla del IPREM</a>; <a href="https://www.hacienda.gob.es/Documentacion/Boletines/2015/47318.pdf" rel="noopener">Ley General de la Seguridad Social, artículo 270 (Ministerio de Hacienda)</a>. Revisado en diciembre de 2026.</small></p>
 """},
+ {
+  "slug": "ingreso-minimo-vital-2027-cuantias",
+  "calc": "ingreso-minimo-vital-espana",
+  "title": "Ingreso mínimo vital 2026 y 2027: cuantías por tipo de hogar",
+  "desc": "Tabla del ingreso mínimo vital: 733,60 € al mes en 2026 y 837,08 € en 2027 para una persona sola, con todos los tipos de hogar, monoparental y complemento por hijos.",
+  "h1": "Ingreso mínimo vital 2026 y 2027: cuánto se cobra",
+  "intro": "En 2026 la renta garantizada del ingreso mínimo vital es de 733,60 € al mes para una persona sola. En 2027 sube un 14,1 %, hasta 837,08 €, porque está ligada a la pensión no contributiva, que el Real Decreto-ley 46/2026 fija en 10.045 € al año. Aquí tienes la tabla de los dos años por tipo de hogar y cómo se calcula lo que cobra cada familia.",
+  "body": """
+<h2>Tabla de cuantías del ingreso mínimo vital</h2>
+<p>Renta garantizada mensual según quién vive en casa. Es el máximo que se cobra si el hogar no tuvo ningún ingreso el año anterior; se paga en 12 mensualidades.</p>
+<div class="tblw"><table>
+<thead><tr><th>Hogar</th><th>2026</th><th>2027</th></tr></thead>
+<tbody>
+<tr><td>1 adulto solo</td><td>733,60 €</td><td>837,08 €</td></tr>
+<tr><td>2 miembros (2 adultos, o 1 adulto y 1 menor)</td><td>953,68 €</td><td>1.088,21 €</td></tr>
+<tr><td>3 miembros</td><td>1.173,76 €</td><td>1.339,33 €</td></tr>
+<tr><td>4 miembros</td><td>1.393,84 €</td><td>1.590,46 €</td></tr>
+<tr><td>5 miembros o más</td><td>1.613,92 €</td><td>1.841,58 €</td></tr>
+</tbody></table></div>
+<h2>Familias monoparentales</h2>
+<p>Un adulto que vive solo con menores a su cargo suma un complemento del 22 % de la cuantía individual: 161,39 € al mes en 2026 y 184,16 € en 2027.</p>
+<div class="tblw"><table>
+<thead><tr><th>Hogar monoparental</th><th>2026</th><th>2027</th></tr></thead>
+<tbody>
+<tr><td>1 adulto y 1 menor</td><td>1.115,07 €</td><td>1.272,37 €</td></tr>
+<tr><td>1 adulto y 2 menores</td><td>1.335,15 €</td><td>1.523,49 €</td></tr>
+<tr><td>1 adulto y 3 menores</td><td>1.555,23 €</td><td>1.774,62 €</td></tr>
+<tr><td>1 adulto y 4 menores o más</td><td>1.775,31 €</td><td>2.025,74 €</td></tr>
+</tbody></table></div>
+<p>Si en el hogar vive alguien con una discapacidad reconocida del 65 % o más, se añade también un 22 % de la cuantía individual: los mismos 161,39 € en 2026 y 184,16 € en 2027.</p>
+<h2>Cómo se calcula lo que cobras</h2>
+<p>El IMV no es una cantidad fija: es la diferencia entre la renta garantizada de tu hogar y lo que ingresó el hogar el año anterior, en media mensual. Por eso una persona sola que tuvo 3.000 € de ingresos en el año (250 € al mes) cobraría en 2027 unos 837,08 − 250 = 587,08 € al mes. Si la diferencia sale por debajo de 10 € al mes, no se paga. Parte de los ingresos del trabajo no se cuenta, para que trabajar no haga perder la ayuda (Real Decreto 789/2022), así que la cifra real puede ser algo mayor.</p>
+<p>Las cuentas son: cuantía individual × 1 para una persona, × 1,3 para dos, × 1,6 para tres, × 1,9 para cuatro y × 2,2 para cinco o más, porque cada miembro a partir del segundo suma un 30 % con un tope del 220 % (artículo 13 de la Ley 19/2021). Con tu hogar y tus ingresos lo calcula el <a href="/ingreso-minimo-vital-espana/">simulador del ingreso mínimo vital</a>.</p>
+<h2>El complemento de ayuda para la infancia</h2>
+<p>Además, cada menor da derecho a un complemento mensual según su edad el 1 de enero: 115 € si tiene menos de 3 años, 80,50 € de 3 a 5 años y 57,50 € de 6 a 17 en 2026. Tiene sus propios límites de ingresos y patrimonio, más altos que los del IMV, así que lo cobran también familias que no llegan a cobrar la renta garantizada. El Real Decreto-ley 46/2026 no recoge cifras nuevas del complemento para 2027.</p>
+<h2>Por qué sube tanto en 2027</h2>
+<p>La ley fija la renta garantizada de una persona en la doceava parte de la pensión no contributiva anual. El Real Decreto-ley 46/2026, publicado en el BOE el 16 de diciembre de 2026, sube la pensión no contributiva de jubilación e invalidez a 10.045 € al año, así que la renta garantizada pasa de 8.803,20 € a 10.045 € al año. La subida se aplica en la nómina de enero de 2027 sin pedirla.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuánto cobra una persona sola de ingreso mínimo vital en 2027?</h3>
+<p>Como máximo 837,08 € al mes, si no tuvo ingresos el año anterior. En 2026 son 733,60 €.</p>
+<h3>¿Cuánto cobra una familia con dos hijos?</h3>
+<p>Dos adultos y dos menores son cuatro miembros: hasta 1.590,46 € al mes en 2027 (1.393,84 € en 2026), menos los ingresos del hogar, más el complemento por cada hijo.</p>
+<h3>¿El ingreso mínimo vital tiene pagas extra?</h3>
+<p>No. Se cobra en 12 mensualidades; la cuantía anual es la mensual por 12.</p>
+<h3>¿Hay que pedir la subida de 2027?</h3>
+<p>No. La Seguridad Social revisa la cuantía cada 1 de enero con los ingresos del año anterior.</p>
+<p><small>Fuentes: <a href="https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/65850d68-8d06-4645-bde7-05374ee42ac7" rel="noopener">Seguridad Social, cuantías del ingreso mínimo vital en 2026</a>; <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007" rel="noopener">Ley 19/2021, artículo 13 (BOE)</a>; <a href="https://boe.es/buscar/pdf/2026/BOE-A-2026-26373-consolidado.pdf" rel="noopener">Real Decreto-ley 46/2026, artículo 2.5 (BOE)</a>; <a href="https://www.boe.es/buscar/pdf/2022/BOE-A-2022-15764-consolidado.pdf" rel="noopener">Real Decreto 789/2022 (BOE)</a>.</small></p>
+"""},
 ]
