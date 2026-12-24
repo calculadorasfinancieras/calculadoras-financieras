@@ -75,7 +75,24 @@ Casi todo lo que buscamos es estacional (aguinaldo en noviembre-diciembre, renta
 - En los meses de `pico` no se cambia nada grande de esas páginas (solo cifras y errores): Google tiene que verlas estables cuando más se buscan.
 - Si Search Console enseña un pico que no está en el calendario, se añade.
 
-## 1. Datos (Supermetrics, conector "Supermetrics Marketing Analytics")
+## 1. Datos
+
+### Desde el 26/12/2026: Windsor.ai (decisión del dueño del 24/12/2026)
+
+La prueba de Supermetrics caduca el 26/12/2026 y el dueño no la paga. Los datos de Search Console se leen con el conector **Windsor.ai** (plan gratis: 1 sola fuente, que es Search Console; no conectar otras fuentes, que el plan no lo permite).
+
+- `get_fields` / `get_data` con `connector: "searchconsole"`, `accounts: ["sc-domain:calculadorasdefinanzas.com"]`.
+- Campos: `date`, `query`, `pagepath`, `page`, `country`, `device`, `impressions`, `clicks`, `ctr`, `position` (la posición no se suma: se pide sin desglose para el total).
+- Rangos con `date_preset` (`last_7d`, `last_28d`) o `date_from`/`date_to`. El plan gratis solo guarda los últimos 30 días: para comparar semanas basta.
+- Si la llamada vuelve `pending`, se repite igual hasta que llegue.
+- Equivalencias con la tabla de abajo: "Búsquedas que nos muestran" = `query,pagepath,impressions,clicks,position` con `last_28d`; "Visitas desde Google por página" = `pagepath,clicks,impressions` con `last_7d`.
+- **Sin Supermetrics no hay** GA4, AdSense, Bing ni Keyword Planner:
+  - AdSense: lo vigila la tarea "Revisión AdSense" desde Chrome; la tanda no lo consulta y no sube a 20 al día hasta que el dueño confirme que AdSense ya muestra anuncios.
+  - Volúmenes de búsqueda: sin Keyword Planner, la prioridad de las ideas nuevas sale de las impresiones de Search Console (búsquedas en las que ya aparecemos), de las variantes de la búsqueda que muestre Google (autocompletado y "búsquedas relacionadas" vistas con WebSearch) y de la competencia. Los volúmenes ya guardados en `busquedas_mes` siguen valiendo.
+  - Uso de calculadoras (GA4) y Bing: no se consultan.
+- Si el conector Supermetrics vuelve a funcionar (el dueño lo paga), se puede volver a usar la tabla de abajo.
+
+### Hasta el 26/12/2026: Supermetrics (conector "Supermetrics Marketing Analytics")
 
 Cuentas: GA4 `569398550`, Search Console `sc-domain:calculadorasdefinanzas.com`, AdSense `ca-pub-2653976190798275`. Zona horaria `Europe/Madrid`.
 
