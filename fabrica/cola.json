@@ -365,9 +365,11 @@
    "pais": "cl",
    "tema": "Depósito a plazo (Chile)",
    "prioridad": 100,
-   "motivo": "Inversión",
+   "motivo": "Inversión. Keyword Planner 24/12/2026 CL: 'simulador deposito a plazo' 2900/mes, 'deposito a plazo' 9900",
    "estado": "pendiente",
-   "nota": ""
+   "nota": "",
+   "busquedas_mes": 2900,
+   "busqueda": "simulador deposito a plazo"
   },
   {
    "id": "cuenta-remunerada",
@@ -510,10 +512,11 @@
    "id": "liquidacion-colombia",
    "pais": "co",
    "tema": "Indemnización por despido sin justa causa",
-   "prioridad": 78,
-   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): liquidación/indemnización por despido, replica México y España",
+   "prioridad": 82,
+   "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): liquidación/indemnización por despido, replica México y España. Keyword Planner 24/12/2026 CO: 'calculadora liquidacion' 18.100/mes, 'calculadora liquidacion colombia' 590; esperar al decreto del salario mínimo 2027",
    "estado": "pendiente",
-   "nota": ""
+   "nota": "",
+   "busquedas_mes": 590
   },
   {
    "id": "horas-extra-colombia",
@@ -542,8 +545,8 @@
    "tema": "Indemnización por años de servicio",
    "prioridad": 75,
    "motivo": "Lista de temas por país (aún sin datos de Google)",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "descartada",
+   "nota": "24/12/2026: cubierta por finiquito-chile (indemnización por años de servicio, aviso previo y vacaciones)."
   },
   {
    "id": "iva-guatemala",
