@@ -1,5 +1,5 @@
 {
- "actualizada": "2026-12-23",
+ "actualizada": "2026-12-24",
  "cola": [
   {
    "id": "iva-espana",
@@ -279,8 +279,8 @@
    "tema": "Afore: ahorro para el retiro (México)",
    "prioridad": 135,
    "motivo": "Volumen medido en Google Ads",
-   "estado": "bloqueada",
-   "nota": "14/12/2026: no se pudo leer en fuente oficial (DOF 16/12/2020, artículo cuarto transitorio de la reforma a la LSS) la tabla de cuotas patronales de cesantía y vejez de 2026 por rango de UMA; reintentar con el PDF del DOF o la LSS consolidada del IMSS.",
+   "estado": "descartada",
+   "nota": "14/12/2026: no se pudo leer en fuente oficial (DOF 16/12/2020, artículo cuarto transitorio de la reforma a la LSS) la tabla de cuotas patronales de cesantía y vejez de 2026 por rango de UMA; reintentar con el PDF del DOF o la LSS consolidada del IMSS. 24/12/2026: sustituida por calculadora-afore-mexico, con la tabla de cesantía y vejez verificada (dictamen de la Cámara de Diputados y LSS).",
    "busquedas_mes": 110000
   },
   {
@@ -521,8 +521,11 @@
    "tema": "Horas extra y recargos (Ley 2466 de 2025)",
    "prioridad": 76,
    "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): horas extra, con los recargos dominicales nuevos de 2026",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "Salario mínimo de 2027 acordado pero sin decreto publicado a 24/12/2026: actualizar el valor por defecto cuando salga.",
+   "fecha": "2026-12-24",
+   "busqueda": "calculadora horas extras",
+   "busquedas_mes": 4400
   },
   {
    "id": "iva-ecuador",
@@ -1294,10 +1297,11 @@
    "tema": "Proyección del ahorro en la Afore (cuotas de la reforma de 2020)",
    "prioridad": 96,
    "motivo": "Keyword Planner 23/12/2026 MX: \"calculadora afore\" 1000/mes, \"simulador afore\" 110; inversión/pensión +10, México +5",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
    "busqueda": "calculadora afore",
-   "busquedas_mes": 1000
+   "busquedas_mes": 1000,
+   "fecha": "2026-12-24"
   },
   {
    "id": "pension-ley-97-mexico",
@@ -1316,10 +1320,11 @@
    "tema": "Sumar y restar horas y minutos (general)",
    "prioridad": 95,
    "motivo": "Keyword Planner 23/12/2026 ES: \"calculadora de horas\" 9900/mes, \"calculadora horas\" 8100; enlaza con horas trabajadas",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
    "busqueda": "calculadora de horas",
-   "busquedas_mes": 9900
+   "busquedas_mes": 9900,
+   "fecha": "2026-12-24"
   },
   {
    "id": "impuesto-sobre-nomina-mexico",
@@ -1338,10 +1343,83 @@
    "tema": "Pensión no contributiva (jubilación e invalidez)",
    "prioridad": 95,
    "motivo": "Keyword Planner 23/12/2026 ES: \"calculadora pension no contributiva\" 50/mes; cuantía 2027 en el RDL 46/2026 (10.045 €/año)",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
-   "busqueda": "calculadora pension no contributiva",
-   "busquedas_mes": 50
+   "busqueda": "pension no contributiva cuanto es",
+   "busquedas_mes": 390,
+   "fecha": "2026-12-24"
+  },
+  {
+   "id": "cagr",
+   "pais": "",
+   "tema": "CAGR: tasa de crecimiento anual compuesto (general)",
+   "prioridad": 0,
+   "motivo": "Keyword Planner 24/12/2026 ES: 140/mes",
+   "nota": "",
+   "estado": "hecha",
+   "fecha": "2026-12-24",
+   "busqueda": "calculadora cagr",
+   "busquedas_mes": 140
+  },
+  {
+   "id": "incapacidad-permanente-espana",
+   "pais": "es",
+   "tema": "Pensión de incapacidad permanente",
+   "prioridad": 0,
+   "motivo": "Keyword Planner 24/12/2026 ES: 'pension incapacidad permanente total' 390/mes, 'calculadora incapacidad permanente' 320. Fuentes: LGSS, RDL 3/2026 y RDL 46/2026 (BOE), seg-social.es",
+   "nota": "",
+   "estado": "hecha",
+   "fecha": "2026-12-24",
+   "busqueda": "pension incapacidad permanente total",
+   "busquedas_mes": 390
+  },
+  {
+   "id": "asimilados-salarios-mexico",
+   "pais": "mx",
+   "tema": "ISR de asimilados a salarios",
+   "prioridad": 0,
+   "motivo": "Keyword Planner 24/12/2026 MX: 480/mes. Fuentes: LISR arts. 94, 96 y 98, Anexo 8 RMF 2026, decreto del subsidio (DOF)",
+   "nota": "",
+   "estado": "hecha",
+   "fecha": "2026-12-24",
+   "busqueda": "calculadora asimilados",
+   "busquedas_mes": 480
+  },
+  {
+   "id": "tarjeta-credito-mexico",
+   "pais": "mx",
+   "tema": "Intereses y pago mínimo de tarjeta de crédito",
+   "prioridad": 0,
+   "motivo": "Keyword Planner 24/12/2026 MX: 260/mes. Fuentes: Banxico Circulares 34/2010 y 13/2011, Condusef",
+   "nota": "",
+   "estado": "hecha",
+   "fecha": "2026-12-24",
+   "busqueda": "calculadora de intereses tarjeta de credito",
+   "busquedas_mes": 260
+  },
+  {
+   "id": "impuestos-federales-estados-unidos",
+   "pais": "us",
+   "tema": "Declaración federal de impuestos (taxes) en EE. UU.",
+   "prioridad": 0,
+   "motivo": "Keyword Planner 24/12/2026 US (español): 'calculadora de taxes' 1300/mes. Fuentes: IRS Rev. Proc. 2025-32 y 2026-35, Schedule 8812, 1040-ES; SSA",
+   "nota": "",
+   "estado": "hecha",
+   "fecha": "2026-12-24",
+   "busqueda": "calculadora de taxes",
+   "busquedas_mes": 1300
+  },
+  {
+   "id": "finiquito-chile",
+   "pais": "cl",
+   "tema": "Finiquito (indemnización, aviso y vacaciones)",
+   "prioridad": 0,
+   "motivo": "Keyword Planner 24/12/2026 CL: 'calculadora finiquito' 27.100/mes. Fuentes: Código del Trabajo arts. 163, 168, 172 (Suseso, DT), UF del SII",
+   "nota": "",
+   "estado": "hecha",
+   "fecha": "2026-12-24",
+   "busqueda": "calculadora finiquito",
+   "busquedas_mes": 27100
   }
  ]
 }
