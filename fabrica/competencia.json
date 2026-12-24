@@ -158,6 +158,56 @@
     "Ninguno da el tope de 2027 ni la tabla por años de antigüedad"
    ],
    "hecho": "Campos nuevos: días de sueldo que te deben, días de aguinaldo del contrato (15 a 90) y prima vacacional del contrato (25 % a 100 %), que entran en el salario integrado, el aguinaldo, la prima y la tabla por años. Probado con 30 días y 50 % (SDI 557,53, liquidación 131.924,66) y con los valores por defecto (sin cambios: 118.684,93)."
+  },
+  {
+   "id": "iva-chile",
+   "fecha": "2026-12-24",
+   "busqueda": "calculadora iva",
+   "competidores": [
+    "https://monedario.cl/calculadoras/iva/",
+    "https://simplo.cl/calculadoras/iva/",
+    "https://finclaro.cl/calculadoras/iva",
+    "https://ivacalculator.com/chile/"
+   ],
+   "nos_faltaba": [
+    "Respuesta directa arriba a cómo sacar el IVA de un valor (dividir entre 1,19; IVA = valor × 19/119)",
+    "Preguntas frecuentes con la forma de las búsquedas de Search Console en posiciones 11-19 (como obtener el iva, calculadora sin iva, calcular iva factura, como sacar el iva de un producto, como sacar el iva de un valor en chile)",
+    "Ninguno tenía opciones que nos faltaran: todos son solo neto/IVA/total; dan además plazos del F29 y botones de compartir"
+   ],
+   "les_falta": [
+    "Ninguno permite montos exentos en la factura, impuestos adicionales (bebidas, alcoholes, lujo) ni IVA retenido en factura de compra",
+    "Ninguno da la tabla por tipo de producto ni el porcentaje que el IVA representa del total",
+    "monedario.cl atribuye la tasa a la Ley 18.768 y al DL 825 a la vez y verificó en junio de 2026; finclaro.cl verificó en abril de 2026 y cita BCN; nuestras cifras están revisadas en diciembre de 2026 con fuentes del SII"
+   ],
+   "hecho": "Campos nuevos: monto exento de la factura (se suma al total sin IVA; con la operación 1 se descuenta antes de sacar el IVA) e IVA retenido por el comprador (0-100 %, factura de compra/cambio de sujeto) con resultado 'Lo que recibe el vendedor'; nuevo resultado 'El IVA es este porcentaje del total'. Intro con la respuesta a cómo sacar el IVA de un valor, apartado nuevo sobre facturas con exento e IVA retenido, ejemplo práctico ampliado (100.000 afecto + 20.000 exento = 139.000; con retención total el vendedor recibe 120.000) y 6 preguntas frecuentes nuevas. Fuentes SII nuevas: cambio de sujeto del IVA y formato DTE. Probado con node: valores por defecto sin cambios (119.000; 84.034/15.966; 137.000), 139.000 con exento por las dos vías, retención 50 % y 100 %, valores negativos, exento mayor que el monto, tasa 0 y 1e12."
+  },
+  {
+   "id": "sueldo-liquido-chile",
+   "fecha": "2026-12-24",
+   "busqueda": "calcular sueldo liquido",
+   "competidores": [
+    "https://www.buk.cl/calculadora-sueldo-liquido",
+    "https://runahr.com/cl/recursos/calculadora-sueldo-liquido/",
+    "https://monedario.cl/calculadoras/sueldo-liquido/",
+    "https://hacecuentas.com/cl/trabajo/sueldo-liquido"
+   ],
+   "nos_faltaba": [
+    "Cálculo inverso exacto de líquido a bruto (solo teníamos una regla aproximada en una pregunta frecuente)",
+    "Gratificación legal mensual del art. 50 con su tope (4,75 ingresos mínimos al año)",
+    "Horas extra (jornada de 42 horas, factor 0,0083333 de la Dirección del Trabajo)",
+    "Plan de Isapre en UF con el adicional sobre el 7 % y su rebaja en la renta tributable hasta 6,3 UF",
+    "Asignaciones no imponibles (colación, movilización) sumadas al líquido",
+    "Total imponible y porcentaje total descontado en el resultado",
+    "Respuesta directa en la intro a cuánto se descuenta del sueldo bruto y pregunta frecuente sobre qué es el sueldo imponible"
+   ],
+   "les_falta": [
+    "hacecuentas.com da a AFP Uno una comisión del 0,49 % (la Superintendencia de Pensiones publica 0,46 %) y su página se revisó en agosto de 2026; nuestras comisiones son las vigentes",
+    "buk.cl no muestra los valores de UF, UTM ni sueldo mínimo que usa, ni comisiones de AFP, ni cálculo inverso",
+    "runahr.com no tiene cálculo inverso ni explica el tope de la rebaja de salud en el impuesto",
+    "Ninguno explica la UTM de enero de 2027 (73.239) ni usa la del mes en curso de forma automática",
+    "Ninguno tiene ejemplo con gratificación, horas extra e Isapre juntos ni tabla del líquido para varios sueldos"
+   ],
+   "hecho": "Campos nuevos: gratificación mensual (1 sí / 0 no, 25 % con tope de 219.115), horas extra del mes (sueldo × 0,0083333), asignaciones no imponibles, plan de Isapre en UF (adicional descontado; la salud rebaja la renta tributable hasta 6,3 UF, según el SII) y líquido deseado para calcular el bruto exacto (búsqueda por bisección). La UTM por defecto pasa sola a 73.239 el 1 de enero de 2027. Intro con el porcentaje que se descuenta (17,5 %–19 %), apartado nuevo sobre el total imponible, preguntas frecuentes «¿Cuál es el sueldo imponible?» y líquido a bruto reescrita, ejemplo práctico ampliado. Probado: valores por defecto sin cambios (973.560), 2.000.000 (1.597.009; 1.597.245 con UTM de enero), gratificación + 10 h extra + 60.000 de colación (1.282.473), Isapre 5 UF (849.930), inverso 800.000 → 986.072 y 973.560 → 1.200.000, extremos 0, negativos y 1e12."
   }
  ]
 }
