@@ -318,9 +318,9 @@ GUIDES = [
  {
   "slug": "tabla-isr-2026",
   "calc": "isr-mensual-mexico",
-  "title": "Tabla ISR 2026: tarifa mensual, quincenal y semanal del SAT",
-  "desc": "Tabla ISR 2026 del SAT (Anexo 8): tarifas mensual, quincenal y semanal, cómo usarla paso a paso, subsidio para el empleo y cuánto ISR se paga según el sueldo.",
-  "h1": "Tabla ISR 2026: tarifas mensual, quincenal y semanal",
+  "title": "Tabla ISR 2026: mensual, anual, quincenal, semanal y RESICO",
+  "desc": "Tabla ISR 2026 del SAT para salarios: tarifa de retención mensual, quincenal y semanal, tabla anual y tabla RESICO mensual y anual (1 % a 2,5 %), con ejemplos.",
+  "h1": "Tabla ISR 2026: tarifas mensual, anual, quincenal, semanal y RESICO",
   "intro": "La tabla ISR 2026 tiene 11 filas con porcentajes del 1,92 % al 35 %: buscas la fila de tu sueldo, aplicas el porcentaje a lo que pasa del límite inferior y sumas la cuota fija. Con 15.000 pesos al mes, el ISR es de 1402,82 pesos.",
   "body": """
 <h2>Tabla ISR 2026 mensual</h2>
@@ -360,11 +360,28 @@ GUIDES = [
 <tbody>
 <tr><td>0,01</td><td>194,46</td><td>0,00</td><td>1,92 %</td></tr><tr><td>194,47</td><td>1.650,67</td><td>3,71</td><td>6,4 %</td></tr><tr><td>1.650,68</td><td>2.900,87</td><td>96,95</td><td>10,88 %</td></tr><tr><td>2.900,88</td><td>3.372,11</td><td>232,96</td><td>16 %</td></tr><tr><td>3.372,12</td><td>4.037,32</td><td>308,35</td><td>17,92 %</td></tr><tr><td>4.037,33</td><td>8.142,75</td><td>427,56</td><td>21,36 %</td></tr><tr><td>8.142,76</td><td>12.834,08</td><td>1.304,45</td><td>23,52 %</td></tr><tr><td>12.834,09</td><td>24.502,45</td><td>2.407,86</td><td>30 %</td></tr><tr><td>24.502,46</td><td>32.669,91</td><td>5.908,35</td><td>32 %</td></tr><tr><td>32.669,92</td><td>98.009,66</td><td>8.521,94</td><td>34 %</td></tr><tr><td>98.009,67</td><td>En adelante</td><td>30.737,49</td><td>35 %</td></tr>
 </tbody></table></div>
+<h2>Tabla ISR 2026 anual</h2>
+<p>Es la tarifa del artículo 152 de la Ley del ISR para el ejercicio 2026, la que usa el patrón en el cálculo anual de diciembre (artículo 97) y la que usas tú en la declaración anual de abril de 2027 sobre tus ingresos del año:</p>
+<div class="tblw"><table>
+<thead><tr><th>Límite inferior</th><th>Límite superior</th><th>Cuota fija</th><th>% sobre el excedente</th></tr></thead>
+<tbody>
+<tr><td>0,01</td><td>10.135,11</td><td>0,00</td><td>1,92 %</td></tr><tr><td>10.135,12</td><td>86.022,11</td><td>194,59</td><td>6,4 %</td></tr><tr><td>86.022,12</td><td>151.176,19</td><td>5.051,37</td><td>10,88 %</td></tr><tr><td>151.176,20</td><td>175.735,66</td><td>12.140,13</td><td>16 %</td></tr><tr><td>175.735,67</td><td>210.403,69</td><td>16.069,64</td><td>17,92 %</td></tr><tr><td>210.403,70</td><td>424.353,97</td><td>22.282,14</td><td>21,36 %</td></tr><tr><td>424.353,98</td><td>668.840,14</td><td>67.981,92</td><td>23,52 %</td></tr><tr><td>668.840,15</td><td>1.276.925,98</td><td>125.485,07</td><td>30 %</td></tr><tr><td>1.276.925,99</td><td>1.702.567,97</td><td>307.910,81</td><td>32 %</td></tr><tr><td>1.702.567,98</td><td>5.107.703,92</td><td>444.116,23</td><td>34 %</td></tr><tr><td>5.107.703,93</td><td>En adelante</td><td>1.601.862,46</td><td>35 %</td></tr>
+</tbody></table></div>
+<p>Se usa igual que la mensual, con el ingreso del año menos las deducciones personales. A lo que sale se le restan las retenciones de todo el año: si te retuvieron de más, tienes saldo a favor.</p>
+<h2>Tabla RESICO 2026: mensual y anual</h2>
+<p>Si eres persona física en el Régimen Simplificado de Confianza (RESICO), no usas la tarifa anterior: pagas un porcentaje fijo de lo que cobras sin IVA, sin restar gastos. La tasa de la fila en la que caen tus ingresos se aplica a todo lo cobrado, no solo al excedente.</p>
+<div class="tblw"><table>
+<thead><tr><th>Ingresos del mes hasta (artículo 113-E)</th><th>Ingresos del año hasta (artículo 113-F)</th><th>Tasa</th></tr></thead>
+<tbody>
+<tr><td>25.000,00</td><td>300.000,00</td><td>1,00 %</td></tr><tr><td>50.000,00</td><td>600.000,00</td><td>1,10 %</td></tr><tr><td>83.333,33</td><td>1.000.000,00</td><td>1,50 %</td></tr><tr><td>208.333,33</td><td>2.500.000,00</td><td>2,00 %</td></tr><tr><td>3.500.000,00</td><td>3.500.000,00</td><td>2,50 %</td></tr>
+</tbody></table></div>
+<p>Ejemplos con la tabla mensual: con 25.000 pesos cobrados en el mes, el ISR es de 250 pesos (1,00 %); con 40.000, de 440 pesos (1,10 %), y con 60.000, de 900 pesos (1,50 %). Al pasar de una fila a la siguiente la tasa sube para todo el ingreso: con 25.000,01 pesos ya son 275 pesos. Si facturas a empresas, te retienen el 1,25 % y lo restas del pago del mes, que se presenta a más tardar el día 17 del mes siguiente. En la declaración anual se aplica la tabla anual a los ingresos de todo el año: con 400.000 pesos, el 1,10 %, 4400 pesos, menos los pagos mensuales y las retenciones.</p>
+<p>Para 2027, la reforma publicada en el DOF el 13 de noviembre de 2026 sube el límite de ingresos del RESICO de 3,5 a 5 millones de pesos al año; las tasas y los demás tramos no cambian y la última fila pasa a llegar hasta 5.000.000 en las dos tablas. Calcula tu pago del mes con la <a href="/resico-mexico/">calculadora RESICO</a>.</p>
 <h2>Qué cambió respecto a 2025</h2>
 <p>Los límites de cada fila subieron porque la inflación acumulada desde la última actualización superó el 10 %, como pide el artículo 152 de la Ley del ISR; los porcentajes, del 1,92 % al 35 %, son los mismos. Con un mismo sueldo, la retención de 2026 es algo menor que la de 2025. El subsidio para el empleo pasó a ser el 15,02 % de la UMA mensual para sueldos de hasta 11.492,66 pesos.</p>
 <h2>Calcúlalo con tu sueldo</h2>
 <p>La <a href="/isr-mensual-mexico/">calculadora de ISR</a> hace estos pasos con la tarifa mensual, quincenal o semanal y te marca tu fila. Para ver también las cuotas del IMSS y lo que te llega a la cuenta, usa la <a href="/sueldo-neto-mexico/">calculadora de sueldo neto</a>; para el ajuste del año, la <a href="/impuesto-renta-anual-mexico/">calculadora de la declaración anual</a>, y para la parte exenta del aguinaldo, la <a href="/aguinaldo-mexico/">calculadora de aguinaldo</a>. El <a href="/ptu-mexico/">reparto de utilidades</a> y la <a href="/prima-dominical-mexico/">prima dominical</a> también tienen una parte exenta. Si facturas por tu cuenta, usa la <a href="/honorarios-mexico/">calculadora de honorarios</a>.</p>
-<p><small>Fuentes: SAT, Anexo 8 de la Resolución Miscelánea Fiscal para 2026 (DOF 28/12/2025); Decreto que modifica el diverso que otorga el subsidio para el empleo (DOF 31/12/2025). Revisado en diciembre de 2026.</small></p>
+<p><small>Fuentes: <a href="https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo-8-RMF-2026_DOF-28122025.pdf" rel="noopener">SAT, Anexo 8 de la Resolución Miscelánea Fiscal para 2026 (DOF 28/12/2025)</a>, tarifas mensual, quincenal, semanal y anual; Decreto que modifica el diverso que otorga el subsidio para el empleo (DOF 31/12/2025); <a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf" rel="noopener">Ley del ISR, artículos 113-E, 113-F y 113-J (Cámara de Diputados)</a>; <a href="https://sidof.segob.gob.mx/notas/getNewsletter/13-11-2026/Matutina/330805" rel="noopener">Decreto de reforma a la Ley del ISR, DOF 13/11/2026</a>. Revisado en diciembre de 2026.</small></p>
 """},
  {
   "slug": "factor-de-integracion-2026",
@@ -395,6 +412,63 @@ GUIDES = [
 <h2>Calcúlalo con tu sueldo</h2>
 <p>La <a href="/salario-diario-integrado-mexico/">calculadora de salario diario integrado</a> hace la cuenta con tus días de aguinaldo, tu prima vacacional y otras prestaciones fijas, y aplica los límites del IMSS. El SDI también se usa para la <a href="/liquidacion-mexico/">liquidación por despido injustificado</a>; para el cálculo de tus días de descanso, usa la <a href="/vacaciones-mexico/">calculadora de vacaciones y prima vacacional</a>. También puedes calcular la <a href="/prima-antiguedad-mexico/">prima de antigüedad</a> y las <a href="/horas-extra-mexico/">horas extras</a>. Las cifras nuevas del mínimo están en la guía del <a href="/guias/salario-minimo-2027-mexico/">salario mínimo 2027</a>.</p>
 <p><small>Fuentes: Ley Federal del Trabajo, artículos 76, 80 y 87 (Cámara de Diputados); Ley del Seguro Social, artículos 27 y 28 (IMSS); INEGI, valor de la UMA 2026; CONASAMI, salarios mínimos 2026 (DOF). Revisado en diciembre de 2026.</small></p>
+"""},
+ {
+  "slug": "tabla-de-vacaciones-mexico",
+  "calc": "vacaciones-mexico",
+  "title": "Tabla de vacaciones 2027 México: días por año y prima vacacional",
+  "desc": "Tabla de vacaciones de la LFT para 2026 y 2027: 12 días el primer año, 20 el quinto y 2 más cada 5 años. Prima vacacional y proporcionales, con ejemplos.",
+  "h1": "Tabla de vacaciones 2026 y 2027 (México): días por año de antigüedad",
+  "intro": "Con 1 año de antigüedad te tocan 12 días de vacaciones pagadas; cada año suman 2 hasta llegar a 20 días al cumplir 5 años, y desde ahí 2 días más por cada 5 años: 22 días del sexto al décimo año, 24 del undécimo al decimoquinto, y así. Encima cobras una prima vacacional de al menos el 25 %: con 500 pesos diarios y 3 años cumplidos son 16 días, 8000 pesos de salario y 2000 de prima. La tabla es la misma en 2026 y en 2027.",
+  "body": """
+<h2>Tabla de días de vacaciones por año de antigüedad</h2>
+<p>Es la tabla del artículo 76 de la Ley Federal del Trabajo desde la reforma conocida como «vacaciones dignas» (DOF del 27 de diciembre de 2022, en vigor desde el 1 de enero de 2023). Los días son laborables y corresponden al año de servicio que acabas de cumplir. Las tres últimas columnas son un ejemplo con un sueldo de 15.000 pesos al mes (500 pesos diarios) y la prima mínima del 25 %:</p>
+<div class="tblw"><table>
+<thead><tr><th>Años cumplidos</th><th>Días de vacaciones</th><th>Salario de esos días</th><th>Prima vacacional (25 %)</th><th>Total</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>12</td><td>6.000,00</td><td>1.500,00</td><td>7.500,00</td></tr><tr><td>2</td><td>14</td><td>7.000,00</td><td>1.750,00</td><td>8.750,00</td></tr><tr><td>3</td><td>16</td><td>8.000,00</td><td>2.000,00</td><td>10.000,00</td></tr><tr><td>4</td><td>18</td><td>9.000,00</td><td>2.250,00</td><td>11.250,00</td></tr><tr><td>5</td><td>20</td><td>10.000,00</td><td>2.500,00</td><td>12.500,00</td></tr><tr><td>6 a 10</td><td>22</td><td>11.000,00</td><td>2.750,00</td><td>13.750,00</td></tr><tr><td>11 a 15</td><td>24</td><td>12.000,00</td><td>3.000,00</td><td>15.000,00</td></tr><tr><td>16 a 20</td><td>26</td><td>13.000,00</td><td>3.250,00</td><td>16.250,00</td></tr><tr><td>21 a 25</td><td>28</td><td>14.000,00</td><td>3.500,00</td><td>17.500,00</td></tr><tr><td>26 a 30</td><td>30</td><td>15.000,00</td><td>3.750,00</td><td>18.750,00</td></tr><tr><td>31 a 35</td><td>32</td><td>16.000,00</td><td>4.000,00</td><td>20.000,00</td></tr><tr><td>36 a 40</td><td>34</td><td>17.000,00</td><td>4.250,00</td><td>21.250,00</td></tr><tr><td>41 a 45</td><td>36</td><td>18.000,00</td><td>4.500,00</td><td>22.500,00</td></tr>
+</tbody></table></div>
+<p>La ley no pone tope: después de los 45 años la cuenta sigue con 2 días más cada cinco años. Son días mínimos; tu contrato o el contrato colectivo pueden darte más, nunca menos.</p>
+<h2>Cuánto cobras: prima vacacional con ejemplo</h2>
+<p>Durante las vacaciones cobras tu salario normal y, además, la prima vacacional, que no puede ser menor del 25 % del salario de los días de vacaciones (artículo 80). La cuenta es: salario diario × días de vacaciones × 25 %.</p>
+<ol>
+<li>Sueldo de 15.000 pesos al mes: 15.000 ÷ 30 = 500 pesos diarios.</li>
+<li>Has cumplido 3 años: te tocan 16 días.</li>
+<li>Salario de esos días: 500 × 16 = 8000 pesos.</li>
+<li>Prima vacacional: 8000 × 25 % = <b>2000 pesos</b>.</li>
+</ol>
+<p>Con el salario mínimo de 2027, 348,12 pesos diarios fuera de la frontera norte, el primer año son 12 días: 4177,44 pesos de salario y 1044,36 de prima. La prima no paga ISR hasta 15 veces la UMA diaria en el año (artículo 93, fracción XIV, de la Ley del ISR): 1759,65 pesos con la UMA vigente desde febrero de 2026. En el ejemplo de 2000 pesos, solo 240,35 se suman al sueldo gravable.</p>
+<h2>Cuándo se toman las vacaciones</h2>
+<ul>
+<li><b>Plazo:</b> el patrón tiene que darte las vacaciones dentro de los seis meses siguientes a cada aniversario (artículo 81). Cada año te debe entregar una constancia con tu antigüedad, los días que te tocan y la fecha en que vas a disfrutarlos.</li>
+<li><b>Días seguidos:</b> al menos 12 días tienen que ser continuos; el resto lo puedes repartir como lo necesites (artículo 78).</li>
+<li><b>Días que no cuentan:</b> como son días laborables, tus días de descanso semanal y los festivos obligatorios que caigan dentro de las vacaciones no se descuentan.</li>
+<li><b>No se cambian por dinero:</b> mientras sigues en la empresa, las vacaciones no se pueden pagar en lugar de disfrutarlas (artículo 79).</li>
+<li><b>Trabajos de temporada:</b> quien trabaja de forma discontinua o por temporadas tiene vacaciones en proporción a los días trabajados en el año (artículo 77).</li>
+</ul>
+<h2>Vacaciones proporcionales al terminar el trabajo</h2>
+<p>Si la relación laboral termina, por renuncia o por despido, te tienen que pagar en el finiquito las vacaciones que no hayas disfrutado y la parte proporcional del año en curso, con su prima (artículo 79). La cuenta es: días del año en curso × días trabajados desde tu último aniversario ÷ 365.</p>
+<div class="tblw"><table>
+<thead><tr><th>Caso (500 pesos diarios)</th><th>Días proporcionales</th><th>Vacaciones</th><th>Prima (25 %)</th></tr></thead>
+<tbody>
+<tr><td>Sales a los 182 días de entrar (primer año, 12 días)</td><td>12 × 182 ÷ 365 = 5,98</td><td>2.991,78</td><td>747,95</td></tr>
+<tr><td>Sales con 3 años cumplidos y 120 días más (cuarto año, 18 días)</td><td>18 × 120 ÷ 365 = 5,92</td><td>2.958,90</td><td>739,73</td></tr>
+</tbody></table></div>
+<p>En el segundo caso, si no disfrutaste los 16 días del tercer año, se suman: 8000 pesos más 2000 de prima. Las acciones para reclamar prestaciones laborales prescriben en un año (artículo 516), así que no conviene dejarlo pasar.</p>
+<h2>¿Cambia algo en 2027?</h2>
+<p>No. Los días de vacaciones y la prima vacacional son los mismos en 2027: los artículos 76 a 81 no se han vuelto a reformar desde 2022. La reforma de la jornada laboral publicada en el DOF el 1 de mayo de 2026 baja la jornada máxima de 48 a 46 horas semanales en 2027 y hasta 40 en 2030, pero no toca las vacaciones. En la Cámara de Diputados hay iniciativas sobre vacaciones, como la de marzo de 2026 para poder intercambiar o ceder días entre compañeros, pero mientras no se aprueben y se publiquen en el DOF no son ley. Lo que sí cambia en 2027 es el salario mínimo, y con él lo que cobran por vacaciones quienes ganan el mínimo.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuántos días de vacaciones me tocan con 5 años?</h3>
+<p>20 días. Al cumplir 6 años pasan a 22 y se quedan así hasta el décimo año.</p>
+<h3>¿Cuántos días de vacaciones me tocan con 10 años?</h3>
+<p>22 días. Al cumplir 11 años suben a 24.</p>
+<h3>¿Tengo vacaciones antes de cumplir el primer año?</h3>
+<p>El derecho a los 12 días nace al cumplir el año. Si dejas la empresa antes, te pagan la parte proporcional con su prima.</p>
+<h3>¿Se acumulan las vacaciones que no tomé?</h3>
+<p>La ley obliga a darlas dentro de los seis meses siguientes al aniversario. Si no te las dieron, puedes reclamarlas, dentro del plazo de un año para reclamar, y al terminar la relación laboral te tienen que pagar las pendientes.</p>
+<h2>Calcúlalo con tu sueldo</h2>
+<p>La <a href="/vacaciones-mexico/">calculadora de vacaciones y prima vacacional</a> te dice los días de este año, la prima y la parte exenta de ISR con tu sueldo y tu porcentaje de prima. Si dejas el trabajo, la <a href="/finiquito-mexico/">calculadora de finiquito</a> suma las vacaciones proporcionales al aguinaldo y a los días pendientes, y la de <a href="/liquidacion-mexico/">liquidación</a>, la indemnización si te despiden sin causa. Los días de vacaciones también cambian tu <a href="/guias/factor-de-integracion-2026/">factor de integración</a> y tu cotización al IMSS.</p>
+<p><small>Fuentes: <a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf" rel="noopener">Ley Federal del Trabajo, artículos 76 a 81 y 516 (Cámara de Diputados)</a>; <a href="https://gaceta.diputados.gob.mx/PDF/65/2022/dic/DOF27DIC2022-Arts76y78LeyFedTrabajoVacaciones.pdf" rel="noopener">Decreto que reforma los artículos 76 y 78 de la LFT, DOF 27/12/2022 (Cámara de Diputados)</a>; <a href="https://www.diputados.gob.mx/LeyesBiblio/ref/lft/LFT_ref52_01may26.pdf" rel="noopener">Decreto de reforma de la jornada laboral, DOF 01/05/2026 (Cámara de Diputados)</a>; <a href="https://gaceta.diputados.gob.mx/PDF/66/2026/mar/20260304-II-5.pdf" rel="noopener">Gaceta Parlamentaria del 4 de marzo de 2026, iniciativa sobre los artículos 78 y 81</a>; <a href="https://wwwmat.sat.gob.mx/articulo/15199/articulo-93" rel="noopener">Ley del ISR, artículo 93, fracción XIV (SAT)</a>. Revisado en diciembre de 2026.</small></p>
 """},
  {
   "slug": "pensiones-2027",
