@@ -187,6 +187,15 @@ PAGE*/
 - Anotar la posición de partida en el informe para medir el efecto 2-4 semanas después.
 Esta pasada cuenta dentro de las 5 mejoras de la tanda.
 
+**Modo "pocos clics" (decisión del dueño del 24/12/2026: optimizar al máximo).** Mientras la web tenga menos de 50 clics de Google a la semana, cada tanda (no solo la primera de la semana) empieza por esta pasada, antes de cualquier calculadora nueva, y le dedica al menos 3 de las 5 mejoras:
+- Lista de trabajo: con Search Console de 28 días por `pagepath` y `query`, las páginas con impresiones y 0 clics, ordenadas por impresiones. Saltar las que se tocaron en los últimos 14 días (anotadas en `fabrica/competencia.json` o en el historial de git), para que Google tenga tiempo de reaccionar.
+- **Título y descripción pensados para el clic**: el `title` empieza por la búsqueda exacta con más impresiones de esa página tal como la escribe la gente, lleva el año si la cifra cambia cada año y una promesa concreta y verdadera que los competidores no ponen ("con el salario mínimo de 2027", "neto y bruto", "con ejemplo resuelto", "paso a paso"). La `desc` dice en 1–2 frases el resultado que da la calculadora y un dato concreto (una cifra oficial del año). Sin promesas falsas ni mayúsculas de reclamo.
+- **Que la página responda nada más entrar**: la búsqueda principal tiene su respuesta en la primera frase de la `intro` (con una cifra si se puede) y en el resultado grande de la calculadora con los valores por defecto realistas del país.
+- **Búsquedas largas que ya nos enseñan**: si una página sale por una búsqueda concreta (por ejemplo "cuánto me toca de aguinaldo si entré en junio"), añadir esa pregunta tal cual como pregunta frecuente con la respuesta calculada, y si se puede, como campo de la calculadora.
+- **Si una página sale en el puesto 30 o peor** por su búsqueda principal tras 4 semanas, mirar con WebSearch los 3 primeros resultados y anotar en la cola qué les falta de verdad a nosotros (un caso, una tabla, una calculadora inversa); no basta con cambiar el título.
+- Anotar en el informe de la tanda cada página tocada con su posición e impresiones de partida, para medir 2–4 semanas después qué cambios suben y repetir lo que funcione.
+- El modo se apaga solo cuando la web pasa de 50 clics a la semana dos semanas seguidas; entonces se vuelve a la pasada semanal de arriba.
+
 Con Search Console de los últimos 28 días:
 
 1. **CTR bajo con buena posición** (posición 3–15 y CTR por debajo del 2 %): reescribir `title` y `desc` para que coincidan con la búsqueda que más impresiones trae y hagan más apetecible el clic.
