@@ -233,10 +233,10 @@ PAGES = {
    ("¿Qué hago si no llego a la cuota necesaria?", "Hay tres palancas: alargar el plazo, bajar la meta o aumentar el ahorro inicial. Prueba cada una en la calculadora para ver cuál te cuesta menos."),
   ]},
  "jubilacion": {
-  "title": "Calculadora de jubilación e independencia financiera (FIRE)",
-  "desc": "Calcula cuántos años te faltan para la independencia financiera con la regla del 4 %: patrimonio necesario, aportaciones y rentabilidad real.",
-  "h1": "Calculadora de jubilación e independencia financiera",
-  "intro": "Calcula cuánto patrimonio necesitas para vivir de tus inversiones y cuántos años tardarás en conseguirlo.",
+  "title": "Calculadora de libertad financiera (FIRE) con la regla del 4 %",
+  "desc": "Calculadora de libertad e independencia financiera: con la regla del 4 %, 24.000 al año de gasto piden 600.000 invertidos. Calcula cuántos años te faltan.",
+  "h1": "Calculadora de libertad financiera e independencia (FIRE)",
+  "intro": "Con la regla del 4 %, para la libertad financiera necesitas 25 veces tu gasto anual invertido: si gastas 24.000 al año, 600.000. Esta calculadora de libertad financiera te dice cuánto patrimonio necesitas para vivir de tus inversiones y cuántos años tardarás en conseguirlo: con 30.000 ya invertidos, 800 al mes y un 5 % de rentabilidad real, unos 25,5 años.",
   "art": [
    ("¿Qué es la regla del 4 %?",
     "Según estudios históricos con carteras de bolsa y bonos (Bengen, 1994, y el llamado estudio Trinity), retirar cada año un 4 % del patrimonio inicial, ajustado por inflación, resistió unos 30 años en casi todos los periodos analizados. Por eso el objetivo suele fijarse en 25 veces el gasto anual."),
@@ -316,6 +316,54 @@ PAGES = {
    ("¿Qué diferencia hay entre el CAGR y la TIR?", "El CAGR solo usa el valor inicial, el final y el tiempo. La TIR tiene en cuenta además cada entrada y salida de dinero con su fecha; sin aportaciones ni retiradas, las dos coinciden."),
    ("¿Cómo calculo el CAGR de un periodo con meses?", "Pasa los meses a fracción de año: 2 años y 9 meses son 2,75. En la calculadora puedes poner los años y los meses en casillas separadas."),
    ("¿Es lo mismo el CAGR que la TAE?", "Las dos son tasas anuales compuestas, pero la TAE es lo que un producto dice que paga según sus condiciones, y el CAGR mide lo que ocurrió de verdad entre dos valores."),
+  ]},
+ "presupuesto-50-30-20": {
+  "title": "Regla 50/30/20: calculadora para repartir tu sueldo",
+  "desc": "Calculadora de la regla 50/30/20 gratis: cuánto destinar a necesidades, deseos y ahorro según tus ingresos netos, comparado con lo que gastas hoy.",
+  "h1": "Calculadora de la regla 50/30/20",
+  "intro": "La regla 50/30/20 dice que de cada 2000 netos al mes, 1000 van a necesidades, 600 a deseos y 400 al ahorro o a pagar deudas. Escribe tus ingresos netos y, si quieres, lo que gastas ahora en lo imprescindible y en caprichos: la calculadora te da el reparto, te dice en qué partida te pasas y cuánto, cuánto tardarías en reunir un fondo de emergencia y cuánto tendrías en 10 años ahorrando el 20 %.",
+  "art": [
+   ("Qué es la regla 50/30/20",
+    "Es una forma sencilla de hacer un presupuesto sin apuntar cada gasto: los ingresos netos (lo que cobras ya descontados impuestos y cotizaciones) se dividen en tres partes. El 50 % cubre las necesidades, lo que tendrías que pagar aunque recortaras todo lo demás. El 30 % es para los deseos, lo que haces porque te gusta. Y el 20 % se ahorra o se usa para devolver deudas más deprisa. La popularizó la senadora estadounidense Elizabeth Warren en un libro de finanzas personales de 2005 y desde entonces se usa en todo el mundo porque solo pide tres cifras."),
+   ("Qué gastos van en cada partida",
+    "Necesidades: alquiler o cuota de la hipoteca, comunidad, luz, agua, gas, internet básico, la compra de comida, transporte para ir a trabajar, seguros obligatorios, guardería y las cuotas mínimas de préstamos y tarjetas. Deseos: comer fuera, viajes, ropa que no hace falta, suscripciones de series o música, gimnasio, regalos, tecnología. Ahorro: el fondo de emergencia, lo que inviertes para la jubilación, la entrada de una vivienda y lo que pagas de una deuda por encima de la cuota mínima. La duda típica es la comida: la compra básica es necesidad; los caprichos del supermercado y los pedidos a domicilio, deseo."),
+   ("Cuando el 50 % no llega",
+    "En muchas ciudades la vivienda sola se lleva el 35 % o el 40 % del sueldo, y entonces el 50 % para necesidades es imposible. La regla se adapta: con un 60/20/20 se mantiene el ahorro a costa de los deseos, y con un 70/20/10 se acepta ahorrar menos mientras se reducen gastos fijos. Lo que no conviene tocar primero es el ahorro, porque es la parte que protege de un imprevisto. El gráfico compara lo que gastas con los tres repartos, y la nota te dice cuánto tendrías que dejar en deseos para seguir ahorrando el 20 %."),
+   ("El fondo de emergencia, lo primero",
+    "Antes de invertir, el 20 % suele ir a un colchón de entre 3 y 6 meses de gastos necesarios, guardado donde puedas sacarlo enseguida. Sirve para una avería, una baja o perder el empleo sin tener que pedir un préstamo. La calculadora lo multiplica por tus gastos necesarios (o por el 50 % de tus ingresos si no los escribes) y te dice cuántos meses tardas en reunirlo ahorrando el 20 %."),
+   ("Ejemplo práctico",
+    "Con 2000 netos al mes, la regla da 1000 para necesidades, 600 para deseos y 400 de ahorro. Si hoy gastas 1150 en necesidades y 550 en deseos, ahorras 300 (el 15 %): te pasas en 150 en necesidades, vas 50 por debajo en deseos y ahorras 100 menos de lo que marca la regla. Para llegar a 400 de ahorro con esos gastos fijos tendrías que dejar los deseos en 450. Un fondo de emergencia de 6 meses de gastos necesarios son 6900, que con 400 al mes reúnes en 18 meses, y ahorrando 400 al mes durante 10 años al 3 % anual tendrías 55.897."),
+  ],
+  "faq": [
+   ("¿La regla 50/30/20 se calcula sobre el sueldo bruto o el neto?", "Sobre el neto: lo que te llega a la cuenta después de impuestos y cotizaciones. Si cobras pagas extra, suma todo lo del año y divídelo entre 12."),
+   ("¿Las deudas van en el 50 o en el 20 %?", "La cuota mínima obligatoria de un préstamo o una tarjeta va en necesidades; lo que pagas de más para quitarte la deuda antes va en el 20 % de ahorro."),
+   ("¿Qué hago si mis necesidades pasan del 50 %?", "Usa un reparto 60/20/20 o 70/20/10 mientras bajas gastos fijos (vivienda, seguros, suscripciones, transporte). Recorta primero los deseos antes que el ahorro."),
+   ("¿Cuánto debería tener en el fondo de emergencia?", "Entre 3 y 6 meses de gastos necesarios; más si tus ingresos son irregulares, como los de un autónomo, o si mantienes tú solo a la familia."),
+   ("¿Sirve la regla 50/30/20 con ingresos bajos?", "Como referencia, sí, pero con ingresos ajustados las necesidades suelen pasar del 50 %. Entonces lo importante es ahorrar algo cada mes, aunque sea un 5 o un 10 %, y no endeudarse para gastos de la partida de deseos."),
+  ]},
+ "bonos-tir": {
+  "title": "Calculadora de bonos: TIR, precio, cupón corrido y duración",
+  "desc": "Calculadora de bonos gratis: TIR a partir del precio o precio a partir de la TIR, cupón corrido, duración modificada, sensibilidad a los tipos y cobros.",
+  "h1": "Calculadora de bonos: TIR y precio",
+  "intro": "Un bono de 1000 con un cupón del 3,5 % anual que vence en 5 años y se compra al 97 % tiene una TIR del 4,177 %: pagas 970 y cobras 1175 hasta el vencimiento. Con esta calculadora de bonos calculas la rentabilidad a vencimiento a partir del precio o el precio que puedes pagar para obtener la TIR que buscas, con cupón anual, semestral, trimestral o mensual, el cupón corrido, la duración, lo que cambiaría el precio si los tipos suben o bajan un punto y la tabla con cada cobro.",
+  "art": [
+   ("Qué es la TIR de un bono",
+    "La TIR, también llamada rentabilidad a vencimiento (en inglés, YTM), es el tipo de interés anual que iguala lo que pagas por el bono con el valor de hoy de todo lo que vas a cobrar: los cupones y el nominal al final. Si compras por debajo del nominal, la TIR es mayor que el cupón, porque al vencimiento ganas también la diferencia; si compras por encima, es menor. No hay fórmula directa para despejarla, así que la calculadora la busca por tanteo hasta que el precio cuadra, como hace la función TIR de una hoja de cálculo."),
+   ("Cupón, rendimiento corriente y TIR no son lo mismo",
+    "El cupón es el porcentaje fijo sobre el nominal que paga el emisor: 3,5 % de 1000 son 35 al año. El rendimiento corriente divide ese cupón entre el precio que pagas: 35 entre 970 es un 3,608 %. La TIR añade la ganancia o la pérdida entre el precio y el nominal repartida hasta el vencimiento. Cuando el bono cotiza a la par (al 100 %), las tres coinciden. Con cupón semestral, la TIR se expresa como tasa nominal anual; la calculadora enseña además la TIR efectiva anual, que tiene en cuenta que cobras dos veces al año."),
+   ("Precio limpio, cupón corrido y precio sucio",
+    "Los bonos cotizan sin el cupón que se ha ido generando desde el último pago: es el precio limpio. Si compras a mitad de periodo, pagas además al vendedor la parte del cupón que le corresponde, el cupón corrido, y el total es el precio sucio. Escribe los días desde el último cupón y la calculadora te da los dos importes. La TIR se calcula como si compraras el día del pago de un cupón, que es una buena aproximación salvo en bonos muy cortos."),
+   ("Duración: cuánto se mueve el precio si cambian los tipos",
+    "La duración de Macaulay es el plazo medio en que recuperas tu dinero, ponderando cada cobro por su valor actual. La duración modificada dice cuánto baja el precio, en porcentaje, por cada punto que suben los tipos: con 4,48, si la TIR del mercado sube del 4,18 % al 5,18 %, el bono pasa de 970 a unos 928. Por eso los bonos largos son más sensibles a los tipos que los cortos, y un bono cupón cero tiene una duración igual a su plazo. Si lo mantienes hasta el vencimiento y el emisor paga, esos vaivenes no te afectan: cobras lo previsto."),
+   ("Ejemplo práctico",
+    "Un bono de nominal 1000, cupón del 3,5 % anual y 5 años hasta el vencimiento, comprado al 97 %: pagas 970 y cobras 35 al año durante 5 años más 1000 al final, 1175 en total, una ganancia de 205 sin reinvertir los cupones. La TIR es del 4,177 % y el rendimiento corriente, del 3,608 %. La duración de Macaulay es de 4,67 años y la modificada, de 4,48: si la TIR subiera un punto el precio bajaría a 927,74, y si bajara un punto subiría a 1014,71. Si lo compras 120 días después del último cupón, pagas además 11,51 de cupón corrido, 981,51 en total. Y si quieres ganar exactamente un 4 %, lo máximo que puedes pagar por ese bono es 977,74."),
+  ],
+  "faq": [
+   ("¿Cómo se calcula la TIR de un bono?", "Es el tipo que hace que el valor actual de los cupones y del nominal sea igual al precio que pagas. Se calcula por tanteo: la calculadora lo hace sola con el precio, el cupón, los años y la frecuencia de pago."),
+   ("¿Por qué baja el precio de un bono cuando suben los tipos?", "Porque los bonos nuevos pagarán más, y el tuyo, con un cupón fijo más bajo, solo se puede vender más barato. Cuánto baja lo dice la duración modificada."),
+   ("¿Qué significa que un bono cotiza al 97 %?", "Que su precio es el 97 % del nominal: 970 por cada 1000. Por debajo del 100 % cotiza con descuento y por encima, con prima."),
+   ("¿La TIR de un bono está garantizada?", "Solo si lo mantienes hasta el vencimiento, el emisor paga todo y reinviertes los cupones a esa misma tasa. Si lo vendes antes, ganas o pierdes según el precio de ese momento."),
+   ("¿Qué es un bono cupón cero?", "Uno que no paga cupones: se compra por debajo del nominal y la ganancia es la diferencia al vencimiento. Pon un cupón del 0 % en la calculadora."),
   ]},
  "van-tir": {
   "title": "Calculadora TIR y VAN: calcula la rentabilidad de una inversión",
@@ -490,8 +538,8 @@ PAGES = {
    ("¿Se pagan impuestos?", "En la mayoría de países la ganancia de un fondo tributa cuando vendes las participaciones. Esta calculadora muestra el resultado antes de impuestos; consulta las normas de tu país para saber cuánto te quedaría neto."),
   ]},
  "comisiones": {
-  "title": "Calculadora de comisiones de fondos de inversión",
-  "desc": "Calcula cuánto dinero pierdes por las comisiones de un fondo de inversión o plan de pensiones a largo plazo, comparado con no pagarlas.",
+  "title": "Calculadora de comisiones de fondos: cuánto ahorras en 30 años",
+  "desc": "Calculadora de ahorro en comisiones: un 1,5 % anual se lleva el 28,5 % de tu fondo en 30 años. Compara fondos y planes de pensiones con y sin comisiones.",
   "h1": "Calculadora del coste de las comisiones",
   "intro": "Una comisión del 1,5 % anual se lleva el 28,5 % de lo que tendrías en 30 años: de 528.321 € a 377.831 € con 20.000 € iniciales y 300 € al mes al 7 %. Compara tu fondo o plan de pensiones con y sin comisiones para ver cuánto te cuestan a largo plazo.",
   "art": [
@@ -986,6 +1034,8 @@ TOP = ["sueldo-neto-espana", "plazo-fijo-argentina", "interes-compuesto", "prest
 
 # Calculadoras generales relacionadas para el bloque "Sigue calculando"
 RELACIONADAS = {
+    "presupuesto-50-30-20": ["objetivo", "deudas", "interes-compuesto", "jubilacion", "porcentajes"],
+    "bonos-tir": ["van-tir", "rentabilidad", "cagr", "deposito", "interes-compuesto"],
     "interes-compuesto": ["interes-simple", "objetivo", "regla-del-72", "jubilacion", "comisiones", "dividendos"],
     "prestamo": ["amortizar-hipoteca", "cuanta-hipoteca", "alquilar-o-comprar", "deudas", "interes-compuesto"],
     "amortizar-hipoteca": ["prestamo", "cuanta-hipoteca", "deudas", "interes-compuesto"],
