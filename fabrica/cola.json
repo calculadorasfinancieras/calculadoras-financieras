@@ -1,5 +1,5 @@
 {
- "actualizada": "2026-12-24",
+ "actualizada": "2026-12-25",
  "cola": [
   {
    "id": "iva-espana",
@@ -366,10 +366,11 @@
    "tema": "Depósito a plazo (Chile)",
    "prioridad": 100,
    "motivo": "Inversión. Keyword Planner 24/12/2026 CL: 'simulador deposito a plazo' 2900/mes, 'deposito a plazo' 9900",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
    "busquedas_mes": 2900,
-   "busqueda": "simulador deposito a plazo"
+   "busqueda": "simulador deposito a plazo",
+   "fecha": "2026-12-25"
   },
   {
    "id": "cuenta-remunerada",
@@ -401,8 +402,10 @@
    "tema": "Rentabilidad de un bono (TIR y cupones) (general)",
    "prioridad": 96,
    "motivo": "Inversión",
-   "estado": "pendiente",
-   "nota": ""
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-25",
+   "busquedas_mes": 70
   },
   {
    "id": "paro-espana",
@@ -514,9 +517,10 @@
    "tema": "Indemnización por despido sin justa causa",
    "prioridad": 82,
    "motivo": "Relleno de la cola 12/12/2026 (aún sin datos de Google): liquidación/indemnización por despido, replica México y España. Keyword Planner 24/12/2026 CO: 'calculadora liquidacion' 18.100/mes, 'calculadora liquidacion colombia' 590; esperar al decreto del salario mínimo 2027",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
-   "busquedas_mes": 590
+   "busquedas_mes": 18100,
+   "fecha": "2026-12-25"
   },
   {
    "id": "horas-extra-colombia",
@@ -1312,10 +1316,11 @@
    "tema": "Pensión Ley 97 (cuenta individual y pensión garantizada)",
    "prioridad": 95,
    "motivo": "Keyword Planner 23/12/2026 MX: \"calculadora pension ley 97\" 210/mes",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
    "busqueda": "calculadora pension ley 97",
-   "busquedas_mes": 210
+   "busquedas_mes": 210,
+   "fecha": "2026-12-25"
   },
   {
    "id": "calculadora-de-horas",
@@ -1335,10 +1340,11 @@
    "tema": "Impuesto sobre nómina por estado",
    "prioridad": 85,
    "motivo": "Keyword Planner 23/12/2026 MX: \"calculadora impuesto sobre nomina\" 170/mes; tasa distinta en cada estado (leyes estatales)",
-   "estado": "pendiente",
+   "estado": "hecha",
    "nota": "",
    "busqueda": "calculadora impuesto sobre nomina",
-   "busquedas_mes": 170
+   "busquedas_mes": 14800,
+   "fecha": "2026-12-25"
   },
   {
    "id": "pension-no-contributiva-espana",
@@ -1423,6 +1429,111 @@
    "fecha": "2026-12-24",
    "busqueda": "calculadora finiquito",
    "busquedas_mes": 27100
+  },
+  {
+   "id": "semanas-cotizadas-imss-mexico",
+   "pais": "mx",
+   "tema": "Semanas cotizadas IMSS",
+   "prioridad": 90,
+   "motivo": "KP MX 25/12/2026: \"calculadora semanas cotizadas imss\" 320/mes",
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-25",
+   "busquedas_mes": 320
+  },
+  {
+   "id": "pension-orfandad-espana",
+   "pais": "es",
+   "tema": "Pensión de orfandad",
+   "prioridad": 90,
+   "motivo": "KP ES 25/12/2026: \"calculadora pension orfandad\" 480/mes",
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-25",
+   "busquedas_mes": 480
+  },
+  {
+   "id": "capitalizacion-paro-espana",
+   "pais": "es",
+   "tema": "Capitalización del paro",
+   "prioridad": 90,
+   "motivo": "KP ES 25/12/2026: \"calculadora capitalizacion paro\" 210/mes",
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-25",
+   "busquedas_mes": 210
+  },
+  {
+   "id": "reduccion-jornada-espana",
+   "pais": "es",
+   "tema": "Reducción de jornada",
+   "prioridad": 90,
+   "motivo": "KP ES 25/12/2026: \"calculadora reduccion de jornada\" 110/mes",
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-25",
+   "busquedas_mes": 110
+  },
+  {
+   "id": "presupuesto-50-30-20",
+   "pais": "",
+   "tema": "Regla 50/30/20",
+   "prioridad": 90,
+   "motivo": "KP 25/12/2026: \"regla 50 30 20\" 880/mes MX y 390 ES",
+   "estado": "hecha",
+   "nota": "",
+   "fecha": "2026-12-25",
+   "busquedas_mes": 880
+  },
+  {
+   "id": "impuesto-sucesiones-espana",
+   "pais": "es",
+   "tema": "Impuesto de sucesiones",
+   "prioridad": 106,
+   "motivo": "KP ES 25/12/2026: \"calculadora impuesto sucesiones\" 720/mes; impuestos +10. Requiere escalas y bonificaciones de las 15 comunidades de régimen común (normativa autonómica oficial)",
+   "estado": "pendiente",
+   "nota": "",
+   "busquedas_mes": 720
+  },
+  {
+   "id": "gastos-hipoteca-espana",
+   "pais": "es",
+   "tema": "Gastos de hipoteca",
+   "prioridad": 105,
+   "motivo": "KP ES 25/12/2026: \"calculadora gastos hipoteca\" 260/mes (tasación, quién paga qué tras la Ley 5/2019)",
+   "estado": "pendiente",
+   "nota": "",
+   "busquedas_mes": 260
+  },
+  {
+   "id": "permiso-lactancia-espana",
+   "pais": "es",
+   "tema": "Permiso de lactancia acumulado",
+   "prioridad": 95,
+   "motivo": "KP ES 25/12/2026: \"calculadora permiso lactancia\" 110/mes (ET art. 37.4, acumulación en jornadas completas)",
+   "estado": "pendiente",
+   "nota": "",
+   "busquedas_mes": 110
+  },
+  {
+   "id": "vacaciones-proporcionales-mexico",
+   "pais": "mx",
+   "tema": "Vacaciones proporcionales",
+   "prioridad": 85,
+   "motivo": "KP MX 25/12/2026: \"calculadora de vacaciones proporcionales\" 260/mes; ver si basta con ampliar vacaciones-mexico",
+   "estado": "pendiente",
+   "nota": "",
+   "busquedas_mes": 260
+  },
+  {
+   "id": "isr-anual-sueldos-mexico",
+   "pais": "mx",
+   "tema": "ISR anual (declaración de sueldos)",
+   "prioridad": 95,
+   "motivo": "KP MX 25/12/2026: \"calculadora de isr anual\" 210/mes; comprobar solape con impuesto-renta-anual-mexico antes de hacerla",
+   "estado": "pendiente",
+   "nota": "",
+   "busquedas_mes": 210
   }
  ]
 }

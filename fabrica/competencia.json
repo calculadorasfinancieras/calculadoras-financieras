@@ -208,6 +208,67 @@
     "Ninguno tiene ejemplo con gratificación, horas extra e Isapre juntos ni tabla del líquido para varios sueldos"
    ],
    "hecho": "Campos nuevos: gratificación mensual (1 sí / 0 no, 25 % con tope de 219.115), horas extra del mes (sueldo × 0,0083333), asignaciones no imponibles, plan de Isapre en UF (adicional descontado; la salud rebaja la renta tributable hasta 6,3 UF, según el SII) y líquido deseado para calcular el bruto exacto (búsqueda por bisección). La UTM por defecto pasa sola a 73.239 el 1 de enero de 2027. Intro con el porcentaje que se descuenta (17,5 %–19 %), apartado nuevo sobre el total imponible, preguntas frecuentes «¿Cuál es el sueldo imponible?» y líquido a bruto reescrita, ejemplo práctico ampliado. Probado: valores por defecto sin cambios (973.560), 2.000.000 (1.597.009; 1.597.245 con UTM de enero), gratificación + 10 h extra + 60.000 de colación (1.282.473), Isapre 5 UF (849.930), inverso 800.000 → 986.072 y 973.560 → 1.200.000, extremos 0, negativos y 1e12."
+  },
+  {
+   "id": "cesantias-colombia",
+   "fecha": "2026-12-25",
+   "busqueda": "calcular cesantias",
+   "competidores": [
+    "https://www.gerencie.com/calculadora-de-cesantias.html",
+    "https://www.magneto365.com/co/recursos/calculadora-cesantias-colombia",
+    "https://actualicese.com/calculadora-de-cesantias-e-intereses-de-cesantias/",
+    "https://hacecuentas.com/calculadora-cesantias-colombia-2026"
+   ],
+   "nos_faltaba": [
+    "Fecha de retiro (terminación del contrato durante el año)",
+    "Indicar si las cesantías van al fondo o se pagan con la liquidación",
+    "Fechas límite exactas: 14 de febrero (consignación) y 31 de enero (intereses)",
+    "Pregunta frecuente de temporada: fechas de pago de 2027"
+   ],
+   "les_falta": [
+    "Magneto: sin fecha de retiro ni auxilio automático, sin preguntas frecuentes y con errores en sus ejemplos",
+    "Actualicese: sin fechas ni licencias; no dice qué salario mínimo usa",
+    "Hacecuentas: sin calculadora de cesantías propia, sin intereses ni auxilio",
+    "Ninguno tiene tabla por meses ni aclara que las cesantías de 2026 se liquidan con el salario de 2026"
+   ],
+   "hecho": [
+    "Campos 'Mes de retiro' y 'Día de retiro' (meses de 30 días)",
+    "Resultado distingue pago con la liquidación o consignación al fondo hasta el 14 de febrero",
+    "Intro con las fechas de 2027 y preguntas frecuentes nuevas (fechas de pago 2027, retiro antes de fin de año)",
+    "Ejemplo práctico ampliado con retiro el 30/9",
+    "Title 'Calcular cesantías e intereses {año}: simulador (Colombia)' y desc nueva",
+    "Salario mínimo 2027 (Decreto 1985 del 23/12/2026) pendiente: no se pudo leer en web oficial"
+   ]
+  },
+  {
+   "id": "letras-del-tesoro-espana",
+   "fecha": "2026-12-25",
+   "busqueda": "simulador letras del tesoro",
+   "competidores": [
+    "https://www.euribor.com.es/letras-del-tesoro/",
+    "https://guiafiscal.es/calculadoras/letras-del-tesoro/",
+    "https://miniwebtool.com/es/calculadora-de-letras-del-tesoro-t-bill/"
+   ],
+   "nos_faltaba": [
+    "Tipos de la última subasta (teníamos la del 10/11/2026)",
+    "Cálculo inverso desde el precio de compra",
+    "Comisión del Banco de España por transferir el reembolso",
+    "Pregunta sobre las próximas subastas",
+    "Title con 'calculadora letras del tesoro'"
+   ],
+   "les_falta": [
+    "euribor.com.es: sin precio, TAE ni tabla por plazos; IRPF fijo al 19 %; tipos del secundario",
+    "guiafiscal.es: solo IRPF desde precio de compra y venta",
+    "miniwebtool: es para T-bills de EE. UU.",
+    "Ninguno compara los 4 plazos con las subastas reales ni incluye la comisión del BdE"
+   ],
+   "hecho": [
+    "Tipos de las subastas de diciembre de 2026 (BOE-A-2026-26232 y BOE-A-2026-26764) en el valor por defecto, la tabla y el gráfico",
+    "Campo 'Precio de compra (% del nominal)' con cálculo del tipo equivalente",
+    "Campo de comisión del Banco de España (1,5 por mil, mín. 0,90 €, máx. 200 €) y neto tras IRPF y comisión",
+    "Apartados nuevos de tipos de las últimas subastas y comisiones; preguntas sobre precio de compra y próximas subastas (15 y 22/1/2027)",
+    "Title 'Calculadora de Letras del Tesoro {año}: simulador, TAE e IRPF' y desc nueva"
+   ]
   }
  ]
 }
