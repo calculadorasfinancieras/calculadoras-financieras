@@ -4,7 +4,7 @@
  "tema": "pension-jubilacion",
  "busqueda": "simulador jubilacion",
  "title": "Simulador de jubilación {año}: calcula tu pensión (España)",
- "desc": "Simulador de jubilación en España para 2026 y 2027: base reguladora, porcentaje por años cotizados, jubilación anticipada, pensión máxima y mínima.",
+ "desc": "Simulador de jubilación y calculadora de pensión en España: base reguladora, % por años cotizados, anticipada y pensión máxima de 2027 (3481 € al mes).",
  "h1": "Simulador de jubilación: calcula tu pensión (España)",
  "intro": "Escribe tu base de cotización media de los últimos años y los años cotizados: verás una estimación de tu pensión de jubilación bruta en 14 pagas, el porcentaje que te corresponde y cuánto se reduciría si te jubilas antes de la edad ordinaria. Para calcular la pensión de jubilación de 2027, cambia el año: la máxima sube a 3481 euros al mes y hacen falta 37 años cotizados para cobrar el 100 %.",
  "art": [

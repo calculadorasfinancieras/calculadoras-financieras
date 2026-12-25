@@ -3,7 +3,7 @@
  "pais": "mx",
  "tema": "letras-tesoro",
  "busqueda": "calculadora cetes",
- "title": "Calculadora de CETES {año}: cuánto ganas con ISR descontado",
+ "title": "Calculadora CETES {año}: rendimiento y ganancia con ISR",
  "desc": "Calcula cuánto ganas en CETES: títulos que compras, intereses, retención de ISR del 0,90 % (2026) y reinversión plazo tras plazo. Gratis y sin registro.",
  "h1": "Calculadora de CETES (México)",
  "intro": "Escribe cuánto quieres invertir, la tasa de rendimiento anual de la subasta, el plazo y cuántas veces lo vas a reinvertir. La calculadora compra títulos completos de 10 pesos como hace cetesdirecto, descuenta la retención de ISR sobre el capital y reinvierte lo ganado en cada vencimiento, para que veas el dinero que de verdad tendrás al final y no solo la tasa bruta que sale en las noticias.",

@@ -3,7 +3,7 @@
  "pais": "ar",
  "tema": "plazo-fijo",
  "busqueda": "simulador plazo fijo",
- "title": "Simulador de plazo fijo {año}: interés, TEA y renovaciones",
+ "title": "Simulador plazo fijo {año}: cuánto ganás con la TNA de tu banco",
  "desc": "Simulá tu plazo fijo en pesos: interés con la TNA del banco, TEA, renovaciones sucesivas y si le ganás a la inflación. Gratis, con tabla plazo a plazo.",
  "h1": "Simulador de plazo fijo (Argentina)",
  "intro": "Escribí cuánta plata vas a depositar, la TNA que te ofrece el banco, los días del plazo y cuántas veces pensás renovarlo. Vas a ver los intereses del primer plazo, lo que tendrías al final si renovás capital más intereses, la tasa efectiva anual (TEA) y, con la inflación mensual que esperás, si el plazo fijo le gana o no a la suba de precios.",
@@ -26,6 +26,10 @@
   ]
  ],
  "faq": [
+  [
+   "¿Puedo simular un plazo fijo en dólares?",
+   "Sí: escribí el monto en dólares y la TNA que paga tu banco por los plazos fijos en dólares, que es mucho más baja que la de pesos. La fórmula es la misma (capital × TNA × días / 365). Dejá la inflación en 0 o poné la de Estados Unidos, porque la inflación argentina no se aplica a un depósito en dólares."
+  ],
   [
    "¿Cuánto gano con un plazo fijo de 1.000.000 a 30 días?",
    "Capital × TNA × 30 / 365. Con una TNA del 30 % son 24.657,53 pesos. Poné en el simulador la TNA que te ofrece tu banco hoy para ver la cifra exacta."
