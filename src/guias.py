@@ -756,4 +756,49 @@ GUIDES = [
 <p>No. La Seguridad Social revisa la cuantía cada 1 de enero con los ingresos del año anterior.</p>
 <p><small>Fuentes: <a href="https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/65850d68-8d06-4645-bde7-05374ee42ac7" rel="noopener">Seguridad Social, cuantías del ingreso mínimo vital en 2026</a>; <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2021-21007" rel="noopener">Ley 19/2021, artículo 13 (BOE)</a>; <a href="https://boe.es/buscar/pdf/2026/BOE-A-2026-26373-consolidado.pdf" rel="noopener">Real Decreto-ley 46/2026, artículo 2.5 (BOE)</a>; <a href="https://www.boe.es/buscar/pdf/2022/BOE-A-2022-15764-consolidado.pdf" rel="noopener">Real Decreto 789/2022 (BOE)</a>.</small></p>
 """},
+ {
+  "slug": "semanas-cotizadas-para-pensionarse-por-ano",
+  "calc": "semanas-cotizadas-imss-mexico",
+  "title": "Semanas cotizadas para pensionarse por año (Ley 97 y Ley 73)",
+  "desc": "Tabla oficial de semanas cotizadas para pensionarse en el IMSS de 2021 a 2031: 875 en 2026, 900 en 2027 y 1000 desde 2031 con la Ley 97; 500 con la Ley 73.",
+  "h1": "Semanas cotizadas para pensionarse por año (Ley 97 y Ley 73)",
+  "intro": "En 2027 necesitas 900 semanas cotizadas en el IMSS para pensionarte con la Ley 97, 25 más que las 875 de 2026; el mínimo sube 25 cada año hasta llegar a 1000 semanas en 2031 y se queda ahí. Con la Ley 73, la de quienes cotizaron antes del 1 de julio de 1997, siguen bastando 500 semanas. Lo que cuenta es el año en que pides la pensión, no el año en que empezaste a trabajar.",
+  "body": """
+<h2>Tabla de semanas cotizadas por año, 2021 a 2031</h2>
+<p>Es la escala del cuarto transitorio de la reforma de la Ley del Seguro Social publicada en el Diario Oficial de la Federación el 16 de diciembre de 2020: 750 semanas al entrar en vigor, el 1 de enero de 2021, y 25 más cada año hasta llegar en 2031 a las 1000 que fijan los artículos 154 y 162. La tercera columna es el tiempo cotizado equivalente, con 52,18 semanas por año:</p>
+<div class="tblw"><table>
+<thead><tr><th>Año en que pides la pensión</th><th>Semanas, Ley 97</th><th>Equivale a años cotizados</th><th>Semanas, Ley 73</th></tr></thead>
+<tbody>
+<tr><td>2021</td><td>750</td><td>14,4</td><td>500</td></tr><tr><td>2022</td><td>775</td><td>14,9</td><td>500</td></tr><tr><td>2023</td><td>800</td><td>15,3</td><td>500</td></tr><tr><td>2024</td><td>825</td><td>15,8</td><td>500</td></tr><tr><td>2025</td><td>850</td><td>16,3</td><td>500</td></tr><tr><td>2026</td><td>875</td><td>16,8</td><td>500</td></tr><tr><td>2027</td><td>900</td><td>17,2</td><td>500</td></tr><tr><td>2028</td><td>925</td><td>17,7</td><td>500</td></tr><tr><td>2029</td><td>950</td><td>18,2</td><td>500</td></tr><tr><td>2030</td><td>975</td><td>18,7</td><td>500</td></tr><tr><td>2031</td><td>1.000</td><td>19,2</td><td>500</td></tr>
+</tbody></table></div>
+<p>Desde 2032 el mínimo de la Ley 97 sigue en 1000 semanas, unos 19 años y 2 meses de trabajo con alta. La misma escala se usa durante la transición para la pensión garantizada del artículo 170, la que el Estado completa cuando el saldo de la Afore no alcanza para una pensión.</p>
+<h2>¿Eres de la Ley 97 o de la Ley 73?</h2>
+<ul>
+<li><b>Ley 73:</b> si cotizaste alguna vez en el IMSS antes del 1 de julio de 1997, aunque fuera poco tiempo. Te bastan 500 semanas y, al pensionarte, puedes elegir entre la Ley 73 y la Ley 97.</li>
+<li><b>Ley 97:</b> si tu primera alta es del 1 de julio de 1997 en adelante. Te pensionas con el saldo de tu cuenta individual de la Afore y te aplica la tabla de arriba.</li>
+</ul>
+<p>En los dos regímenes la pensión de cesantía en edad avanzada se puede pedir desde los 60 años, si no tienes un trabajo remunerado, y la de vejez desde los 65.</p>
+<h2>Por qué importa el año en que te pensionas</h2>
+<p>El mínimo no se congela el año en que empiezas a cotizar ni cuando cumples 60: se mira el del año en que pides la pensión. Mientras dure la transición, cada año que esperas el requisito sube 25 semanas, pero tú sumas unas 52 si sigues trabajando todo el año, así que te acercas 27 semanas por año. Si cotizas menos de 25 semanas al año, el mínimo se aleja hasta 2031.</p>
+<p>Ejemplo: con 800 semanas en enero de 2027 te faltan 100. Trabajando todo el año, en 2028 tendrías 852 frente a 925, en 2029, 904 frente a 950, en 2030, 956 frente a 975, y en 2031, 1008 frente a 1000: es el primer año en que cumples. Es el caso que resuelve con tus datos la <a href="/semanas-cotizadas-imss-mexico/">calculadora de semanas cotizadas IMSS</a>, que además convierte tus años y meses trabajados en semanas.</p>
+<h2>Cómo se cuentan las semanas</h2>
+<p>El IMSS suma los días cotizados y los divide entre siete; si el sobrante es de más de tres días, cuenta como otra semana. Un año entero con alta son 52 semanas y uno o dos días: 10 años seguidos dan 522 semanas y 20 años, 1044. La cifra que vale es la de tu constancia de semanas cotizadas, que el IMSS da gratis en línea con tu CURP, tu número de seguridad social y un correo electrónico.</p>
+<h2>Si a los 60 años no te alcanzan</h2>
+<ul>
+<li><b>Ley 97:</b> puedes retirar en una sola exhibición el saldo de tu cuenta individual o seguir cotizando hasta completar las semanas. Con al menos 750 semanas conservas la atención médica del IMSS (artículos 154 y 162).</li>
+<li><b>Ley 73:</b> no hay pensión hasta juntar 500 semanas. Si te diste de baja hace menos de 5 años puedes volver a cotizar por tu cuenta en la <a href="/modalidad-40-mexico/">modalidad 40</a>.</li>
+<li><b>Semanas antiguas:</b> no caducan. Si vuelves a cotizar tras menos de tres años sin hacerlo, se te reconocen todas; de tres a seis años, al sumar 26 semanas nuevas, y con más de seis, al sumar 52 (artículo 151).</li>
+</ul>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuántas semanas necesito para pensionarme en 2026?</h3>
+<p>875 con la Ley 97 y 500 con la Ley 73.</p>
+<h3>¿Cuántas semanas pedirá el IMSS en 2028?</h3>
+<p>925 con la Ley 97: 25 más que en 2027. En 2029 serán 950, en 2030, 975, y desde 2031, 1000.</p>
+<h3>¿La reforma de 2020 cambió las semanas de la Ley 73?</h3>
+<p>No. La escala de 750 a 1000 semanas es para la Ley 97. La Ley 73 sigue pidiendo 500 semanas, y con ellas la pensión se calcula con tu salario promedio de las últimas 250 semanas en la <a href="/pension-imss-ley-73-mexico/">calculadora de pensión IMSS Ley 73</a>.</p>
+<h3>¿Antes de la reforma cuántas semanas pedía la Ley 97?</h3>
+<p>1250 semanas. La reforma las bajó a 750 en 2021 y las sube poco a poco hasta 1000 en 2031.</p>
+<p>Para ver cuánto tendrás en tu cuenta al retirarte, usa la <a href="/calculadora-afore-mexico/">calculadora de Afore</a>.</p>
+<p><small>Fuentes: <a href="https://www.diputados.gob.mx/LeyesBiblio/ref/lss/LSS_ref25_16dic20.pdf" rel="noopener">Reforma de la Ley del Seguro Social del 16/12/2020, cuarto transitorio (Cámara de Diputados)</a>; <a href="https://dof.gob.mx/nota_detalle_popup.php?codigo=5607729" rel="noopener">Decreto de reforma de la Ley del Seguro Social y de la Ley del SAR (DOF 16/12/2020)</a>; <a href="https://www.imss.gob.mx/sites/all/statics/pdf/leyes/LSS.pdf" rel="noopener">Ley del Seguro Social vigente, artículos 151, 154, 162 y 170 (IMSS)</a>; <a href="https://www.consar.gob.mx/gobmx/aplicativo/calculadora/imss/PDF/Metodolog%C3%ADa_Calculadora_de_Retiro.pdf" rel="noopener">CONSAR, metodología de la calculadora de retiro: 875 semanas en 2026</a>; <a href="https://www.imss.gob.mx/sites/all/statics/pdf/informes/20252026/15-anexos.pdf" rel="noopener">IMSS, Informe al Ejecutivo Federal 2025-2026, anexos</a>; <a href="https://www.imss.gob.mx/pensiones/preguntas-frecuentes/como-se-calculan-las-semanas-cotizadas" rel="noopener">IMSS, cómo se calculan las semanas cotizadas</a>; <a href="https://www.imss.gob.mx/node/1217" rel="noopener">IMSS, requisitos de la pensión Ley 73</a>; <a href="https://www.imss.gob.mx/tramites/imss02025a" rel="noopener">IMSS, constancia de semanas cotizadas</a>. Revisado en diciembre de 2026.</small></p>
+"""},
 ]
