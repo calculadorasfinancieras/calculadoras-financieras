@@ -269,6 +269,79 @@
     "Apartados nuevos de tipos de las últimas subastas y comisiones; preguntas sobre precio de compra y próximas subastas (15 y 22/1/2027)",
     "Title 'Calculadora de Letras del Tesoro {año}: simulador, TAE e IRPF' y desc nueva"
    ]
+  },
+  {
+   "id": "iva-espana",
+   "fecha": "2026-12-26",
+   "busqueda": "calculadora iva",
+   "competidores": [
+    "https://www.holded.com/es/herramientas/calculadoras-iva",
+    "https://www.omnicalculator.com/es/finanzas/calculadora-de-iva-en-espana",
+    "https://www.bancosantander.es/empresas/cuentas-tesoreria/calculadora-iva",
+    "https://www.bankinter.com/blog/empresas/calculadora-iva"
+   ],
+   "nos_faltaba": [
+    "selector añadir/quitar IVA con resultado principal = base cuando el importe ya incluye IVA (búsqueda 'iva incluido')",
+    "tipo personalizado en la tabla comparativa",
+    "preguntas con cifras: IVA de 1000 €, 100 € con IVA incluido",
+    "explicación del redondeo de céntimos",
+    "respuesta directa a 'cuánto es el IVA en España' en la primera frase"
+   ],
+   "les_falta": [
+    "recargo de equivalencia (5,2/1,4/0,5 %)",
+    "factura de autónomo con retención de IRPF",
+    "operación paso a paso",
+    "% del precio final que es IVA",
+    "IGIC/IPSI explicado",
+    "fuentes oficiales citadas (BOE, AEAT)"
+   ],
+   "hecho": [
+    "campo 'El importe ya incluye IVA: 0 no, 1 sí': si es 1, el resultado grande es la base imponible",
+    "campo 'Recargo de equivalencia: 0 no, 1 sí' con los tipos del Manual de IVA de la AEAT",
+    "línea 'Cálculo' paso a paso, IVA como % del total y resultado de la operación contraria",
+    "la tabla compara 4/10/21 % más el tipo que escriba el usuario",
+    "ayudas en cada campo",
+    "title, desc e intro reescritos con 'IVA incluido'",
+    "apartado sobre el recargo de equivalencia",
+    "Ejemplo práctico recalculado con run()",
+    "4 preguntas frecuentes nuevas",
+    "fuente AEAT del recargo y arts. 148-163 LIVA"
+   ],
+   "posicion_partida": "iva incluido: posición 47 (5 impresiones en 28 días)"
+  },
+  {
+   "id": "sueldo-neto-peru",
+   "fecha": "2026-12-26",
+   "busqueda": "calculadora salario neto peru",
+   "competidores": [
+    "https://sueldojusto.pe/herramientas/calculadora-sueldo-neto/",
+    "https://runahr.com/pe/recursos/salario/calculadora-de-salario/",
+    "https://tramitesperu.com/calculadoras/sueldo-neto/"
+   ],
+   "nos_faltaba": [
+    "asignación familiar (10 % de la RMV) como parte de la remuneración computable",
+    "importe de la gratificación con la bonificación del 9 %",
+    "EsSalud que paga el empleador",
+    "preguntas: sueldo mínimo neto, cuánto descuenta la AFP, si EsSalud se descuenta, qué es la remuneración neta",
+    "búsqueda objetivo en title/h1/intro"
+   ],
+   "les_falta": [
+    "ninguno calcula de neto a bruto",
+    "dos no dan el neto del año con gratificaciones",
+    "uno usa todavía la UIT de 2025",
+    "ninguno avisa de que la UIT de 2027 aún no se ha publicado"
+   ],
+   "hecho": [
+    "busqueda 'calculadora salario neto peru'; title, desc e intro con la respuesta en la primera frase",
+    "campo de asignación familiar",
+    "campo de cálculo inverso (neto → bruto)",
+    "resultados nuevos: remuneración computable, gratificación con bonificación del 9 % y EsSalud del empleador",
+    "2 apartados y 3 preguntas frecuentes nuevas",
+    "ejemplo práctico ampliado y comprobado con run()",
+    "fuentes MTPE (Ley 25129) y D. S. 015-2026-TR (El Peruano)",
+    "aviso de la UIT de 2027 sin publicar a 26/12/2026"
+   ],
+   "posicion_partida": "calculadora salario neto peru: posición 72 (14 impresiones en 28 días)"
   }
  ]
 }

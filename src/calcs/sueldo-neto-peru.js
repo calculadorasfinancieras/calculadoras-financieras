@@ -2,11 +2,11 @@
 {
  "pais": "pe",
  "tema": "sueldo-neto",
- "busqueda": "calcular sueldo neto",
- "title": "Calculadora de sueldo neto Perú {año}: AFP, ONP y quinta",
- "desc": "Calcula tu sueldo neto mensual en Perú con la UIT de {año}: descuento de ONP o AFP y retención de renta de quinta categoría. Incluye gratificaciones. Gratis.",
- "h1": "Calculadora de sueldo neto (Perú)",
- "intro": "Aviso de cambio de año: a 21 de diciembre de 2026 el MEF aún no ha publicado en El Peruano la UIT de 2027, así que la calculadora usa la de 2026 (5500 soles); en cuanto salga el decreto, escríbela en el campo de la UIT. Escribe tu remuneración bruta mensual y el porcentaje que te descuentan para pensiones: la calculadora proyecta tus ingresos del año con las dos gratificaciones y la bonificación extraordinaria, calcula el impuesto a la renta de quinta categoría con la UIT que elijas y te dice cuánto llega a tu cuenta cada mes.",
+ "busqueda": "calculadora salario neto peru",
+ "title": "Calculadora salario neto Perú {año}: AFP, ONP y quinta",
+ "desc": "Calcula tu salario neto en Perú con la UIT de {año}: ONP o AFP, quinta categoría, asignación familiar y gratificaciones. También de neto a bruto. Gratis.",
+ "h1": "Calculadora de salario neto (Perú)",
+ "intro": "Con esta calculadora de salario neto de Perú, una remuneración de 4000 soles en la ONP deja 3358,53 soles netos en un mes normal: se descuentan 520 de pensión y unos 121 de renta de quinta categoría. Escribe tu remuneración, la asignación familiar si te corresponde y tu descuento de pensión: verás el neto del mes, la gratificación de julio y diciembre, el neto del año y el EsSalud que paga tu empleador. Si sabes el neto que quieres cobrar, la calculadora te da la remuneración bruta que lo deja. Cambio de año: a 26 de diciembre de 2026 el MEF aún no ha publicado en El Peruano la UIT de 2027, así que se usa la de 2026 (5500 soles); en cuanto salga el decreto, escríbela en su campo.",
  "art": [
   [
    "¿Qué descuentos aparecen en la boleta de pago?",
@@ -21,11 +21,31 @@
    "Las gratificaciones de Fiestas Patrias y Navidad no pagan aportes de pensión ni EsSalud, según la Ley 30334. Por eso cobras la gratificación completa más una bonificación extraordinaria igual al aporte de EsSalud que la empresa se ahorra (9 %, o 6,75 % si tienes EPS). En cambio, sí cuentan como renta de quinta: entran en la proyección anual y elevan la retención mensual. Por eso esta calculadora muestra dos cifras: el neto de un mes normal y el neto de todo el año con las gratificaciones."
   ],
   [
+   "¿Qué es la remuneración neta?",
+   "Es lo que llega a tu cuenta después de los descuentos de ley: la remuneración bruta (básico más asignación familiar, horas extra y otros conceptos remunerativos) menos el aporte de pensión y la retención de quinta categoría. En la boleta de pago aparece como «neto a pagar». La asignación familiar sí paga aporte de pensión y cuenta para la quinta, porque es remuneración; las gratificaciones, en cambio, no pagan pensión. Si negocias un sueldo, recuerda que la oferta suele darse en bruto: la opción «1» del último campo hace el cálculo al revés y te dice qué bruto necesitas para cobrar un neto concreto."
+  ],
+  [
+   "¿Cuánto es la asignación familiar y quién la cobra?",
+   "El 10 % de la remuneración mínima vital, según la Ley 25129: 123 soles al mes con la RMV de 1230 soles vigente desde octubre de 2026, y 130 cuando entre en vigor la RMV de 1300 soles que prevé el Decreto Supremo 015-2026-TR. La cobran los trabajadores de la actividad privada con hijos menores de 18 años, o mayores que cursen estudios superiores, hasta los 24. Se suma a la remuneración de cada mes y también a la de las gratificaciones y la CTS."
+  ],
+  [
    "Ejemplo práctico",
-   "Con una remuneración de 4000 soles al mes y aportes a la ONP, la renta proyectada del año es de 56.720 soles (14 remuneraciones más 720 de bonificación extraordinaria). Restadas las 7 UIT queda una renta neta de 18.220 soles, que paga un 8 %: 1457,60 soles de impuesto al año, es decir, 121,47 al mes. La ONP descuenta 520 soles. El sueldo neto de un mes normal es de 3358,53 soles, y en todo el año recibirías 49.022,40 soles."
+   "Con una remuneración de 4000 soles al mes, sin asignación familiar y aportes a la ONP, la renta proyectada del año es de 56.720 soles (14 remuneraciones más 720 de bonificación extraordinaria). Restadas las 7 UIT queda una renta neta de 18.220 soles, que paga un 8 %: 1457,60 soles de impuesto al año, es decir, 121,47 al mes. La ONP descuenta 520 soles. El salario neto de un mes normal es de 3358,53 soles, cada gratificación con su bonificación es de 4360 soles y en todo el año recibirías 49.022,40 soles; tu empleador paga además 360 soles al mes de EsSalud. Si añades 123 soles de asignación familiar, la remuneración computable sube a 4123 soles, la ONP descuenta 535,99, la quinta 133,09 y el neto queda en 3453,92 soles. Y al revés: para cobrar 3000 soles netos en la ONP sin asignación familiar necesitas una remuneración bruta de 3537,65 soles."
   ]
  ],
  "faq": [
+  [
+   "¿Cuánto es el sueldo mínimo neto en Perú?",
+   "Con la remuneración mínima vital de 1230 soles y la ONP, el neto es de 1070,10 soles: se descuentan 159,90 de pensión y no hay quinta categoría. Con 123 soles de asignación familiar, 1177,11 soles netos."
+  ],
+  [
+   "¿Cuánto me descuentan de AFP?",
+   "El aporte obligatorio a tu fondo (10 % de la remuneración), la prima del seguro de invalidez y sobrevivencia y la comisión de tu AFP si tienes comisión sobre la remuneración. La suma suele quedar algo por debajo o cerca del 13 % de la ONP; escribe en la calculadora el total que figura en tu boleta."
+  ],
+  [
+   "¿EsSalud se descuenta del sueldo?",
+   "No. El 9 % de EsSalud lo paga el empleador aparte, sobre tu remuneración; la calculadora lo muestra como dato del coste para la empresa, pero no lo resta de tu neto."
+  ],
   [
    "¿Desde qué sueldo se paga quinta categoría en 2026?",
    "Desde unos 2715 soles brutos al mes. Con 14 remuneraciones más la bonificación, por debajo de esa cifra la renta del año no pasa de 7 UIT (38.500 soles)."
@@ -63,22 +83,32 @@
   [
    "Ley 30334: inafectación de las gratificaciones (Congreso de la República)",
    "https://leyes.congreso.gob.pe/Documentos/ExpVirPal/Texto_Consolidado/30334-TXM.pdf"
+  ],
+  [
+   "Asignación familiar, Ley 25129 (Ministerio de Trabajo y Promoción del Empleo)",
+   "https://mtpe.trabajo.gob.pe/dssml/derecho/asignacion-familiar/"
+  ],
+  [
+   "Decreto Supremo 015-2026-TR, remuneración mínima vital (El Peruano)",
+   "https://busquedas.elperuano.pe/dispositivo/EX/2559163-1"
   ]
  ],
  "vigente": "diciembre de 2026"
 }
 PAGE*/
-{id:'sueldo-neto-peru',name:'Sueldo neto (Perú)',desc:'Calcula tu sueldo neto mensual con el descuento de ONP o AFP y la retención de quinta categoría con la UIT del año.',
- f:[['s','Remuneración bruta mensual',4000,'$'],['p','Descuento de pensión (ONP 13 %; AFP, el total de tu boleta)',13,'%'],['uit','Valor de la UIT',5500,'$','5500 soles en 2026. La de 2027 aún no se ha publicado: cuando salga en El Peruano, escríbela aquí.']],
+{id:'sueldo-neto-peru',name:'Salario neto (Perú)',desc:'Calcula tu salario neto mensual con ONP o AFP, asignación familiar y retención de quinta categoría con la UIT del año; también de neto a bruto.',
+ f:[['s','Remuneración mensual (bruta o neta, según el último campo)',4000,'$','Tu remuneración básica del mes antes de descuentos, sin la asignación familiar.'],['af','Asignación familiar',0,'$','123 soles si tienes hijos menores de 18 años o que estudian (10 % de la RMV de 1230); 0 si no te corresponde.'],['p','Descuento de pensión (ONP 13 %; AFP, el total de tu boleta)',13,'%','ONP: 13 %. AFP: suma el aporte al fondo (10 %), la prima de seguro y la comisión sobre la remuneración que figuran en tu boleta.'],['uit','Valor de la UIT',5500,'$','5500 soles en 2026. La de 2027 aún no se ha publicado: cuando salga en El Peruano, escríbela aquí.'],['n','La remuneración escrita es: 0 bruta, 1 el neto que quieres cobrar',0,'','1: la calculadora busca la remuneración bruta que te deja ese neto en un mes normal.']],
  run(v){const UIT=Math.max(1,v.uit||5500),T=[[0,8],[5*UIT,14],[20*UIT,17],[35*UIT,20],[45*UIT,30]];
   const tax=x=>{let t=0;for(let i=0;i<T.length;i++){const hi=i+1<T.length?T[i+1][0]:Infinity;if(x>T[i][0])t+=(Math.min(x,hi)-T[i][0])*T[i][1]/100}return t};
-  const calc=(s,p)=>{const anual=s*14+s*2*0.09,base=Math.max(0,anual-7*UIT),ir=tax(base),pen=s*Math.min(100,p)/100;
-   return{anual,base,ir,pen,ret:ir/12,neto:s-pen-ir/12,netoA:anual-12*pen-ir}};
-  const s=Math.max(0,v.s),p=Math.max(0,v.p),r=calc(s,p);
-  const L=[],A=[],B=[],rows=[];
-  for(const x of [...new Set([1500,2750,4000,6000,8000,12000,20000,s].map(x=>Math.round(x)))].sort((a,b)=>a-b)){const q=calc(x,p);L.push(fm(x));A.push(q.neto);B.push(q.pen+q.ret);rows.push([fm(x),q.pen,q.ret,q.neto,q.netoA])}
-  return{big:fm2(r.neto),bigl:'Sueldo neto de un mes normal',
-   stats:[['Descuento de pensión al mes',fm2(r.pen)],['Retención de quinta categoría al mes (promedio)',fm2(r.ret)],['Renta bruta proyectada del año',fm2(r.anual)],['Renta neta (después de 7 UIT)',fm2(r.base)],['Impuesto a la renta del año',fm2(r.ir)],['Neto total del año con gratificaciones',fm2(r.netoA)]],
-   chart:{L,A,B,an:'Sueldo neto mensual',bn:'Pensión + quinta'},
+  const af=Math.max(0,v.af||0),p=Math.min(100,Math.max(0,v.p));
+  const calc=s=>{const c=s+af,anual=c*14+c*2*0.09,base=Math.max(0,anual-7*UIT),ir=tax(base),pen=c*p/100;
+   return{c,anual,base,ir,pen,ret:ir/12,neto:c-pen-ir/12,netoA:anual-12*pen-ir,grat:c*1.09,ess:c*0.09}};
+  const inv=Math.round(v.n)===1,x=Math.max(0,v.s);let s=x;
+  if(inv){let lo=0,hi=Math.max(100,x*3);for(let k=0;k<80;k++){const m=(lo+hi)/2;if(calc(m).neto<x)lo=m;else hi=m}s=x>0?hi:0}
+  const r=calc(s),L=[],A=[],B=[],rows=[];
+  for(const y of [...new Set([1230,2750,4000,6000,8000,12000,20000,s].map(y=>Math.round(y)))].sort((a,b)=>a-b)){const q=calc(y);L.push(fm(y));A.push(q.neto);B.push(q.pen+q.ret);rows.push([fm(y),q.pen,q.ret,q.neto,q.netoA])}
+  return{big:fm2(inv?s:r.neto),bigl:inv?'Remuneración bruta que necesitas':'Salario neto de un mes normal',
+   stats:[inv?['Neto que cobrarías en un mes normal',fm2(r.neto)]:['Remuneración computable (con asignación familiar)',fm2(r.c)],['Descuento de pensión al mes',fm2(r.pen)],['Retención de quinta categoría al mes (promedio)',fm2(r.ret)],['Renta bruta proyectada del año',fm2(r.anual)],['Renta neta (después de 7 UIT)',fm2(r.base)],['Impuesto a la renta del año',fm2(r.ir)],['Gratificación de julio o diciembre con bonificación del 9 %',fm2(r.grat)],['Neto total del año con gratificaciones',fm2(r.netoA)],['EsSalud que paga tu empleador al mes (9 %, no se te descuenta)',fm2(r.ess)]],
+   chart:{L,A,B,an:'Salario neto mensual',bn:'Pensión + quinta'},
    head:['Remuneración','Pensión','Quinta categoría','Neto mensual','Neto del año'],rows,
-   note:`UIT usada: ${fm(UIT)} (la de 2026 es 5500 soles, D. S. 301-2025-EF; la de 2027 aún no se ha publicado). Renta proyectada: 14 remuneraciones más la bonificación extraordinaria del 9 % sobre las dos gratificaciones; deducción de 7 UIT y escala de 8 %, 14 %, 17 %, 20 % y 30 %. La retención mensual es el promedio (impuesto del año / 12). Las gratificaciones no pagan aporte de pensión (Ley 30334). No incluye las 3 UIT de gastos deducibles que se aplican en la declaración anual.`}}}
+   note:`UIT usada: ${fm(UIT)} (la de 2026 es 5500 soles, D. S. 301-2025-EF; la de 2027 aún no se ha publicado). Renta proyectada: 14 remuneraciones (con la asignación familiar) más la bonificación extraordinaria del 9 % sobre las dos gratificaciones; deducción de 7 UIT y escala de 8 %, 14 %, 17 %, 20 % y 30 %. La retención mensual es el promedio (impuesto del año / 12). Las gratificaciones no pagan aporte de pensión (Ley 30334). La tabla usa la misma asignación familiar y el mismo descuento de pensión. No incluye las 3 UIT de gastos deducibles que se aplican en la declaración anual.`}}}
