@@ -6,7 +6,7 @@
  "title": "Calculadora de vacaciones y prima vacacional México {año}",
  "desc": "Cuántos días de vacaciones te tocan en México según tu antigüedad (tabla de 2023, 12 días el primer año) y cuánto es tu prima vacacional del 25 %.",
  "h1": "Calculadora de vacaciones y prima vacacional (México)",
- "intro": "La prima vacacional es de al menos el 25 % del salario de tus días de vacaciones: con 15.000 pesos al mes y 3 años en la empresa son 2000 pesos, de los que 1759,65 (15 UMA de 2026) no pagan ISR. Escribe tu sueldo y los años que llevas en la empresa: verás cuántos días de vacaciones te corresponden este año, cuánto vale tu prima vacacional, qué parte está exenta y cómo crecen los días con la antigüedad.",
+ "intro": "La prima vacacional es de al menos el 25 % del salario de tus días de vacaciones: con 15.000 pesos al mes y 3 años en la empresa son 2000 pesos, de los que 1759,65 (15 UMA de 2026) no pagan ISR. Escribe tu sueldo y los años que llevas en la empresa: verás cuántos días de vacaciones te corresponden este año, cuánto vale tu prima vacacional, qué parte está exenta y cómo crecen los días con la antigüedad. Si dejas la empresa antes de tu próximo aniversario, escribe los días trabajados desde el último y verás tus vacaciones proporcionales y su prima.",
  "art": [
   [
    "¿Cuántos días de vacaciones me tocan?",
@@ -34,6 +34,10 @@
   ]
  ],
  "faq": [
+  [
+   "¿Cómo se calculan las vacaciones proporcionales?",
+   "Se multiplican los días de vacaciones del año de servicio que estás cursando por los días trabajados desde tu último aniversario y se divide entre 365 (artículo 79 de la LFT). Con 3 años cumplidos y 180 días trabajados del cuarto año: 18 × 180 ÷ 365 = 8,88 días. Con un sueldo de 15.000 pesos son 4438,36 pesos de vacaciones proporcionales y 1109,59 de prima vacacional del 25 %. Escribe los días en el último campo de la calculadora."
+  ],
   [
    "¿Cuántos días de vacaciones tengo el primer año?",
    "12 días, desde la reforma de 2023."
@@ -85,13 +89,14 @@
 }
 PAGE*/
 {id:'vacaciones-mexico',name:'Vacaciones y prima vacacional (México)',desc:'Cuántos días de vacaciones te tocan según tu antigüedad (tabla de 2023) y cuánto es tu prima vacacional.',
- f:[['s','Sueldo mensual',15000,'$','Tu salario bruto del mes, sin descuentos.'],['a','Años de servicio cumplidos',3,'años','Los días de vacaciones dependen del aniversario que acabas de cumplir.'],['pv','Prima vacacional',25,'%','25 % es el mínimo de ley; pon el de tu contrato si es mayor.']],
- run(v){const sd=Math.max(0,v.s)/30,a=Math.max(1,Math.floor(v.a)),pv=Math.max(0,v.pv)/100;
+ f:[['s','Sueldo mensual',15000,'$','Tu salario bruto del mes, sin descuentos.'],['a','Años de servicio cumplidos',3,'años','Los días de vacaciones dependen del aniversario que acabas de cumplir.'],['pv','Prima vacacional',25,'%','25 % es el mínimo de ley; pon el de tu contrato si es mayor.'],['dp','Días trabajados desde tu último aniversario (opcional)',0,'días','Para las vacaciones proporcionales si renuncias o te despiden antes de cumplir otro año. 0 si no lo necesitas.']],
+ run(v){const sd=Math.max(0,v.s)/30,a0=Math.max(0,Math.floor(v.a||0)),a=Math.max(1,a0),pv=Math.max(0,v.pv)/100,dp=Math.min(365,Math.max(0,Math.round(v.dp||0)));
   const vac=y=>y<=5?12+2*(y-1):20+2*Math.floor((y-1)/5),dias=vac(a),pago=sd*dias,prima=pago*pv,EX=15*117.31,ex=Math.min(prima,EX);
+  const dpr=dp>0?vac(a0+1)*dp/365:0,n2=z=>new Intl.NumberFormat('es-ES',{maximumFractionDigits:2}).format(z);
   const rows=[[1,'1'],[2,'2'],[3,'3'],[4,'4'],[5,'5'],[6,'6 a 10'],[11,'11 a 15'],[16,'16 a 20'],[21,'21 a 25'],[26,'26 a 30'],[31,'31 a 35']].map(([y,l])=>[l,`${vac(y)} días`,sd*vac(y),sd*vac(y)*pv]);
   const L=[],A=[],B=[];for(let y=1;y<=Math.max(10,Math.min(35,a+5));y++){L.push(y);A.push(sd*vac(y));B.push(sd*vac(y)*pv)}
   return{big:fm2(prima),bigl:`Prima vacacional de tus ${dias} días de vacaciones`,
-   stats:[['Días de vacaciones de este año',`${dias} días`],['Exenta de ISR (hasta 15 UMA)',fm2(ex)],['Parte gravada',fm2(prima-ex)],['Salario de tus días de vacaciones',fm2(pago)],['Vacaciones más prima',fm2(pago+prima)],['Salario diario',fm2(sd)]],
+   stats:[['Días de vacaciones de este año',`${dias} días`],['Exenta de ISR (hasta 15 UMA)',fm2(ex)],['Parte gravada',fm2(prima-ex)],['Salario de tus días de vacaciones',fm2(pago)],['Vacaciones más prima',fm2(pago+prima)],['Salario diario',fm2(sd)],...(dp>0?[[`Vacaciones proporcionales (${vac(a0+1)} días × ${dp}/365)`,`${n2(dpr)} días`],['Pago de las vacaciones proporcionales',fm2(sd*dpr)],['Prima vacacional proporcional',fm2(sd*dpr*pv)]]:[])],
    chart:{L,A,B,an:'Salario de las vacaciones',bn:'Prima vacacional'},
    head:['Años cumplidos','Vacaciones','Salario de esos días','Prima vacacional'],rows,
-   note:'Días según el artículo 76 de la LFT (reforma de 2023): 12 días el primer año, +2 por año hasta 20 en el quinto y +2 cada cinco años después. Prima vacacional mínima del 25 % (art. 80), exenta de ISR hasta 15 UMA al año (1759,65 pesos con la UMA de 2026; LISR art. 93, fr. XIV). Salario diario = sueldo mensual ÷ 30.'}}}
+   note:'Días según el artículo 76 de la LFT (reforma de 2023): 12 días el primer año, +2 por año hasta 20 en el quinto y +2 cada cinco años después. Prima vacacional mínima del 25 % (art. 80), exenta de ISR hasta 15 UMA al año (1759,65 pesos con la UMA de 2026; LISR art. 93, fr. XIV). Salario diario = sueldo mensual ÷ 30. Vacaciones proporcionales (art. 79): los días del año de servicio en curso × días trabajados desde el último aniversario ÷ 365.'}}}

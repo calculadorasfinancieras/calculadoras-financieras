@@ -317,6 +317,32 @@ PAGES = {
    ("¿Cómo calculo el CAGR de un periodo con meses?", "Pasa los meses a fracción de año: 2 años y 9 meses son 2,75. En la calculadora puedes poner los años y los meses en casillas separadas."),
    ("¿Es lo mismo el CAGR que la TAE?", "Las dos son tasas anuales compuestas, pero la TAE es lo que un producto dice que paga según sus condiciones, y el CAGR mide lo que ocurrió de verdad entre dos valores."),
   ]},
+ "roi": {
+  "busqueda": "calculadora roi",
+  "title": "Calculadora ROI: retorno de la inversión, anualizado y escenarios",
+  "desc": "Calculadora ROI gratis: con la inversión, los costes y los ingresos sabes tu ROI, el ROI anualizado, el beneficio neto y cuánto ingresar para el ROI que buscas.",
+  "h1": "Calculadora ROI (retorno de la inversión)",
+  "intro": "El ROI se calcula como (ingresos − coste total) ÷ coste total: si inviertes 10.000 €, gastas otros 500 y recuperas 13.500, tu ROI es del 28,57 %. Con esta calculadora ROI escribe lo que pusiste, los costes añadidos, lo que recuperaste y cuántos meses pasaron: verás el beneficio neto, el ROI total y anualizado, los ingresos que necesitas para no perder o para llegar a tu objetivo, y una tabla con ingresos un 10, 20 y 30 % mayores o menores.",
+  "art": [
+   ("Qué es el ROI y cómo se calcula",
+    "ROI son las siglas en inglés de return on investment, retorno de la inversión. Mide cuánto ganas o pierdes por cada unidad que pones, en porcentaje: un ROI del 25 % quiere decir que por cada 100 invertidos has recuperado 125. La fórmula es ROI = (ingresos − costes) ÷ costes × 100. Lo importante es meter en los costes todo lo que has pagado para conseguir esos ingresos (comisiones, impuestos, reformas, publicidad, horas pagadas) y en los ingresos todo lo que has cobrado, incluidos los dividendos, alquileres o intereses que hayas recibido por el camino."),
+   ("ROI total frente a ROI anualizado",
+    "El ROI total no dice cuánto tiempo has tardado, y no es lo mismo ganar un 28,57 % en 18 meses que en 6. El ROI anualizado lo convierte en un porcentaje por año con interés compuesto: (ingresos ÷ coste)^(12 ÷ meses) − 1. Con los datos del ejemplo, 18 meses dan un 18,24 % al año; si el mismo resultado llegara en 6 meses, sería un 65,31 % anual. Para comparar una inversión con un depósito, un fondo o la inflación, usa siempre el anualizado."),
+   ("ROI de una campaña de marketing, de un piso o de una acción",
+    "En marketing, el ROI se calcula con el beneficio que deja la campaña, no con las ventas: si gastas 2000 € en publicidad y las ventas atribuidas dejan 2600 € de margen, el ROI es del 30 %. Si solo divides las ventas entre el gasto obtienes el ROAS, que siempre sale más alto. En un piso comprado por 150.000 € con 15.000 € de gastos y vendido por 190.000 € cinco años después, el ROI es del 15,15 % en total, pero solo un 2,86 % al año. En acciones se suman los dividendos cobrados al precio de venta y se restan las comisiones."),
+   ("Lo que el ROI no tiene en cuenta",
+    "El ROI no distingue cuándo entra o sale cada pago: si hiciste aportaciones en distintas fechas o cobraste rentas cada mes, la medida correcta es la TIR, que está en la calculadora de VAN y TIR. Tampoco mide el riesgo: un 20 % en algo que podía hacerte perder la mitad no vale lo mismo que un 20 % casi seguro. Y no descuenta la inflación ni los impuestos que pagarás sobre el beneficio, salvo que los incluyas en los costes."),
+   ("Ejemplo práctico",
+    "Inviertes 10.000 €, tienes 500 € de otros costes y al cabo de 18 meses recuperas 13.500 €. El coste total es de 10.500 € y el beneficio neto, de 3000 €: (13.500 − 10.500) ÷ 10.500 = 28,57 % de ROI. Anualizado es un 18,24 % (un 1,41 % al mes) y recuperas 1,29 veces lo invertido. Para no perder dinero necesitabas ingresar 10.500 €, y para un ROI del 50 %, 15.750 €. Si los ingresos hubieran sido un 20 % menores (10.800 €), el ROI habría bajado al 2,86 %; un 30 % menos (9450 €) habría sido una pérdida del 10 %."),
+  ],
+  "faq": [
+   ("¿Cuál es la fórmula del ROI?", "ROI = (ingresos − coste total) ÷ coste total × 100. Con 13.500 de ingresos y 10.500 de coste: 3000 ÷ 10.500 = 28,57 %."),
+   ("¿Qué es un buen ROI?", "Depende del plazo y del riesgo. Compara el ROI anualizado con lo que te daría una alternativa segura en el mismo tiempo (un depósito o letras del Tesoro) y con la inflación: si no las supera, el riesgo no ha compensado."),
+   ("¿Qué diferencia hay entre ROI, ROE y ROA?", "El ROI mide el retorno de una inversión concreta frente a su coste. El ROE mide el beneficio de una empresa frente a sus fondos propios y el ROA, frente a todos sus activos: son ratios de empresa, no de una inversión puntual."),
+   ("¿El ROI puede ser negativo?", "Sí: cuando recuperas menos de lo que te ha costado. Un ROI del −100 % significa que lo has perdido todo."),
+   ("¿Cómo calculo el ROI de 3 años?", "Divide el beneficio entre el coste para el ROI total y anualízalo con (ingresos ÷ coste)^(1 ÷ 3) − 1. Un 50 % en 3 años equivale a un 14,47 % anual compuesto."),
+   ("¿Qué diferencia hay entre ROI y ROAS?", "El ROAS divide las ventas entre el gasto en publicidad; el ROI resta además el coste de lo vendido y los demás gastos. Un ROAS de 3 puede ser un ROI negativo si el margen es pequeño."),
+  ]},
  "presupuesto-50-30-20": {
   "title": "Regla 50/30/20: calculadora para repartir tu sueldo",
   "desc": "Calculadora de la regla 50/30/20 gratis: cuánto destinar a necesidades, deseos y ahorro según tus ingresos netos, comparado con lo que gastas hoy.",
@@ -599,10 +625,10 @@ PAGES = {
     "Con una vivienda de 250.000 €, un alquiler equivalente de 950 € que sube un 3 % al año, una revalorización del 2 % y un 5 % de rentabilidad si inviertes, a 20 años comprar sale mejor: unos 284.163 € de patrimonio frente a 151.036 € alquilando e invirtiendo. Cambia la revalorización o el plazo y verás que el resultado puede darse la vuelta."),
   ]},
  "deposito": {
-  "title": "Calcular intereses de un depósito: simulador plazo fijo y TAE",
-  "desc": "Simulador de depósitos a plazo fijo: calcula los intereses brutos y netos de tu depósito, la TAE a partir del TIN y la retención. Gratis y mes a mes.",
+  "title": "Calcular intereses de un depósito: simulador con neto y TAE",
+  "desc": "Calcula los intereses de un depósito: 10.000 € al 2,5 % a 12 meses dan 250 € brutos y 202,50 € netos tras el 19 %. Simulador de depósitos con TIN, TAE y plazos.",
   "h1": "Calculadora de depósitos y TAE",
-  "intro": "Un depósito de 10.000 € a 12 meses con un TIN del 2,5 % genera 250 € de intereses brutos y 202,50 € netos tras la retención del 19 %. Escribe tu capital, el tipo y el plazo para calcular los intereses de tu depósito a plazo fijo, en bruto y en neto, y su TAE.",
+  "intro": "Para calcular los intereses de un depósito se multiplica el capital por el TIN y por la parte del año que dura: 10.000 € a 12 meses al 2,5 % generan 250 € brutos y 202,50 € netos tras la retención del 19 %. Escribe tu capital, el tipo, el plazo y cada cuánto te pagan los intereses para ver lo que cobras en bruto y en neto y la TAE del depósito, para compararlo con otros.",
   "art": [
    ("Diferencia entre TIN y TAE",
     "El TIN es el tipo de interés que te paga el banco. La TAE tiene en cuenta cuántas veces al año te pagan los intereses y permite comparar productos: TAE = (1 + TIN/n)^n − 1, donde n es el número de pagos al año."),
@@ -623,12 +649,14 @@ PAGES = {
    ("¿Qué diferencia hay entre TIN y TAE en un depósito?", "El TIN es el tipo con el que se calculan los intereses; la TAE además tiene en cuenta cada cuánto se pagan. Si te pagan una vez al año, coinciden; con pagos mensuales, la TAE es algo mayor."),
    ("¿Puedo sacar el dinero antes de que venza?", "Depende del contrato: muchos depósitos permiten cancelar con una penalización sobre los intereses y otros no permiten sacar el dinero hasta el vencimiento. Revisa la información precontractual antes de contratar."),
    ("¿Están garantizados los depósitos?", "En la Unión Europea el fondo de garantía de depósitos cubre hasta 100.000 € por titular y entidad."),
+   ("¿Cómo se calcula la TAE de un depósito?", "TAE = (1 + TIN ÷ n)^n − 1, con n los pagos de intereses al año. Un 2,5 % de TIN con pago mensual es una TAE del 2,53 %; con un único pago al año, la TAE es igual al TIN. Pon 12 en «Pagos de intereses al año» para verlo."),
+   ("¿Cuántos intereses da un depósito de 50.000 €?", "Al 2,5 % durante 12 meses, 1250 € brutos y 1012,50 € netos tras la retención del 19 %. Al 3 %, 1500 € brutos y 1215 € netos."),
   ]},
  "cuenta-remunerada": {
-  "title": "Calculadora de cuenta remunerada: intereses mes a mes",
-  "desc": "Calcula los intereses de una cuenta remunerada con TAE de bienvenida, saldo máximo remunerado y aportaciones mensuales. Intereses brutos y netos, gratis.",
+  "title": "Calculadora de cuenta remunerada: intereses netos mes a mes",
+  "desc": "Calculadora de cuenta remunerada: 10.000 € al 2 % TAE dan unos 200 € brutos al año. Con TAE de bienvenida, saldo máximo, aportaciones y neto tras el 19 %.",
   "h1": "Calculadora de cuenta remunerada",
-  "intro": "15.000 € en una cuenta remunerada al 2 % TAE, con un 3 % los cuatro primeros meses y 200 € al mes de ahorro, generan 372,03 € brutos en un año y 301,34 € netos. Escribe tu saldo, la TAE, la promoción y el saldo máximo que remunera tu banco: verás los intereses de cada mes y cuánto tendrás al final.",
+  "intro": "Con esta calculadora de cuenta remunerada ves lo que cobras de verdad: 15.000 € en una cuenta al 2 % TAE, con un 3 % los cuatro primeros meses y 200 € al mes de ahorro, generan 372,03 € brutos en un año y 301,34 € netos. Escribe tu saldo, la TAE, la promoción y el saldo máximo que remunera tu banco: verás los intereses de cada mes y cuánto tendrás al final.",
   "art": [
    ("¿Cómo pagan los intereses las cuentas remuneradas?",
     "La mayoría liquida los intereses cada mes sobre el saldo que tienes, y los anuncia como TAE. Para pasar de la TAE al tipo de cada mes se usa (1 + TAE)^(1/12) − 1: con un 2 % TAE el mes rinde un 0,165 %. Como los intereses se quedan en la cuenta, el mes siguiente cobras también sobre ellos. Si la cuenta liquida una vez al año, el resultado anual es parecido, pero no ves el dinero hasta el final."),
@@ -645,10 +673,12 @@ PAGES = {
    ("¿Qué es mejor, cuenta remunerada o depósito?", "La cuenta te deja el dinero disponible, pero el tipo puede bajar en cualquier momento; el depósito fija el tipo a cambio de inmovilizar el dinero. Compara los intereses netos en el mismo plazo."),
    ("¿Qué pasa si supero el saldo máximo remunerado?", "Lo que pase del límite no genera intereses. La calculadora muestra cuánto dinero queda fuera de la remuneración al final del plazo."),
    ("¿La TAE incluye la retención?", "No. La TAE es bruta: para saber lo que cobras de verdad hay que restar la retención, como hace la calculadora."),
+   ("¿Cómo se calculan los intereses de una cuenta remunerada?", "Cada mes se aplica al saldo el tipo mensual equivalente a la TAE, (1 + TAE)^(1/12) − 1: con un 2 % TAE, un 0,165 % al mes. Con 10.000 € el primer mes son 16,52 € brutos y, como los intereses se quedan en la cuenta, el mes siguiente cobras algo más."),
+   ("¿Qué rentabilidad real tengo si paso del saldo máximo?", "Menos que la TAE anunciada. Con 50.000 € en una cuenta al 2 % que solo remunera 30.000 €, cobras 594,57 € brutos en un año: un 1,19 % sobre todo tu dinero."),
   ]},
  "dividendos": {
-  "title": "Calculadora de dividendos: rentabilidad por dividendo y reinversión",
-  "desc": "Calcula la rentabilidad por dividendo de una acción y cuánto cobrarías al año y al mes reinvirtiendo los dividendos, con retención y aportaciones. Gratis.",
+  "title": "Calculadora de dividendos: cuánto cobras al mes y al año, neto",
+  "desc": "Calculadora de dividendos: una acción de 20 € que paga 0,80 € rinde un 4 %. Calcula cuánto cobras al año y al mes, neto de retención, reinvirtiendo y aportando.",
   "h1": "Calculadora de dividendos",
   "intro": "La rentabilidad por dividendo es el dividendo anual por acción dividido entre su precio: una acción de 20 € que paga 0,80 € al año rinde un 4 %. Escribe la inversión, el precio, el dividendo y cuánto aportarás cada año: verás cuánto cobrarías en dividendos año a año, reinvirtiéndolos, y cuánto al mes al final del plazo.",
   "art": [
@@ -668,6 +698,7 @@ PAGES = {
    ("¿Cómo se calcula el dividendo que voy a cobrar?", "Número de acciones × dividendo por acción, menos la retención. Con 500 acciones y 0,80 € por acción cobras 400 € brutos y 324 € netos con un 19 % de retención."),
    ("¿Qué pasa con el precio de la acción cuando paga el dividendo?", "El día en que la acción deja de dar derecho al dividendo, su precio suele bajar aproximadamente en el importe pagado. Por eso el dividendo no es un dinero gratis: es parte del valor de la empresa que pasa a tu cuenta."),
    ("¿Es mejor reinvertir los dividendos?", "Reinvertirlos compra más acciones que a su vez pagan dividendos, y el efecto se acumula con los años. La calculadora supone que reinviertes todo el dividendo neto."),
+   ("¿Cuánto hay que invertir para cobrar 1000 € de dividendos al año?", "Con una rentabilidad por dividendo del 4 % y una retención del 19 %, unos 30.864 €: 1000 ÷ 0,81 ÷ 0,04. Si la acción cuesta 20 € y paga 0,80 €, son unas 1543 acciones."),
    ("¿Cuánto tributan los dividendos en España?", "Se retiene un 19 % al cobrarlos y en la declaración tributan en la base del ahorro: 19 % hasta 6.000 €, 21 % hasta 50.000 €, 23 % hasta 200.000 €, 27 % hasta 300.000 € y 30 % por encima."),
   ]},
  "descuentos": {
@@ -1042,7 +1073,7 @@ RELACIONADAS = {
     "objetivo": ["interes-compuesto", "cuenta-remunerada", "deposito", "inflacion"],
     "jubilacion": ["interes-compuesto", "comisiones", "objetivo", "inflacion"],
     "inflacion": ["interes-compuesto", "descuentos", "deposito", "cuenta-remunerada"],
-    "rentabilidad": ["cagr", "van-tir", "interes-compuesto", "dividendos", "comisiones", "inflacion"],
+    "rentabilidad": ["roi", "cagr", "van-tir", "interes-compuesto", "dividendos", "comisiones", "inflacion"],
     "comisiones": ["fondo-indexado", "interes-compuesto", "rentabilidad", "jubilacion", "dividendos"],
     "cuanta-hipoteca": ["prestamo", "amortizar-hipoteca", "alquilar-o-comprar", "objetivo"],
     "alquilar-o-comprar": ["cuanta-hipoteca", "prestamo", "interes-compuesto", "inflacion"],
@@ -1052,7 +1083,7 @@ RELACIONADAS = {
     "deudas": ["prestamo", "amortizar-hipoteca", "objetivo", "descuentos"],
     "descuentos": ["porcentajes", "margen-de-beneficio", "inflacion", "deudas"],
     "porcentajes": ["descuentos", "margen-de-beneficio", "interes-compuesto", "inflacion"],
-    "margen-de-beneficio": ["punto-de-equilibrio", "porcentajes", "descuentos", "rentabilidad"],
+    "margen-de-beneficio": ["roi", "punto-de-equilibrio", "porcentajes", "descuentos", "rentabilidad"],
     "punto-de-equilibrio": ["margen-de-beneficio", "porcentajes", "prestamo", "rentabilidad"],
     "interes-simple": ["interes-compuesto", "deposito", "prestamo", "porcentajes"],
     "van-tir": ["rentabilidad", "punto-de-equilibrio", "margen-de-beneficio", "interes-compuesto"],
@@ -1062,6 +1093,7 @@ RELACIONADAS = {
     "horas-trabajadas": ["calculadora-de-horas", "porcentajes", "descuentos", "margen-de-beneficio", "objetivo"],
     "calculadora-de-horas": ["horas-trabajadas", "porcentajes", "descuentos", "margen-de-beneficio"],
     "cagr": ["rentabilidad", "regla-del-72", "interes-compuesto", "van-tir", "inflacion"],
+    "roi": ["rentabilidad", "cagr", "van-tir", "margen-de-beneficio", "punto-de-equilibrio"],
     "aportaciones-o-todo-de-golpe": ["fondo-indexado", "interes-compuesto", "comisiones", "rentabilidad", "regla-del-72"],
 }
 
@@ -1069,6 +1101,10 @@ RELACIONADAS = {
 # Calculadoras de país que se enlazan primero entre sí (en los dos sentidos) en "Más calculadoras para…" y "Sigue calculando".
 # Sin esto, las páginas nuevas de un país con muchas calculadoras solo recibirían el enlace de su página de país.
 RELACIONADAS_PAIS = [
+    ("prestamo-personal-espana", "tae-espana"), ("prestamo-personal-espana", "revision-hipoteca-espana"), ("prestamo-personal-espana", "intereses-de-demora-espana"),
+    ("permiso-lactancia-espana", "reduccion-jornada-espana"), ("permiso-lactancia-espana", "prestacion-nacimiento-espana"),
+    ("cat-mexico", "tarjeta-credito-mexico"), ("cat-mexico", "credito-automotriz-mexico"), ("cat-mexico", "credito-fonacot-mexico"),
+    ("recargos-sat-mexico", "isr-mensual-mexico"), ("recargos-sat-mexico", "impuesto-renta-anual-mexico"), ("recargos-sat-mexico", "resico-mexico"),
     ("retencion-irpf-espana", "sueldo-neto-espana"), ("retencion-irpf-espana", "paga-extra-espana"),
     ("embargo-nomina-espana", "sueldo-neto-espana"), ("embargo-nomina-espana", "retencion-irpf-espana"),
     ("embargo-nomina-espana", "finiquito-espana"), ("embargo-nomina-espana", "intereses-de-demora-espana"),
