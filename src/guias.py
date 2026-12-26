@@ -801,4 +801,44 @@ GUIDES = [
 <p>Para ver cuánto tendrás en tu cuenta al retirarte, usa la <a href="/calculadora-afore-mexico/">calculadora de Afore</a>.</p>
 <p><small>Fuentes: <a href="https://www.diputados.gob.mx/LeyesBiblio/ref/lss/LSS_ref25_16dic20.pdf" rel="noopener">Reforma de la Ley del Seguro Social del 16/12/2020, cuarto transitorio (Cámara de Diputados)</a>; <a href="https://dof.gob.mx/nota_detalle_popup.php?codigo=5607729" rel="noopener">Decreto de reforma de la Ley del Seguro Social y de la Ley del SAR (DOF 16/12/2020)</a>; <a href="https://www.imss.gob.mx/sites/all/statics/pdf/leyes/LSS.pdf" rel="noopener">Ley del Seguro Social vigente, artículos 151, 154, 162 y 170 (IMSS)</a>; <a href="https://www.consar.gob.mx/gobmx/aplicativo/calculadora/imss/PDF/Metodolog%C3%ADa_Calculadora_de_Retiro.pdf" rel="noopener">CONSAR, metodología de la calculadora de retiro: 875 semanas en 2026</a>; <a href="https://www.imss.gob.mx/sites/all/statics/pdf/informes/20252026/15-anexos.pdf" rel="noopener">IMSS, Informe al Ejecutivo Federal 2025-2026, anexos</a>; <a href="https://www.imss.gob.mx/pensiones/preguntas-frecuentes/como-se-calculan-las-semanas-cotizadas" rel="noopener">IMSS, cómo se calculan las semanas cotizadas</a>; <a href="https://www.imss.gob.mx/node/1217" rel="noopener">IMSS, requisitos de la pensión Ley 73</a>; <a href="https://www.imss.gob.mx/tramites/imss02025a" rel="noopener">IMSS, constancia de semanas cotizadas</a>. Revisado en diciembre de 2026.</small></p>
 """},
+ {
+  "slug": "gastos-hipoteca-quien-paga",
+  "calc": "cuanta-hipoteca",
+  "title": "Gastos de hipoteca: quién paga qué al firmar (banco o cliente)",
+  "desc": "Gastos de hipoteca desde la Ley 5/2019: el cliente paga la tasación y sus copias; el banco, notaría, registro, gestoría y AJD. Tabla, hipotecas antiguas y qué reclamar.",
+  "h1": "Gastos de hipoteca: quién paga cada uno",
+  "intro": "Desde el 16 de junio de 2019, con la Ley 5/2019 de crédito inmobiliario, el cliente solo paga la tasación de la vivienda y las copias de la escritura que pida; la notaría de la escritura de hipoteca, el registro, la gestoría y el impuesto de actos jurídicos documentados (AJD) los paga el banco. Aquí tienes la tabla completa, lo que cambia en las hipotecas firmadas antes y los gastos de la compraventa, que no entran en ese reparto.",
+  "body": """
+<h2>Tabla: quién paga cada gasto de la hipoteca</h2>
+<div class="tblw"><table>
+<thead><tr><th>Gasto</th><th>Hipotecas firmadas desde el 16/06/2019</th><th>Hipotecas anteriores (criterio del Tribunal Supremo)</th></tr></thead>
+<tbody>
+<tr><td>Tasación de la vivienda</td><td>Cliente</td><td>Banco</td></tr>
+<tr><td>Notaría (escritura de hipoteca)</td><td>Banco</td><td>Mitad cada uno</td></tr>
+<tr><td>Copias de la escritura</td><td>Quien las pide (el cliente, si las solicita)</td><td>Mitad cada uno</td></tr>
+<tr><td>Registro de la Propiedad (inscripción de la hipoteca)</td><td>Banco</td><td>Banco</td></tr>
+<tr><td>Gestoría</td><td>Banco</td><td>Banco</td></tr>
+<tr><td>Impuesto de actos jurídicos documentados (AJD)</td><td>Banco (desde el 10/11/2018)</td><td>Cliente</td></tr>
+<tr><td>Comisión de apertura</td><td>Cliente, si está pactada (se cobra una sola vez)</td><td>Cliente, si estaba pactada</td></tr>
+</tbody></table></div>
+<p>La columna de las hipotecas nuevas es la que recoge el Banco de España a partir de la Ley 5/2019. La del AJD cambió antes: el Real Decreto-ley 17/2018 convirtió al prestamista en el sujeto pasivo del impuesto en las escrituras de préstamo con garantía hipotecaria firmadas desde el 10 de noviembre de 2018. La de las hipotecas antiguas resume la doctrina del Tribunal Supremo para las cláusulas que cargaban todos los gastos al cliente.</p>
+<h2>Qué paga el cliente en una hipoteca nueva</h2>
+<p>Solo dos cosas, además de la comisión de apertura si el contrato la tiene: la tasación de la vivienda, que el banco necesita para conceder la hipoteca, y las copias de la escritura que pidas para ti. Todo lo demás de la formalización del préstamo es del banco, y una cláusula que diga lo contrario no se puede aplicar.</p>
+<p>Ojo a lo que no es un gasto de formalización: los seguros o productos vinculados que contrates para conseguir un tipo más bajo (seguro de hogar, de vida, domiciliar la nómina) los pagas tú, porque son contratos aparte. Antes de firmar, la Ficha Europea de Información Normalizada (FEIN) y la Ficha de Advertencias Estandarizadas (FiAE) deben detallarte todos los gastos y quién los asume, y el notario te explica el contrato antes de firmar.</p>
+<h2>Los gastos de la compraventa no entran en este reparto</h2>
+<p>La Ley 5/2019 se refiere únicamente a los gastos de formalización del préstamo hipotecario. Si a la vez compras la vivienda, los gastos de la compraventa son otros y los paga el comprador, salvo que se pacte otra cosa con el vendedor: el impuesto de transmisiones patrimoniales si la vivienda es usada (o el IVA y el AJD de la compraventa si es nueva), la notaría de la escritura de compraventa y su inscripción en el registro. Son los que más pesan, y el impuesto cambia según la comunidad autónoma: conviene tenerlos ahorrados aparte de la entrada.</p>
+<p>Para saber qué precio de vivienda encaja con tu sueldo y tus ahorros, contando la entrada y esos gastos, usa la <a href="/cuanta-hipoteca/">calculadora de cuánta hipoteca me dan</a>; para la cuota mes a mes, el <a href="/prestamo/">simulador de hipoteca y préstamos</a>.</p>
+<h2>Hipotecas firmadas antes de 2019: qué se puede reclamar</h2>
+<p>Si tu escritura anterior al 16 de junio de 2019 tiene una cláusula que carga todos los gastos al cliente, esa cláusula se puede declarar abusiva. Según el criterio del Tribunal Supremo que recoge el Banco de España, el banco tendría que devolverte la tasación, el registro y la gestoría, y la mitad de la notaría; el AJD de esas hipotecas, en cambio, correspondía al cliente. Si una cláusula es abusiva o no lo decide un juez, no el Banco de España: el primer paso es reclamar por escrito al servicio de atención al cliente de la entidad, y si no te responde en el plazo o no estás de acuerdo, puedes acudir al Servicio de Reclamaciones del Banco de España.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Quién paga la tasación de la hipoteca?</h3>
+<p>El cliente, en las hipotecas firmadas desde el 16 de junio de 2019. En las anteriores, según el criterio del Tribunal Supremo, correspondía al banco.</p>
+<h3>¿Quién paga la notaría de la hipoteca?</h3>
+<p>El banco paga la escritura de hipoteca; tú solo pagas las copias que pidas. La notaría de la compraventa, si compras a la vez, es aparte y la paga normalmente el comprador.</p>
+<h3>¿Quién paga el impuesto de actos jurídicos documentados de la hipoteca?</h3>
+<p>El banco, desde el 10 de noviembre de 2018 (Real Decreto-ley 17/2018). El AJD de la escritura de compraventa de una vivienda nueva lo sigue pagando el comprador.</p>
+<h3>¿Los gastos de hipoteca son los mismos que los gastos de compra de una vivienda?</h3>
+<p>No. Los gastos de hipoteca son los de formalizar el préstamo y casi todos los paga el banco; los de compra (impuestos, notaría y registro de la compraventa) los paga el comprador y son mucho mayores.</p>
+<p><small>Fuentes: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2019-3814" rel="noopener">Ley 5/2019, de 15 de marzo, reguladora de los contratos de crédito inmobiliario, artículo 14 (BOE)</a>; <a href="https://clientebancario.bde.es/pcb/es/blog/que-gastos-te-toca-pagar-cuando-contratas-una-hipoteca-.html" rel="noopener">Banco de España, ¿qué gastos te toca pagar cuando contratas una hipoteca?</a>; <a href="https://clientebancario.bde.es/pcb/es/menu-horizontal/productosservici/financiacion/hipotecas/guia-textual/primerospasoscon/Gastos_asociados_a_la_hipoteca.html" rel="noopener">Banco de España, gastos asociados a la hipoteca</a>; Real Decreto-ley 17/2018, de 8 de noviembre (BOE). Revisado en diciembre de 2026.</small></p>
+"""},
 ]
