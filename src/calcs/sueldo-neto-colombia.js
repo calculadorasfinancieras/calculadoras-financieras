@@ -6,7 +6,7 @@
  "title": "Calculadora de salario neto Colombia {año}: aportes y retención",
  "desc": "Calcula tu salario neto mensual en Colombia: salud 4 %, pensión 4 %, Fondo de Solidaridad Pensional y retención en la fuente con la UVT de {año}.",
  "h1": "Calculadora de salario neto (Colombia)",
- "intro": "Escribe tu salario mensual: verás los aportes a salud y pensión, el Fondo de Solidaridad Pensional, la retención en la fuente y el salario neto que recibes, con el auxilio de transporte si te corresponde. Cambio de año: el 15 de diciembre de 2026 el Gobierno, los empresarios y los sindicatos anunciaron un acuerdo sobre el salario mínimo y el auxilio de transporte de 2027, pero a 21 de diciembre el decreto todavía no se ha publicado, así que aquí se usan las cifras de 2026 (1.750.905 y 249.095 pesos). La UVT de 2027 está en proyecto de resolución de la DIAN (55.673 pesos); hasta que sea definitiva se usa la de 2026, 52.374, y puedes cambiarla en su campo.",
+ "intro": "Escribe tu salario mensual: verás los aportes a salud y pensión, el Fondo de Solidaridad Pensional, la retención en la fuente y el salario neto que recibes, con el auxilio de transporte si te corresponde. Cambio de año: el Gobierno expidió el 23 de diciembre de 2026 los decretos 1985 y 1986, que fijan desde el 1 de enero de 2027 el salario mínimo en 1.927.746 pesos y el auxilio de transporte en 294.254, las cifras acordadas el 15 de diciembre. Hasta el 31 de diciembre rigen las de 2026 (1.750.905 y 249.095 pesos), que son las que usa la calculadora. La UVT de 2027 está en proyecto de resolución de la DIAN (55.673 pesos); hasta que sea definitiva se usa la de 2026, 52.374, y puedes cambiarla en su campo.",
  "art": [
   [
    "¿Qué se descuenta del salario en Colombia?",
@@ -22,7 +22,7 @@
   ],
   [
    "¿Qué cambia en 2027?",
-   "Tres cosas están pendientes a 21 de diciembre de 2026. El salario mínimo y el auxilio de transporte de 2027 se acordaron el 15 de diciembre, pero falta el decreto; cuando se publique cambiarán el límite de dos mínimos para el auxilio y el de cuatro mínimos para el Fondo de Solidaridad. La DIAN publicó el 25 de noviembre el proyecto de resolución con la UVT de 2027, 55.673 pesos, que sube un 6,3 % los tramos de retención. Y el Congreso tramita un proyecto de ley que cambiaría la tabla de retención y el tope de la renta exenta. La reforma pensional (Ley 2381 de 2024) tampoco está en vigor, así que se aplica la escala del Fondo de Solidaridad de la Ley 797 de 2003. Actualizaremos la calculadora en cuanto cada norma sea oficial."
+   "El 23 de diciembre de 2026 se expidieron los decretos del salario mínimo (1.927.746 pesos) y del auxilio de transporte (294.254) de 2027: desde el 1 de enero cambian con ellos el límite de dos mínimos para el auxilio (3.855.492 pesos) y el de cuatro mínimos para el Fondo de Solidaridad (7.710.984). Quedan dos cosas pendientes. La DIAN publicó el 25 de noviembre el proyecto de resolución con la UVT de 2027, 55.673 pesos, que sube un 6,3 % los tramos de retención. Y el Congreso tramita un proyecto de ley que cambiaría la tabla de retención y el tope de la renta exenta. La reforma pensional (Ley 2381 de 2024) tampoco está en vigor, así que se aplica la escala del Fondo de Solidaridad de la Ley 797 de 2003. Actualizaremos la calculadora en cuanto cada norma sea oficial."
   ],
   [
    "Ejemplo práctico",
@@ -52,6 +52,14 @@
   ]
  ],
  "fuentes": [
+  [
+   "Decreto 1985 del 23 de diciembre de 2026: salario mínimo de 2027 (Presidencia de la República)",
+   "https://dapre.presidencia.gov.co/normativa/normativa/DECRETO%20No.%201985%20DEL%2023%20DE%20DICIEMBRE%20DE%202026.pdf"
+  ],
+  [
+   "Decreto 1986 del 23 de diciembre de 2026: auxilio de transporte de 2027 (Presidencia de la República)",
+   "https://dapre.presidencia.gov.co/normativa/normativa/DECRETO%20No.%201986%20DEL%2023%20DE%20DICIEMBRE%20DE%202026.pdf"
+  ],
   [
    "Ley 1122 de 2007, artículo 10: cotización a salud (Alcaldía de Bogotá)",
    "https://www.alcaldiabogota.gov.co:443/sisjur/normas/Norma1.jsp?i=22600"

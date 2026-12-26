@@ -6,7 +6,7 @@
  "title": "Calculadora de prima de servicios {año} (Colombia)",
  "desc": "Calcula tu prima de servicios de junio o diciembre en Colombia: 15 días de salario por semestre con auxilio de transporte, completa o proporcional.",
  "h1": "Calculadora de prima de servicios (Colombia)",
- "intro": "Escribe tu salario mensual y los días que trabajaste en el semestre: verás la prima de servicios que te corresponde, con el auxilio de transporte incluido si ganas hasta dos salarios mínimos. Cambio de año: el 15 de diciembre de 2026 el Gobierno, los empresarios y los sindicatos anunciaron un acuerdo sobre el salario mínimo y el auxilio de transporte de 2027, pero a 21 de diciembre el decreto todavía no se ha publicado, así que aquí se usan las cifras de 2026 (1.750.905 y 249.095 pesos). La prima de diciembre de 2026 se liquida con ellas; para la de junio de 2027, escribe tu salario de 2027 cuando lo conozcas.",
+ "intro": "Escribe tu salario mensual y los días que trabajaste en el semestre: verás la prima de servicios que te corresponde, con el auxilio de transporte incluido si ganas hasta dos salarios mínimos. Cambio de año: el Gobierno expidió el 23 de diciembre de 2026 los decretos 1985 y 1986, que fijan desde el 1 de enero de 2027 el salario mínimo en 1.927.746 pesos y el auxilio de transporte en 294.254, las cifras acordadas el 15 de diciembre; hasta el 31 de diciembre rigen y aquí se usan las cifras de 2026 (1.750.905 y 249.095 pesos). La prima de diciembre de 2026 se liquida con ellas; para la de junio de 2027, escribe tu salario de 2027 cuando lo conozcas.",
  "art": [
   [
    "¿Qué es la prima de servicios?",
@@ -52,6 +52,14 @@
   ]
  ],
  "fuentes": [
+  [
+   "Decreto 1985 del 23 de diciembre de 2026: salario mínimo de 2027 (Presidencia de la República)",
+   "https://dapre.presidencia.gov.co/normativa/normativa/DECRETO%20No.%201985%20DEL%2023%20DE%20DICIEMBRE%20DE%202026.pdf"
+  ],
+  [
+   "Decreto 1986 del 23 de diciembre de 2026: auxilio de transporte de 2027 (Presidencia de la República)",
+   "https://dapre.presidencia.gov.co/normativa/normativa/DECRETO%20No.%201986%20DEL%2023%20DE%20DICIEMBRE%20DE%202026.pdf"
+  ],
   [
    "Ley 1788 de 2016, que modifica el artículo 306 del Código Sustantivo del Trabajo (Colpensiones)",
    "https://normativa.colpensiones.gov.co/colpens/docs/ley_1788_2016.htm"

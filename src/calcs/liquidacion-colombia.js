@@ -6,7 +6,7 @@
  "title": "Calculadora de liquidación laboral Colombia {año}: con despido",
  "desc": "Calcula tu liquidación laboral en Colombia con tus fechas: cesantías, intereses, prima, vacaciones e indemnización por despido sin justa causa. Gratis.",
  "h1": "Calculadora de liquidación laboral (Colombia)",
- "intro": "Al terminar un contrato en Colombia te deben las cesantías, sus intereses del 12 %, la prima y las vacaciones no disfrutadas, renuncies o te despidan; si el despido es sin justa causa, además, la indemnización del artículo 64: con contrato indefinido y menos de 10 salarios mínimos, 30 días de salario por el primer año y 20 por cada año siguiente. Con un salario de 2.500.000 pesos, del 1 de marzo de 2023 al 15 de diciembre de 2026, la liquidación es de 6.437.108 pesos por renuncia y de 13.589.886 por despido sin justa causa. Esta calculadora de liquidación cuenta los días con tus fechas de ingreso y retiro (meses de 30 días), suma el auxilio de transporte donde corresponde y calcula también la indemnización de los contratos a término fijo y por obra. Usa el salario mínimo de 2026 (1.750.905 pesos) y el auxilio de 249.095: el mínimo de 2027 acordado (1.927.746) lo incorporaremos cuando podamos verificar el texto del decreto en una fuente oficial.",
+ "intro": "Al terminar un contrato en Colombia te deben las cesantías, sus intereses del 12 %, la prima y las vacaciones no disfrutadas, renuncies o te despidan; si el despido es sin justa causa, además, la indemnización del artículo 64: con contrato indefinido y menos de 10 salarios mínimos, 30 días de salario por el primer año y 20 por cada año siguiente. Con un salario de 2.500.000 pesos, del 1 de marzo de 2023 al 15 de diciembre de 2026, la liquidación es de 6.437.108 pesos por renuncia y de 13.589.886 por despido sin justa causa. Esta calculadora de liquidación cuenta los días con tus fechas de ingreso y retiro (meses de 30 días), suma el auxilio de transporte donde corresponde y calcula también la indemnización de los contratos a término fijo y por obra. Usa el salario mínimo de 2026 (1.750.905 pesos) y el auxilio de 249.095: el mínimo de 2027 (1.927.746, Decreto 1985 del 23 de diciembre de 2026) rige desde el 1 de enero.",
  "art": [
   [
    "¿Qué incluye la liquidación de un contrato de trabajo?",
@@ -56,6 +56,14 @@
   ]
  ],
  "fuentes": [
+  [
+   "Decreto 1985 del 23 de diciembre de 2026: salario mínimo de 2027 (Presidencia de la República)",
+   "https://dapre.presidencia.gov.co/normativa/normativa/DECRETO%20No.%201985%20DEL%2023%20DE%20DICIEMBRE%20DE%202026.pdf"
+  ],
+  [
+   "Decreto 1986 del 23 de diciembre de 2026: auxilio de transporte de 2027 (Presidencia de la República)",
+   "https://dapre.presidencia.gov.co/normativa/normativa/DECRETO%20No.%201986%20DEL%2023%20DE%20DICIEMBRE%20DE%202026.pdf"
+  ],
   [
    "Código Sustantivo del Trabajo, artículos 64 y 65 (Colpensiones)",
    "https://normativa.colpensiones.gov.co/colpens/docs/codigo_sustantivo_trabajo_pr002.htm"

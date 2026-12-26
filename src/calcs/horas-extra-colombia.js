@@ -6,7 +6,7 @@
  "title": "Calculadora de horas extras Colombia {año}: recargos y festivos",
  "desc": "Calcula tus horas extras y recargos en Colombia: extra diurna 25 %, nocturna 75 %, nocturno 35 % y dominical o festivo 90 %, con la jornada de 42 horas.",
  "h1": "Calculadora de horas extras y recargos (Colombia)",
- "intro": "En Colombia la hora extra diurna se paga con un recargo del 25 % y la nocturna con uno del 75 % sobre tu hora ordinaria, que desde el 15 de julio de 2026 se obtiene dividiendo el salario entre 210 horas, por la jornada de 42 horas semanales. Trabajar de noche, desde las 7:00 p. m., suma un 35 %, y el domingo o festivo, un 90 % hasta el 30 de junio de 2027 y un 100 % a partir del 1 de julio de 2027. Con el salario mínimo de 2026 (1.750.905 pesos), la hora ordinaria vale 8.338 pesos y la extra diurna, 10.422. Esta calculadora de horas extras suma todos los recargos del mes, también los combinados, y muestra cuánto cobrarías con el dominical al 100 %. El salario mínimo de 2027 (1.927.746 pesos) se acordó en diciembre de 2026, pero su decreto aún no se ha publicado: hasta entonces el valor por defecto es el de 2026 y puedes cambiarlo.",
+ "intro": "En Colombia la hora extra diurna se paga con un recargo del 25 % y la nocturna con uno del 75 % sobre tu hora ordinaria, que desde el 15 de julio de 2026 se obtiene dividiendo el salario entre 210 horas, por la jornada de 42 horas semanales. Trabajar de noche, desde las 7:00 p. m., suma un 35 %, y el domingo o festivo, un 90 % hasta el 30 de junio de 2027 y un 100 % a partir del 1 de julio de 2027. Con el salario mínimo de 2026 (1.750.905 pesos), la hora ordinaria vale 8.338 pesos y la extra diurna, 10.422. Esta calculadora de horas extras suma todos los recargos del mes, también los combinados, y muestra cuánto cobrarías con el dominical al 100 %. El salario mínimo de 2027 (1.927.746 pesos) lo fijó el Decreto 1985 del 23 de diciembre de 2026 y rige desde el 1 de enero: hasta entonces el valor por defecto es el de 2026 y puedes cambiarlo.",
  "art": [
   [
    "¿Cuánto vale tu hora ordinaria con la jornada de 42 horas?",
@@ -32,7 +32,7 @@
  "faq": [
   [
    "¿Cuánto vale una hora extra con el salario mínimo?",
-   "Con el de 2026 y la jornada de 42 horas, la diurna vale 10.422 pesos y la nocturna, 14.591. Si se confirma por decreto el mínimo de 2027 de 1.927.746 pesos, serán 11.475 y 16.065."
+   "Con el de 2026 y la jornada de 42 horas, la diurna vale 10.422 pesos y la nocturna, 14.591. Con el mínimo de 2027 que fijó el Decreto 1985 de 2026, 1.927.746 pesos, serán 11.475 y 16.065."
   ],
   [
    "¿Desde qué hora se paga recargo nocturno?",
@@ -57,6 +57,14 @@
  ],
  "fuentes": [
   [
+   "Decreto 1985 del 23 de diciembre de 2026: salario mínimo de 2027 (Presidencia de la República)",
+   "https://dapre.presidencia.gov.co/normativa/normativa/DECRETO%20No.%201985%20DEL%2023%20DE%20DICIEMBRE%20DE%202026.pdf"
+  ],
+  [
+   "Decreto 1986 del 23 de diciembre de 2026: auxilio de transporte de 2027 (Presidencia de la República)",
+   "https://dapre.presidencia.gov.co/normativa/normativa/DECRETO%20No.%201986%20DEL%2023%20DE%20DICIEMBRE%20DE%202026.pdf"
+  ],
+  [
    "Código Sustantivo del Trabajo, artículos 127, 162, 167-A y 168: recargos del 25 %, 35 % y 75 % (Cancillería)",
    "https://cancilleria.gov.co/normograma/compilacion/docs/codigo_sustantivo_trabajo.htm"
   ],
@@ -73,7 +81,7 @@
    "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_1469_2025.htm"
   ],
   [
-   "Acuerdo del salario mínimo de 2027, pendiente de decreto (Gobierno de Colombia)",
+   "Acuerdo del salario mínimo de 2027 (Gobierno de Colombia)",
    "https://www.unidadsolidaria.gov.co/Prensa/Noticias-Incremento-salario-minimo-2027"
   ]
  ],
@@ -81,7 +89,7 @@
 }
 PAGE*/
 {id:'horas-extra-colombia',name:'Horas extras y recargos (Colombia)',desc:'Valor de tus horas extras diurnas y nocturnas, recargo nocturno y dominical o festivo, con la jornada de 42 horas y la Ley 2466 de 2025.',
- f:[['s','Salario mensual',1750905,'$','Salario básico, sin auxilio de transporte. 1.750.905 es el mínimo de 2026; el de 2027 aún no tiene decreto.'],
+ f:[['s','Salario mensual',1750905,'$','Salario básico, sin auxilio de transporte. 1.750.905 es el mínimo de 2026; el de 2027, 1.927.746, rige desde el 1 de enero.'],
   ['hm','Horas al mes de tu jornada',210,'horas','210 con la jornada de 42 horas semanales (42 ÷ 6 × 30), vigente desde el 15 de julio de 2026. Si tu contrato tiene menos horas, pon las tuyas.'],
   ['ed','Horas extra diurnas (6:00 a. m. a 7:00 p. m.)',10,'horas','Horas trabajadas más allá de tu jornada, de lunes a sábado, en el mes.'],
   ['en','Horas extra nocturnas (7:00 p. m. a 6:00 a. m.)',4,'horas','Horas fuera de tu jornada en horario nocturno, de lunes a sábado.'],

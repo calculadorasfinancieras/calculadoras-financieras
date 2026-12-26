@@ -6,7 +6,7 @@
  "title": "Calcular cesantías e intereses {año}: simulador (Colombia)",
  "desc": "Calcula tus cesantías y los intereses del 12 % en Colombia: año completo, por días, con fecha de ingreso o de retiro y licencias. Fechas de pago 2027.",
  "h1": "Calculadora de cesantías e intereses (Colombia)",
- "intro": "Las cesantías son el salario mensual más el auxilio de transporte, por los días trabajados, entre 360; los intereses de cesantías, el 12 % anual de esas cesantías en proporción a los días. Con el salario mínimo de 2026 y el año completo: 2.000.000 de pesos de cesantías y 240.000 de intereses. Los intereses te los pagan a más tardar el 31 de enero de 2027 y las cesantías van a tu fondo a más tardar el 14 de febrero de 2027. Este simulador para calcular cesantías e intereses usa tus días o tus fechas de ingreso y de retiro, descuenta las licencias no remuneradas y te dice si el dinero va al fondo o te lo pagan con la liquidación. El salario mínimo de 2027 (1.927.746 pesos, acordado el 15 de diciembre) no cambia las cesantías de 2026, que se liquidan con el salario de 2026.",
+ "intro": "Las cesantías son el salario mensual más el auxilio de transporte, por los días trabajados, entre 360; los intereses de cesantías, el 12 % anual de esas cesantías en proporción a los días. Con el salario mínimo de 2026 y el año completo: 2.000.000 de pesos de cesantías y 240.000 de intereses. Los intereses te los pagan a más tardar el 31 de enero de 2027 y las cesantías van a tu fondo a más tardar el 14 de febrero de 2027. Este simulador para calcular cesantías e intereses usa tus días o tus fechas de ingreso y de retiro, descuenta las licencias no remuneradas y te dice si el dinero va al fondo o te lo pagan con la liquidación. El salario mínimo de 2027 (1.927.746 pesos, Decreto 1985 del 23 de diciembre de 2026) no cambia las cesantías de 2026, que se liquidan con el salario de 2026.",
  "art": [
   [
    "¿Qué son las cesantías?",
@@ -40,7 +40,7 @@
   ],
   [
    "¿Con qué salario se calculan las cesantías que se pagan en 2027?",
-   "Con el de 2026, porque corresponden al trabajo de 2026: aunque el salario mínimo suba en enero, las cesantías que se consignan en febrero de 2027 y los intereses que se pagan en enero no cambian. El salario de 2027 cuenta para las cesantías de 2027 o para una liquidación por retiro durante 2027. El 15 de diciembre de 2026 se acordó para 2027 un salario mínimo de 1.927.746 pesos y un auxilio de transporte de 294.254; cuando se publique el decreto, la calculadora los incorporará."
+   "Con el de 2026, porque corresponden al trabajo de 2026: aunque el salario mínimo suba en enero, las cesantías que se consignan en febrero de 2027 y los intereses que se pagan en enero no cambian. El salario de 2027 cuenta para las cesantías de 2027 o para una liquidación por retiro durante 2027. Para 2027 los decretos 1985 y 1986 del 23 de diciembre de 2026 fijan un salario mínimo de 1.927.746 pesos y un auxilio de transporte de 294.254, que rigen desde el 1 de enero."
   ],
   [
    "¿Cuándo pagan los intereses a las cesantías y cuándo consignan las cesantías en 2027?",
@@ -56,6 +56,14 @@
   ]
  ],
  "fuentes": [
+  [
+   "Decreto 1985 del 23 de diciembre de 2026: salario mínimo de 2027 (Presidencia de la República)",
+   "https://dapre.presidencia.gov.co/normativa/normativa/DECRETO%20No.%201985%20DEL%2023%20DE%20DICIEMBRE%20DE%202026.pdf"
+  ],
+  [
+   "Decreto 1986 del 23 de diciembre de 2026: auxilio de transporte de 2027 (Presidencia de la República)",
+   "https://dapre.presidencia.gov.co/normativa/normativa/DECRETO%20No.%201986%20DEL%2023%20DE%20DICIEMBRE%20DE%202026.pdf"
+  ],
   [
    "Código Sustantivo del Trabajo, artículos 53, 132, 249 y 253 (Cancillería)",
    "https://cancilleria.gov.co/normograma/compilacion/docs/codigo_sustantivo_trabajo.htm"
@@ -81,7 +89,7 @@
    "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_1470_2025.htm"
   ],
   [
-   "Acuerdo del salario mínimo y el auxilio de transporte de 2027, pendiente de decreto (Gobierno de Colombia)",
+   "Acuerdo del salario mínimo y el auxilio de transporte de 2027 (Gobierno de Colombia)",
    "https://www.unidadsolidaria.gov.co/Prensa/Noticias-Incremento-salario-minimo-2027"
   ]
  ],
