@@ -1,5 +1,5 @@
 {
- "actualizada": "2026-12-25",
+ "actualizada": "2026-12-26",
  "cola": [
   {
    "id": "iva-espana",
@@ -1502,7 +1502,7 @@
    "prioridad": 105,
    "motivo": "KP ES 25/12/2026: \"calculadora gastos hipoteca\" 260/mes (tasación, quién paga qué tras la Ley 5/2019)",
    "estado": "pendiente",
-   "nota": "",
+   "nota": "26/12/2026: publicada la guía /guias/gastos-hipoteca-quien-paga/ (Ley 5/2019 y Banco de España); la calculadora de gastos de compraventa con ITP por comunidad sigue pendiente",
    "busquedas_mes": 260
   },
   {
@@ -1511,9 +1511,10 @@
    "tema": "Permiso de lactancia acumulado",
    "prioridad": 95,
    "motivo": "KP ES 25/12/2026: \"calculadora permiso lactancia\" 110/mes (ET art. 37.4, acumulación en jornadas completas)",
-   "estado": "pendiente",
-   "nota": "",
-   "busquedas_mes": 110
+   "estado": "hecha",
+   "nota": "26/12/2026: publicada con búsqueda \"calculadora permiso lactancia acumulada\" (KP ES 260/mes), ET art. 37.4 y prestación por corresponsabilidad (seg-social.es)",
+   "busquedas_mes": 110,
+   "fecha": "2026-12-26"
   },
   {
    "id": "vacaciones-proporcionales-mexico",
@@ -1521,9 +1522,10 @@
    "tema": "Vacaciones proporcionales",
    "prioridad": 85,
    "motivo": "KP MX 25/12/2026: \"calculadora de vacaciones proporcionales\" 260/mes; ver si basta con ampliar vacaciones-mexico",
-   "estado": "pendiente",
-   "nota": "",
-   "busquedas_mes": 260
+   "estado": "hecha",
+   "nota": "26/12/2026: hecha como campo nuevo de vacaciones-mexico (días trabajados desde el último aniversario, LFT art. 79), sin página aparte para no duplicar",
+   "busquedas_mes": 260,
+   "fecha": "2026-12-26"
   },
   {
    "id": "isr-anual-sueldos-mexico",
@@ -1534,6 +1536,90 @@
    "estado": "pendiente",
    "nota": "",
    "busquedas_mes": 210
+  },
+  {
+   "id": "prestamo-personal-espana",
+   "pais": "es",
+   "tema": "Préstamo personal",
+   "prioridad": 140,
+   "motivo": "KP ES 26/12/2026: \"simulador prestamo personal\" 9900/mes, \"calculadora prestamo\" 4400; préstamo +10, España +15",
+   "estado": "hecha",
+   "fecha": "2026-12-26",
+   "nota": "Publicada con RDL 44/2026 (crédito al consumo, BOE 25/11/2026). Revisar /tae-espana/ si cita la Ley 16/2011 como vigente",
+   "busquedas_mes": 9900
+  },
+  {
+   "id": "cat-mexico",
+   "pais": "mx",
+   "tema": "CAT",
+   "prioridad": 96,
+   "motivo": "KP MX 26/12/2026: \"calculadora cat\" 210/mes y \"como calcular el cat\" 210; crédito +10",
+   "estado": "hecha",
+   "fecha": "2026-12-26",
+   "nota": "Metodología de la Circular 21/2009 de Banxico",
+   "busquedas_mes": 210
+  },
+  {
+   "id": "recargos-sat-mexico",
+   "pais": "mx",
+   "tema": "Recargos y actualización SAT",
+   "prioridad": 96,
+   "motivo": "KP MX 26/12/2026: \"calculadora de recargos\" 210/mes, \"calculadora actualizacion y recargos\" 210; impuestos +10",
+   "estado": "hecha",
+   "fecha": "2026-12-26",
+   "nota": "CFF arts. 17-A y 21, LIF 2026 y 2027 (1,38 % prórroga, 2,07 % mora), INPC del INEGI hasta noviembre de 2026: añadir cada mes el INPC nuevo",
+   "busquedas_mes": 210
+  },
+  {
+   "id": "roi",
+   "pais": "",
+   "tema": "ROI",
+   "prioridad": 95,
+   "motivo": "KP 26/12/2026: \"calculadora roi\" 390/mes en España y 260 en México; inversión +10",
+   "estado": "hecha",
+   "fecha": "2026-12-26",
+   "nota": "Calculadora general",
+   "busquedas_mes": 650
+  },
+  {
+   "id": "gastos-compraventa-itp-espana",
+   "pais": "es",
+   "tema": "Gastos de compraventa e ITP",
+   "prioridad": 108,
+   "motivo": "KP ES 26/12/2026: \"calculadora gastos compraventa vivienda\" 590/mes, \"calculadora itp\" 390; hipoteca/vivienda +10, España +15",
+   "estado": "pendiente",
+   "nota": "Necesita el tipo de ITP de vivienda usada de cada comunidad (leyes autonómicas y agencias tributarias); tanda dedicada",
+   "busquedas_mes": 980
+  },
+  {
+   "id": "salario-diario-mexico",
+   "pais": "mx",
+   "tema": "Salario diario",
+   "prioridad": 82,
+   "motivo": "KP MX 26/12/2026: \"calculadora salario diario\" 390/mes",
+   "estado": "pendiente",
+   "nota": "Comprobar antes que no duplica salario-diario-integrado-mexico; quizá basta con ampliar esa página",
+   "busquedas_mes": 390
+  },
+  {
+   "id": "interes-mensual-mexico",
+   "pais": "mx",
+   "tema": "Calculadora de interés",
+   "prioridad": 80,
+   "motivo": "KP MX 26/12/2026: \"calculadora de interes\" 480/mes, \"calculadora de intereses\" 390",
+   "estado": "pendiente",
+   "nota": "Ver si encaja como mejora de interes-simple/interes-compuesto (títulos) antes de hacer página nueva",
+   "busquedas_mes": 480
+  },
+  {
+   "id": "impuesto-patrimonio-espana",
+   "pais": "es",
+   "tema": "Impuesto sobre el patrimonio",
+   "prioridad": 96,
+   "motivo": "KP ES 26/12/2026: \"calculadora impuesto patrimonio\" 110/mes; impuestos +10, España +15",
+   "estado": "pendiente",
+   "nota": "Escala estatal, bonificaciones autonómicas e impuesto de solidaridad: tanda dedicada",
+   "busquedas_mes": 110
   }
  ]
 }
