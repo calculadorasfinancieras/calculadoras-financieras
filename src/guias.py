@@ -841,4 +841,49 @@ GUIDES = [
 <p>No. Los gastos de hipoteca son los de formalizar el préstamo y casi todos los paga el banco; los de compra (impuestos, notaría y registro de la compraventa) los paga el comprador y son mucho mayores.</p>
 <p><small>Fuentes: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2019-3814" rel="noopener">Ley 5/2019, de 15 de marzo, reguladora de los contratos de crédito inmobiliario, artículo 14 (BOE)</a>; <a href="https://clientebancario.bde.es/pcb/es/blog/que-gastos-te-toca-pagar-cuando-contratas-una-hipoteca-.html" rel="noopener">Banco de España, ¿qué gastos te toca pagar cuando contratas una hipoteca?</a>; <a href="https://clientebancario.bde.es/pcb/es/menu-horizontal/productosservici/financiacion/hipotecas/guia-textual/primerospasoscon/Gastos_asociados_a_la_hipoteca.html" rel="noopener">Banco de España, gastos asociados a la hipoteca</a>; Real Decreto-ley 17/2018, de 8 de noviembre (BOE). Revisado en diciembre de 2026.</small></p>
 """},
+ {
+  "slug": "jornada-laboral-2027-mexico-46-horas",
+  "calc": "horas-extra-mexico",
+  "title": "Jornada laboral 2027 en México: 46 horas y calendario hasta 40",
+  "desc": "Desde el 1 de enero de 2027 la jornada máxima en México baja a 46 horas semanales sin bajar el sueldo. Calendario hasta las 40 horas, horas extra y ejemplos.",
+  "h1": "Jornada laboral 2027 en México: de 48 a 46 horas a la semana",
+  "intro": "Desde el 1 de enero de 2027 la jornada laboral máxima en México es de 46 horas a la semana, dos menos que en 2026, y el sueldo no puede bajar por ello. Es el segundo paso de la reforma de las 40 horas, que se completa en 2030.",
+  "body": """
+<h2>Calendario de la reducción de la jornada</h2>
+<p>La reforma del artículo 123 de la Constitución (DOF del 3 de marzo de 2026) fijó la jornada de 40 horas semanales, y la reforma de la Ley Federal del Trabajo publicada el 1 de mayo de 2026 la aplica de forma gradual, siempre a partir del 1 de enero de cada año:</p>
+<div class="tblw"><table>
+<thead><tr><th>Año</th><th>Jornada máxima semanal</th><th>Horas extra permitidas a la semana</th></tr></thead>
+<tbody>
+<tr><td>2026</td><td>48 horas</td><td>9</td></tr>
+<tr><td>2027</td><td>46 horas</td><td>9</td></tr>
+<tr><td>2028</td><td>44 horas</td><td>10</td></tr>
+<tr><td>2029</td><td>42 horas</td><td>11</td></tr>
+<tr><td>2030</td><td>40 horas</td><td>12</td></tr>
+</tbody></table></div>
+<p>La jornada diaria máxima no cambia: 8 horas la diurna, 7 la nocturna y 7 y media la mixta (artículo 61). Lo que baja es el total de la semana, así que en 2027 una semana de seis días de 8 horas ya no cabe dentro de la jornada ordinaria: o se reparten las 46 horas de otra forma, o las 2 horas que sobran se pagan como extra.</p>
+<h2>Qué cambia en tu sueldo</h2>
+<p>Nada a la baja: el transitorio cuarto de la reforma constitucional prohíbe que la reducción de la jornada implique una disminución del sueldo. Si ganas lo mismo por menos horas, tu hora vale más:</p>
+<div class="tblw"><table>
+<thead><tr><th>Sueldo semanal</th><th>Por hora con 48 h (2026)</th><th>Con 46 h (2027)</th><th>Con 40 h (2030)</th></tr></thead>
+<tbody>
+<tr><td>2.436,84 (salario mínimo 2027, 7 días)</td><td>50,77</td><td>52,97</td><td>60,92</td></tr>
+<tr><td>3.500 (500 diarios)</td><td>72,92</td><td>76,09</td><td>87,50</td></tr>
+<tr><td>7.000 (1.000 diarios)</td><td>145,83</td><td>152,17</td><td>175,00</td></tr>
+</tbody></table></div>
+<p>Las cuentas se hacen con el sueldo de los 7 días de la semana, porque el día de descanso se paga (artículo 69). Para pasar tu sueldo mensual o quincenal a diario y a hora, usa la <a href="/salario-diario-mexico/">calculadora de salario diario</a>.</p>
+<h2>Horas extra con la jornada de 46 horas</h2>
+<p>Lo que trabajes por encima de la jornada pactada, dentro de los límites de la ley, se paga con un 100 % más (hora doble). En 2027 se pueden trabajar hasta 9 horas extra a la semana; lo que pase de lo permitido se paga con un 200 % más (hora triple). La jornada ordinaria más las extras no puede pasar de 12 horas en un día. Ejemplo: con una hora de 76,09 pesos y una semana de 48 horas en 2027, las 2 horas que pasan de 46 son extra y se pagan a 152,17 cada una: 304,35 pesos más por semana. Calcula tu caso con la <a href="/horas-extra-mexico/">calculadora de horas extra</a>.</p>
+<h2>Registro electrónico de la jornada desde 2027</h2>
+<p>La misma reforma obliga al patrón a llevar un registro electrónico de la hora de entrada y de salida de cada trabajador (artículo 132, fracción XXXIV) a partir del 1 de enero de 2027. Sirve para comprobar las horas extra: guarda tus propios registros si trabajas más de la jornada.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuándo entra en vigor la jornada de 40 horas?</h3>
+<p>El 1 de enero de 2030. Antes hay cuatro escalones: 48 horas en 2026, 46 en 2027, 44 en 2028 y 42 en 2029.</p>
+<h3>¿Me pueden bajar el sueldo por trabajar menos horas?</h3>
+<p>No. La Constitución dice que la reducción de la jornada no puede implicar una disminución de sueldos ni de prestaciones.</p>
+<h3>¿Cuántos días de descanso tengo con la nueva jornada?</h3>
+<p>Al menos un día de descanso pagado por cada seis de trabajo, igual que antes. La reforma reduce las horas de la semana, no garantiza todavía dos días de descanso.</p>
+<h3>¿La jornada de 46 horas incluye la hora de comida?</h3>
+<p>Si durante el descanso no puedes salir del lugar de trabajo, ese tiempo cuenta como trabajado (artículo 64). Si sales libremente, no cuenta.</p>
+<p><small>Fuentes: <a href="https://dof.gob.mx/nota_detalle_popup.php?codigo=5781417" rel="noopener">Decreto de reforma del artículo 123 constitucional, jornada de 40 horas (DOF 03/03/2026)</a>; <a href="https://sidof.segob.gob.mx/notas/docFuente/5786537" rel="noopener">Decreto de reforma de la Ley Federal del Trabajo en materia de reducción de la jornada laboral (DOF 01/05/2026)</a>; <a href="https://sidof.segob.gob.mx/notas/docFuente/5808309" rel="noopener">Salarios mínimos 2027, CONASAMI (DOF 21/12/2026)</a>.</small></p>
+"""},
 ]
