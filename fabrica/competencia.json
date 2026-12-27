@@ -342,6 +342,65 @@
     "aviso de la UIT de 2027 sin publicar a 26/12/2026"
    ],
    "posicion_partida": "calculadora salario neto peru: posición 72 (14 impresiones en 28 días)"
+  },
+  {
+   "id": "cetes-mexico",
+   "fecha": "2026-12-27",
+   "busqueda": "calculadora cetes",
+   "competidores": [
+    "https://calculoseguro.mx/calculadora-cetes/",
+    "https://hacecuentas.com/mx/calculadora-cetes-mexico-rendimiento-28-91-182-364-dias",
+    "https://cotizadorhipotecario.mx/ahorro/simulador-cetes"
+   ],
+   "nos_faltaba": [
+    "aportaciones periódicas en cada reinversión (ahorro mensual)",
+    "ganancia real frente a la inflación",
+    "preguntas: cuánto gano si invierto cada mes, si los CETES le ganan a la inflación",
+    "ayudas en los campos"
+   ],
+   "les_falta": [
+    "uno sigue citando el artículo 21 de la LIF 2026 para la retención y ninguno aplica el 0,68 % de 2027",
+    "ninguno compra títulos completos de 10 pesos ni muestra el precio del título",
+    "uno no publica ninguna tasa ni calcula entre plazos"
+   ],
+   "hecho": [
+    "campo de aportación extra en cada reinversión",
+    "campo de inflación esperada con ganancia real (cada aportación descontada por su fecha)",
+    "retención por defecto del 0,68 % de 2027 (LIF 2027 art. 24, verificada en diputados.gob.mx)",
+    "desc, intro y ejemplo práctico recalculados con run()",
+    "2 preguntas frecuentes nuevas",
+    "ayudas en todos los campos"
+   ],
+   "posicion_partida": "calculadora cetes / cetes: posición media 85 (29 impresiones en 28 días)"
+  },
+  {
+   "id": "plazo-fijo-argentina",
+   "fecha": "2026-12-27",
+   "busqueda": "simulador plazo fijo",
+   "competidores": [
+    "https://www.naranjax.com/calculadoras/plazo-fijo",
+    "https://calcularsueldo.com.ar/inversiones/simulador-plazo-fijo",
+    "https://hacecuentas.com/calculadora-plazo-fijo"
+   ],
+   "nos_faltaba": [
+    "plazo fijo UVA en el mismo simulador",
+    "comparación tradicional frente a UVA",
+    "respuesta directa con cifra en la primera frase de la intro",
+    "preguntas sobre UVA y su plazo mínimo"
+   ],
+   "les_falta": [
+    "ninguno de los tres compara tradicional y UVA ni da la inflación de empate",
+    "dos no calculan renovaciones ni ganancia real",
+    "uno dice tasas de diciembre de 2026 con fecha de modificación de 2025"
+   ],
+   "hecho": [
+    "opción de plazo fijo UVA (capital ajustado por inflación + TNA adicional, mínimo 90 días según el texto ordenado del BCRA del 11/09/2026)",
+    "resultados: con el tradicional tendrías, con el UVA tendrías, cuál conviene y a qué inflación mensual empatan",
+    "apartado nuevo «Plazo fijo UVA o tradicional» y 2 preguntas frecuentes",
+    "title, desc e intro con la respuesta en la primera frase",
+    "ejemplo práctico ampliado y comprobado con run()"
+   ],
+   "posicion_partida": "simulador plazo fijo: posición media 86 (108 impresiones en 28 días)"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "actualizada": "2026-12-26",
+ "actualizada": "2026-12-27",
  "cola": [
   {
    "id": "iva-espana",
@@ -1620,6 +1620,123 @@
    "estado": "pendiente",
    "nota": "Escala estatal, bonificaciones autonómicas e impuesto de solidaridad: tanda dedicada",
    "busquedas_mes": 110
+  },
+  {
+   "id": "impuesto-matriculacion-espana",
+   "pais": "es",
+   "tema": "Impuesto de matriculación",
+   "prioridad": 106,
+   "motivo": "KP ES 27/12/2026: \"calcular impuesto matriculacion\" 1300/mes, \"calculadora impuesto de matriculacion\" 480; impuestos +10, España +15",
+   "estado": "hecha",
+   "fecha": "2026-12-27",
+   "nota": "busqueda \"calcular impuesto matriculacion\"",
+   "busquedas_mes": 1300
+  },
+  {
+   "id": "fondo-ahorro-mexico",
+   "pais": "mx",
+   "tema": "Fondo de ahorro",
+   "prioridad": 86,
+   "motivo": "KP MX 27/12/2026: \"calculadora fondo de ahorro\" 390/mes, \"fondo de ahorro calculadora\" 210",
+   "estado": "hecha",
+   "fecha": "2026-12-27",
+   "nota": "busqueda \"calculadora fondo de ahorro\"",
+   "busquedas_mes": 390
+  },
+  {
+   "id": "ppr-mexico",
+   "pais": "mx",
+   "tema": "Plan personal de retiro (PPR)",
+   "prioridad": 105,
+   "motivo": "KP MX 27/12/2026: \"calculadora ppr\" 390/mes; inversión +10 +10, impuestos",
+   "estado": "hecha",
+   "fecha": "2026-12-27",
+   "nota": "busqueda \"calculadora ppr\"",
+   "busquedas_mes": 390
+  },
+  {
+   "id": "depreciacion-mexico",
+   "pais": "mx",
+   "tema": "Depreciación fiscal",
+   "prioridad": 85,
+   "motivo": "KP MX 27/12/2026: \"calculadora depreciacion\" 70/mes y \"calculadora de depreciacion\" 70; competencia sin tope de autos ni meses del primer año",
+   "estado": "hecha",
+   "fecha": "2026-12-27",
+   "nota": "busqueda \"calculadora de depreciacion\"",
+   "busquedas_mes": 70
+  },
+  {
+   "id": "valor-presente",
+   "pais": "",
+   "tema": "Valor presente",
+   "prioridad": 82,
+   "motivo": "KP 27/12/2026: \"calculadora valor presente\" 140/mes MX, \"calculadora valor futuro\" 90 MX, 30 ES",
+   "estado": "hecha",
+   "fecha": "2026-12-27",
+   "nota": "Calculadora general",
+   "busquedas_mes": 260
+  },
+  {
+   "id": "salario-por-hora",
+   "pais": "",
+   "tema": "Salario por hora",
+   "prioridad": 82,
+   "motivo": "KP 27/12/2026: \"calculadora salario por hora\" 110/mes MX, 90 ES, 90 EE. UU. (español)",
+   "estado": "hecha",
+   "fecha": "2026-12-27",
+   "nota": "Calculadora general",
+   "busquedas_mes": 290
+  },
+  {
+   "id": "itp-coche-espana",
+   "pais": "es",
+   "tema": "ITP coche usado (transferencia)",
+   "prioridad": 100,
+   "motivo": "KP ES 27/12/2026: \"calculadora itp coche\" 320/mes, \"calculadora transferencia coche\" 260",
+   "estado": "bloqueada",
+   "fecha": "2026-12-27",
+   "nota": "27/12/2026: sin texto oficial de 2026 para las cuotas fijas de la Comunitat Valenciana (solo DOGV 2023) y de Canarias (guía sin fecha), sin verificar Bizkaia y Navarra, y la Orden HAC/1501/2025 (tabla de depreciación) no se pudo leer en el BOE. Tipos ya verificados en Hacienda, Tributación autonómica 2026, cap. IV: Andalucía 4 % (8 % >15 CV), Aragón 4 %, Asturias 4 %/8 %, Cantabria 6 %, CyL 5 %/8 %, CLM 6 %, Cataluña 5 %, Extremadura 6 %, Galicia 3 %, Madrid 4 %. Retomar cuando se puedan leer esas fuentes.",
+   "busquedas_mes": 580
+  },
+  {
+   "id": "impuesto-donaciones-espana",
+   "pais": "es",
+   "tema": "Impuesto de donaciones",
+   "prioridad": 106,
+   "motivo": "KP ES 27/12/2026: \"calculadora impuesto donaciones\" 720/mes; impuestos +10, España +15",
+   "estado": "pendiente",
+   "nota": "Requiere escala estatal y reducciones/bonificaciones de cada comunidad (Hacienda, Tributación autonómica 2026): tanda dedicada, junto a impuesto-sucesiones-espana",
+   "busquedas_mes": 720
+  },
+  {
+   "id": "pension-alimenticia-espana",
+   "pais": "es",
+   "tema": "Pensión de alimentos (tablas orientadoras del CGPJ)",
+   "prioridad": 96,
+   "motivo": "KP ES 27/12/2026: \"calculadora pension alimenticia\" 590/mes",
+   "estado": "pendiente",
+   "nota": "Basarla solo en las tablas orientadoras del Consejo General del Poder Judicial (poderjudicial.es); dejar claro que el juez decide",
+   "busquedas_mes": 590
+  },
+  {
+   "id": "deducciones-personales-mexico",
+   "pais": "mx",
+   "tema": "Deducciones personales SAT (tope 5 UMA o 15 %)",
+   "prioridad": 96,
+   "motivo": "KP MX 27/12/2026: \"deducciones personales sat\" 2400/mes, \"tope deducciones personales 2026\" 170; impuestos +10; temporada de declaración anual (abril)",
+   "estado": "pendiente",
+   "nota": "Comprobar solape con impuesto-renta-anual-mexico: quizá mejor como guía o como mejora de esa calculadora",
+   "busquedas_mes": 2400
+  },
+  {
+   "id": "simulador-inversion-mexico",
+   "pais": "mx",
+   "tema": "Simulador de inversión (aportaciones, rendimiento, inflación e ISR)",
+   "prioridad": 90,
+   "motivo": "KP MX 27/12/2026: \"simulador de inversion\" 260/mes, \"calculadora inversion\" 260, \"calculadora de rendimiento inversión\" 210; inversión +10 +10",
+   "estado": "pendiente",
+   "nota": "Comprobar que no duplica interes-compuesto ni fondo-indexado: diferenciar con retención de ISR del 0,68 % de 2027 e inflación",
+   "busquedas_mes": 730
   }
  ]
 }
