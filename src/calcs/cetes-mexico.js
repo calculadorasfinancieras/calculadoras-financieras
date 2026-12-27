@@ -4,9 +4,9 @@
  "tema": "letras-tesoro",
  "busqueda": "calculadora cetes",
  "title": "Calculadora CETES {año}: rendimiento y ganancia con ISR",
- "desc": "Calcula cuánto ganas en CETES: títulos que compras, intereses, retención de ISR del 0,90 % (2026) y reinversión plazo tras plazo. Gratis y sin registro.",
+ "desc": "Calcula cuánto ganas en CETES: títulos, intereses, retención de ISR del 0,68 % de 2027, reinversión, ahorro en cada plazo y ganancia real tras la inflación.",
  "h1": "Calculadora de CETES (México)",
- "intro": "Escribe cuánto quieres invertir, la tasa de rendimiento anual de la subasta, el plazo y cuántas veces lo vas a reinvertir. La calculadora compra títulos completos de 10 pesos como hace cetesdirecto, descuenta la retención de ISR sobre el capital y reinvierte lo ganado en cada vencimiento, para que veas el dinero que de verdad tendrás al final y no solo la tasa bruta que sale en las noticias.",
+ "intro": "Escribe cuánto quieres invertir, la tasa de rendimiento anual de la subasta, el plazo y cuántas veces lo vas a reinvertir. La calculadora compra títulos completos de 10 pesos como hace cetesdirecto, descuenta la retención de ISR sobre el capital y reinvierte lo ganado en cada vencimiento, con aportaciones extra si ahorras cada mes y la inflación si quieres la ganancia real, para que veas el dinero que de verdad tendrás al final y no solo la tasa bruta que sale en las noticias.",
  "art": [
   [
    "¿Cómo se calcula lo que ganas en CETES?",
@@ -22,13 +22,21 @@
   ],
   [
    "Ejemplo práctico",
-   "Con 100.000 pesos en CETES a 28 días al 7 % anual, cada título cuesta 9,9458504 pesos y compras 10.054 títulos. En el primer plazo ganas 544,42 pesos brutos y te retienen 69,04 de ISR (0,90 % anual sobre el capital por 28 días). Si reinviertes el capital y los intereses 13 veces seguidas (364 días), acabas con 106.359,31 pesos: 7.282,85 de intereses brutos, 923,54 de ISR retenido y 6.359,31 de ganancia neta, un 6,38 % anual neto de retención."
+   "Con 100.000 pesos en CETES a 28 días al 7 % anual, cada título cuesta 9,9458504 pesos y compras 10.054 títulos. En el primer plazo ganas 544,42 pesos brutos y te retienen 52,16 de ISR (0,68 % anual sobre el capital por 28 días, la tasa de 2027). Si reinviertes el capital y los intereses 13 veces seguidas (364 días), acabas con 106.591,78 pesos: 7290,27 de intereses brutos, 698,50 de ISR retenido y 6591,78 de ganancia neta, un 6,61 % anual neto de retención. Con la retención de 2026 (0,90 %) habrías terminado con 106.359,31."
   ]
  ],
  "faq": [
   [
+   "¿Cuánto gano si invierto 2000 pesos cada mes en CETES?",
+   "Empezando con 2000 pesos y añadiendo 2000 en cada reinversión de 28 días, al 7 % anual y con la retención de 2027, en 364 días aportas 26.000 pesos y terminas con unos 26.914: 913,57 de ganancia neta. Escribe tu ahorro en el campo de aportación extra."
+  ],
+  [
+   "¿Los CETES le ganan a la inflación?",
+   "Solo si la tasa neta de retención supera la inflación. Con 100.000 pesos al 7 % durante un año ganas 6591,78 netos; si la inflación fuera del 3,8 %, en dinero de hoy tu ganancia real sería de unos 2700 pesos. Escribe la inflación esperada para verlo con tus datos."
+  ],
+  [
    "¿Cuánto gano si invierto 10.000 pesos en CETES a 28 días?",
-   "Con una tasa del 7 % compras 1.005 títulos y ganas unos 54 pesos brutos en 28 días, de los que se retienen unos 7 de ISR. Cambia la tasa por la de la última subasta para ver la cifra actual."
+   "Con una tasa del 7 % compras 1.005 títulos y ganas unos 54 pesos brutos en 28 días, de los que se retienen unos 5 de ISR con la tasa de 2027. Cambia la tasa por la de la última subasta para ver la cifra actual."
   ],
   [
    "¿Qué plazo de CETES conviene más?",
@@ -72,14 +80,17 @@
  "vigente": "diciembre de 2026"
 }
 PAGE*/
-{id:'cetes-mexico',name:'CETES (México)',desc:'Cuánto ganas en CETES con títulos de 10 pesos, retención de ISR sobre el capital y reinversión.',
- f:[['m','Monto a invertir',100000,'$'],['r','Tasa de rendimiento anual',7,'%','La tasa de la última subasta, que publica Banxico.'],['d','Plazo de cada CETE',28,'días'],['n','Plazos seguidos (reinversiones)',13,'veces'],['t','Retención anual de ISR sobre el capital',0.9,'%']],
- run(v){let cap=Math.max(0,v.m);const c0=cap,r=Math.max(0,v.r)/100,d=Math.min(728,Math.max(1,Math.round(v.d))),n=Math.min(120,Math.max(1,Math.round(v.n))),t=Math.max(0,v.t)/100;
-  const pr=10/(1+r*d/360);let B=0,I=0;const rows=[],L=[],A=[],Bc=[];
-  for(let k=1;k<=n;k++){const tit=Math.floor(cap/pr),inv=tit*pr,it=tit*10-inv,isr=Math.min(it,inv*t*d/365);B+=it;I+=isr;rows.push([`Plazo ${k}`,cap,String(tit),it,isr,cap+it-isr]);cap+=it-isr;L.push(k);A.push(c0);Bc.push(cap-c0)}
-  const anual=c0>0&&cap>0?Math.pow(cap/c0,365/(n*d))-1:0;
-  return{big:fm(cap),bigl:`Tendrás al final de ${n*d} días`,
-   stats:[['Precio de cada título',pr.toFixed(7).replace('.',',')],['Intereses brutos',fm2(B)],['ISR retenido',fm2(I)],['Ganancia neta',fm2(cap-c0)],['Rendimiento anual neto de retención',pc(anual)]],
-   chart:{L,A,B:Bc,an:'Monto inicial',bn:'Ganancia neta acumulada'},
+{id:'cetes-mexico',name:'CETES (México)',desc:'Cuánto ganas en CETES con títulos de 10 pesos, retención de ISR sobre el capital, reinversión y aportaciones en cada plazo.',
+ f:[['m','Monto a invertir',100000,'$','Lo que pones al empezar. En cetesdirecto el mínimo es de 100 pesos.'],['r','Tasa de rendimiento anual',7,'%','La tasa de la última subasta del plazo que elijas, que publica Banxico cada semana.'],['d','Plazo de cada CETE',28,'días','28, 91, 182 o 364 días.'],['n','Plazos seguidos (reinversiones)',13,'veces','13 plazos de 28 días son un año.'],['t','Retención anual de ISR sobre el capital',0.68,'%','0,68 % en 2027 (0,90 % en 2026), según la Ley de Ingresos de cada año.'],['ap','Aportación extra en cada reinversión (opcional)',0,'$','Lo que añades cada vez que vence y reinviertes, por ejemplo ahorro mensual. 0 si no.'],['inf','Inflación anual esperada (opcional)',0,'%','Para ver tu ganancia real. Usa la última del INEGI o tu estimación; 0 si no la necesitas.']],
+ run(v){let cap=Math.max(0,v.m);const c0=cap,r=Math.max(0,v.r)/100,d=Math.min(728,Math.max(1,Math.round(v.d))),n=Math.min(120,Math.max(1,Math.round(v.n))),t=Math.max(0,v.t)/100,ap=Math.max(0,v.ap||0),inf=Math.max(0,v.inf||0)/100;
+  const pr=10/(1+r*d/360);let B=0,I=0,P=c0,PR=c0;const rows=[],L=[],A=[],Bc=[];
+  for(let k=1;k<=n;k++){if(k>1&&ap>0){cap+=ap;P+=ap;PR+=inf>0?ap/Math.pow(1+inf,(k-1)*d/365):ap}const tit=Math.floor(cap/pr),inv=tit*pr,it=tit*10-inv,isr=Math.min(it,inv*t*d/365);B+=it;I+=isr;rows.push([`Plazo ${k}`,cap,String(tit),it,isr,cap+it-isr]);cap+=it-isr;L.push(k);A.push(P);Bc.push(cap-P)}
+  const dias=n*d,anual=c0>0&&cap>0&&ap===0?Math.pow(cap/c0,365/dias)-1:0;
+  const real=inf>0?cap/Math.pow(1+inf,dias/365):0;
+  const st=[['Precio de cada título',pr.toFixed(7).replace('.',',')],['Total aportado',fm2(P)],['Intereses brutos',fm2(B)],['ISR retenido',fm2(I)],['Ganancia neta',fm2(cap-P)],['Rendimiento anual neto de retención',ap===0?pc(anual):'— (con aportaciones, mira la ganancia neta)'],['Ganancia del primer plazo',fm2(rows.length?rows[0][3]-rows[0][4]:0)]];
+  if(inf>0)st.push(['Lo que tendrás en dinero de hoy',fm2(real)],['Ganancia real (descontada la inflación)',fm2(real-PR)]);
+  return{big:fm(cap),bigl:`Tendrás al final de ${dias} días`,
+   stats:st,
+   chart:{L,A,B:Bc,an:ap>0?'Aportado acumulado':'Monto inicial',bn:'Ganancia neta acumulada'},
    head:['Plazo','Capital al inicio','Títulos','Intereses','ISR retenido','Capital al final'],rows,
-   note:'Precio = 10 / (1 + tasa × días / 360) (Banco de México). Retención = precio de compra × tasa anual × días / 365, nunca mayor que los intereses (Reglamento de la LISR, arts. 228 y 229): 0,90 % en 2026 y 0,68 % en 2027. Lo que no alcanza para un título queda sin invertir. La tasa de cada subasta cambia: usa la vigente.'}}}
+   note:`Precio = 10 / (1 + tasa × días / 360) (Banco de México). Retención = precio de compra × tasa anual × días / 365, nunca mayor que los intereses (Reglamento de la LISR, arts. 228 y 229): 0,90 % en 2026 y 0,68 % en 2027 (artículo 24 de la Ley de Ingresos de cada año). Lo que no alcanza para un título queda sin invertir.${ap>0?' Las aportaciones extra se suman al reinvertir, desde el segundo plazo.':''}${inf>0?' La ganancia real pasa a dinero de hoy el saldo final y cada aportación con la inflación anual que escribiste.':''} La tasa de cada subasta cambia: usa la vigente.`}}}
