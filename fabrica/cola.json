@@ -1597,9 +1597,10 @@
    "tema": "Salario diario",
    "prioridad": 82,
    "motivo": "KP MX 26/12/2026: \"calculadora salario diario\" 390/mes",
-   "estado": "pendiente",
-   "nota": "Comprobar antes que no duplica salario-diario-integrado-mexico; quizá basta con ampliar esa página",
-   "busquedas_mes": 390
+   "estado": "hecha",
+   "nota": "27/12/2026: publicada; distinta de salario-diario-integrado-mexico (cuota diaria ÷30/15/14/7 del art. 89 LFT, pago por hora con la jornada de 46 h de 2027 y comparación con el mínimo de 2027)",
+   "busquedas_mes": 390,
+   "fecha": "2026-12-27"
   },
   {
    "id": "interes-mensual-mexico",
