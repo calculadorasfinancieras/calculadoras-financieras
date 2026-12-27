@@ -343,6 +343,52 @@ PAGES = {
    ("¿Cómo calculo el ROI de 3 años?", "Divide el beneficio entre el coste para el ROI total y anualízalo con (ingresos ÷ coste)^(1 ÷ 3) − 1. Un 50 % en 3 años equivale a un 14,47 % anual compuesto."),
    ("¿Qué diferencia hay entre ROI y ROAS?", "El ROAS divide las ventas entre el gasto en publicidad; el ROI resta además el coste de lo vendido y los demás gastos. Un ROAS de 3 puede ser un ROI negativo si el margen es pequeño."),
   ]},
+ "valor-presente": {
+  "busqueda": "calculadora valor presente",
+  "title": "Calculadora de valor presente: valor actual de un cobro o una renta",
+  "desc": "Calculadora de valor presente gratis: cuánto vale hoy una cantidad futura o una serie de pagos con tu tasa de descuento, con factor de descuento y tabla por años.",
+  "h1": "Calculadora de valor presente",
+  "intro": "El valor presente es lo que vale hoy un dinero que cobrarás más adelante: 10.000 dentro de 10 años, descontados al 5 % anual, valen hoy 6139,13, porque esa es la cantidad que, invertida al 5 %, se convierte en 10.000. Con esta calculadora de valor presente escribe el valor futuro, la tasa y el plazo, y si quieres un pago fijo cada año, y verás el valor actual, el factor de descuento y cómo cambia según el año en que cobres.",
+  "art": [
+   ("Fórmula del valor presente",
+    "VP = VF ÷ (1 + i)^n, donde VF es el valor futuro, i la tasa de descuento de cada periodo y n el número de periodos. Es la operación inversa del interés compuesto: si 6139,13 al 5 % durante 10 años se convierten en 10.000, el valor presente de 10.000 a 10 años y al 5 % son 6139,13. El número 1 ÷ (1 + i)^n se llama factor de descuento: 0,613913 en este caso, lo que quiere decir que cada unidad que cobres dentro de 10 años vale hoy algo más de 61 céntimos. Si la tasa viene como nominal con capitalización mensual, primero se pasa a efectiva anual: un 5 % nominal mensual es un 5,1162 % efectivo, y el valor presente baja a 6071,61."),
+   ("Valor presente de una renta o serie de pagos",
+    "Cuando en lugar de un único cobro hay una cantidad fija cada año, cada pago se descuenta por separado y se suman: VP = P × (1 − (1 + i)^−n) ÷ i. Es la fórmula de las rentas, la misma que usan los bancos para calcular cuánto te prestan por una cuota o cuánto vale hoy una pensión o un alquiler. Con 500 al año durante 10 años al 5 % salen 3860,87. Si además al final recibes 10.000, el total vale hoy exactamente 10.000: es lo que pasa con un bono de 10.000 que paga un cupón del 5 % cuando el mercado también pide un 5 %."),
+   ("Qué tasa de descuento usar",
+    "Depende de para qué lo calcules. Para comparar un cobro futuro con tener el dinero ya, usa la rentabilidad que podrías conseguir sin riesgo en el mismo plazo, como la de un depósito o la deuda pública. Para saber cuánto poder de compra tendrá ese dinero, usa la inflación esperada: 10.000 dentro de 10 años con un 2,5 % de inflación equivalen a 7811,98 de hoy. En un proyecto de empresa se usa el coste del capital o la rentabilidad mínima que se exige, y si hay varios flujos distintos lo adecuado es el VAN. Cuanto mayor sea la tasa, menos vale hoy el dinero futuro."),
+   ("Ejemplo práctico",
+    "Te ofrecen cobrar 10.000 dentro de 10 años o una cantidad hoy. Si puedes invertir al 5 % anual, el valor presente de esos 10.000 es de 6139,13: cualquier oferta mayor hoy te conviene más. Si además del pago final te dieran 500 cada año, el valor presente subiría a 10.000 justos (6139,13 + 3860,87). Y al revés: 1000 de hoy, al 5 % durante 10 años, serán 1628,89."),
+  ],
+  "faq": [
+   ("¿Qué es el valor presente?", "Lo que vale hoy una cantidad que se cobrará o pagará en el futuro, una vez descontado el interés que podría ganar ese dinero mientras tanto."),
+   ("¿Cuál es la fórmula del valor presente?", "VP = VF ÷ (1 + i)^n. Con 10.000 a 10 años y al 5 %: 10.000 ÷ 1,05^10 = 6139,13."),
+   ("¿Qué diferencia hay entre valor presente y valor futuro?", "Son la misma operación al revés: el valor futuro capitaliza una cantidad de hoy con interés compuesto y el valor presente descuenta una cantidad futura hasta hoy."),
+   ("¿Qué diferencia hay entre valor presente y VAN?", "El valor presente descuenta uno o varios cobros. El VAN (valor actual neto) suma los valores presentes de todos los cobros y pagos de un proyecto, incluida la inversión inicial, para saber si gana o pierde valor."),
+   ("¿Cómo afecta la inflación al valor presente?", "Si usas la inflación como tasa, el valor presente te dice cuánto poder de compra de hoy tendrá ese dinero: con un 3 % anual, 10.000 dentro de 10 años equivalen a 7440,94 de hoy."),
+  ]},
+ "salario-por-hora": {
+  "busqueda": "calculadora salario por hora",
+  "title": "Calculadora de salario por hora: de mensual o anual a hora",
+  "desc": "Calculadora de salario por hora gratis: pasa tu sueldo mensual, anual, semanal o quincenal a precio por hora y por día, con pagas extra y días libres pagados.",
+  "h1": "Calculadora de salario por hora",
+  "intro": "Para sacar el salario por hora se divide el sueldo anual entre las horas de trabajo del año: con 2000 al mes en 12 pagas y 40 horas a la semana son 24.000 ÷ 2080 = 11,54 por hora. Con esta calculadora de salario por hora escribe tu sueldo, cada cuánto lo cobras, tus pagas y tus horas semanales, y verás tu precio por hora, por día y por semana, y lo que ganas por cada hora que de verdad trabajas si descuentas vacaciones y festivos.",
+  "art": [
+   ("Cómo pasar el sueldo mensual a salario por hora",
+    "El error más común es dividir el sueldo del mes entre 160 horas (4 semanas de 40). Un año tiene 52 semanas, no 48, así que un mes medio tiene 173,33 horas de jornada completa. Lo correcto es pasar primero el sueldo a anual (mensual × número de pagas) y dividirlo entre horas semanales × 52. Con 2000 al mes: 24.000 ÷ 2080 = 11,54, y no 12,50. Si cobras por semana, multiplica por 52; si cobras por quincena, por 24."),
+   ("Pagas extra: 12 o 14 pagas",
+    "En España muchos convenios reparten el sueldo en 14 pagas, con dos extra en verano y Navidad. Si escribes la nómina normal de un mes y tienes las extras aparte, pon 14 pagas: 2000 al mes en 14 pagas son 28.000 al año y 13,46 por hora. Si las pagas extra van prorrateadas en la nómina, ya están dentro del sueldo mensual y debes poner 12. En México y otros países se cobran 12 meses más prestaciones como el aguinaldo, que se pueden sumar al sueldo anual si quieres el valor completo de la hora."),
+   ("Hora de contrato y hora realmente trabajada",
+    "Las vacaciones y los festivos se cobran aunque no se trabajen. El salario por hora de contrato no cambia, pero lo que ganas por cada hora que de verdad pasas trabajando sube: con 22 días laborables de vacaciones y 14 festivos (36 días) y 40 horas semanales trabajas 1792 horas al año en lugar de 2080. Con 28.000 al año, la hora trabajada sale a 15,63 en lugar de 13,46. Es la cifra útil para comparar con un trabajo por cuenta propia o con un empleo a tiempo parcial, y para saber cuánto pedir por hora si dejas de ser asalariado. Para convertir tu horario de entrada y salida en horas semanales, usa la calculadora de horas trabajadas."),
+   ("Ejemplo práctico",
+    "Cobras 2000 al mes en 12 pagas y trabajas 40 horas a la semana: 24.000 al año, 2080 horas y 11,54 por hora; un día de 8 horas vale 92,31 y una semana, 461,54. Si tu empresa te paga 14 pagas de 2000, la hora sube a 13,46. Y si además tienes 36 días libres pagados, ganas 15,63 por cada hora realmente trabajada. Cada hora más de jornada a la semana sin subir el sueldo baja tu hora de contrato unos 28 céntimos."),
+  ],
+  "faq": [
+   ("¿Cómo calculo mi salario por hora?", "Sueldo anual ÷ (horas a la semana × 52). Con 1800 al mes en 12 pagas y 40 horas: 21.600 ÷ 2080 = 10,38 por hora."),
+   ("¿Cuántas horas tiene un mes de trabajo?", "Con 40 horas semanales, 173,33 horas de media (40 × 52 ÷ 12), no 160. Con 37,5 horas, 162,5."),
+   ("¿Cuánto es 1500 al mes por hora?", "Con 40 horas a la semana y 12 pagas, 8,65 por hora. Con 14 pagas de 1500, 10,10 por hora."),
+   ("¿El salario por hora es bruto o neto?", "Esta calculadora da el bruto. Para el neto, calcula antes tu sueldo neto con la calculadora de tu país y escribe ese neto como sueldo."),
+   ("¿Cómo paso un precio por hora a sueldo mensual?", "Multiplícalo por las horas semanales y por 52, y divide entre 12: 12 por hora con 40 horas son 2080 al mes de media."),
+  ]},
  "presupuesto-50-30-20": {
   "title": "Regla 50/30/20: calculadora para repartir tu sueldo",
   "desc": "Calculadora de la regla 50/30/20 gratis: cuánto destinar a necesidades, deseos y ahorro según tus ingresos netos, comparado con lo que gastas hoy.",
@@ -1094,6 +1140,8 @@ RELACIONADAS = {
     "calculadora-de-horas": ["horas-trabajadas", "porcentajes", "descuentos", "margen-de-beneficio"],
     "cagr": ["rentabilidad", "regla-del-72", "interes-compuesto", "van-tir", "inflacion"],
     "roi": ["rentabilidad", "cagr", "van-tir", "margen-de-beneficio", "punto-de-equilibrio"],
+    "valor-presente": ["interes-compuesto", "van-tir", "bonos-tir", "inflacion", "objetivo"],
+    "salario-por-hora": ["horas-trabajadas", "calculadora-de-horas", "porcentajes", "presupuesto-50-30-20"],
     "aportaciones-o-todo-de-golpe": ["fondo-indexado", "interes-compuesto", "comisiones", "rentabilidad", "regla-del-72"],
 }
 
@@ -1101,6 +1149,11 @@ RELACIONADAS = {
 # Calculadoras de país que se enlazan primero entre sí (en los dos sentidos) en "Más calculadoras para…" y "Sigue calculando".
 # Sin esto, las páginas nuevas de un país con muchas calculadoras solo recibirían el enlace de su página de país.
 RELACIONADAS_PAIS = [
+    ("ppr-mexico", "impuesto-renta-anual-mexico"), ("ppr-mexico", "calculadora-afore-mexico"), ("ppr-mexico", "pension-ley-97-mexico"),
+    ("fondo-ahorro-mexico", "sueldo-neto-mexico"), ("fondo-ahorro-mexico", "nomina-mexico"), ("fondo-ahorro-mexico", "isr-mensual-mexico"),
+    ("salario-diario-mexico", "salario-diario-integrado-mexico"), ("salario-diario-mexico", "finiquito-mexico"), ("salario-diario-mexico", "horas-extra-mexico"), ("salario-diario-mexico", "aguinaldo-mexico"),
+    ("depreciacion-mexico", "resico-mexico"), ("depreciacion-mexico", "honorarios-mexico"), ("depreciacion-mexico", "credito-automotriz-mexico"),
+    ("impuesto-matriculacion-espana", "prestamo-personal-espana"), ("impuesto-matriculacion-espana", "tae-espana"),
     ("prestamo-personal-espana", "tae-espana"), ("prestamo-personal-espana", "revision-hipoteca-espana"), ("prestamo-personal-espana", "intereses-de-demora-espana"),
     ("permiso-lactancia-espana", "reduccion-jornada-espana"), ("permiso-lactancia-espana", "prestacion-nacimiento-espana"),
     ("cat-mexico", "tarjeta-credito-mexico"), ("cat-mexico", "credito-automotriz-mexico"), ("cat-mexico", "credito-fonacot-mexico"),

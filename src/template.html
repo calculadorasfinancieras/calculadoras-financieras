@@ -608,6 +608,35 @@ const C=[
    chart:{L,A,B:Bc,an:'Parte cubierta del coste',bn:'Beneficio o pérdida'},
    head:['Escenario','Ingresos','Beneficio','ROI','ROI anualizado'],rows,
    note:`ROI = (ingresos − coste total) ÷ coste total. El ROI anualizado reparte el resultado en años con interés compuesto: (ingresos ÷ coste)^(12 ÷ meses) − 1. No tiene en cuenta en qué momento entra o sale cada pago: si hubo cobros y aportaciones en fechas distintas, usa la TIR.`}}}
+,
+{id:'valor-presente',name:'Valor presente',desc:'Calcula cuánto vale hoy una cantidad que recibirás o necesitarás en el futuro, y el valor presente de una serie de pagos, con la tasa de descuento que elijas.',
+ f:[['vf','Valor futuro',10000,'$','La cantidad que cobrarás o que necesitarás dentro de unos años.'],['r','Tasa de descuento anual',5,'%','La rentabilidad que podrías conseguir con ese dinero, o la inflación si quieres el valor en dinero de hoy.'],['n','Plazo',10,'años','Años que faltan hasta recibir o necesitar el dinero.'],['p','Pago al final de cada año (opcional)',0,'$','Si además cobras o pagas una cantidad fija cada año, como una renta o una cuota. 0 si no.'],['k','Capitalizaciones al año',1,'veces','1 si la tasa es efectiva anual; 12 si es una tasa nominal con capitalización mensual.']],
+ run(v){const num=x=>Number.isFinite(x)?x:0;
+  const VF=num(v.vf),r=Math.max(-0.99,Math.min(5,num(v.r)/100)),n=Math.max(1,Math.min(100,Math.round(num(v.n)))),P=num(v.p),k=Math.max(1,Math.min(365,Math.round(num(v.k)||1)));
+  const ea=(1+r/k)**k-1,fd=t=>1/(1+ea)**t,vp1=VF*fd(n),an=Math.abs(ea)<1e-12?P*n:P*(1-(1+ea)**-n)/ea,VP=vp1+an;
+  const pp=z=>`${new Intl.NumberFormat('es-ES',{maximumFractionDigits:4}).format(z*100)} %`,n4=z=>new Intl.NumberFormat('es-ES',{maximumFractionDigits:6}).format(z);
+  const rows=[],L=[],A=[],B=[];let acP=0;
+  for(let t=1;t<=n;t++){acP+=P*fd(t);const x=VF*fd(t);if(n<=30||t%Math.ceil(n/30)===0||t===n)rows.push([`Año ${t}`,n4(fd(t)),x,acP,x+acP]);L.push('Año '+t);A.push(Math.max(0,x));B.push(Math.max(0,VF-x))}
+  const tot=VF+P*n;
+  return{big:fm2(VP),bigl:'Valor presente (lo que vale hoy)',
+   stats:[['Valor presente del valor futuro',fm2(vp1)],['Valor presente de los pagos anuales',P?fm2(an):'—'],['Factor de descuento',n4(fd(n))],['Descuento total',fm2(tot-VP)],['Tasa efectiva anual',pp(ea)],['Lo que cobras en total sin descontar',fm2(tot)],['Para tener el valor futuro, invierte hoy',fm2(vp1)],['1000 de hoy valdrán en el futuro',fm2(1000*(1+ea)**n)]],
+   chart:{L,A,B,an:'Valor presente si lo recibes ese año',bn:'Descuento'},
+   head:['Plazo','Factor de descuento','VP del valor futuro','VP de los pagos hasta ese año','VP total si termina ese año'],rows,
+   note:`VP = VF ÷ (1 + i)^n, con i = la tasa efectiva anual (${pp(ea)}). Los pagos anuales se descuentan uno a uno como una renta: P × (1 − (1 + i)^−n) ÷ i. Cuanto mayor es la tasa o más lejos está el cobro, menos vale hoy.`}}},
+{id:'salario-por-hora',name:'Salario por hora',desc:'Pasa tu sueldo mensual, anual, semanal o quincenal a salario por hora y por día, con tus horas de contrato y los días libres pagados.',
+ f:[['s','Sueldo bruto',2000,'$','Lo que cobras en el periodo que elijas abajo, antes de impuestos.'],['p','Periodo (1 mes, 2 año, 3 semana, 4 quincena)',1,'','A qué periodo corresponde la cantidad que escribiste.'],['pg','Pagas al año (si es sueldo mensual)',12,'veces','12 normalmente; 14 si cobras dos pagas extra aparte, como en muchos contratos de España.'],['h','Horas a la semana',40,'','Las de tu contrato o las que trabajas de verdad, sin contar el descanso no pagado.'],['dv','Días libres pagados al año (opcional)',0,'','Vacaciones y festivos que no trabajas pero cobras, para saber lo que ganas por hora realmente trabajada. 0 si no.']],
+ run(v){const num=x=>Number.isFinite(x)?x:0;
+  const S=Math.max(0,num(v.s)),p=[1,2,3,4].includes(Math.round(v.p))?Math.round(v.p):1,pg=Math.max(1,Math.min(16,Math.round(num(v.pg)||12))),H=Math.max(1,Math.min(100,num(v.h)||40)),dv=Math.max(0,Math.min(200,Math.round(num(v.dv))));
+  const AN=p===1?S*pg:p===2?S:p===3?S*52:S*24,HA=H*52,hd=H/5,HE=Math.max(1,HA-dv*hd);
+  const hora=AN/HA,he=AN/HE,dia=hora*hd;
+  const n2=z=>new Intl.NumberFormat('es-ES',{maximumFractionDigits:2}).format(z);
+  const rows=[['Por hora de contrato',hora,`${fm2(AN)} ÷ ${n2(HA)} horas`],['Por hora trabajada',he,dv?`${fm2(AN)} ÷ ${n2(HE)} horas`:'Igual (sin días libres)'],['Por día (5 días a la semana)',dia,`Hora × ${n2(hd)}`],['Por semana',AN/52,'Año ÷ 52'],['Por quincena',AN/24,'Año ÷ 24'],['Por mes (promedio)',AN/12,'Año ÷ 12'],['Por año',AN,p===1?`${fm2(S)} × ${pg} pagas`:p===3?'Semana × 52':p===4?'Quincena × 24':'—']];
+  const HS=[30,35,37.5,40,45,48],L=HS.map(x=>n2(x)+' h'),A=HS.map(x=>AN/(x*52)),B=HS.map(()=>0);
+  return{big:fm2(hora),bigl:'Salario bruto por hora',
+   stats:[['Sueldo anual',fm2(AN)],['Horas al año',n2(HA)],['Por hora realmente trabajada',fm2(he)],['Por día',fm2(dia)],['Por semana',fm2(AN/52)],['Por mes (promedio)',fm2(AN/12)],['Horas que trabajas de verdad al año',n2(HE)],['Cada hora más a la semana sin cobrar más',`−${fm2(hora-AN/((H+1)*52))} por hora`]],
+   chart:{L,A,B,an:'Salario por hora con esa jornada',bn:''},
+   head:['Medida','Importe','Cómo se calcula'],rows,
+   note:`Horas al año = horas a la semana × 52 semanas. ${p===1?`Sueldo anual = mensual × ${pg} pagas. `:''}Es el salario bruto: para el neto por hora, calcula antes tu sueldo neto con la calculadora de tu país y escríbelo aquí. Los días libres pagados no cambian lo que cobras, pero sí lo que ganas por cada hora que de verdad trabajas.`}}}
 /*{{EXTRA}}*/
 ];
 
