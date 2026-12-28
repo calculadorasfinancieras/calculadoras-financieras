@@ -473,9 +473,9 @@ GUIDES = [
  {
   "slug": "pensiones-2027",
   "calc": "pension-jubilacion-espana",
-  "title": "Pensiones 2027: cuánto suben, máxima y mínimas (tabla)",
+  "title": "Subida pensiones 2027: cuánto suben, máxima y mínimas",
   "desc": "Las pensiones de 2027 suben un 3,5 % y las mínimas entre un 8,8 % y un 14,2 %. Tabla con lo que cobrarás al mes, la pensión máxima y las cuantías mínimas.",
-  "h1": "Pensiones 2027: cuánto suben y cuánto vas a cobrar",
+  "h1": "Subida de las pensiones en 2027: cuánto suben y cuánto vas a cobrar",
   "intro": "Las pensiones contributivas suben un 3,5 % en 2027: una de 1.200 € pasa a 1.242 € al mes. La pensión máxima queda en 3.481 € al mes y las mínimas suben entre un 8,8 % y un 14,2 %. La subida se aplica desde el 1 de enero, sin que tengas que pedir nada.",
   "body": """
 <h2>Tabla: cuánto cobrarás en 2027 según tu pensión actual</h2>
@@ -885,5 +885,116 @@ GUIDES = [
 <h3>¿La jornada de 46 horas incluye la hora de comida?</h3>
 <p>Si durante el descanso no puedes salir del lugar de trabajo, ese tiempo cuenta como trabajado (artículo 64). Si sales libremente, no cuenta.</p>
 <p><small>Fuentes: <a href="https://dof.gob.mx/nota_detalle_popup.php?codigo=5781417" rel="noopener">Decreto de reforma del artículo 123 constitucional, jornada de 40 horas (DOF 03/03/2026)</a>; <a href="https://sidof.segob.gob.mx/notas/docFuente/5786537" rel="noopener">Decreto de reforma de la Ley Federal del Trabajo en materia de reducción de la jornada laboral (DOF 01/05/2026)</a>; <a href="https://sidof.segob.gob.mx/notas/docFuente/5808309" rel="noopener">Salarios mínimos 2027, CONASAMI (DOF 21/12/2026)</a>.</small></p>
+"""},
+ {
+  "slug": "calendario-laboral-2027",
+  "calc": "contador-de-dias",
+  "title": "Calendario laboral 2027: festivos por comunidad y puentes",
+  "desc": "Calendario laboral 2027 del BOE: festivos nacionales y de cada comunidad, días laborables, puentes, el 15 de agosto en domingo y cómo se paga un festivo.",
+  "h1": "Calendario laboral 2027: festivos, puentes y días laborables por comunidad",
+  "intro": "En 2027 hay 9 fiestas nacionales comunes a toda España, pero solo 7 caen entre semana: el 1 de mayo y el 25 de diciembre son sábado, y la Asunción (15 de agosto) cae en domingo. Con las fiestas de cada comunidad, el calendario laboral 2027 tiene 12 festivos autonómicos y nacionales más 2 locales, y deja 249 o 250 días laborables de lunes a viernes.",
+  "body": """
+<h2>Las 9 fiestas nacionales comunes de 2027</h2>
+<p>Son festivo en todas las comunidades autónomas y en Ceuta y Melilla, según la Resolución de 8 de octubre de 2026 de la Dirección General de Trabajo (BOE del 13 de octubre):</p>
+<div class="tblw"><table>
+<thead><tr><th>Fecha</th><th>Día</th><th>Fiesta</th></tr></thead>
+<tbody>
+<tr><td>1 de enero</td><td>viernes</td><td>Año Nuevo</td></tr>
+<tr><td>6 de enero</td><td>miércoles</td><td>Epifanía del Señor</td></tr>
+<tr><td>26 de marzo</td><td>viernes</td><td>Viernes Santo</td></tr>
+<tr><td>1 de mayo</td><td>sábado</td><td>Fiesta del Trabajo</td></tr>
+<tr><td>12 de octubre</td><td>martes</td><td>Fiesta Nacional de España</td></tr>
+<tr><td>1 de noviembre</td><td>lunes</td><td>Todos los Santos</td></tr>
+<tr><td>6 de diciembre</td><td>lunes</td><td>Día de la Constitución Española</td></tr>
+<tr><td>8 de diciembre</td><td>miércoles</td><td>Inmaculada Concepción</td></tr>
+<tr><td>25 de diciembre</td><td>sábado</td><td>Natividad del Señor</td></tr>
+</tbody></table></div>
+<p>La Asunción de la Virgen también es fiesta nacional, pero el 15 de agosto de 2027 es domingo: unas comunidades pasan el descanso al lunes 16 y otras lo cambian por una fiesta propia (lo verás en la tabla siguiente). El Jueves Santo, 25 de marzo, es festivo en todas salvo Cataluña y la Comunitat Valenciana.</p>
+<h2>Festivos de 2027 por comunidad autónoma y días laborables</h2>
+<p>Además de las 9 comunes, cada comunidad tiene estas fiestas. Los días laborables son los de lunes a viernes que quedan después de restar los festivos que caen entre semana: 2027 tiene 365 días, 52 sábados y 52 domingos, así que parte de 261. Las dos últimas columnas no incluyen las fiestas locales de tu municipio; la última supone que las dos caen entre semana.</p>
+<div class="tblw"><table>
+<thead><tr><th>Comunidad</th><th>Jueves Santo (25 mar)</th><th>Otras fiestas de la comunidad</th><th>Festivos de lunes a viernes</th><th>Días laborables sin fiestas locales</th><th>Con las 2 locales</th></tr></thead>
+<tbody>
+<tr><td>Andalucía</td><td>Sí</td><td>lun 1 mar: Día de Andalucía (trasladado del domingo 28); lun 16 ago: descanso de la Asunción</td><td>10</td><td>251</td><td>249</td></tr>
+<tr><td>Aragón</td><td>Sí</td><td>vie 23 abr: San Jorge, Día de Aragón; lun 16 ago: descanso de la Asunción</td><td>10</td><td>251</td><td>249</td></tr>
+<tr><td>Asturias</td><td>Sí</td><td>lun 16 ago: descanso de la Asunción; mié 8 sep: Día de Asturias</td><td>10</td><td>251</td><td>249</td></tr>
+<tr><td>Illes Balears</td><td>Sí</td><td>lun 1 mar: Día de las Illes Balears; lun 29 mar: Lunes de Pascua</td><td>10</td><td>251</td><td>249</td></tr>
+<tr><td>Canarias</td><td>Sí</td><td>lun 16 ago: descanso de la Asunción; más la fiesta de cada isla (ver abajo)</td><td>10</td><td>251</td><td>249</td></tr>
+<tr><td>Cantabria</td><td>Sí</td><td>mié 28 jul: Día de las Instituciones de Cantabria; mié 15 sep: La Bien Aparecida</td><td>10</td><td>251</td><td>249</td></tr>
+<tr><td>Castilla-La Mancha</td><td>Sí</td><td>jue 27 may: Corpus Christi; lun 31 may: Día de Castilla-La Mancha</td><td>10</td><td>251</td><td>249</td></tr>
+<tr><td>Castilla y León</td><td>Sí</td><td>vie 23 abr: Fiesta de Castilla y León; lun 16 ago: descanso de la Asunción</td><td>10</td><td>251</td><td>249</td></tr>
+<tr><td>Cataluña</td><td>No</td><td>lun 29 mar: Lunes de Pascua (en Arán, jue 17 jun); jue 24 jun: Sant Joan; sáb 11 sep: Diada Nacional de Cataluña</td><td>9</td><td>252</td><td>250</td></tr>
+<tr><td>Comunitat Valenciana</td><td>No</td><td>vie 19 mar: San José; lun 29 mar: Lunes de Pascua; sáb 9 oct: Día de la Comunitat Valenciana</td><td>9</td><td>252</td><td>250</td></tr>
+<tr><td>Extremadura</td><td>Sí</td><td>mié 8 sep: Día de Extremadura; lun 11 oct: descanso de la Asunción</td><td>10</td><td>251</td><td>249</td></tr>
+<tr><td>Galicia</td><td>Sí</td><td>vie 19 mar: San José; lun 17 may: Día de las Letras Gallegas</td><td>10</td><td>251</td><td>249</td></tr>
+<tr><td>Comunidad de Madrid</td><td>Sí</td><td>vie 19 mar: San José; lun 16 ago: descanso de la Asunción</td><td>10</td><td>251</td><td>249</td></tr>
+<tr><td>Región de Murcia</td><td>Sí</td><td>vie 19 mar: San José; mié 9 jun: Día de la Región de Murcia</td><td>10</td><td>251</td><td>249</td></tr>
+<tr><td>Navarra</td><td>Sí</td><td>vie 19 mar: San José; lun 29 mar: Lunes de Pascua</td><td>10</td><td>251</td><td>249</td></tr>
+<tr><td>País Vasco</td><td>Sí</td><td>lun 29 mar: Lunes de Pascua; jue 7 oct: Aniversario del primer Gobierno Vasco</td><td>10</td><td>251</td><td>249</td></tr>
+<tr><td>La Rioja</td><td>Sí</td><td>lun 29 mar: Lunes de Pascua; mié 9 jun: Día de La Rioja</td><td>10</td><td>251</td><td>249</td></tr>
+<tr><td>Ceuta</td><td>Sí</td><td>lun 17 may: Fiesta del Sacrificio (Eid al-Adha); jue 5 ago: Nuestra Señora de África</td><td>10</td><td>251</td><td>249</td></tr>
+<tr><td>Melilla</td><td>Sí</td><td>mié 10 mar: Fiesta del Eid Fitr; lun 17 may: Fiesta del Sacrificio (Eid al-Adha)</td><td>10</td><td>251</td><td>249</td></tr>
+</tbody></table></div>
+<p>Cataluña y la Comunitat Valenciana tienen un día laborable más porque una de sus fiestas propias cae en sábado. Si una de tus fiestas locales cae en fin de semana, súmale un día a la última columna. Las fechas de la tabla coinciden con los decretos y resoluciones que cada comunidad publicó en su boletín oficial; si alguna cambia su calendario después, lo actualizaremos aquí.</p>
+<h3>Canarias: la fiesta de cada isla</h3>
+<p>El Decreto 115/2026 añade una fiesta propia en cada isla, que completa los 12 festivos: Tenerife, martes 2 de febrero (Virgen de la Candelaria); La Palma, jueves 5 de agosto (Nuestra Señora de las Nieves); Gran Canaria, miércoles 8 de septiembre (Nuestra Señora del Pino); Lanzarote y La Graciosa, miércoles 15 de septiembre (Nuestra Señora de los Volcanes); Fuerteventura, viernes 17 de septiembre (Nuestra Señora de la Peña); El Hierro, viernes 24 de septiembre (Nuestra Señora de los Reyes), y La Gomera, lunes 4 de octubre (Nuestra Señora de Guadalupe). Todas caen entre semana, y por eso Canarias suma 10 festivos de lunes a viernes, igual que la mayoría.</p>
+<h3>Fiestas locales</h3>
+<p>Cada municipio tiene además hasta 2 fiestas locales, que publica el boletín de la comunidad o de la provincia. En Navarra, el 3 de diciembre (San Francisco Javier, viernes) es una de esas dos en toda la comunidad, y cada ayuntamiento elige la otra. En Melilla son el 8 de septiembre (miércoles) y el 17 de septiembre (viernes, Día de Melilla). En Barcelona, el 17 de mayo (Lunes de Pascua Granada) y el 24 de septiembre (La Mercè).</p>
+<h2>Días laborables de 2027 mes a mes</h2>
+<p>Días de lunes a viernes de cada mes y lo que queda después de restar las fiestas nacionales comunes que caen entre semana. Para tu comunidad, resta además las fiestas de la tabla anterior y las locales.</p>
+<div class="tblw"><table>
+<thead><tr><th>Mes</th><th>Días naturales</th><th>De lunes a viernes</th><th>Fiestas nacionales entre semana</th><th>Laborables sin fiestas autonómicas ni locales</th></tr></thead>
+<tbody>
+<tr><td>Enero</td><td>31</td><td>21</td><td>2 (1 y 6)</td><td>19</td></tr>
+<tr><td>Febrero</td><td>28</td><td>20</td><td>0</td><td>20</td></tr>
+<tr><td>Marzo</td><td>31</td><td>23</td><td>1 (26)</td><td>22</td></tr>
+<tr><td>Abril</td><td>30</td><td>22</td><td>0</td><td>22</td></tr>
+<tr><td>Mayo</td><td>31</td><td>21</td><td>0 (el 1 es sábado)</td><td>21</td></tr>
+<tr><td>Junio</td><td>30</td><td>22</td><td>0</td><td>22</td></tr>
+<tr><td>Julio</td><td>31</td><td>22</td><td>0</td><td>22</td></tr>
+<tr><td>Agosto</td><td>31</td><td>22</td><td>0 (el 15 es domingo)</td><td>22</td></tr>
+<tr><td>Septiembre</td><td>30</td><td>22</td><td>0</td><td>22</td></tr>
+<tr><td>Octubre</td><td>31</td><td>21</td><td>1 (12)</td><td>20</td></tr>
+<tr><td>Noviembre</td><td>30</td><td>22</td><td>1 (1)</td><td>21</td></tr>
+<tr><td>Diciembre</td><td>31</td><td>23</td><td>2 (6 y 8)</td><td>21</td></tr>
+<tr><td><b>Total</b></td><td>365</td><td>261</td><td>7</td><td>254</td></tr>
+</tbody></table></div>
+<p>Ejemplo: en la Comunidad de Madrid, marzo tiene 23 días de lunes a viernes; menos San José (19), Jueves Santo (25) y Viernes Santo (26) quedan 20 laborables antes de las fiestas locales.</p>
+<h2>Puentes de 2027</h2>
+<p>Un puente aparece cuando un festivo cae en martes o en jueves: con un día libre en medio, el fin de semana se alarga a cuatro días. Los festivos en lunes o viernes dan fines de semana de tres días sin pedir nada.</p>
+<ul>
+<li><b>Semana Santa:</b> del jueves 25 al domingo 28 de marzo donde el Jueves Santo es festivo. En Illes Balears, Navarra, País Vasco y La Rioja, que también tienen el Lunes de Pascua, son cinco días, del 25 al 29. En Cataluña y la Comunitat Valenciana, del viernes 26 al lunes 29.</li>
+<li><b>Fiesta Nacional, martes 12 de octubre:</b> puente el lunes 11, del sábado 9 al martes 12. En Extremadura el lunes 11 ya es festivo, así que son cuatro días sin puente. En el País Vasco, con el jueves 7 festivo, cogiendo el viernes 8 y el lunes 11 se juntan seis días seguidos, del 7 al 12.</li>
+<li><b>Diciembre:</b> el lunes 6 y el miércoles 8 son festivos. Con el martes 7 libre, se encadenan cinco días, del sábado 4 al miércoles 8.</li>
+<li><b>Jueves festivos de una sola comunidad:</b> Corpus Christi el 27 de mayo en Castilla-La Mancha (puente el viernes 28), Sant Joan el 24 de junio en Cataluña (viernes 25), Nuestra Señora de África el 5 de agosto en Ceuta (viernes 6).</li>
+<li><b>Fines de semana de tres días:</b> 1 al 3 de enero en toda España; 30 de octubre al 1 de noviembre y 4 al 6 de diciembre en toda España; 27 de febrero al 1 de marzo en Andalucía e Illes Balears; 19 al 21 de marzo en la Comunitat Valenciana, Galicia, Madrid, Murcia y Navarra; 23 al 25 de abril en Aragón y Castilla y León; 15 al 17 de mayo en Galicia, Ceuta y Melilla; 29 al 31 de mayo en Castilla-La Mancha; 14 al 16 de agosto en Andalucía, Aragón, Asturias, Canarias, Castilla y León y Madrid.</li>
+</ul>
+<p>Los festivos en miércoles (6 de enero y 8 de diciembre en toda España; 10 de marzo en Melilla; 9 de junio en Murcia y La Rioja; 28 de julio y 15 de septiembre en Cantabria; 8 de septiembre en Asturias y Extremadura) no hacen puente. Un puente no es festivo: si la empresa no lo da por convenio o por su calendario, se pide como día de vacaciones.</p>
+<h2>¿Qué pasa si un festivo cae en domingo?</h2>
+<p>El artículo 37.2 del Estatuto de los Trabajadores dice que el descanso de las fiestas que coinciden con domingo se traslada al lunes siguiente. Las comunidades pueden, en lugar de ese lunes, poner una fiesta propia. En 2027 ocurre con la Asunción, el domingo 15 de agosto:</p>
+<ul>
+<li><b>Descanso el lunes 16 de agosto:</b> Andalucía, Aragón, Asturias, Canarias, Castilla y León y Comunidad de Madrid.</li>
+<li><b>Descanso en otra fecha:</b> Extremadura lo pasa al lunes 11 de octubre; Galicia, al 17 de mayo (Letras Gallegas); Castilla-La Mancha, al 31 de mayo (Día de Castilla-La Mancha), y Cantabria, al 15 de septiembre (La Bien Aparecida).</li>
+<li><b>Sin descanso por la Asunción:</b> el resto usa ese día para sus fiestas propias de la tabla.</li>
+</ul>
+<p>También caen en domingo el Día de Andalucía (28 de febrero, que la Junta pasa al lunes 1 de marzo), Santiago Apóstol (25 de julio: Galicia mantiene en su lugar San José y Cantabria pone el Día de las Instituciones, el 28 de julio) y el 26 de diciembre, Sant Esteve, que no está en el calendario catalán de 2027. Los festivos que caen en <b>sábado</b> no se trasladan: el 1 de mayo, el 25 de diciembre, la Diada (11 de septiembre) y el 9 de octubre en la Comunitat Valenciana se pierden si tu semana es de lunes a viernes, salvo que tu convenio diga otra cosa.</p>
+<h2>¿Cómo se pagan las horas trabajadas en un festivo?</h2>
+<p>Según el artículo 37.2 del Estatuto de los Trabajadores, las fiestas laborales son retribuidas y no recuperables, con un máximo de 14 al año (dos de ellas locales): cobras el día aunque no trabajes y la empresa no puede pedirte que lo recuperes otro día. Si excepcionalmente tienes que trabajar un festivo, el artículo 47 del Real Decreto 2001/1983, que sigue en vigor, obliga a la empresa a darte un descanso compensatorio o, si no, a pagarte esas horas con un incremento del 75 % como mínimo, además del salario de la semana. Tu convenio colectivo puede mejorarlo, por ejemplo con un plus por festivo o con más días de descanso. Si trabajas siempre en festivos porque tu turno lo incluye (hostelería, sanidad, comercio), mira el convenio de tu sector: allí está la compensación concreta.</p>
+<h2>Cómo contar un plazo en días hábiles</h2>
+<p>En los trámites con la Administración, los plazos en días hábiles excluyen sábados, domingos y festivos (artículo 30.2 de la Ley 39/2015). Para la Administración General del Estado, los días inhábiles de 2027 están en la Resolución de 5 de noviembre de 2026 de la Secretaría de Estado de Función Pública, y cada comunidad y cada ayuntamiento añade los suyos.</p>
+<p>Con el <a href="/contador-de-dias/">contador de días</a> se hace en dos pasos: escribe las dos fechas y mira los días de lunes a viernes; después resta los festivos de tu comunidad y de tu municipio que caen en medio, que tienes en la tabla de arriba. Ejemplo: te notifican una resolución el lunes 22 de marzo de 2027 en Madrid y tienes 10 días hábiles para recurrir. El plazo empieza a contar el día siguiente. Del 22 de marzo al miércoles 7 de abril el contador da 16 días naturales y 12 de lunes a viernes; menos el Jueves y el Viernes Santo (25 y 26 de marzo) quedan los 10 hábiles, así que el último día es el 7 de abril. En Navarra o el País Vasco, donde el Lunes de Pascua (29 de marzo) también es fiesta, el plazo acabaría un día después, el jueves 8, si no hay fiestas locales en medio.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuántos festivos hay en 2027?</h3>
+<p>14 en cada municipio: 12 nacionales y autonómicos, que fija cada comunidad a partir de los nacionales, y 2 locales. De los 12, entre 9 y 10 caen de lunes a viernes, según la comunidad.</p>
+<h3>¿Es festivo el lunes 16 de agosto de 2027?</h3>
+<p>Solo en Andalucía, Aragón, Asturias, Canarias, Castilla y León y la Comunidad de Madrid, donde es el descanso de la Asunción. En el resto es laborable, salvo que coincida con una fiesta local.</p>
+<h3>¿Es festivo el 19 de marzo de 2027?</h3>
+<p>Solo en la Comunitat Valenciana, Galicia, la Comunidad de Madrid, la Región de Murcia y Navarra. Es viernes, así que allí hay fin de semana de tres días. En el resto es laborable, salvo fiesta local.</p>
+<h3>¿El 24 y el 31 de diciembre son festivos?</h3>
+<p>No. En 2027 son viernes laborables en toda España, salvo que tu convenio o tu empresa los den libres.</p>
+<h3>¿Puede cambiar el calendario laboral de 2027?</h3>
+<p>Las fiestas nacionales y autonómicas ya están fijadas. Lo que cada año se publica más tarde son las fiestas locales de algunos municipios; si todavía no ves las tuyas, consulta el boletín de tu comunidad o provincia o pregunta en tu ayuntamiento.</p>
+<p>Si quieres repartir tus días libres entre los puentes, la <a href="/vacaciones-espana/">calculadora de vacaciones</a> te dice cuántos días te corresponden; si dejas el trabajo a mitad de año, los que te queden sin disfrutar van en el <a href="/finiquito-espana/">finiquito</a>, y lo que cobras cada mes lo ves en la <a href="/sueldo-neto-espana/">calculadora de sueldo neto</a>. Las cifras del salario mínimo de 2027 están en la guía del <a href="/guias/smi-2027/">SMI 2027</a>.</p>
+<p><small>Fuentes: <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254" rel="noopener">Resolución de 8 de octubre de 2026, de la Dirección General de Trabajo, relación de fiestas laborales para el año 2027 (BOE 13/10/2026)</a>; boletines de cada comunidad: <a href="https://www.juntadeandalucia.es/boja/2026/84/1" rel="noopener">Andalucía, Decreto 84/2026 (BOJA 05/05/2026)</a>, <a href="https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&amp;MLKOB=1466225130707" rel="noopener">Aragón, Decreto 163/2026 (BOA 16/09/2026)</a>, <a href="https://www.asturias.es/bopa/2026/02/26/2026-01506.pdf" rel="noopener">Asturias, Decreto 7/2026 (BOPA 26/02/2026)</a>, <a href="https://www.caib.es/sites/calendarilaboral/es/aao_2027/" rel="noopener">Illes Balears, calendario laboral 2027 (CAIB)</a>, <a href="https://www.gobiernodecanarias.org/boc/2026/133/2334.html" rel="noopener">Canarias, Decreto 115/2026 (BOC 03/07/2026)</a>, <a href="https://www.cantabria.es/web/comunicados/w/el-gobierno-de-cantabria-publica-el-calendario-de-fiestas-laborales-para-el-a%C3%B1o-2027" rel="noopener">Cantabria (BOC 15/07/2026)</a>, <a href="https://transparencia.castillalamancha.es/sites/default/files/2026-07/Publicacion%20en%20DOCM%20del%20Calendario%20Laboral%202027%20CLM.pdf" rel="noopener">Castilla-La Mancha, Decreto 34/2026 (DOCM 13/07/2026)</a>, <a href="https://bocyl.jcyl.es/boletin.do?fechaBoletin=30%2F03%2F2026" rel="noopener">Castilla y León, Decreto 7/2026 (BOCYL 30/03/2026)</a>, <a href="https://ajuntament.barcelona.cat/calendarifestius/ca/" rel="noopener">Cataluña, calendario de festivos 2027 (Ajuntament de Barcelona)</a>, <a href="https://www.alicante.es/es/node/50182" rel="noopener">Comunitat Valenciana, Decreto 42/2026 del Consell (Ayuntamiento de Alicante)</a>, <a href="https://doe.juntaex.es/otrosFormatos/html.php?xml=2026040142&amp;anio=2026&amp;doe=1080o" rel="noopener">Extremadura, Decreto 119/2026 (DOE 08/06/2026)</a>, <a href="https://www.xunta.gal/dog/Publicados/2026/20260702/AnuncioG0767-250626-0001_es.html" rel="noopener">Galicia, Decreto 68/2026 (DOG 02/07/2026)</a>, <a href="https://www.bocm.es/boletin/CM_Orden_BOCM/2026/10/01/BOCM-20261001-19.PDF" rel="noopener">Comunidad de Madrid, Decreto 82/2026 (BOCM 01/10/2026)</a>, <a href="https://www.borm.es/services/anuncio/ano/2026/numero/3718/pdf?id=844400" rel="noopener">Región de Murcia (BORM 27/07/2026)</a>, Navarra, Resolución 232/2026 (BON 28/05/2026), <a href="https://www.euskadi.eus/bopv2/datos/2026/07/2603215a.shtml" rel="noopener">País Vasco, Decreto 90/2026 (BOPV 16/07/2026)</a>, <a href="https://web.larioja.org/bor-portada/boranuncio?n=anu-577043" rel="noopener">La Rioja (BOR 08/05/2026)</a>, <a href="https://www.melilla.es/melillaportal/contenedor.jsp?seccion=s_fact_d4_v1.jsp&amp;contenido=46179&amp;nivel=1400&amp;tipo=2&amp;anuncio=1" rel="noopener">Melilla, calendario laboral 2027</a>; Estatuto de los Trabajadores, artículo 37.2; Real Decreto 2001/1983, artículos 45 a 47; Ley 39/2015, artículo 30; Resolución de 5 de noviembre de 2026, días inhábiles de la Administración General del Estado para 2027 (BOE 14/11/2026). Revisado en diciembre de 2026.</small></p>
 """},
 ]
