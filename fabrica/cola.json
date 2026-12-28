@@ -1,5 +1,5 @@
 {
- "actualizada": "2026-12-27",
+ "actualizada": "2026-12-28",
  "cola": [
   {
    "id": "iva-espana",
@@ -981,10 +981,11 @@
    "tema": "Actualizar una cantidad con el IPC del INE",
    "prioridad": 94,
    "motivo": "Keyword Planner ES: 12100/mes",
-   "estado": "pendiente",
-   "nota": "Necesita la serie del IPC del INE; cambia cada mes",
+   "estado": "hecha",
+   "nota": "Publicada: índices INE base 2025 (tabla 76125) de enero de 2002 a noviembre de 2026; añadir cada mes el índice definitivo (hacia el día 15).",
    "busqueda": "calculadora ipc",
-   "busquedas_mes": 12100
+   "busquedas_mes": 12100,
+   "fecha": "2026-12-28"
   },
   {
    "id": "iva-irpf-factura-espana",
@@ -1587,9 +1588,10 @@
    "tema": "Gastos de compraventa e ITP",
    "prioridad": 108,
    "motivo": "KP ES 26/12/2026: \"calculadora gastos compraventa vivienda\" 590/mes, \"calculadora itp\" 390; hipoteca/vivienda +10, España +15",
-   "estado": "pendiente",
-   "nota": "Necesita el tipo de ITP de vivienda usada de cada comunidad (leyes autonómicas y agencias tributarias); tanda dedicada",
-   "busquedas_mes": 980
+   "estado": "hecha",
+   "nota": "Publicada: ITP y AJD por comunidad (Hacienda, Tributación autonómica 2026; escalas en el BOE), aranceles RD 1426/1989 y 1427/1989. País Vasco, IGIC e IPSI con tipo manual (sin fuente oficial accesible).",
+   "busquedas_mes": 980,
+   "fecha": "2026-12-28"
   },
   {
    "id": "salario-diario-mexico",
@@ -1725,9 +1727,10 @@
    "tema": "Deducciones personales SAT (tope 5 UMA o 15 %)",
    "prioridad": 96,
    "motivo": "KP MX 27/12/2026: \"deducciones personales sat\" 2400/mes, \"tope deducciones personales 2026\" 170; impuestos +10; temporada de declaración anual (abril)",
-   "estado": "pendiente",
-   "nota": "Comprobar solape con impuesto-renta-anual-mexico: quizá mejor como guía o como mejora de esa calculadora",
-   "busquedas_mes": 2400
+   "estado": "hecha",
+   "nota": "Publicada: LISR arts. 151 y 185, decreto de colegiaturas (DOF 26/12/2013), UMA 2026 (INEGI), Anexo 8 RMF 2026.",
+   "busquedas_mes": 2400,
+   "fecha": "2026-12-28"
   },
   {
    "id": "simulador-inversion-mexico",
@@ -1738,6 +1741,82 @@
    "estado": "pendiente",
    "nota": "Comprobar que no duplica interes-compuesto ni fondo-indexado: diferenciar con retención de ISR del 0,68 % de 2027 e inflación",
    "busquedas_mes": 730
+  },
+  {
+   "id": "simulador-hipoteca-espana",
+   "pais": "es",
+   "tema": "Simulador de hipoteca",
+   "prioridad": 100,
+   "motivo": "KP ES 28/12/2026: \"simulador hipoteca\" 60.500/mes, \"calculadora hipoteca\" 49.500; hipoteca +10, España +15",
+   "estado": "hecha",
+   "fecha": "2026-12-28",
+   "nota": "Publicada: fija, variable y mixta con euríbor de noviembre de 2026 (3,314 %, Banco de España), Ley 5/2019 (BOE)",
+   "busquedas_mes": 60500
+  },
+  {
+   "id": "subrogacion-hipoteca-espana",
+   "pais": "es",
+   "tema": "Subrogación de hipoteca",
+   "prioridad": 100,
+   "motivo": "KP ES 28/12/2026: \"simulador subrogacion hipoteca\" 320/mes; hipoteca +10",
+   "estado": "hecha",
+   "fecha": "2026-12-28",
+   "nota": "Publicada: compensaciones de la Ley 5/2019 art. 23 (incl. 0,05 % de variable a fija), Ley 41/2007, Ley 2/1994 (BOE), Banco de España",
+   "busquedas_mes": 320
+  },
+  {
+   "id": "prestamo-coche-espana",
+   "pais": "es",
+   "tema": "Préstamo coche",
+   "prioridad": 100,
+   "motivo": "KP ES 28/12/2026: \"simulador prestamo coche\" 880/mes; préstamo +10",
+   "estado": "hecha",
+   "fecha": "2026-12-28",
+   "nota": "Publicada: contado, préstamo y cuota final (multiopción); RDL 44/2026 (BOE) y Banco de España. Pendiente: confirmar fecha de entrada en vigor del RDL 44/2026",
+   "busquedas_mes": 880
+  },
+  {
+   "id": "pension-viudez-imss-mexico",
+   "pais": "mx",
+   "tema": "Pensión de viudez IMSS",
+   "prioridad": 100,
+   "motivo": "KP MX 28/12/2026: \"pension por viudez imss\" 2.400/mes",
+   "estado": "hecha",
+   "fecha": "2026-12-28",
+   "nota": "Publicada: LSS 1973 y vigente (IMSS), decreto del 14.º transitorio, SCJN. Pensión mínima garantizada solo si el usuario la escribe (sin cifra oficial verificable)",
+   "busquedas_mes": 2400
+  },
+  {
+   "id": "isr-arrendamiento-mexico",
+   "pais": "mx",
+   "tema": "ISR por arrendamiento",
+   "prioridad": 100,
+   "motivo": "KP MX 28/12/2026: \"isr arrendamiento\" 90/mes; impuestos +10",
+   "estado": "hecha",
+   "fecha": "2026-12-28",
+   "nota": "Publicada: LISR arts. 113-E, 115 y 116, LIVA art. 20, Anexo 8 RMF 2026",
+   "busquedas_mes": 90
+  },
+  {
+   "id": "contador-de-dias",
+   "pais": "",
+   "tema": "Contador de días",
+   "prioridad": 100,
+   "motivo": "KP ES 28/12/2026: \"contador de dias\" 12.100/mes, \"calculadora fechas\" 4.400, \"calculadora dias entre fechas\" 2.900 (MX 390)",
+   "estado": "hecha",
+   "fecha": "2026-12-28",
+   "nota": "Calculadora general con días hábiles e interés por días",
+   "busquedas_mes": 12100
+  },
+  {
+   "id": "plazos-administrativos-espana",
+   "pais": "es",
+   "tema": "Plazos administrativos",
+   "prioridad": 92,
+   "motivo": "KP ES 28/12/2026: \"calculadora plazos administrativos\" 590/mes; Ley 39/2015 art. 30 (días hábiles sin sábados ni festivos); complementa contador-de-dias y la guía del calendario laboral 2027",
+   "estado": "pendiente",
+   "nota": "Requiere festivos nacionales y autonómicos de 2027 (BOE-A-2026-21254) en la calculadora",
+   "busquedas_mes": 590
   }
  ]
 }

@@ -401,6 +401,56 @@
     "ejemplo práctico ampliado y comprobado con run()"
    ],
    "posicion_partida": "simulador plazo fijo: posición media 86 (108 impresiones en 28 días)"
+  },
+  {
+   "id": "pension-jubilacion-espana",
+   "fecha": "2026-12-28",
+   "busqueda": "simulador jubilacion",
+   "competidores": [
+    "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/Pensiones/202045_2",
+    "https://www.bbva.es/particulares/ahorro-inversion/planificar-jubilacion/index.jsp",
+    "https://www.bancosantander.es/particulares/ahorro-inversion/planes-pensiones/simulador-jubilacion",
+    "https://institutosantalucia.es/calculadoras-jubilacion-seguros/simulacion-jubilacion/",
+    "https://myfinancetools.io/es/retirement-simulator-spain/"
+   ],
+   "nos_faltaba": [
+    "calcular desde el sueldo bruto anual",
+    "jubilación demorada (+4 % por año)",
+    "tabla completa de porcentaje por años cotizados",
+    "pregunta 'con 29 años cotizados'"
+   ],
+   "les_falta": [
+    "ninguno muestra la tabla de % por años ni la escala 2027 (37 años para el 100 %, máxima 3481 €)",
+    "los de bancos no calculan anticipada ni demorada",
+    "uno solo tiene cifras de 2026",
+    "el oficial exige identificarse y no explica el cálculo"
+   ],
+   "hecho": "Campo de sueldo bruto anual (tope base máxima 2026), campo de años de demora (+4 %/año, exceso sobre la máxima aparte, art. 210.2 LGSS), tabla de 15 a 37 años, 3 apartados y 3 preguntas nuevas con cifras de run()"
+  },
+  {
+   "id": "sueldo-neto-espana",
+   "fecha": "2026-12-28",
+   "busqueda": "calculadora sueldo neto",
+   "competidores": [
+    "https://www.caixabank.es/particular/nomina/calculadora-sueldo-neto.html",
+    "https://www.cuestioneslaborales.es/calculadora-sueldo-neto/",
+    "https://taxdown.es/herramientas/calculadora-sueldo-bruto-neto",
+    "https://www.bbva.es/personas/productos/cuentas/calculadora-sueldo-neto.html",
+    "https://www.bancosantander.es/particulares/cuentas-bancarias/calculadora-sueldo-neto"
+   ],
+   "nos_faltaba": [
+    "bruto mensual",
+    "neto a bruto",
+    "tipo de contrato (desempleo 1,60 % y retención mínima del 2 %)",
+    "desglose de la Seguridad Social",
+    "preguntas '¿cuánto es X brutos en neto?'"
+   ],
+   "les_falta": [
+    "ninguno tiene ya las cifras de 2027 ni compara 2026 y 2027",
+    "títulos y descripciones con 2025",
+    "dos no hacen neto a bruto"
+   ],
+   "hecho": "Campos 'qué has escrito' (bruto anual, bruto por nómina o neto con cálculo inverso) y contrato; desglose mensual de la Seguridad Social; 2 apartados y 5 preguntas con cifras de run(); arreglo de la rebaja de 2027 mostrada sin aplicarse"
   }
  ]
 }

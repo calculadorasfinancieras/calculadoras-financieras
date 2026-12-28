@@ -389,6 +389,31 @@ PAGES = {
    ("¿El salario por hora es bruto o neto?", "Esta calculadora da el bruto. Para el neto, calcula antes tu sueldo neto con la calculadora de tu país y escribe ese neto como sueldo."),
    ("¿Cómo paso un precio por hora a sueldo mensual?", "Multiplícalo por las horas semanales y por 52, y divide entre 12: 12 por hora con 40 horas son 2080 al mes de media."),
   ]},
+ "contador-de-dias": {
+  "busqueda": "contador de dias",
+  "title": "Contador de días entre fechas: naturales, hábiles e intereses",
+  "desc": "Contador de días gratis: cuántos días hay entre dos fechas, cuántos son hábiles de lunes a viernes, semanas, meses y el interés que generan esos días.",
+  "h1": "Contador de días entre dos fechas",
+  "intro": "Del 1 de enero al 30 de junio de 2027 hay 180 días, de los que 128 son de lunes a viernes. Con este contador de días escribe las dos fechas y verás los días naturales, los hábiles, los sábados y domingos, el plazo en semanas y en meses, el desglose mes a mes y, si pones un importe y un interés anual, cuánto interés generan esos días en base 365 y en base 360.",
+  "art": [
+   ("Contar el día inicial o no",
+    "Es la duda que más errores provoca. En un plazo se cuenta desde el día siguiente al de partida: si un préstamo empieza el 1 de junio y termina el 30, ha durado 29 días, que es lo que da la resta entre las dos fechas. Si lo que quieres saber es cuántos días ocupa algo con los dos extremos dentro (una estancia, unas vacaciones, un contrato del 1 al 30), son 30: pon un 1 en «Contar también el día inicial». La diferencia es siempre de un día, pero en una factura de intereses o en la fecha de un vencimiento ese día importa."),
+   ("Días hábiles y festivos",
+    "El contador separa los días de lunes a viernes de los sábados y domingos, recorriendo el calendario día a día. No descuenta festivos porque cada país, cada región y cada ciudad tiene los suyos y cambian cada año. Si tu plazo es en días hábiles, resta tú los festivos que caen en medio: en el ejemplo, el 1 de enero es viernes y está contado como hábil, así que en un país donde es fiesta habría 127. Ojo también con lo que cada norma llama hábil: en algunos plazos administrativos el sábado es inhábil y en otros no, y los plazos fijados en meses se cuentan de fecha a fecha, no sumando 30 días."),
+   ("Meses, semanas y años",
+    "Los meses no tienen todos la misma longitud, así que el contador los cuenta de fecha a fecha: del 15 de enero al 15 de abril son 3 meses exactos aunque solo haya 90 días, y del 31 de enero al 28 de febrero es 1 mes porque febrero no tiene día 31. Las semanas son el número de días entre 7, con los días que sobran, y los años, los días entre 365,25 para tener en cuenta los bisiestos. Con fechas que abarcan más de dos años, la tabla resume por años en lugar de por meses."),
+   ("Intereses por días: base 365 o 360",
+    "Los intereses de depósitos, préstamos, pagarés o recargos se calculan muchas veces por días con interés simple: capital × tasa anual × días ÷ base. Con base 365 (año natural) 10.000 al 5 % durante 180 días generan 246,58; con base 360 (año comercial, frecuente en préstamos y en algunos mercados) son 250,00, porque cada día pesa un poco más. Comprueba en el contrato qué base usa tu entidad: en un año completo la diferencia es de 1,4 % de los intereses."),
+   ("Ejemplo práctico",
+    "Del viernes 1 de enero al miércoles 30 de junio de 2027, sin contar el día inicial: 180 días naturales, 128 de lunes a viernes, 26 sábados y 26 domingos, 25 semanas y 5 días, 5 meses y 29 días. Por meses: enero 30 días (20 hábiles, porque el día 1 no se cuenta), febrero 28 (20), marzo 31 (23), abril 30 (22), mayo 31 (21) y junio 30 (22). Si cuentas también el 1 de enero salen 181 días, 129 hábiles y 6 meses justos. Con 10.000 al 5 % anual, esos 180 días dan 246,58 de interés en base 365 y 250,00 en base 360."),
+  ],
+  "faq": [
+   ("¿Cuántos días hay entre dos fechas?", "Resta la fecha inicial de la final: del 1 de enero al 30 de junio de 2027 son 180 días. Si cuentas los dos extremos, súmale uno (181)."),
+   ("¿Cuántos días hábiles hay en un mes?", "Entre 20 y 23 de lunes a viernes, según en qué día de la semana empiece y cuántos días tenga. Marzo de 2027 tiene 23; febrero de 2027, 20. Después resta los festivos de tu calendario."),
+   ("¿Cuántos días tiene un año?", "365, y 366 en los bisiestos (2028 es el próximo). Un año tiene 52 semanas y uno o dos días más."),
+   ("¿Cuántos días son 6 meses?", "Depende de los meses: del 1 de enero al 1 de julio de 2027 son 181 días; del 1 de julio al 1 de enero, 184. Por eso los plazos en meses se cuentan de fecha a fecha."),
+   ("¿Cómo calculo los intereses de unos días?", "Capital × tasa anual × días ÷ 365 (o ÷ 360 si el contrato usa año comercial). 5000 al 4 % durante 90 días son 49,32 en base 365."),
+  ]},
  "presupuesto-50-30-20": {
   "title": "Regla 50/30/20: calculadora para repartir tu sueldo",
   "desc": "Calculadora de la regla 50/30/20 gratis: cuánto destinar a necesidades, deseos y ahorro según tus ingresos netos, comparado con lo que gastas hoy.",
@@ -1106,7 +1131,9 @@ TOP = ["sueldo-neto-espana", "plazo-fijo-argentina", "interes-compuesto", "prest
        # "calculadora de sueldo neto" 3.600 al mes; ya salen en posiciones 4-12 y tenían pocos enlaces internos.
        "isr-mensual-mexico", "guias/tabla-isr-2026", "vacaciones-mexico", "sueldo-neto-mexico",
        # 20/12/2026, Keyword Planner España: "smi 2026" 60.500 al mes y "smi 2027" 3.600 antes de que entre en vigor.
-       "guias/smi-2027"]
+       "guias/smi-2027",
+       # 28/12/2026, Keyword Planner España: "calendario laboral 2027" 14.800 al mes, "festivos 2027" 6.600, "puentes 2027" 880.
+       "guias/calendario-laboral-2027"]
 
 
 # Calculadoras generales relacionadas para el bloque "Sigue calculando"
@@ -1142,6 +1169,7 @@ RELACIONADAS = {
     "roi": ["rentabilidad", "cagr", "van-tir", "margen-de-beneficio", "punto-de-equilibrio"],
     "valor-presente": ["interes-compuesto", "van-tir", "bonos-tir", "inflacion", "objetivo"],
     "salario-por-hora": ["horas-trabajadas", "calculadora-de-horas", "porcentajes", "presupuesto-50-30-20"],
+    "contador-de-dias": ["calculadora-de-horas", "horas-trabajadas", "interes-simple", "deposito"],
     "aportaciones-o-todo-de-golpe": ["fondo-indexado", "interes-compuesto", "comisiones", "rentabilidad", "regla-del-72"],
 }
 
