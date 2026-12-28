@@ -2,11 +2,11 @@
 {
  "pais": "es",
  "tema": "jubilacion-anticipada",
- "busqueda": "calculadora jubilacion anticipada",
- "title": "Calculadora jubilación anticipada {año}: coeficientes (España)",
- "desc": "Calcula gratis tu jubilación anticipada voluntaria o por despido: coeficiente reductor por mes, pensión que te queda y edad, con la ley de {año}.",
- "h1": "Calculadora de jubilación anticipada: coeficientes reductores",
- "intro": "Con esta calculadora de jubilación anticipada ves cuánto se recorta tu pensión por cada mes que te adelantas: en la voluntaria el recorte llega al 21 % con 24 meses de adelanto, y en la involuntaria (por despido) al 30 % con 48 meses, según los años que hayas cotizado. Escribe la pensión que te correspondería a la edad ordinaria y verás la pensión reducida, lo que pierdes al año, la edad a la que te jubilas y los años que tardaría la pensión completa en compensar lo cobrado antes.",
+ "busqueda": "simulador jubilacion anticipada",
+ "title": "Simulador jubilación anticipada {año}: cuánto pierdes (España)",
+ "desc": "Simulador de jubilación anticipada gratis: pensión que te queda, coeficiente reductor por mes de adelanto y edad, voluntaria o por despido, con la ley de {año}.",
+ "h1": "Simulador de jubilación anticipada: cuánto pierdes por cada mes",
+ "intro": "Si te jubilas 2 años antes de la edad ordinaria con 36 años cotizados, una pensión de 1800 € se queda en 1422 € al mes: un 21 % menos, 5292 € menos al año. Con este simulador de jubilación anticipada ves cuánto se recorta tu pensión por cada mes que te adelantas: en la voluntaria el recorte llega al 21 % con 24 meses de adelanto, y en la involuntaria (por despido) al 30 % con 48 meses, según los años que hayas cotizado. Escribe la pensión que te correspondería a la edad ordinaria y verás la pensión reducida, lo que pierdes al año, la edad a la que te jubilas y los años que tardaría la pensión completa en compensar lo cobrado antes.",
  "art": [
   [
    "¿Cómo funcionan los coeficientes reductores de la jubilación anticipada?",

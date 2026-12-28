@@ -44,7 +44,7 @@
   ],
   [
    "¿Cuál es la retención mínima en un contrato temporal?",
-   "El 2 % si dura menos de un año. Es un mínimo: si el cálculo da más, se aplica el resultado."
+   "El 2 % si dura menos de un año. Es un mínimo: si el cálculo da más, se aplica el resultado. Si tu sueldo no llega al límite por debajo del cual no se retiene (artículo 81 del Reglamento del IRPF), no te retienen nada, ni siquiera ese 2 %."
   ],
   [
    "¿Baja la retención por tener una discapacidad?",
@@ -81,7 +81,7 @@ PAGE*/
    const ss=(base*(t?.0655:.065)+sol)*12,rn=Math.max(0,b-ss),ga=Math.min(2000+[0,3500,7750][g],rn),red=rn<=14852?7302:rn<=17673.52?7302-1.75*(rn-14852):rn<=19747.5?2364.34-1.14*(rn-17673.52):0;
    const bas=Math.max(0,rn-ga-Math.max(0,red)-(H>2?600:0));let mf=5550+[0,3000,12000][g]+(ed>=65?1150:0)+(ed>=75?1400:0);for(let i=0;i<H;i++)mf+=([2400,2700,4000][i]??4500)*q;mf+=K*2800*q;
    let c=Math.max(0,esc(bas)-esc(mf));const s1=s===1&&H===0?3:s,lim=LIM[s1][Math.min(2,H)];if(b<=lim)c=0;else if(b<=35200)c=Math.min(c,.43*(b-lim));
-   let T=b>0?Math.floor(c/b*10000+1e-6)/100:0;if(t&&b>0)T=Math.max(2,T);return{T,I:Math.round(b*T)/100,ss,lim,mf}};
+   let T=b>0?Math.floor(c/b*10000+1e-6)/100:0;if(t&&b>lim)T=Math.max(2,T);return{T,I:Math.round(b*T)/100,ss,lim,mf}};
   const b=Math.max(0,v.b),o=calc(b,s,H,K,q,g),z=calc(b,3,0,0,1,0),N=x=>`${String(x).replace('.',',')} %`,L=[],A=[],B=[],rows=[];
   for(const x of [...new Set([17094,20000,25000,30000,35000,40000,50000,60000,b])].filter(x=>x>0).sort((a,c)=>a-c)){const w=calc(x,s,H,K,q,g),y=calc(x,3,0,0,1,0);L.push(fm(x));A.push(x-w.I);B.push(w.I);rows.push([fm(x),N(w.T),fm2(w.I),fm2(w.I/14),N(y.T)])}
   return{big:N(o.T),bigl:'Retención de IRPF que te corresponde en la nómina',

@@ -3,10 +3,10 @@
  "pais": "mx",
  "tema": "isr-anual",
  "busqueda": "declaracion anual isr",
- "title": "Calculadora de declaración anual ISR {año}: saldo a favor",
+ "title": "Declaración anual ISR {año}: cálculo anual y saldo a favor",
  "desc": "Calcula tu declaración anual de ISR como asalariado en México: tarifa del artículo 152, tope de deducciones personales y saldo a favor o a cargo. Gratis.",
  "h1": "Calculadora de la declaración anual de ISR (México)",
- "intro": "Si cobras sueldo, tu patrón ya te retuvo ISR durante el año, pero tus deducciones personales (consultas médicas, intereses del crédito hipotecario, seguros de gastos médicos, funerales) solo se aplican en la declaración anual. Escribe tus ingresos del ejercicio 2026, el ISR que te retuvieron y lo que gastaste en deducciones: verás el impuesto del año y si te sale saldo a favor o a cargo.",
+ "intro": "Con 300.000 pesos de sueldo gravado en 2026, 41.420 de ISR retenido y 25.000 de gastos médicos deducibles, la declaración anual de ISR da un saldo a favor de 5340,09 pesos. Si cobras sueldo, tu patrón ya te retuvo ISR durante el año, pero tus deducciones personales (consultas médicas, intereses del crédito hipotecario, seguros de gastos médicos, funerales) solo se aplican en la declaración anual. Escribe tus ingresos del ejercicio 2026, el ISR que te retuvieron y lo que gastaste en deducciones: verás el impuesto del año y si te sale saldo a favor o a cargo.",
  "art": [
   [
    "¿Cómo se calcula el ISR del año?",
@@ -45,6 +45,10 @@
   [
    "¿Qué ingresos van como exentos?",
    "La parte exenta del aguinaldo (hasta 30 UMA diarias), de la prima vacacional (hasta 15 UMA diarias) y de otras prestaciones. No pagan ISR, pero sí cuentan para el tope del 15 %."
+  ],
+  [
+   "¿Qué es el cálculo anual de sueldos y salarios que hace el patrón?",
+   "Es el ajuste del artículo 97 de la LISR: tu patrón suma lo que te pagó en el año, aplica la tarifa anual y te devuelve o descuenta la diferencia con lo retenido. No lo hace si entraste después del 1 de enero o saliste antes del 1 de diciembre, si ganaste más de 400.000 pesos o si le avisaste por escrito de que presentarías tu declaración. Ese cálculo no incluye deducciones personales: para aplicarlas presentas tú la declaración anual en abril."
   ]
  ],
  "fuentes": [
@@ -63,6 +67,10 @@
   [
    "Valor de la UMA 2026 (INEGI)",
    "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf"
+  ],
+  [
+   "Ley del Impuesto sobre la Renta, artículos 97, 151 y 152 (Cámara de Diputados)",
+   "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
   ]
  ],
  "vigente": "diciembre de 2026"
