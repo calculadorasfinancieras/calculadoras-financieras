@@ -683,7 +683,7 @@ GUIDES = [
 <tbody>
 <tr><td>0,5</td><td>300</td><td>3.600</td><td>4.200</td></tr><tr><td>1</td><td>600</td><td>7.200</td><td>8.400</td></tr><tr><td>1,5</td><td>900</td><td>10.800</td><td>12.600</td></tr><tr><td>2</td><td>1.200</td><td>14.400</td><td>16.800</td></tr><tr><td>2,5</td><td>1.500</td><td>18.000</td><td>21.000</td></tr><tr><td>3</td><td>1.800</td><td>21.600</td><td>25.200</td></tr><tr><td>4</td><td>2.400</td><td>28.800</td><td>33.600</td></tr><tr><td>5</td><td>3.000</td><td>36.000</td><td>42.000</td></tr>
 </tbody></table></div>
-<p>Antes de dar por hecho que cumples, mira en las bases de la ayuda si cuentan los ingresos de toda la unidad familiar o solo los tuyos, y si son brutos o netos: cada convocatoria lo define a su manera.</p>
+<p>Antes de dar por hecho que cumples, mira en las bases de la ayuda si cuentan los ingresos de toda la unidad familiar o solo los tuyos, y si son brutos o netos: cada convocatoria lo define a su manera. Para pasar tus ingresos a veces el IPREM y compararlos con los límites de la justicia gratuita y del bono social, usa la <a href="/iprem-espana/">calculadora IPREM</a>.</p>
 <h2>El IPREM y el paro: los topes de 2026</h2>
 <p>La prestación contributiva por desempleo tiene un mínimo y un máximo que salen del IPREM incrementado en una sexta parte (700 € al mes), según el artículo 270 de la Ley General de la Seguridad Social:</p>
 <div class="tblw"><table>
@@ -981,7 +981,7 @@ GUIDES = [
 <h2>¿Cómo se pagan las horas trabajadas en un festivo?</h2>
 <p>Según el artículo 37.2 del Estatuto de los Trabajadores, las fiestas laborales son retribuidas y no recuperables, con un máximo de 14 al año (dos de ellas locales): cobras el día aunque no trabajes y la empresa no puede pedirte que lo recuperes otro día. Si excepcionalmente tienes que trabajar un festivo, el artículo 47 del Real Decreto 2001/1983, que sigue en vigor, obliga a la empresa a darte un descanso compensatorio o, si no, a pagarte esas horas con un incremento del 75 % como mínimo, además del salario de la semana. Tu convenio colectivo puede mejorarlo, por ejemplo con un plus por festivo o con más días de descanso. Si trabajas siempre en festivos porque tu turno lo incluye (hostelería, sanidad, comercio), mira el convenio de tu sector: allí está la compensación concreta.</p>
 <h2>Cómo contar un plazo en días hábiles</h2>
-<p>En los trámites con la Administración, los plazos en días hábiles excluyen sábados, domingos y festivos (artículo 30.2 de la Ley 39/2015). Para la Administración General del Estado, los días inhábiles de 2027 están en la Resolución de 5 de noviembre de 2026 de la Secretaría de Estado de Función Pública, y cada comunidad y cada ayuntamiento añade los suyos.</p>
+<p>En los trámites con la Administración, los plazos en días hábiles excluyen sábados, domingos y festivos (artículo 30.2 de la Ley 39/2015). Para la Administración General del Estado, los días inhábiles de 2027 están en la Resolución de 5 de noviembre de 2026 de la Secretaría de Estado de Función Pública, y cada comunidad y cada ayuntamiento añade los suyos. Para saber qué día vence un plazo concreto, usa la <a href="/plazos-administrativos-espana/">calculadora de plazos administrativos</a>, que ya lleva los días inhábiles de 2027 de cada comunidad.</p>
 <p>Con el <a href="/contador-de-dias/">contador de días</a> se hace en dos pasos: escribe las dos fechas y mira los días de lunes a viernes; después resta los festivos de tu comunidad y de tu municipio que caen en medio, que tienes en la tabla de arriba. Ejemplo: te notifican una resolución el lunes 22 de marzo de 2027 en Madrid y tienes 10 días hábiles para recurrir. El plazo empieza a contar el día siguiente. Del 22 de marzo al miércoles 7 de abril el contador da 16 días naturales y 12 de lunes a viernes; menos el Jueves y el Viernes Santo (25 y 26 de marzo) quedan los 10 hábiles, así que el último día es el 7 de abril. En Navarra o el País Vasco, donde el Lunes de Pascua (29 de marzo) también es fiesta, el plazo acabaría un día después, el jueves 8, si no hay fiestas locales en medio.</p>
 <h2>Preguntas frecuentes</h2>
 <h3>¿Cuántos festivos hay en 2027?</h3>
@@ -996,5 +996,57 @@ GUIDES = [
 <p>Las fiestas nacionales y autonómicas ya están fijadas. Lo que cada año se publica más tarde son las fiestas locales de algunos municipios; si todavía no ves las tuyas, consulta el boletín de tu comunidad o provincia o pregunta en tu ayuntamiento.</p>
 <p>Si quieres repartir tus días libres entre los puentes, la <a href="/vacaciones-espana/">calculadora de vacaciones</a> te dice cuántos días te corresponden; si dejas el trabajo a mitad de año, los que te queden sin disfrutar van en el <a href="/finiquito-espana/">finiquito</a>, y lo que cobras cada mes lo ves en la <a href="/sueldo-neto-espana/">calculadora de sueldo neto</a>. Las cifras del salario mínimo de 2027 están en la guía del <a href="/guias/smi-2027/">SMI 2027</a>.</p>
 <p><small>Fuentes: <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254" rel="noopener">Resolución de 8 de octubre de 2026, de la Dirección General de Trabajo, relación de fiestas laborales para el año 2027 (BOE 13/10/2026)</a>; boletines de cada comunidad: <a href="https://www.juntadeandalucia.es/boja/2026/84/1" rel="noopener">Andalucía, Decreto 84/2026 (BOJA 05/05/2026)</a>, <a href="https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&amp;MLKOB=1466225130707" rel="noopener">Aragón, Decreto 163/2026 (BOA 16/09/2026)</a>, <a href="https://www.asturias.es/bopa/2026/02/26/2026-01506.pdf" rel="noopener">Asturias, Decreto 7/2026 (BOPA 26/02/2026)</a>, <a href="https://www.caib.es/sites/calendarilaboral/es/aao_2027/" rel="noopener">Illes Balears, calendario laboral 2027 (CAIB)</a>, <a href="https://www.gobiernodecanarias.org/boc/2026/133/2334.html" rel="noopener">Canarias, Decreto 115/2026 (BOC 03/07/2026)</a>, <a href="https://www.cantabria.es/web/comunicados/w/el-gobierno-de-cantabria-publica-el-calendario-de-fiestas-laborales-para-el-a%C3%B1o-2027" rel="noopener">Cantabria (BOC 15/07/2026)</a>, <a href="https://transparencia.castillalamancha.es/sites/default/files/2026-07/Publicacion%20en%20DOCM%20del%20Calendario%20Laboral%202027%20CLM.pdf" rel="noopener">Castilla-La Mancha, Decreto 34/2026 (DOCM 13/07/2026)</a>, <a href="https://bocyl.jcyl.es/boletin.do?fechaBoletin=30%2F03%2F2026" rel="noopener">Castilla y León, Decreto 7/2026 (BOCYL 30/03/2026)</a>, <a href="https://ajuntament.barcelona.cat/calendarifestius/ca/" rel="noopener">Cataluña, calendario de festivos 2027 (Ajuntament de Barcelona)</a>, <a href="https://www.alicante.es/es/node/50182" rel="noopener">Comunitat Valenciana, Decreto 42/2026 del Consell (Ayuntamiento de Alicante)</a>, <a href="https://doe.juntaex.es/otrosFormatos/html.php?xml=2026040142&amp;anio=2026&amp;doe=1080o" rel="noopener">Extremadura, Decreto 119/2026 (DOE 08/06/2026)</a>, <a href="https://www.xunta.gal/dog/Publicados/2026/20260702/AnuncioG0767-250626-0001_es.html" rel="noopener">Galicia, Decreto 68/2026 (DOG 02/07/2026)</a>, <a href="https://www.bocm.es/boletin/CM_Orden_BOCM/2026/10/01/BOCM-20261001-19.PDF" rel="noopener">Comunidad de Madrid, Decreto 82/2026 (BOCM 01/10/2026)</a>, <a href="https://www.borm.es/services/anuncio/ano/2026/numero/3718/pdf?id=844400" rel="noopener">Región de Murcia (BORM 27/07/2026)</a>, Navarra, Resolución 232/2026 (BON 28/05/2026), <a href="https://www.euskadi.eus/bopv2/datos/2026/07/2603215a.shtml" rel="noopener">País Vasco, Decreto 90/2026 (BOPV 16/07/2026)</a>, <a href="https://web.larioja.org/bor-portada/boranuncio?n=anu-577043" rel="noopener">La Rioja (BOR 08/05/2026)</a>, <a href="https://www.melilla.es/melillaportal/contenedor.jsp?seccion=s_fact_d4_v1.jsp&amp;contenido=46179&amp;nivel=1400&amp;tipo=2&amp;anuncio=1" rel="noopener">Melilla, calendario laboral 2027</a>; Estatuto de los Trabajadores, artículo 37.2; Real Decreto 2001/1983, artículos 45 a 47; Ley 39/2015, artículo 30; Resolución de 5 de noviembre de 2026, días inhábiles de la Administración General del Estado para 2027 (BOE 14/11/2026). Revisado en diciembre de 2026.</small></p>
+"""},
+{
+  "slug": "dias-festivos-2027-mexico",
+  "calc": "salario-diario-mexico",
+  "title": "Días festivos 2027 en México: descanso obligatorio y puentes",
+  "desc": "Los 8 días de descanso obligatorio de 2027 en México según la LFT, los 4 puentes, la jornada electoral del 6 de junio y cuánto te pagan si trabajas un festivo.",
+  "h1": "Días festivos 2027 en México: descansos obligatorios y puentes",
+  "intro": "En 2027 hay 8 días de descanso obligatorio en México según el artículo 74 de la Ley Federal del Trabajo, uno más que en 2026 porque el domingo 6 de junio hay elección federal, y 4 puentes oficiales: del 1 al 3 de enero, del 30 de enero al 1 de febrero, del 13 al 15 de marzo y del 13 al 15 de noviembre. Si trabajas uno de esos días te pagan el salario doble además del día, es decir, triple.",
+  "body": """
+<h2>Calendario de descanso obligatorio 2027</h2>
+<div class="tblw"><table>
+<thead><tr><th>Fecha</th><th>Día</th><th>Motivo (art. 74 LFT)</th><th>¿Puente?</th></tr></thead>
+<tbody>
+<tr><td>1 de enero</td><td>viernes</td><td>Año Nuevo</td><td>Sí, del viernes 1 al domingo 3</td></tr>
+<tr><td>1 de febrero</td><td>lunes</td><td>Aniversario de la Constitución (primer lunes de febrero)</td><td>Sí, del sábado 30 de enero al lunes 1</td></tr>
+<tr><td>15 de marzo</td><td>lunes</td><td>Natalicio de Benito Juárez (tercer lunes de marzo)</td><td>Sí, del sábado 13 al lunes 15</td></tr>
+<tr><td>1 de mayo</td><td>sábado</td><td>Día del Trabajo</td><td>No</td></tr>
+<tr><td>6 de junio</td><td>domingo</td><td>Jornada electoral federal</td><td>No</td></tr>
+<tr><td>16 de septiembre</td><td>jueves</td><td>Día de la Independencia</td><td>No (el viernes 17 se trabaja)</td></tr>
+<tr><td>15 de noviembre</td><td>lunes</td><td>Aniversario de la Revolución (tercer lunes de noviembre)</td><td>Sí, del sábado 13 al lunes 15</td></tr>
+<tr><td>25 de diciembre</td><td>sábado</td><td>Navidad</td><td>No</td></tr>
+</tbody></table></div>
+<p>El 1 de octubre solo es descanso obligatorio cada seis años, cuando cambia el titular del Poder Ejecutivo Federal: no toca en 2027. Los festivos que caen en sábado o domingo (1 de mayo, 6 de junio y 25 de diciembre) no se pasan a otro día: la ley no prevé moverlos.</p>
+<h2>La jornada electoral del 6 de junio de 2027</h2>
+<p>La fracción IX del artículo 74 hace descanso obligatorio el día que fijen las leyes electorales para la jornada electoral. El calendario del Proceso Electoral Federal 2026-2027 la pone el domingo 6 de junio de 2027, en la que se eligen las 500 diputaciones federales y coinciden elecciones locales. Como cae en domingo, para la mayoría no cambia nada; quien trabaja los domingos tiene ese día descanso obligatorio, y si lo trabaja cobra el pago triple más la prima dominical.</p>
+<h2>¿Cuánto me pagan si trabajo un día festivo?</h2>
+<p>El artículo 75 de la LFT dice que, si trabajas un día de descanso obligatorio, el patrón te paga un salario doble por el servicio, además del salario que ya te corresponde por ese día. En total cobras tres veces tu salario diario. Con el salario mínimo de 2027, 348,12 pesos diarios fuera de la frontera norte:</p>
+<div class="tblw"><table>
+<thead><tr><th>Salario diario</th><th>Salario del día (ya incluido en tu sueldo)</th><th>Pago doble adicional</th><th>Total por trabajar el festivo</th></tr></thead>
+<tbody>
+<tr><td>348,12 (mínimo general 2027)</td><td>348,12</td><td>696,24</td><td>1044,36</td></tr>
+<tr><td>462,91 (mínimo frontera norte 2027)</td><td>462,91</td><td>925,82</td><td>1388,73</td></tr>
+<tr><td>500,00</td><td>500,00</td><td>1000,00</td><td>1500,00</td></tr>
+<tr><td>800,00</td><td>800,00</td><td>1600,00</td><td>2400,00</td></tr>
+</tbody></table></div>
+<p>Si el festivo cae en domingo (como el 6 de junio) y lo trabajas, se suma la prima dominical de al menos el 25 % del salario diario (artículo 71): con el mínimo general, 87,03 pesos más. Calcula tu salario diario en la <a href="/salario-diario-mexico/">calculadora de salario diario</a> y la prima del domingo en la <a href="/prima-dominical-mexico/">calculadora de prima dominical</a>.</p>
+<h2>Días que no son descanso obligatorio</h2>
+<p>Jueves y Viernes Santo (25 y 26 de marzo de 2027), el 6 de enero, el 5 de mayo, el 10 de mayo, el 2 de noviembre y el 12 de diciembre no están en el artículo 74: se trabajan salvo que tu contrato, tu contrato colectivo o tu empresa digan otra cosa. Los días sin clases del calendario escolar de la SEP tampoco son festivos laborales. En el sector público federal los días inhábiles los fija cada dependencia.</p>
+<h2>Festivos y jornada de 46 horas</h2>
+<p>Desde el 1 de enero de 2027 la jornada máxima baja a 46 horas a la semana. Los días de descanso obligatorio no se descuentan del sueldo ni de esas horas: en una semana con festivo trabajas menos días y cobras lo mismo. Si te piden trabajar el festivo, esas horas no son horas extra: se pagan con el salario doble del artículo 75. Tienes el calendario de la reducción en la guía de la <a href="/guias/jornada-laboral-2027-mexico-46-horas/">jornada laboral 2027</a>.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuántos días festivos hay en 2027 en México?</h3>
+<p>Ocho días de descanso obligatorio: 1 de enero, 1 de febrero, 15 de marzo, 1 de mayo, 6 de junio, 16 de septiembre, 15 de noviembre y 25 de diciembre.</p>
+<h3>¿Cuántos puentes hay en 2027?</h3>
+<p>Cuatro fines de semana largos por festivo oficial: el de Año Nuevo (1 al 3 de enero), el de la Constitución (30 de enero al 1 de febrero), el de Benito Juárez (13 al 15 de marzo) y el de la Revolución (13 al 15 de noviembre).</p>
+<h3>¿El 16 de septiembre de 2027 hay puente?</h3>
+<p>No. Cae en jueves y el viernes 17 es un día laboral normal, salvo que tu empresa lo dé libre.</p>
+<h3>¿Si el festivo cae en mi día de descanso me pagan algo extra?</h3>
+<p>La ley no obliga a pagar nada adicional ni a dar otro día si el festivo coincide con tu día de descanso semanal. Solo hay pago doble adicional si trabajas el festivo.</p>
+<h3>¿Me pueden obligar a trabajar un día festivo?</h3>
+<p>Sí, si la empresa lo necesita: trabajadores y patrón acuerdan quiénes trabajan, y si no se ponen de acuerdo resuelve el Tribunal. Quien trabaja cobra el salario doble además del salario del día.</p>
+<p><small>Fuentes: <a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf" rel="noopener">Ley Federal del Trabajo, artículos 71, 73, 74 y 75 (Cámara de Diputados, última reforma DOF 14/05/2026)</a>; <a href="https://www.te.gob.mx/RepoJED/Calendarios/Calendario_Electoral_Federal.pdf" rel="noopener">Tribunal Electoral, calendario del Proceso Electoral Federal 2026-2027</a>; <a href="https://sidof.segob.gob.mx/notas/docFuente/5808309" rel="noopener">Salarios mínimos 2027, CONASAMI (DOF 21/12/2026)</a>. Revisado en diciembre de 2026.</small></p>
 """},
 ]
