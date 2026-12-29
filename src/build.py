@@ -636,7 +636,7 @@ PAGES = {
   ]},
  "comisiones": {
   "title": "Calculadora de comisiones de fondos: cuánto ahorras en 30 años",
-  "desc": "Calculadora de ahorro en comisiones: un 1,5 % anual se lleva el 28,5 % de tu fondo en 30 años. Compara fondos y planes de pensiones con y sin comisiones.",
+  "desc": "Calculadora de ahorro en comisiones: un 1,5 % anual se lleva el 28,5 % de tu fondo en 30 años. Compara dos fondos o planes y suma la custodia del bróker.",
   "h1": "Calculadora del coste de las comisiones",
   "intro": "Una comisión del 1,5 % anual se lleva el 28,5 % de lo que tendrías en 30 años: de 528.321 € a 377.831 € con 20.000 € iniciales y 300 € al mes al 7 %. Compara tu fondo o plan de pensiones con y sin comisiones para ver cuánto te cuestan a largo plazo.",
   "art": [
@@ -648,8 +648,13 @@ PAGES = {
     "Con 20.000 € iniciales, 300 € al mes y una rentabilidad bruta del 7 % durante 30 años, sin comisiones llegarías a unos 528.321 €. Con una comisión total del 1,5 % anual te quedarían 377.831 €: las comisiones se llevan unos 150.490 €, el 28,5 % del resultado."),
    ("Cuánto cuesta cada punto de comisión",
     "Con ese mismo ejemplo a 30 años, una comisión del 0,2 % cuesta 23.521 €; del 1 %, 106.515 €, y del 2 %, 189.289 €. El plazo también cuenta: con el 1,5 %, en 10 años pierdes 9.645 € (el 10,5 % del resultado), en 20 años 46.432 € (19,6 %) y en 30 años 150.490 € (28,5 %)."),
+   ("Comisiones pagadas y rentabilidad perdida",
+    "De esos 150.490 € de coste, solo 68.136 € son comisiones que el fondo te cobra directamente a lo largo de los 30 años. Los otros 82.354 € son la rentabilidad que ese dinero habría generado si se hubiera quedado invertido: es el interés compuesto trabajando en tu contra. Por eso una comisión que parece pequeña cada año acaba costando más del doble de lo que se paga."),
+   ("Comparar dos fondos y sumar la custodia",
+    "Escribe en «Comisión de otro fondo» la del producto alternativo y la calculadora te da los dos saldos y la diferencia. Con el mismo ejemplo, pasar de un fondo al 1,5 % a uno indexado al 0,2 % te deja 126.969 € más a 30 años: 504.800 € en lugar de 377.831 €. Si tu banco o bróker cobra una custodia fija, escríbela en dinero al año: se resta del saldo cada año y deja de dar rentabilidad, así que con importes pequeños pesa más de lo que parece. Las comisiones de suscripción y reembolso, que se pagan una sola vez, no se incluyen."),
   ],
   "faq": [
+   ("¿Cuánto ahorro pasando a un fondo indexado?", "Con 20.000 € iniciales, 300 € al mes y un 7 % bruto durante 30 años, cambiar una comisión del 1,5 % por una del 0,2 % supone 126.969 € más al final. Pon las dos comisiones en la calculadora para verlo con tus cifras."),
    ("¿Cómo se calculan las comisiones de un fondo?", "El fondo descuenta cada día una parte de la comisión anual de su valor liquidativo. No ves un cargo en tu cuenta: simplemente la rentabilidad que obtienes ya viene reducida. La calculadora resta la comisión total a la rentabilidad bruta de cada año."),
    ("¿Cuánto me cuesta una comisión del 1,5 % sobre 10.000 €?", "El primer año, unos 150 €. En 20 años, sin aportar más y con una rentabilidad bruta del 7 %, la diferencia es de 10.421 €: terminarías con 29.966 € en lugar de 40.387 €. Con una comisión del 0,2 % la diferencia sería de 1.575 €."),
    ("¿Qué comisiones tengo que sumar?", "Las que se cobran cada año: gestión, depósito y otros gastos, que vienen juntos en el dato de gastos corrientes (TER). Si tu banco o plataforma cobra además custodia, súmala. Las de suscripción y reembolso se pagan una sola vez y aquí no se incluyen."),
@@ -697,7 +702,7 @@ PAGES = {
   ]},
  "deposito": {
   "title": "Calcular intereses de un depósito: simulador con neto y TAE",
-  "desc": "Calcula los intereses de un depósito: 10.000 € al 2,5 % a 12 meses dan 250 € brutos y 202,50 € netos tras el 19 %. Simulador de depósitos con TIN, TAE y plazos.",
+  "desc": "Calcula los intereses de un depósito: 10.000 € al 2,5 % a 12 meses dan 250 € brutos y 202,50 € netos. Con plazo en días, tramos, TAE y lo que pagas en la renta.",
   "h1": "Calculadora de depósitos y TAE",
   "intro": "Para calcular los intereses de un depósito se multiplica el capital por el TIN y por la parte del año que dura: 10.000 € a 12 meses al 2,5 % generan 250 € brutos y 202,50 € netos tras la retención del 19 %. Escribe tu capital, el tipo, el plazo y cada cuánto te pagan los intereses para ver lo que cobras en bruto y en neto y la TAE del depósito, para compararlo con otros.",
   "art": [
@@ -711,6 +716,10 @@ PAGES = {
     "Un depósito de 10.000 € a 12 meses con un TIN del 2,5 % y pago anual de intereses genera 250 € brutos. Tras la retención del 19 % (47,50 €) cobrarías 202,50 € netos. La TAE coincide con el TIN porque los intereses se pagan una sola vez al año."),
    ("Intereses de 10.000 € según el plazo",
     "Con el mismo TIN del 2,5 % y la retención del 19 %, 10.000 € dan 62,50 € brutos (50,63 € netos) a 3 meses, 125 € (101,25 € netos) a 6 meses, 250 € (202,50 € netos) a 12 meses y 500 € (405 € netos) a 24 meses si los intereses no se reinvierten. A plazos cortos el tipo anual se reparte: un depósito a 3 meses al 2,5 % no paga un 2,5 %, sino la cuarta parte."),
+   ("Depósitos a días y depósitos por tramos",
+    "Muchos depósitos se contratan en días (90, 180 o 365) y los intereses se calculan con base 365: capital × TIN × días ÷ 365. 10.000 € al 2,5 % a 90 días generan 61,64 € brutos y 49,93 € netos. Escribe los días en «Plazo en días» y la calculadora usará esa cifra en lugar de los meses. Otros depósitos pagan un tipo distinto según el tramo (más alto los primeros meses y más bajo después): con 6 meses al 3 % y otros 6 al 2 %, 10.000 € generan 250 € brutos, un tipo medio del 2,5 %. Para compararlos con un depósito de tipo fijo, fíjate en ese tipo medio o en los intereses totales, no en el tipo más alto del anuncio."),
+   ("Lo que se paga de verdad en la renta",
+    "La retención del 19 % es un pago a cuenta. En la declaración, los intereses se suman a tus demás rentas del ahorro (dividendos, ganancias de fondos o acciones) y tributan por tramos: 19 % hasta 6.000 €, 21 % de 6.000 a 50.000 €, 23 % de 50.000 a 200.000 €, 27 % de 200.000 a 300.000 € y 30 % a partir de ahí. Si tus intereses pasan de 6.000 € en el año, pagarás algo más que lo retenido: 7.500 € de intereses suponen 1.455 € de impuesto, 30 € más que los 1.425 € retenidos. La calculadora te da esa cifra suponiendo que no tienes otras rentas del ahorro."),
    ("¿Depósito o cuenta remunerada?",
     "El depósito fija el tipo durante todo el plazo, pero el dinero queda inmovilizado o con penalización si lo sacas antes. La cuenta remunerada permite disponer del dinero cuando quieras, aunque suele tener un saldo máximo remunerado y el banco puede cambiar el tipo. Para comparar una con otro, calcula los intereses netos de los dos en el mismo plazo; para la cuenta, usa la calculadora de cuenta remunerada."),
   ],
@@ -721,6 +730,8 @@ PAGES = {
    ("¿Puedo sacar el dinero antes de que venza?", "Depende del contrato: muchos depósitos permiten cancelar con una penalización sobre los intereses y otros no permiten sacar el dinero hasta el vencimiento. Revisa la información precontractual antes de contratar."),
    ("¿Están garantizados los depósitos?", "En la Unión Europea el fondo de garantía de depósitos cubre hasta 100.000 € por titular y entidad."),
    ("¿Cómo se calcula la TAE de un depósito?", "TAE = (1 + TIN ÷ n)^n − 1, con n los pagos de intereses al año. Un 2,5 % de TIN con pago mensual es una TAE del 2,53 %; con un único pago al año, la TAE es igual al TIN. Pon 12 en «Pagos de intereses al año» para verlo."),
+   ("¿Cuánto dan 10.000 € a 90 días?", "Al 2,5 % TIN, 61,64 € brutos (10.000 × 0,025 × 90 ÷ 365) y 49,93 € netos tras la retención del 19 %. Al 3 %, 73,97 € brutos y 59,92 € netos."),
+   ("¿Cómo se calcula un depósito por tramos?", "Se calculan los intereses de cada tramo con su tipo y su duración y se suman. 10.000 € con 6 meses al 3 % y 6 meses al 2 % dan 150 + 100 = 250 € brutos, igual que un depósito a 12 meses al 2,5 %."),
    ("¿Cuántos intereses da un depósito de 50.000 €?", "Al 2,5 % durante 12 meses, 1250 € brutos y 1012,50 € netos tras la retención del 19 %. Al 3 %, 1500 € brutos y 1215 € netos."),
   ]},
  "cuenta-remunerada": {
