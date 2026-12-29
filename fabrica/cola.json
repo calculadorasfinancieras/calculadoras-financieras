@@ -1,5 +1,5 @@
 {
- "actualizada": "2026-12-28",
+ "actualizada": "2026-12-29",
  "cola": [
   {
    "id": "iva-espana",
@@ -1534,8 +1534,8 @@
    "tema": "ISR anual (declaración de sueldos)",
    "prioridad": 95,
    "motivo": "KP MX 25/12/2026: \"calculadora de isr anual\" 210/mes; comprobar solape con impuesto-renta-anual-mexico antes de hacerla",
-   "estado": "pendiente",
-   "nota": "",
+   "estado": "descartada",
+   "nota": "29/12/2026: descartada por duplicar impuesto-renta-anual-mexico, que desde el 28/12/2026 ya hace el cálculo anual del art. 97 LISR",
    "busquedas_mes": 210
   },
   {
@@ -1814,9 +1814,67 @@
    "tema": "Plazos administrativos",
    "prioridad": 92,
    "motivo": "KP ES 28/12/2026: \"calculadora plazos administrativos\" 590/mes; Ley 39/2015 art. 30 (días hábiles sin sábados ni festivos); complementa contador-de-dias y la guía del calendario laboral 2027",
+   "estado": "hecha",
+   "nota": "Publicada 29/12/2026 con los días inhábiles de 2027 (BOE-A-2026-23826). Búsqueda: \"calculadora plazos administrativos\" 590/mes, \"calculadora plazos\" 720, \"calculadora dias habiles\" 1600 (KP ES 29/12/2026)",
+   "busquedas_mes": 590,
+   "fecha": "2026-12-29"
+  },
+  {
+   "id": "usufructo-espana",
+   "pais": "es",
+   "tema": "Usufructo y nuda propiedad",
+   "prioridad": 100,
+   "motivo": "KP ES 29/12/2026: \"calculadora usufructo\" 720/mes, \"calculo usufructo\" 720, \"valor usufructo vitalicio\" 390, \"calculadora nuda propiedad\" 210",
+   "estado": "hecha",
+   "fecha": "2026-12-29",
+   "nota": "Publicada 29/12/2026 (Ley 29/1987 art. 26, AEAT)"
+  },
+  {
+   "id": "herencia-espana",
+   "pais": "es",
+   "tema": "Reparto de herencia",
+   "prioridad": 95,
+   "motivo": "KP ES 29/12/2026: \"como se reparte una herencia\" 390/mes, \"calculadora herencia\" 170",
+   "estado": "hecha",
+   "fecha": "2026-12-29",
+   "nota": "Publicada 29/12/2026 (Código Civil arts. 806-839 y 930-946)"
+  },
+  {
+   "id": "iprem-espana",
+   "pais": "es",
+   "tema": "IPREM",
+   "prioridad": 95,
+   "motivo": "KP ES 29/12/2026: \"calculadora iprem\" 720/mes, \"calcular iprem\" 720, \"iprem 2026\" 22.200, \"que es el iprem\" 4400",
+   "estado": "hecha",
+   "fecha": "2026-12-29",
+   "nota": "Publicada 29/12/2026 (Ley 31/2022, Ministerio de Justicia, MITECO)"
+  },
+  {
+   "id": "prestamo-personal-mexico",
+   "pais": "mx",
+   "tema": "Crédito personal",
+   "prioridad": 101,
+   "motivo": "KP MX 29/12/2026: \"simulador de prestamos\" 880/mes, \"simulador de credito personal\" 720, \"simulador prestamo personal\" 260; crédito +10, México +5",
    "estado": "pendiente",
-   "nota": "Requiere festivos nacionales y autonómicos de 2027 (BOE-A-2026-21254) en la calculadora",
-   "busquedas_mes": 590
+   "nota": "Antes de hacerla: comprobar el IVA de los intereses (LIVA art. 18-A, interés real) y diferenciarla de credito-automotriz-mexico y cat-mexico"
+  },
+  {
+   "id": "sueldo-funcionario-espana",
+   "pais": "es",
+   "tema": "Sueldo de funcionario",
+   "prioridad": 96,
+   "motivo": "KP ES 29/12/2026: \"calculadora sueldo funcionario\" 390/mes, \"subida salario funcionarios 2027\" 320, \"retribuciones funcionarios 2027\" 140",
+   "estado": "pendiente",
+   "nota": "Necesita las retribuciones básicas por grupo de 2026 y la subida de 2027 publicadas en el BOE (Ley de Presupuestos o real decreto-ley)"
+  },
+  {
+   "id": "impuesto-cuenta-propia-estados-unidos",
+   "pais": "us",
+   "tema": "Impuesto de trabajo por cuenta propia (1099)",
+   "prioridad": 78,
+   "motivo": "KP US español 29/12/2026: \"calculadora de taxes 1099\" 50/mes, \"calculadora de impuestos 1099\" 20; temporada de impuestos enero-abril",
+   "estado": "pendiente",
+   "nota": "Fuentes solo IRS y SSA (tope salarial 2026 y 2027)"
   }
  ]
 }
