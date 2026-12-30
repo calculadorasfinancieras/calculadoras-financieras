@@ -39,6 +39,10 @@
    "Con un TIN del 6,5 % y un 1 % de comisión de apertura, 336,20 euros al mes durante 72 meses: 4206,30 euros de intereses, 200 de comisión y una TAE del 7,08 %."
   ],
   [
+   "¿Cuánto me prestan para un préstamo personal según mi sueldo?",
+   "Depende de tu solvencia, pero según el Banco de España las entidades estiman que el endeudamiento no debe pasar del 30-35 % de los ingresos. Con 1800 euros netos y sin otras deudas, el 35 % son 630 euros de cuota: a 5 años y con un TIN del 7,5 %, unos 31.440,34 euros. Escribe tus ingresos y otras cuotas en la calculadora para verlo con tus datos."
+  ],
+  [
    "¿Qué TAE es normal en un préstamo personal?",
    "Depende de la entidad, del importe, del plazo y de tu perfil, y cambia con los tipos del mercado. Mira la TAE y el coste total de cada oferta al mismo plazo y compáralas aquí. El Real Decreto-ley 44/2026 fija además, mientras no haya desarrollo reglamentario, un máximo transitorio de 22 puntos de TAE para cuando se aplique su límite de costes (disposición transitoria tercera); el simulador te avisa si tu oferta pasa de esa cifra."
   ],
@@ -56,6 +60,10 @@
   ]
  ],
  "fuentes": [
+  [
+   "Consejos para firmar tu primera hipoteca: endeudamiento del 30-35 % de los ingresos (Banco de España, Portal del Cliente Bancario)",
+   "https://clientebancario.bde.es/pcb/es/blog/consejos-para-firmar-tu-primera-hipoteca.html"
+  ],
   [
    "Real Decreto-ley 44/2026, de 24 de noviembre, de contratos de créditos al consumo: artículos 34 (TAE), 44 (desistimiento) y 46 (reembolso anticipado) y disposición transitoria tercera (BOE)",
    "https://www.boe.es/boe/dias/2026/11/25/pdfs/BOE-A-2026-24702.pdf"
@@ -77,7 +85,7 @@
 }
 PAGE*/
 {id:'prestamo-personal-espana',name:'Préstamo personal (España)',desc:'Simula tu préstamo personal: cuota mensual, TAE con comisión de apertura y seguro, coste total y cuánto ahorras si lo cancelas antes.',
- f:[['c','Importe que pides',12000,'$','Lo que quieres recibir, en euros, sin contar la comisión.'],['n','Plazo',60,'meses','Número de cuotas mensuales: 60 meses son 5 años.'],['t','TIN (tipo de interés nominal)',7.5,'%','El tipo anual de la oferta, no la TAE. Viene en la ficha de información normalizada europea.'],['a','Comisión de apertura',1.5,'%','Porcentaje sobre el importe que se cobra al firmar. 0 si no tiene.'],['s','Seguro u otro gasto obligatorio al mes',0,'$','Solo si la entidad lo exige para darte el préstamo. 0 si no hay.'],['x','Cancelar todo en el mes',0,'meses','Opcional: mes en que devolverías lo pendiente de golpe. 0 si pagas hasta el final.']],
+ f:[['c','Importe que pides',12000,'$','Lo que quieres recibir, en euros, sin contar la comisión.'],['n','Plazo',60,'meses','Número de cuotas mensuales: 60 meses son 5 años.'],['t','TIN (tipo de interés nominal)',7.5,'%','El tipo anual de la oferta, no la TAE. Viene en la ficha de información normalizada europea.'],['a','Comisión de apertura',1.5,'%','Porcentaje sobre el importe que se cobra al firmar. 0 si no tiene.'],['s','Seguro u otro gasto obligatorio al mes',0,'$','Solo si la entidad lo exige para darte el préstamo. 0 si no hay.'],['x','Cancelar todo en el mes',0,'meses','Opcional: mes en que devolverías lo pendiente de golpe. 0 si pagas hasta el final.'],['g','Ingresos netos al mes (opcional)',0,'$','Para ver qué parte de tu sueldo se va en deudas y cuánto podrías pedir. 0 si no te interesa.'],['o','Otras cuotas de deudas al mes',0,'$','Hipoteca, otros préstamos o tarjetas que ya pagas cada mes.']],
  run(v){const C=Math.max(0,v.c),N=Math.max(1,Math.round(v.n||1)),tin=Math.max(0,v.t),ap=Math.max(0,v.a)/100,seg=Math.max(0,v.s),X=Math.max(0,Math.round(v.x||0));
   const cuo=(c,n,t)=>{const i=t/1200;return n<1?0:i>0?c*i/(1-Math.pow(1+i,-n)):c/n};
   const tae=(c,n,t)=>{const q=cuo(c,n,t)+seg,net=c*(1-ap);if(c<=0||net<=0)return 0;const pv=r=>{let s=0;for(let k=1;k<=n;k++)s+=q/Math.pow(1+r,k);return s};let lo=0,hi=1;if(pv(0)<=net)return 0;for(let j=0;j<200;j++){const m=(lo+hi)/2;if(pv(m)>net)lo=m;else hi=m}return Math.pow(1+lo,12)-1};
@@ -95,6 +103,9 @@ PAGE*/
   if(T>0.22)nota+=' Ojo: esta TAE pasa de 22 puntos, el máximo transitorio que fija el Real Decreto-ley 44/2026 para los créditos al consumo en cuanto se aplique su límite de costes.';
   const pl=[12,24,36,48,60,72,84,96].filter(m=>m!==N);pl.push(N);pl.sort((a,b)=>a-b);
   const L=[],A=[],B=[];for(const m of pl){const q=cuo(C,m,tin);L.push(m===N?`${m} meses (tu plazo)`:`${m} meses`);A.push(C);B.push(q*m-C+com+seg*m)}
+  const G=Math.max(0,v.g||0),OD=Math.max(0,v.o||0);
+  if(G>0){const ratio=(cu+seg+OD)/G,lib=Math.max(0,0.35*G-OD-seg),ii=tin/1200,maxC=lib>0?(ii>0?lib*(1-Math.pow(1+ii,-N))/ii:lib*N):0;
+   st.push(['Parte de tus ingresos que se va en deudas',pc(ratio)+(ratio>0.35?' (más del 30-35 % que suelen aceptar las entidades)':' (dentro del 30-35 % orientativo)')],[`Importe máximo con el 35 % de tus ingresos a ${N} meses`,fm2(maxC)])}
   st.push(['Cuota a 36 / 60 / 84 meses',`${fm2(cuo(C,36,tin))} / ${fm2(cuo(C,60,tin))} / ${fm2(cuo(C,84,tin))}`]);
   return{big:fm2(cu+seg),bigl:seg>0?'Cuota mensual con el seguro':'Cuota mensual',stats:st,
    chart:{L,A,B,an:'Importe prestado',bn:'Coste total (intereses, comisión y seguro)'},
