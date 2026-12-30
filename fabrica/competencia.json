@@ -492,6 +492,47 @@
     "ninguno explica en la página cuánto cuesta cada punto de comisión según el plazo"
    ],
    "hecho": "Campos comisión de otro fondo y custodia anual; resultados con comisiones pagadas, rentabilidad que dejan de generar y diferencia entre fondos; ayudas en todos los campos; 2 apartados y 1 pregunta frecuente nuevos; ejemplo sin cambios (528.321 / 377.831 / 150.490)"
+  },
+  {
+   "id": "deposito-plazo-chile",
+   "fecha": "2026-12-30",
+   "busqueda": "simulador deposito a plazo",
+   "competidores": [
+    "https://www.24horas.cl/te-sirve/deposito-a-plazo-asi-puedes-simular-los-intereses-a-ganar",
+    "https://chocale.cl/2025/04/tasas-dap-depositos-a-plazo-22-de-abril/",
+    "https://sitiospublicos.bancochile.cl/personas/deposito-a-plazo"
+   ],
+   "nos_faltaba": [
+    "ganancia del mismo monto a varios plazos (7 a 365 días) de un vistazo",
+    "cuánto depositar para ganar una cantidad al mes"
+   ],
+   "les_falta": [
+    "ninguno calcula el interés real que tributa ni la garantía estatal",
+    "no comparan con un depósito en UF ni con la inflación",
+    "una de las notas es de 2023 y otra de 2025"
+   ],
+   "hecho": "Campo opcional de ganancia deseada cada 30 días (monto necesario), resultado con la ganancia a 7, 30, 60, 90, 180 y 365 días y pregunta frecuente '¿Cuánto tengo que depositar para ganar 100.000 pesos al mes?' Posición de partida: 'deposito a plazo chile' 13, 'depósito en uf' 24 (28 días)."
+  },
+  {
+   "id": "prestamo-personal-espana",
+   "fecha": "2026-12-30",
+   "busqueda": "simulador prestamo personal",
+   "competidores": [
+    "https://www.kelisto.es/prestamos/guias/simulador-prestamos-4244",
+    "https://www.helpmycash.com/creditos/simulador-prestamos-personales",
+    "https://www.billin.net/calculadoras/simulador-prestamos/",
+    "https://www.omnicalculator.com/es/finanzas/calculadora-de-prestamo-personal"
+   ],
+   "nos_faltaba": [
+    "cuánto me prestan según el sueldo",
+    "qué parte de los ingresos se va en deudas"
+   ],
+   "les_falta": [
+    "compensación por cancelar con el RDL 44/2026",
+    "TAE con seguro obligatorio",
+    "tope transitorio de costes"
+   ],
+   "hecho": "Campos opcionales de ingresos netos y otras cuotas; resultados con el porcentaje de endeudamiento frente al 30-35 % que cita el Banco de España y el importe máximo con el 35 % de los ingresos; nueva pregunta frecuente '¿Cuánto me prestan para un préstamo personal según mi sueldo?'. Posición de partida: 'calculadora prestamo personal' 82, 'simulacion de prestamos personales' 79 (28 días)."
   }
  ]
 }

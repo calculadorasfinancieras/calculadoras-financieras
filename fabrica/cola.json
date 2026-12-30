@@ -1,5 +1,5 @@
 {
- "actualizada": "2026-12-29",
+ "actualizada": "2026-12-30",
  "cola": [
   {
    "id": "iva-espana",
@@ -1502,8 +1502,8 @@
    "tema": "Gastos de hipoteca",
    "prioridad": 105,
    "motivo": "KP ES 25/12/2026: \"calculadora gastos hipoteca\" 260/mes (tasación, quién paga qué tras la Ley 5/2019)",
-   "estado": "pendiente",
-   "nota": "26/12/2026: publicada la guía /guias/gastos-hipoteca-quien-paga/ (Ley 5/2019 y Banco de España); la calculadora de gastos de compraventa con ITP por comunidad sigue pendiente",
+   "estado": "descartada",
+   "nota": "30/12/2026: descartada; tras la Ley 5/2019 al prestatario solo le quedan tasación y copias, ya explicado en la guía gastos-hipoteca-quien-paga y en gastos-compraventa-itp-espana. Se cubre la demanda del vendedor con gastos-venta-vivienda-espana",
    "busquedas_mes": 260
   },
   {
@@ -1855,8 +1855,10 @@
    "tema": "Crédito personal",
    "prioridad": 101,
    "motivo": "KP MX 29/12/2026: \"simulador de prestamos\" 880/mes, \"simulador de credito personal\" 720, \"simulador prestamo personal\" 260; crédito +10, México +5",
-   "estado": "pendiente",
-   "nota": "Antes de hacerla: comprobar el IVA de los intereses (LIVA art. 18-A, interés real) y diferenciarla de credito-automotriz-mexico y cat-mexico"
+   "estado": "hecha",
+   "nota": "Publicada 30/12/2026 (búsqueda \"simulador de credito personal\" 720, \"simulador de crédito\" 2900). IVA de los intereses al 16 % como máximo y aviso del interés real del art. 18-A LIVA; tasa media de Banxico (40,5 %)",
+   "fecha": "2026-12-30",
+   "busquedas_mes": 880
   },
   {
    "id": "sueldo-funcionario-espana",
@@ -1873,8 +1875,80 @@
    "tema": "Impuesto de trabajo por cuenta propia (1099)",
    "prioridad": 78,
    "motivo": "KP US español 29/12/2026: \"calculadora de taxes 1099\" 50/mes, \"calculadora de impuestos 1099\" 20; temporada de impuestos enero-abril",
+   "estado": "descartada",
+   "nota": "30/12/2026: descartada; impuestos-federales-estados-unidos ya calcula el impuesto de trabajo por cuenta propia con 1099 (15,3 %, mitad deducible, QBI y pagos 1040-ES). Volumen medido muy bajo (50/mes)"
+  },
+  {
+   "id": "incapacidad-maternidad-mexico",
+   "pais": "mx",
+   "tema": "Incapacidad por maternidad IMSS",
+   "prioridad": 110,
+   "motivo": "KP MX 30/12/2026: \"incapacidad por maternidad\" 8100/mes, \"incapacidad por maternidad imss\" 2900, \"dias de incapacidad por maternidad\" 1900",
+   "estado": "hecha",
+   "fecha": "2026-12-30",
+   "nota": "Publicada 30/12/2026 (LSS arts. 94 y 101-103, LFT art. 170, IMSS)",
+   "busquedas_mes": 8100
+  },
+  {
+   "id": "ibi-espana",
+   "pais": "es",
+   "tema": "IBI",
+   "prioridad": 100,
+   "motivo": "KP ES 30/12/2026: \"calcular ibi\" 480/mes, \"calculadora ibi\" 480, \"cuanto se paga de ibi\" 320",
+   "estado": "hecha",
+   "fecha": "2026-12-30",
+   "nota": "Publicada 30/12/2026 (TRLRHL arts. 66-75)",
+   "busquedas_mes": 480
+  },
+  {
+   "id": "gastos-venta-vivienda-espana",
+   "pais": "es",
+   "tema": "Gastos de venta de vivienda (vendedor)",
+   "prioridad": 100,
+   "motivo": "KP ES 30/12/2026: \"simulador gastos venta vivienda vendedor\" 260/mes; ningún simulador nuestro sumaba plusvalía, IRPF e inmobiliaria del vendedor",
+   "estado": "hecha",
+   "fecha": "2026-12-30",
+   "nota": "Publicada 30/12/2026 (AEAT, RDL 29/2026, RD 1426/1989, Código Civil art. 1455)",
+   "busquedas_mes": 260
+  },
+  {
+   "id": "guia-mei-cotizacion-2027",
+   "pais": "es",
+   "tema": "Guía: MEI y cotización de solidaridad 2027",
+   "prioridad": 98,
+   "motivo": "KP ES 30/12/2026: \"mei 2027\" 320/mes, \"base maxima cotizacion 2027\" 90",
    "estado": "pendiente",
-   "nota": "Fuentes solo IRS y SSA (tope salarial 2026 y 2027)"
+   "nota": "Esperar a la orden de cotización de 2027 en el BOE (30/12/2026 solo hay el proyecto en participacion.inclusion.gob.es)",
+   "busquedas_mes": 320
+  },
+  {
+   "id": "guia-tabla-isr-2027",
+   "pais": "mx",
+   "tema": "Guía: tabla ISR 2027",
+   "prioridad": 96,
+   "motivo": "Cambio de año: la RMF 2027 y su Anexo 8 salieron en el DOF del 29/12/2026 según la prensa; \"tabla isr 2027\" 30/mes y la guía de 2026 tiene impresiones en posición 6-8",
+   "estado": "pendiente",
+   "nota": "30/12/2026: no se pudo abrir el Anexo 8 de 2027 en dof.gob.mx ni sat.gob.mx; en cuanto se abra, guía 2027 y revisar isr-mensual-mexico",
+   "busquedas_mes": 30
+  },
+  {
+   "id": "revisar-iva-intereses-mexico",
+   "pais": "mx",
+   "tema": "Mantenimiento: base del IVA de los intereses",
+   "prioridad": 95,
+   "motivo": "El art. 18-A LIVA usa el interés real para créditos de entidades financieras; tarjeta-credito-mexico y credito-automotriz-mexico aplican el 16 % sobre todos los intereses",
+   "estado": "pendiente",
+   "nota": "Buscar fuente oficial (SAT, CONDUSEF o Banxico) sobre cómo se cobra en la práctica y ajustar textos o añadir la opción de interés real"
+  },
+  {
+   "id": "tin-desde-cuota",
+   "pais": "",
+   "tema": "Calcular TIN desde la cuota (general)",
+   "prioridad": 70,
+   "motivo": "KP 30/12/2026: ES \"calcular tin\" 170, \"calculadora tin\" 170; MX \"calcular tasa de interes\" 210",
+   "estado": "pendiente",
+   "nota": "Calculadora inversa: capital, cuota y plazo → TIN y TAE. Comprobar solape con tae-espana",
+   "busquedas_mes": 210
   }
  ]
 }
