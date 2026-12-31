@@ -287,10 +287,10 @@
    "id": "irpf-renta-espana",
    "pais": "es",
    "tema": "Cuota del IRPF en la declaración de la renta",
-   "prioridad": 120,
+   "prioridad": 95,
    "motivo": "Keyword Planner ES: \"calcular irpf\" 40500/mes, \"simulador renta\" 8100; requiere escalas autonómicas de las 15 CCAA de régimen común (fuente AEAT)",
    "estado": "pendiente",
-   "nota": "15/12/2026: aplazada a una tanda dedicada: necesita las escalas autonómicas de las 15 CCAA de régimen común, cada una con su fuente oficial",
+   "nota": "15/12/2026: aplazada a una tanda dedicada: necesita las escalas autonómicas de las 15 CCAA de régimen común, cada una con su fuente oficial | 31/12/2026: prioridad 95 (aplazada a tanda dedicada; temporada de la Renta, preparar en febrero-marzo)",
    "busquedas_mes": 40500
   },
   {
@@ -1925,10 +1925,10 @@
    "id": "guia-tabla-isr-2027",
    "pais": "mx",
    "tema": "Guía: tabla ISR 2027",
-   "prioridad": 96,
+   "prioridad": 128,
    "motivo": "Cambio de año: la RMF 2027 y su Anexo 8 salieron en el DOF del 29/12/2026 según la prensa; \"tabla isr 2027\" 30/mes y la guía de 2026 tiene impresiones en posición 6-8",
    "estado": "pendiente",
-   "nota": "30/12/2026: no se pudo abrir el Anexo 8 de 2027 en dof.gob.mx ni sat.gob.mx; en cuanto se abra, guía 2027 y revisar isr-mensual-mexico",
+   "nota": "30/12/2026: no se pudo abrir el Anexo 8 de 2027 en dof.gob.mx ni sat.gob.mx; en cuanto se abra, guía 2027 y revisar isr-mensual-mexico | 31/12/2026: prioridad 128 (enero: primeras nóminas con la tabla ISR 2027)",
    "busquedas_mes": 30
   },
   {
@@ -1989,19 +1989,99 @@
    "id": "pension-neta-irpf-espana",
    "pais": "es",
    "tema": "Pensión neta tras la retención de IRPF",
-   "prioridad": 90,
+   "prioridad": 115,
    "motivo": "KP ES 31/12/2026: \"calculadora irpf pension jubilacion\" 260/mes y \"retencion irpf pension\" 260",
    "estado": "pendiente",
-   "nota": "Esperar al algoritmo de retenciones 2027 de la AEAT; diferenciar de retencion-irpf-espana (pensionistas, pagas, mínimos)"
+   "nota": "Esperar al algoritmo de retenciones 2027 de la AEAT; diferenciar de retencion-irpf-espana (pensionistas, pagas, mínimos) | 31/12/2026: prioridad 115 (enero: primeras pensiones con la subida y la nueva retención)"
   },
   {
    "id": "cuanto-sube-mi-pension-espana",
    "pais": "es",
    "tema": "Subida de la pensión 2027 (calculadora)",
-   "prioridad": 85,
+   "prioridad": 135,
    "motivo": "KP ES 31/12/2026: \"subida pensiones 2027\" 27100/mes, \"cuanto suben las pensiones en 2027\" 4400",
    "estado": "pendiente",
-   "nota": "La guía /guias/pensiones-2027/ ya apunta a esa búsqueda: medir su posición en Search Console antes de hacer una calculadora aparte (riesgo de canibalizar)"
+   "nota": "La guía /guias/pensiones-2027/ ya apunta a esa búsqueda: medir su posición en Search Console antes de hacer una calculadora aparte (riesgo de canibalizar) | 31/12/2026: prioridad 135 (enero: pico de \"subida pensiones 2027\", 27.100/mes, la más buscada de la cola)"
+  },
+  {
+   "id": "finiquito-baja-voluntaria-espana",
+   "pais": "es",
+   "tema": "Finiquito por baja voluntaria (preaviso, vacaciones no disfrutadas y pagas extra prorrateadas)",
+   "prioridad": 118,
+   "motivo": "GSC 28d (ES): ~45 impresiones en 6 variantes de \"calcular finiquito baja voluntaria\" (online, UGT, 2022…) en posición 85-100 con /finiquito-espana: la página no responde bien a la búsqueda concreta (FABRICA 3b punto 3). Temporada: finiquitos de enero.",
+   "estado": "pendiente",
+   "nota": "Añadida 31/12/2026 (relleno de la cola por petición del dueño).",
+   "fecha": null
+  },
+  {
+   "id": "finiquito-incapacidad-permanente-espana",
+   "pais": "es",
+   "tema": "Finiquito y extinción del contrato por incapacidad permanente total o absoluta",
+   "prioridad": 88,
+   "motivo": "GSC 28d (ES): \"calcular finiquito por incapacidad permanente total\" 7 impresiones en posición 97 con /incapacidad-permanente-espana; puede ir como apartado o guía si no da para calculadora.",
+   "estado": "pendiente",
+   "nota": "Añadida 31/12/2026 (relleno de la cola por petición del dueño).",
+   "fecha": null
+  },
+  {
+   "id": "plazo-fijo-dolares-argentina",
+   "pais": "ar",
+   "tema": "Plazo fijo en dólares",
+   "prioridad": 78,
+   "motivo": "GSC 28d (AR): \"simulador plazo fijo en dolares\" 6 impresiones en posición 88 con /plazo-fijo-argentina; tasa de referencia del BCRA.",
+   "estado": "pendiente",
+   "nota": "Añadida 31/12/2026 (relleno de la cola por petición del dueño).",
+   "fecha": null
+  },
+  {
+   "id": "deposito-uf-chile",
+   "pais": "cl",
+   "tema": "Depósito a plazo en UF (reajustable)",
+   "prioridad": 76,
+   "motivo": "GSC 28d (CL): \"depósito en uf\" 5 impresiones en posición 35 con /deposito-plazo-chile; valor UF del Banco Central / SII.",
+   "estado": "pendiente",
+   "nota": "Añadida 31/12/2026 (relleno de la cola por petición del dueño).",
+   "fecha": null
+  },
+  {
+   "id": "reembolso-impuestos-estados-unidos",
+   "pais": "us",
+   "tema": "Reembolso de impuestos federales 2026 (formulario 1040) en español",
+   "prioridad": 100,
+   "motivo": "Hispanos en EE. UU. (decisión 23/12/2026): temporada de impuestos enero-abril. Fuentes solo IRS (.gov). Medir con autocompletado/WebSearch al construir (sin Keyword Planner).",
+   "estado": "pendiente",
+   "nota": "Añadida 31/12/2026 (relleno de la cola por petición del dueño).",
+   "fecha": null
+  },
+  {
+   "id": "credito-tributario-hijos-estados-unidos",
+   "pais": "us",
+   "tema": "Crédito tributario por hijos (Child Tax Credit) en español",
+   "prioridad": 92,
+   "motivo": "Hispanos en EE. UU.: temporada de impuestos enero-abril; cifras del IRS.",
+   "estado": "pendiente",
+   "nota": "Añadida 31/12/2026 (relleno de la cola por petición del dueño).",
+   "fecha": null
+  },
+  {
+   "id": "impuesto-autoempleo-1099-estados-unidos",
+   "pais": "us",
+   "tema": "Impuesto sobre el trabajo por cuenta propia (formulario 1099 / Schedule SE)",
+   "prioridad": 90,
+   "motivo": "Hispanos en EE. UU.: temporada de impuestos enero-abril; cifras del IRS y de la SSA (base máxima 2026).",
+   "estado": "pendiente",
+   "nota": "Añadida 31/12/2026 (relleno de la cola por petición del dueño).",
+   "fecha": null
+  },
+  {
+   "id": "salario-minimo-colombia-2027",
+   "pais": "co",
+   "tema": "Guía: salario mínimo 2027 en Colombia y auxilio de transporte",
+   "prioridad": 94,
+   "motivo": "Cambio de año: el decreto del salario mínimo 2027 sale a final de diciembre; pico de búsquedas en enero. Solo con el decreto oficial publicado; si no ha salido, esperar.",
+   "estado": "pendiente",
+   "nota": "Añadida 31/12/2026 (relleno de la cola por petición del dueño).",
+   "fecha": null
   }
  ]
 }
