@@ -31,6 +31,10 @@
  ],
  "faq": [
   [
+   "¿La pensión de incapacidad permanente paga IRPF?",
+   "La absoluta y la gran incapacidad reconocidas por la Seguridad Social están exentas, con el límite de la pensión máxima: lo que pase de ella tributa como rendimiento del trabajo. La total, también la cualificada del 75 %, sí tributa y tiene retención como una nómina."
+  ],
+  [
    "¿Cuánto se cobra con una incapacidad permanente total en 2027?",
    "El 55 % de tu base reguladora, en 14 pagas. Con menos de 60 años y por enfermedad común, la Seguridad Social garantiza al menos 751,30 € al mes (10.518,20 € al año) si tus otros ingresos no pasan de 9773 € al año."
   ],
@@ -56,6 +60,7 @@
   ]
  ],
  "fuentes": [
+  ["Rentas exentas del artículo 7 de la Ley del IRPF: incapacidad permanente absoluta o gran invalidez (Agencia Tributaria)", "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-ayuda-presentacion/irpf-2025/3-cuestiones-generales/3_1-cuestiones-generales/3_1_2-rentas-exentas-articulo-7-ley.html"],
   [
    "Pensión de incapacidad permanente: grados y cuantía (Seguridad Social)",
    "https://www.seg-social.es/wps/portal/wss/internet/InformacionUtil/44539/45982/45986"
@@ -117,6 +122,7 @@ PAGE*/
   notas.push('Importes brutos. No incluye el recargo de prestaciones por falta de medidas de seguridad ni el complemento por brecha de género.');
   const st=g===1?[['Base reguladora',fm2(BR)],['Indemnización: 24 mensualidades',fm2(R.ind)],['Se cobra','Una sola vez, sin pensión mensual']]:
    [['Base reguladora',fm2(BR)],['Porcentaje aplicado',R.p+' %'],['Pensión por el porcentaje',fm2(R.pen)]].concat(g===5?[['Complemento de gran incapacidad',fm2(R.gi)]]:[],[[`Pensión mínima ${Y} al año`,R.min?fm2(R.min):'No hay'],['Complemento a mínimos al mes',fm2(R.cm)],[`Pensión al año (${n} pagas)`,fm2(R.tot*n)]],(g===2||g===3)&&tz?[[`Indemnización a tanto alzado (${tz} mensualidades del 55 %)`,fm2(indTA)]]:[]);
+  if(g>1)st.push(['IRPF',g>=4?'Exenta (art. 7 de la Ley del IRPF), hasta la pensión máxima':'Tributa como rendimiento del trabajo']);
   return{big:fm2(g===1?R.ind:R.tot),bigl:g===1?'Indemnización única por incapacidad permanente parcial':g===5?`Pensión de gran incapacidad bruta al mes (${n} pagas)`:`Pensión de incapacidad permanente ${NOM[g].toLowerCase()} bruta al mes (${n} pagas)`,
    stats:st,chart:{L:LL,A,B,an:'Pensión por la base reguladora',bn:'Complementos (gran incapacidad y mínimos)'},
    head:['Grado','Al mes','Al año'],rows,note:notas.join(' ')}}}

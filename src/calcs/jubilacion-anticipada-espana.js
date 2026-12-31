@@ -31,6 +31,10 @@
  ],
  "faq": [
   [
+   "¿Compensa jubilarse anticipadamente?",
+   "Depende de cuánto vivas y del recorte. Jubilándote en 2027 con 24 meses de adelanto, una pensión de 1800 € y menos de 38 años y 6 meses cotizados, cobras 1422 € (un 21 % menos): lo que cobras durante esos dos años se compensa en 7,5 años, y a los 80 habrías cobrado 28.980 € menos que esperando a los 67. Con 40 años cotizados y 12 meses de adelanto el recorte es del 5,25 %: a los 80 vas 4032 € por delante y a los 85, 2583 € por detrás. La calculadora te da los dos balances con tus cifras."
+  ],
+  [
    "¿Cuánto pierdo si me jubilo a los 63 años con 40 años cotizados?",
    "Si tu edad ordinaria es 65 años (has cotizado más de 38 años y 6 meses), son 24 meses de adelanto: con 40 años cotizados el recorte es del 19 % en la voluntaria y del 14 % en la involuntaria."
   ],
@@ -112,11 +116,12 @@ PAGE*/
   const ord=Y===2027?(tot>=462?780:804):(tot>=459?780:802),ed=ord-ad;
   const edad=x=>`${Math.floor(x/12)} años${x%12?` y ${x%12} meses`:''}`;
   const cobrado=r.pen*14*ad/12,rec=loss>0?cobrado/(loss*14):0;
+  const bal=X=>{const m=X*12;return r.pen*14/12*Math.max(0,m-ed)-full*14/12*Math.max(0,m-ord)};const bs=x=>(x>=0?'+':'−')+fm2(Math.abs(x))+(x>=0?' a favor de jubilarte antes':' a favor de esperar');
   const L=[],A=[],B=[],rows=[];
   for(const n of t===1?[1,3,6,12,18,24,30,36,42,48]:[1,3,6,9,12,15,18,21,24]){const q=calc(n);L.push(n);A.push(q.pen);B.push(Math.max(0,full-q.pen));rows.push([`${n} ${n===1?'mes':'meses'}`,pc2(q.c)+(q.top?(vol?' sobre la máxima':' (tope)'):''),q.pen,Math.max(0,full-q.pen)*14])}
   const req=okC?(ad0>maxAd?`Cumples la cotización, pero el adelanto máximo es de ${maxAd} meses: se calcula con ${maxAd}`:'Cumples (mínimo '+(t===1?'33':'35')+' años)'):`No cumples: hacen falta ${t===1?33:35} años cotizados y tienes ${Math.floor(tot/12)} años${tot%12?` y ${tot%12} meses`:''}`;
   return{big:fm2(r.pen),bigl:okC?'Pensión con jubilación anticipada al mes (14 pagas)':'Pensión con jubilación anticipada (no cumples los años cotizados exigidos)',
-   stats:[['Pensión a la edad ordinaria'+(P>MAX?' (con el tope)':''),fm2(full)],['Coeficiente reductor',ad>0?pc2(r.c)+(r.top&&vol?' sobre la pensión máxima':''):'Sin adelanto'],['Pierdes al mes',fm2(loss)],['Pierdes al año (14 pagas)',fm2(loss*14)],['Pensión anual con el recorte',fm2(r.pen*14)],[`Edad ordinaria en ${Y}`,edad(ord)],['Edad a la que te jubilas',edad(ed)],['Tramo de cotización',TR],['Años cotizados exigidos',req],...(!vol&&r.top?[['Tope: máxima menos 0,50 % por trimestre',fm2(r.tope)]]:[]),['Años para compensar lo cobrado antes',rec>0?String(Math.round(rec*10)/10).replace('.',',')+' años':'—']],
+   stats:[['Pensión a la edad ordinaria'+(P>MAX?' (con el tope)':''),fm2(full)],['Coeficiente reductor',ad>0?pc2(r.c)+(r.top&&vol?' sobre la pensión máxima':''):'Sin adelanto'],['Pierdes al mes',fm2(loss)],['Pierdes al año (14 pagas)',fm2(loss*14)],['Pensión anual con el recorte',fm2(r.pen*14)],[`Edad ordinaria en ${Y}`,edad(ord)],['Edad a la que te jubilas',edad(ed)],['Tramo de cotización',TR],['Años cotizados exigidos',req],...(!vol&&r.top?[['Tope: máxima menos 0,50 % por trimestre',fm2(r.tope)]]:[]),['Años para compensar lo cobrado antes',rec>0?String(Math.round(rec*10)/10).replace('.',',')+' años':'—'],...(ad>0&&loss>0?[['Balance de lo cobrado a los 80 años',bs(bal(80))],['Balance de lo cobrado a los 85 años',bs(bal(85))]]:[])],
    chart:{L,A,B,an:'Pensión con el recorte',bn:'Lo que pierdes al mes'},
    head:['Meses de adelanto','Coeficiente','Pensión al mes','Pierdes al año'],rows,
-   note:(vol?'Voluntaria (art. 208 LGSS): además, la pensión reducida tiene que superar la mínima que te correspondería a los 65 años'+(Y===2027?' (en 2027, 1019 euros al mes sin cónyuge a cargo y 1434,90 con cónyuge a cargo).':'.'):(t===1?'Involuntaria (art. 207 LGSS): hacen falta seis meses inscrito como demandante de empleo y un cese por causa no imputable a ti.':'Voluntaria tras cobrar el subsidio por desempleo al menos tres meses (art. 208.3 LGSS): coeficientes de la involuntaria.'))+` Pensión máxima ${Y}: ${Y===2027?'3481':'3359,60'} euros al mes. "Años para compensar" = lo que cobras durante el adelanto ÷ lo que pierdes cada año, sin revalorizaciones.`}}}
+   note:(vol?'Voluntaria (art. 208 LGSS): además, la pensión reducida tiene que superar la mínima que te correspondería a los 65 años'+(Y===2027?' (en 2027, 1019 euros al mes sin cónyuge a cargo y 1434,90 con cónyuge a cargo).':'.'):(t===1?'Involuntaria (art. 207 LGSS): hacen falta seis meses inscrito como demandante de empleo y un cese por causa no imputable a ti.':'Voluntaria tras cobrar el subsidio por desempleo al menos tres meses (art. 208.3 LGSS): coeficientes de la involuntaria.'))+` Pensión máxima ${Y}: ${Y===2027?'3481':'3359,60'} euros al mes. "Años para compensar" = lo que cobras durante el adelanto ÷ lo que pierdes cada año; el balance compara todo lo cobrado hasta esa edad jubilándote antes o a la edad ordinaria. Ambos sin revalorizaciones.`}}}
