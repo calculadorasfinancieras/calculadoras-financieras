@@ -485,6 +485,7 @@ GUIDES = [
 <tbody>
 <tr><td>800,00</td><td>828,00</td><td>28,00</td><td>392,00</td></tr><tr><td>1.000,00</td><td>1.035,00</td><td>35,00</td><td>490,00</td></tr><tr><td>1.200,00</td><td>1.242,00</td><td>42,00</td><td>588,00</td></tr><tr><td>1.400,00</td><td>1.449,00</td><td>49,00</td><td>686,00</td></tr><tr><td>1.600,00</td><td>1.656,00</td><td>56,00</td><td>784,00</td></tr><tr><td>1.800,00</td><td>1.863,00</td><td>63,00</td><td>882,00</td></tr><tr><td>2.000,00</td><td>2.070,00</td><td>70,00</td><td>980,00</td></tr><tr><td>2.500,00</td><td>2.587,50</td><td>87,50</td><td>1.225,00</td></tr><tr><td>3.000,00</td><td>3.105,00</td><td>105,00</td><td>1.470,00</td></tr>
 </tbody></table></div>
+<p>Si tienes hijos y tu pensión se causó desde febrero de 2021, súmale el complemento para reducir la brecha de género: 38,20 € al mes por hijo en 2027, hasta 4 hijos. Hazlo con la <a href="/complemento-brecha-genero-espana/">calculadora del complemento de brecha de género</a>.</p>
 <p>Para otra cantidad, multiplica tu pensión por 1,035. Según el Ministerio, la pensión media de jubilación sube unos 774,50 € al año. La subida es bruta: si tu pensión paga IRPF, la retención también puede cambiar un poco.</p>
 <h2>Pensiones mínimas de 2027</h2>
 <p>Las mínimas suben más que el resto. En 14 pagas:</p>
@@ -557,6 +558,53 @@ GUIDES = [
 <h3>¿Las multas y los créditos suben igual?</h3>
 <p>No. Las multas, los topes del IMSS y muchas exenciones de impuestos se miden en UMA, no en salarios mínimos. La UMA de 2027 la publica el INEGI en enero y entra en vigor el 1 de febrero.</p>
 <p><small>Fuentes: <a href="https://www.gob.mx/presidencia/prensa/salario-minimo-acumula-alza-historica-de-173-en-terminos-reales-en-2027-sera-de-348-12-pesos-el-general-y-462-91-en-frontera-presidenta" rel="noopener">Presidencia de la República, salario mínimo 2027</a>; <a href="https://www.gob.mx/cms/uploads/attachment/file/1119691/Tabla_de_Salarios_Mi_nimos_2027.pdf" rel="noopener">CONASAMI, tabla de salarios mínimos vigentes a partir del 1 de enero de 2027</a>; CONASAMI, salarios mínimos 2026 (DOF 09/12/2025); Ley Federal del Trabajo, artículos 67, 71, 76, 80, 87, 162 y 486. Revisado en diciembre de 2026.</small></p>
+"""},
+ {
+  "slug": "tin-y-tae",
+  "calc": "calcular-tin",
+  "title": "TIN y TAE: diferencia, cómo se calculan y cuál mirar",
+  "desc": "TIN y TAE explicados con cifras: un TIN del 7 % es una TAE del 7,23 % pagando cada mes, y con un 2 % de comisión sube al 8,14 %. Tabla y ejemplos.",
+  "h1": "TIN y TAE: qué son, en qué se diferencian y cuál mirar",
+  "intro": "El TIN es el interés que se aplica a lo que debes o a lo que ahorras; la TAE es ese mismo interés expresado en un año completo, con la frecuencia de pago y las comisiones dentro. Un préstamo al 7 % de TIN con cuotas mensuales tiene una TAE del 7,23 % sin comisiones y del 8,14 % si cobra un 2 % de apertura a 5 años. Para comparar ofertas, la cifra buena es la TAE.",
+  "body": """
+<h2>Qué es el TIN</h2>
+<p>El tipo de interés nominal (TIN) es el precio del dinero que pactas con la entidad: lo que te cobra por prestarte o lo que te paga por tu depósito. Se expresa en tanto por ciento anual, pero se aplica repartido entre los periodos de pago. Con un TIN del 6 % y cuotas mensuales, cada mes se cobra un 0,5 % sobre el capital pendiente. El TIN sirve para saber cuánto interés pagas en cada cuota, pero no recoge las comisiones ni el efecto de pagar varias veces al año.</p>
+<h2>Qué es la TAE</h2>
+<p>La tasa anual equivalente (TAE) parte del TIN y le suma el efecto de la frecuencia de pago y las comisiones y gastos ligados al producto, como explica el Banco de España. Por eso, en un préstamo con cuotas mensuales y sin comisiones, la TAE ya es algo mayor que el TIN: los intereses de cada mes se pagan antes y, en términos de un año, pesan más. Si además hay comisión de apertura, recibes menos dinero y devuelves lo mismo, y la TAE sube otra vez. En una cuenta o un depósito pasa lo contrario: una comisión de mantenimiento o una tarjeta obligatoria bajan la TAE por debajo del TIN anunciado.</p>
+<h2>Tabla: de TIN a TAE según cada cuánto se paga</h2>
+<p>TAE sin comisiones que corresponde a cada TIN, con pagos mensuales, trimestrales y semestrales:</p>
+<div class="tblw"><table>
+<thead><tr><th>TIN</th><th>TAE pago mensual</th><th>TAE pago trimestral</th><th>TAE pago semestral</th></tr></thead>
+<tbody>
+<tr><td>2 %</td><td>2,02 %</td><td>2,02 %</td><td>2,01 %</td></tr><tr><td>3 %</td><td>3,04 %</td><td>3,03 %</td><td>3,02 %</td></tr><tr><td>4 %</td><td>4,07 %</td><td>4,06 %</td><td>4,04 %</td></tr><tr><td>5 %</td><td>5,12 %</td><td>5,09 %</td><td>5,06 %</td></tr><tr><td>6 %</td><td>6,17 %</td><td>6,14 %</td><td>6,09 %</td></tr><tr><td>7 %</td><td>7,23 %</td><td>7,19 %</td><td>7,12 %</td></tr><tr><td>8 %</td><td>8,30 %</td><td>8,24 %</td><td>8,16 %</td></tr><tr><td>10 %</td><td>10,47 %</td><td>10,38 %</td><td>10,25 %</td></tr><tr><td>12 %</td><td>12,68 %</td><td>12,55 %</td><td>12,36 %</td></tr><tr><td>15 %</td><td>16,08 %</td><td>15,87 %</td><td>15,56 %</td></tr><tr><td>20 %</td><td>21,94 %</td><td>21,55 %</td><td>21,00 %</td></tr>
+</tbody></table></div>
+<p>La fórmula es TAE = (1 + TIN ÷ pagos al año)<sup>pagos al año</sup> − 1. Con un TIN del 7 % y 12 pagos: (1 + 0,07 ÷ 12)<sup>12</sup> − 1 = 7,23 %. Cuanto más alto es el tipo, más se separan las dos cifras.</p>
+<h2>Cuánto sube la TAE una comisión de apertura</h2>
+<p>Préstamo de 10.000 a 60 meses con un TIN del 7 %: la cuota es de 198,01 y pagas 1880,72 de intereses. La comisión no cambia la cuota, pero sí la TAE:</p>
+<div class="tblw"><table>
+<thead><tr><th>Comisión de apertura</th><th>Lo que recibes</th><th>TAE</th></tr></thead>
+<tbody>
+<tr><td>0 %</td><td>10.000</td><td>7,23 %</td></tr><tr><td>1 %</td><td>9900</td><td>7,68 %</td></tr><tr><td>2 %</td><td>9800</td><td>8,14 %</td></tr><tr><td>3 %</td><td>9700</td><td>8,61 %</td></tr>
+</tbody></table></div>
+<p>El plazo también cuenta: con la misma comisión del 2 % y el mismo TIN del 7 %, la TAE es del 11,36 % a 12 meses, del 9,38 % a 24, del 8,70 % a 36, del 8,14 % a 60 y del 7,72 % a 120, porque la comisión se reparte entre menos cuotas cuanto más corto es el préstamo. Por eso un préstamo pequeño y corto con comisión puede salir más caro que otro con un TIN más alto y sin ella.</p>
+<h2>Cuál mirar en cada caso</h2>
+<ul>
+<li><b>Para comparar préstamos o depósitos:</b> la TAE, siempre que compares el mismo plazo e importe.</li>
+<li><b>Para saber cuánto interés pagas cada mes:</b> el TIN, dividido entre 12, por el capital que debes.</li>
+<li><b>Hipotecas variables:</b> la TAE se calcula suponiendo que el índice de referencia no cambia, así que es orientativa; mira también el diferencial.</li>
+<li><b>Cuentas y depósitos con condiciones:</b> lee qué exigen para el TIN anunciado (domiciliar la nómina, una tarjeta, un saldo máximo remunerado): todo eso se refleja en la TAE.</li>
+</ul>
+<p>Si solo sabes la cuota de un préstamo, saca el TIN y la TAE con la <a href="/calcular-tin/">calculadora del interés de un préstamo</a>. Si tienes el TIN y las comisiones, usa la <a href="/tae-espana/">calculadora de TAE</a>, y para ver la cuota de un importe, el <a href="/prestamo/">simulador de préstamos</a>.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Qué es mejor, un TIN bajo o una TAE baja?</h3>
+<p>Una TAE baja, porque incluye las comisiones. Un TIN bajo con una comisión de apertura alta puede acabar con una TAE mayor que otra oferta sin comisiones.</p>
+<h3>¿Por qué la TAE es mayor que el TIN si no hay comisiones?</h3>
+<p>Porque pagas los intereses cada mes y no al final del año. Con un TIN del 5 % mensual, la TAE es del 5,12 %.</p>
+<h3>¿Puede la TAE ser menor que el TIN?</h3>
+<p>En una cuenta o un depósito, sí: si tiene comisiones, la rentabilidad real baja. En un préstamo con pago mensual, no.</p>
+<h3>¿Cómo paso de TAE a TIN?</h3>
+<p>Sin comisiones: TIN = 12 × ((1 + TAE)<sup>1/12</sup> − 1). Una TAE del 6,17 % equivale a un TIN del 6 % con pagos mensuales.</p>
+<p><small>Fuentes: <a href="https://clientebancario.bde.es/pcb/es/menu-horizontal/productosservici/relacionados/tiposinteres/" rel="noopener">Banco de España, Portal del Cliente Bancario: tipos de interés</a>; <a href="https://clientebancario.bde.es/pcb/es/blog/Publicidad-%E2%80%A6_s_7848a1695820461-html.html" rel="noopener">Banco de España: ¿Publicidad?… siempre nos quedará la TAE</a>. Cifras calculadas con las fórmulas de la página. Revisado en diciembre de 2026.</small></p>
 """},
  {
   "slug": "smi-2027",
