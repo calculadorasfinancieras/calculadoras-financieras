@@ -533,6 +533,32 @@
     "tope transitorio de costes"
    ],
    "hecho": "Campos opcionales de ingresos netos y otras cuotas; resultados con el porcentaje de endeudamiento frente al 30-35 % que cita el Banco de España y el importe máximo con el 35 % de los ingresos; nueva pregunta frecuente '¿Cuánto me prestan para un préstamo personal según mi sueldo?'. Posición de partida: 'calculadora prestamo personal' 82, 'simulacion de prestamos personales' 79 (28 días)."
+  },
+  {
+   "id": "jubilacion-anticipada-espana",
+   "fecha": "2026-12-31",
+   "busqueda": "simulador jubilacion anticipada",
+   "competidores": [
+    "https://guiafiscal.es/calculadoras/jubilacion-anticipada/",
+    "https://www.vidacaixa.es/articulos/jubilacion-y-pensiones/calcular-jubilacion-anticipada",
+    "https://www.ocu.org/inversiones/fiscalidad-y-derechos/seguridad-social/analisis/2024/06/la-jubilacion-anticipada-cuanto-cobrare-de-pension"
+   ],
+   "nos_faltaba": "Responder si compensa jubilarse antes con cifras: balance de lo cobrado a una edad concreta",
+   "les_falta": "Tabla de pensión por cada mes de adelanto, años para compensar, balance a los 80 y 85 años, vía voluntaria tras subsidio (art. 208.3)",
+   "hecho": "Resultado nuevo: balance de lo cobrado a los 80 y a los 85 años (anticipada frente a edad ordinaria) y pregunta frecuente '¿Compensa jubilarse anticipadamente?' con dos casos calculados. KP ES 'simulador jubilación anticipada' 5400/mes"
+  },
+  {
+   "id": "incapacidad-permanente-espana",
+   "fecha": "2026-12-31",
+   "busqueda": "pension incapacidad permanente total",
+   "competidores": [
+    "https://guiafiscal.es/laboral/incapacidad-permanente/",
+    "https://hacecuentas.com/es/calculadora-incapacidad-permanente-total-absoluta-cuantia-espana",
+    "https://www.campmanyabogados.com/blog/como-se-calcula-la-incapacidad-permanente-total"
+   ],
+   "nos_faltaba": "Tributación en el IRPF de cada grado",
+   "les_falta": "Calculadora con base reguladora estimada por contingencia, mínimas con cónyuge y límite de ingresos, complemento de gran incapacidad e indemnización a tanto alzado por edad",
+   "hecho": "Resultado nuevo 'IRPF' (absoluta y gran incapacidad exentas hasta la pensión máxima, total tributa) y pregunta frecuente; fuente Agencia Tributaria (rentas exentas art. 7). KP ES 'calculadora incapacidad permanente' 320/mes"
   }
  ]
 }

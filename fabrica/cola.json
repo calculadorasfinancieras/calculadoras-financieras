@@ -1,5 +1,5 @@
 {
- "actualizada": "2026-12-30",
+ "actualizada": "2026-12-31",
  "cola": [
   {
    "id": "iva-espana",
@@ -1738,8 +1738,8 @@
    "tema": "Simulador de inversión (aportaciones, rendimiento, inflación e ISR)",
    "prioridad": 90,
    "motivo": "KP MX 27/12/2026: \"simulador de inversion\" 260/mes, \"calculadora inversion\" 260, \"calculadora de rendimiento inversión\" 210; inversión +10 +10",
-   "estado": "pendiente",
-   "nota": "Comprobar que no duplica interes-compuesto ni fondo-indexado: diferenciar con retención de ISR del 0,68 % de 2027 e inflación",
+   "estado": "descartada",
+   "nota": "Comprobar que no duplica interes-compuesto ni fondo-indexado: diferenciar con retención de ISR del 0,68 % de 2027 e inflación | 31/12/2026: descartada; duplicaría cetes-mexico (ya con la retención del 0,68 % de 2027, LIF 2027 art. 24) e interes-compuesto.",
    "busquedas_mes": 730
   },
   {
@@ -1946,9 +1946,62 @@
    "tema": "Calcular TIN desde la cuota (general)",
    "prioridad": 70,
    "motivo": "KP 30/12/2026: ES \"calcular tin\" 170, \"calculadora tin\" 170; MX \"calcular tasa de interes\" 210",
+   "estado": "hecha",
+   "nota": "Calculadora inversa: capital, cuota y plazo → TIN y TAE. Comprobar solape con tae-espana | 31/12/2026: publicada como /calcular-tin/ (general); KP ES \"calcular interes prestamo\" 720/mes, \"tin y tae\" 2400 (guía /guias/tin-y-tae/).",
+   "busquedas_mes": 720,
+   "fecha": "2026-12-31",
+   "busqueda": "calcular interes prestamo"
+  },
+  {
+   "id": "complemento-brecha-genero-espana",
+   "pais": "es",
+   "tema": "Complemento brecha de género",
+   "prioridad": 110,
+   "estado": "hecha",
+   "fecha": "2026-12-31",
+   "busqueda": "complemento brecha de genero",
+   "busquedas_mes": 5400,
+   "motivo": "KP ES 31/12/2026: \"complemento brecha de genero\" 5400/mes; pensiones, enero",
+   "nota": "38,20 €/mes por hijo en 2027 (RDL 46/2026 art. 2), 36,90 € en 2026 (RD 39/2026 art. 12)"
+  },
+  {
+   "id": "guia-tin-y-tae",
+   "pais": "es",
+   "tema": "Guía: TIN y TAE",
+   "prioridad": 90,
+   "estado": "hecha",
+   "fecha": "2026-12-31",
+   "busqueda": "tin y tae",
+   "busquedas_mes": 2400,
+   "motivo": "KP ES 31/12/2026: \"tin y tae\" 2400/mes",
+   "nota": "/guias/tin-y-tae/, enlaza calcular-tin, tae-espana y prestamo"
+  },
+  {
+   "id": "issste-decimo-transitorio-mexico",
+   "pais": "mx",
+   "tema": "Jubilación ISSSTE décimo transitorio",
+   "prioridad": 96,
+   "motivo": "KP MX 31/12/2026: \"calculadora para jubilación issste décimo transitorio\" 480/mes",
    "estado": "pendiente",
-   "nota": "Calculadora inversa: capital, cuota y plazo → TIN y TAE. Comprobar solape con tae-espana",
-   "busquedas_mes": 210
+   "nota": "Verificar en la Ley del ISSSTE (diputados.gob.mx) la tabla de edades por año, el sueldo básico y el tope de la pensión (salario mínimo o UMA, con jurisprudencia de la SCJN) antes de construir"
+  },
+  {
+   "id": "pension-neta-irpf-espana",
+   "pais": "es",
+   "tema": "Pensión neta tras la retención de IRPF",
+   "prioridad": 90,
+   "motivo": "KP ES 31/12/2026: \"calculadora irpf pension jubilacion\" 260/mes y \"retencion irpf pension\" 260",
+   "estado": "pendiente",
+   "nota": "Esperar al algoritmo de retenciones 2027 de la AEAT; diferenciar de retencion-irpf-espana (pensionistas, pagas, mínimos)"
+  },
+  {
+   "id": "cuanto-sube-mi-pension-espana",
+   "pais": "es",
+   "tema": "Subida de la pensión 2027 (calculadora)",
+   "prioridad": 85,
+   "motivo": "KP ES 31/12/2026: \"subida pensiones 2027\" 27100/mes, \"cuanto suben las pensiones en 2027\" 4400",
+   "estado": "pendiente",
+   "nota": "La guía /guias/pensiones-2027/ ya apunta a esa búsqueda: medir su posición en Search Console antes de hacer una calculadora aparte (riesgo de canibalizar)"
   }
  ]
 }

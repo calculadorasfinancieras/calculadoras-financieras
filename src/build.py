@@ -389,6 +389,29 @@ PAGES = {
    ("¿El salario por hora es bruto o neto?", "Esta calculadora da el bruto. Para el neto, calcula antes tu sueldo neto con la calculadora de tu país y escribe ese neto como sueldo."),
    ("¿Cómo paso un precio por hora a sueldo mensual?", "Multiplícalo por las horas semanales y por 52, y divide entre 12: 12 por hora con 40 horas son 2080 al mes de media."),
   ]},
+ "calcular-tin": {
+  "busqueda": "calcular interes prestamo",
+  "title": "Calcular interés de un préstamo: TIN y TAE desde la cuota",
+  "desc": "Calcula el interés de un préstamo a partir del importe, la cuota y el plazo: TIN, TAE con comisiones, intereses totales y cuadro por años. Gratis.",
+  "h1": "Calcular el interés de un préstamo desde la cuota (TIN y TAE)",
+  "intro": "Para calcular el interés de un préstamo solo necesitas tres datos: lo que te prestan, la cuota y el número de cuotas. Si te dan 10.000 y pagas 60 cuotas de 200, el préstamo tiene un TIN del 7,42 % y una TAE del 7,68 %, que sube al 8,13 % con una comisión de apertura del 1 %. Escribe tus cifras y verás el tipo de interés que te cobran de verdad, los intereses totales, el coste con comisiones y cuánto devuelves cada año.",
+  "art": [
+   ("Por qué calcular el tipo desde la cuota",
+    "Muchas ofertas anuncian sobre todo la cuota: «10.000 por 200 al mes». Es la cifra que más importa al bolsillo, pero no dice si el préstamo es caro. El tipo de interés sí permite comparar: dos préstamos con la misma cuota pueden costar muy distinto si uno dura 48 meses y otro 60. También sirve con un préstamo que ya tienes, cuando no recuerdas el tipo o tienes un préstamo entre particulares o una compra a plazos en la que solo te dijeron la cuota. No hay una fórmula directa para despejar el tipo, así que la calculadora lo busca por aproximaciones sucesivas hasta que la cuota del sistema francés coincide con la tuya al céntimo."),
+   ("TIN y TAE: qué es cada uno",
+    "El TIN (tipo de interés nominal) es el interés anual que se aplica a lo que debes, repartido entre los 12 meses: con un TIN del 7,42 % se cobra un 0,62 % al mes sobre el capital pendiente. La TAE (tasa anual equivalente) expresa ese coste como si los intereses se acumularan una vez al año, y además suma las comisiones y gastos obligatorios. Por eso la TAE siempre es igual o mayor que el TIN cuando pagas cada mes. Para comparar ofertas, mira la TAE; para saber cuánto interés pagas cada mes sobre lo que debes, el TIN."),
+   ("Cómo pesan las comisiones",
+    "Una comisión de apertura no cambia la cuota, pero reduce lo que recibes de verdad: con 10.000 y un 1 %, cobras 9900 y devuelves lo mismo que si te hubieran dado 10.000. Por eso la TAE con comisiones del ejemplo pasa del 7,68 % al 8,13 %. Cuanto más corto es el préstamo, más sube la TAE por la misma comisión, porque se reparte entre menos meses. Los seguros que contratas aparte no entran en este cálculo; si el prestamista los exige, suma su coste mensual a la cuota para ver el tipo real."),
+   ("Ejemplo práctico",
+    "Te prestan 10.000 a devolver en 60 cuotas mensuales de 200, con una comisión de apertura del 1 % (100). En total pagas 12.000 en cuotas: 2000 son intereses. El tipo que hace cuadrar esas cuotas es un 0,62 % al mes, un TIN del 7,42 % y una TAE del 7,68 %; con la comisión, la TAE es del 8,13 % y el coste total sube a 2100. El primer año pagas 2400, de los que 684,44 son intereses y 1715,56 capital; el último año, solo 93,74 de intereses."),
+  ],
+  "faq": [
+   ("¿Cómo calculo el interés de un préstamo si sé la cuota?", "Necesitas el importe, la cuota y el número de cuotas. El tipo es el que hace que el valor actual de las cuotas iguale el importe; no se despeja con una fórmula, así que se busca por tanteo. Esta calculadora lo hace al instante."),
+   ("¿Cuánto interés pago en un préstamo de 10.000 a 5 años?", "Depende del tipo: al 7,42 % de TIN, con cuotas de 200, pagas 2000 de intereses. Al 5 % serían unos 1323, con una cuota de 188,71."),
+   ("¿Qué diferencia hay entre TIN y TAE?", "El TIN es el interés que se aplica sobre lo que debes; la TAE añade el efecto de pagar cada mes y las comisiones obligatorias. Para comparar préstamos, usa la TAE."),
+   ("¿Qué pasa si la cuota no llega a devolver el préstamo?", "Si las cuotas suman menos que el importe, no hay ningún tipo de interés que las haga cuadrar: el préstamo no se devolvería. La calculadora te avisa y te dice la cuota mínima sin intereses."),
+   ("¿Sirve para hipotecas?", "Sí, con cuota fija: 150.000 en 360 cuotas de 700 equivalen a un TIN del 3,81 % y una TAE del 3,88 %. En una hipoteca variable, calcula con la cuota actual y el plazo que queda."),
+  ]},
  "contador-de-dias": {
   "busqueda": "contador de dias",
   "title": "Contador de días entre fechas: naturales, hábiles e intereses",
@@ -1152,7 +1175,7 @@ RELACIONADAS = {
     "presupuesto-50-30-20": ["objetivo", "deudas", "interes-compuesto", "jubilacion", "porcentajes"],
     "bonos-tir": ["van-tir", "rentabilidad", "cagr", "deposito", "interes-compuesto"],
     "interes-compuesto": ["interes-simple", "objetivo", "regla-del-72", "jubilacion", "comisiones", "dividendos"],
-    "prestamo": ["amortizar-hipoteca", "cuanta-hipoteca", "alquilar-o-comprar", "deudas", "interes-compuesto"],
+    "prestamo": ["calcular-tin", "amortizar-hipoteca", "cuanta-hipoteca", "alquilar-o-comprar", "deudas", "interes-compuesto"],
     "amortizar-hipoteca": ["prestamo", "cuanta-hipoteca", "deudas", "interes-compuesto"],
     "objetivo": ["interes-compuesto", "cuenta-remunerada", "deposito", "inflacion"],
     "jubilacion": ["interes-compuesto", "comisiones", "objetivo", "inflacion"],
@@ -1180,6 +1203,7 @@ RELACIONADAS = {
     "roi": ["rentabilidad", "cagr", "van-tir", "margen-de-beneficio", "punto-de-equilibrio"],
     "valor-presente": ["interes-compuesto", "van-tir", "bonos-tir", "inflacion", "objetivo"],
     "salario-por-hora": ["horas-trabajadas", "calculadora-de-horas", "porcentajes", "presupuesto-50-30-20"],
+    "calcular-tin": ["prestamo", "comisiones", "interes-simple", "deudas"],
     "contador-de-dias": ["calculadora-de-horas", "horas-trabajadas", "interes-simple", "deposito"],
     "aportaciones-o-todo-de-golpe": ["fondo-indexado", "interes-compuesto", "comisiones", "rentabilidad", "regla-del-72"],
 }
@@ -1188,6 +1212,7 @@ RELACIONADAS = {
 # Calculadoras de país que se enlazan primero entre sí (en los dos sentidos) en "Más calculadoras para…" y "Sigue calculando".
 # Sin esto, las páginas nuevas de un país con muchas calculadoras solo recibirían el enlace de su página de país.
 RELACIONADAS_PAIS = [
+    ("complemento-brecha-genero-espana", "pension-jubilacion-espana"), ("complemento-brecha-genero-espana", "pension-viudedad-espana"), ("complemento-brecha-genero-espana", "jubilacion-anticipada-espana"), ("complemento-brecha-genero-espana", "incapacidad-permanente-espana"),
     ("ppr-mexico", "impuesto-renta-anual-mexico"), ("ppr-mexico", "calculadora-afore-mexico"), ("ppr-mexico", "pension-ley-97-mexico"),
     ("fondo-ahorro-mexico", "sueldo-neto-mexico"), ("fondo-ahorro-mexico", "nomina-mexico"), ("fondo-ahorro-mexico", "isr-mensual-mexico"),
     ("salario-diario-mexico", "salario-diario-integrado-mexico"), ("salario-diario-mexico", "finiquito-mexico"), ("salario-diario-mexico", "horas-extra-mexico"), ("salario-diario-mexico", "aguinaldo-mexico"),
