@@ -671,7 +671,26 @@ const C=[
   if(C>0&&R>0)st.push(['Interés de esos días (base 365)',fm2(i365)],['Interés de esos días (base 360)',fm2(i360)]);
   return{big:pl(dias,'día','días'),bigl:inc?'Días naturales contando los dos extremos':'Días naturales entre las dos fechas',
    stats:st,chart:{L,A,B,an:'Días hábiles',bn:'Sábados y domingos'},head:[many?'Año':'Mes','Días naturales','Días hábiles (L-V)'],rows,
-   note:`${sw?'Has puesto la fecha final antes que la inicial: se han cambiado de orden. ':''}Los días hábiles cuentan de lunes a viernes y no descuentan festivos, que cambian según el país, la región y la ciudad: réstalos tú si tu plazo los excluye. ${C>0&&R>0?`Interés simple = capital × tasa × días ÷ 365 (o ÷ 360 si tu contrato usa el año comercial).`:'Escribe un importe y un interés anual para ver el interés de esos días.'}`}}}
+   note:`${sw?'Has puesto la fecha final antes que la inicial: se han cambiado de orden. ':''}Los días hábiles cuentan de lunes a viernes y no descuentan festivos, que cambian según el país, la región y la ciudad: réstalos tú si tu plazo los excluye. ${C>0&&R>0?`Interés simple = capital × tasa × días ÷ 365 (o ÷ 360 si tu contrato usa el año comercial).`:'Escribe un importe y un interés anual para ver el interés de esos días.'}`}}},
+{id:'calcular-tin',name:'Interés de un préstamo (TIN y TAE)',desc:'Qué interés te cobran de verdad: el TIN y la TAE de un préstamo a partir del importe, la cuota y el plazo, con comisiones.',
+ f:[['C','Importe del préstamo',10000,'$','Lo que te prestan, antes de restar comisiones.'],['q','Cuota mensual',200,'$','La que te ofrecen o la que pagas, sin seguros aparte.'],['n','Plazo',60,'meses','Número total de cuotas mensuales.'],['ca','Comisión de apertura',1,'%','Sobre el importe. Pon 0 si no tiene.'],['g','Otros gastos al firmar',0,'$','Estudio, notaría u otros gastos obligatorios que pagas una vez.']],
+ run(v){const C=Math.max(0,v.C),q=Math.max(0,v.q),n=Math.max(1,Math.round(v.n)||1),com=C*Math.max(0,v.ca)/100,g=Math.max(0,v.g);
+  const an=(i)=>i<1e-12?n:(1-Math.pow(1+i,-n))/i;
+  const solve=P=>{if(P<=0||q*n<=P)return q*n<P?null:0;let lo=0,hi=1;for(let k=0;k<200;k++){const m=(lo+hi)/2;if(q*an(m)>P)lo=m;else hi=m}return(lo+hi)/2};
+  const i=solve(C);
+  if(C<=0||q<=0)return{big:'—',bigl:'Escribe el importe y la cuota',stats:[],rows:[],head:[],note:'Faltan datos.',chart:{L:[],A:[],B:[],an:'Capital devuelto',bn:'Intereses'}};
+  if(i===null)return{chart:{L:[],A:[],B:[],an:'Capital devuelto',bn:'Intereses'},big:'—',bigl:'La cuota no llega a devolver el préstamo',stats:[['Total de cuotas',fm2(q*n)],['Importe del préstamo',fm2(C)]],head:[],rows:[],note:`Con ${n} cuotas de ${fm2(q)} pagas ${fm2(q*n)}, menos de lo que te prestan: revisa la cuota o el plazo. Para devolver ${fm2(C)} sin intereses la cuota mínima es ${fm2(C/n)}.`};
+  const neto=C-com-g,i2=solve(neto),tin=i*12,tae=Math.pow(1+i,12)-1,taec=i2===null?null:Math.pow(1+i2,12)-1;
+  const inter=q*n-C,coste=inter+com+g;
+  const rows=[],L=[],A=[],B=[];let s=C,y=0,ci=0,ck=0,cq=0;
+  for(let m=1;m<=n;m++){const it=s*i,k=Math.min(s,q-it);s=Math.max(0,s-k);ci+=it;ck+=k;cq+=q;if(m%12===0||m===n){y++;rows.push([`Año ${y}`,cq,ci,ck,s]);L.push(y);A.push(ck);B.push(ci);ci=0;ck=0;cq=0}}
+  const notas=[];
+  if(taec!==null&&com+g>0)notas.push(`Las comisiones y gastos (${fm2(com+g)}) suben la TAE de ${pc(tae)} a ${pc(taec)}: es como si recibieras ${fm2(neto)} y devolvieras las mismas cuotas.`);
+  if(i===0)notas.push('La cuota devuelve justo el importe: el préstamo no cobra intereses.');
+  notas.push('Cálculo con cuota fija mensual (sistema francés). La TAE no incluye seguros voluntarios ni gastos que no sean obligatorios.');
+  return{big:pc(tin),bigl:'TIN anual del préstamo',
+   stats:[['TIN mensual',pc(i)],['TAE sin comisiones',pc(tae)],['TAE con comisiones y gastos',taec===null?'—':pc(taec)],['Intereses totales',fm2(inter)],['Comisiones y gastos',fm2(com+g)],['Coste total del préstamo',fm2(coste)],['Total que pagas',fm2(q*n+com+g)]],
+   chart:{L,A,B,an:'Capital devuelto',bn:'Intereses'},head:['Año','Cuotas pagadas','Intereses','Capital devuelto','Capital pendiente'],rows,note:notas.join(' ')}}}
 /*{{EXTRA}}*/
 ];
 
