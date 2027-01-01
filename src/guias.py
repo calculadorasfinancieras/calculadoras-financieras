@@ -316,6 +316,73 @@ GUIDES = [
 <p><small>Fuentes: Agencia Tributaria, Manual práctico de Renta 2025 (pérdidas patrimoniales que no se computan como tales e integración y compensación de rentas en la base imponible del ahorro); CNMV, Guía de fiscalidad de las acciones 2026. Revisado en diciembre de 2026. No es asesoramiento fiscal: en País Vasco y Navarra rige la normativa foral.</small></p>
 """},
  {
+  "slug": "tabla-isr-2027",
+  "calc": "isr-mensual-mexico",
+  "title": "Tabla ISR 2027: mensual, quincenal, semanal, anual y subsidio",
+  "desc": "Tabla ISR 2027 del SAT (Anexo 8, DOF 29/12/2026): tarifas mensual, quincenal, semanal y anual, subsidio para el empleo 2027 y cuánto te retienen según tu sueldo.",
+  "h1": "Tabla ISR 2027: tarifas del SAT y subsidio para el empleo",
+  "intro": "La tabla ISR 2027 es la misma que la de 2026: el SAT la publicó en el Anexo 8 de la Resolución Miscelánea Fiscal el 29 de diciembre de 2026 sin cambiar ningún límite ni porcentaje (del 1,92 % al 35 %). Lo que sí cambia es el subsidio para el empleo: llega a sueldos de hasta 12.699,39 pesos al mes y vale 635,50 pesos en enero, así que quien gana entre unos 10.600 y 12.700 pesos paga bastante menos ISR que en 2026.",
+  "body": """
+<h2>Tabla ISR 2027 mensual</h2>
+<p>Tarifa del artículo 96 de la Ley del ISR para retenciones de sueldos pagados por mes, en pesos. Para usarla se busca la fila del ingreso gravable, se resta el límite inferior, al resultado se le aplica el porcentaje y se suma la cuota fija:</p>
+<div class="tblw"><table>
+<thead><tr><th>Límite inferior</th><th>Límite superior</th><th>Cuota fija</th><th>% sobre el excedente</th></tr></thead>
+<tbody>
+<tr><td>0,01</td><td>844,59</td><td>0,00</td><td>1,92 %</td></tr><tr><td>844,60</td><td>7.168,51</td><td>16,22</td><td>6,4 %</td></tr><tr><td>7.168,52</td><td>12.598,02</td><td>420,95</td><td>10,88 %</td></tr><tr><td>12.598,03</td><td>14.644,64</td><td>1.011,68</td><td>16 %</td></tr><tr><td>14.644,65</td><td>17.533,64</td><td>1.339,14</td><td>17,92 %</td></tr><tr><td>17.533,65</td><td>35.362,83</td><td>1.856,84</td><td>21,36 %</td></tr><tr><td>35.362,84</td><td>55.736,68</td><td>5.665,16</td><td>23,52 %</td></tr><tr><td>55.736,69</td><td>106.410,50</td><td>10.457,09</td><td>30 %</td></tr><tr><td>106.410,51</td><td>141.880,66</td><td>25.659,23</td><td>32 %</td></tr><tr><td>141.880,67</td><td>425.641,99</td><td>37.009,69</td><td>34 %</td></tr><tr><td>425.642,00</td><td>En adelante</td><td>133.488,54</td><td>35 %</td></tr>
+</tbody></table></div>
+<p>Ejemplo con 20.000 pesos al mes: caen en la fila que empieza en 17.533,65. El excedente es 2466,35 pesos; al 21,36 % son 526,81, y con la cuota fija de 1856,84 el ISR es de <b>2383,65 pesos</b>, el 11,92 % del sueldo. Es la misma cantidad que en 2026, porque a ese nivel de sueldo no hay subsidio.</p>
+<h2>Subsidio para el empleo 2027</h2>
+<p>El decreto que modifica el subsidio, firmado el 23 de diciembre de 2026 y vigente desde el 1 de enero de 2027, cambia dos cosas:</p>
+<ul>
+<li><b>Límite de ingresos:</b> el subsidio se da a quien gana hasta 12.699,39 pesos al mes (en 2026, 11.492,66).</li>
+<li><b>Monto:</b> el 17,13 % del valor mensual de la UMA, 635,38 pesos al mes según el propio decreto (en 2026, el 15,02 %: 535,65 pesos). En enero, como la UMA de 2027 entra en vigor el 1 de febrero, se calcula con el 17,82 % de la UMA de 2026: 635,50 pesos.</li>
+</ul>
+<p>Si te pagan por quincena o por semana, el monto mensual se divide entre 30,4 y se multiplica por los días del periodo: unos 313,51 pesos por quincena desde febrero. El subsidio solo resta del ISR; si es mayor que el impuesto, la retención queda en cero y no se paga la diferencia. Quien gana el salario mínimo (348,12 pesos diarios en 2027, unos 10.583 al mes) no tiene retención de ISR por ese salario.</p>
+<h2>Cuánto ISR te retienen en 2027 según tu sueldo</h2>
+<p>Retención mensual con la tarifa y el subsidio de cada año, para un sueldo sin otros conceptos gravados. Las diferencias entre 2026 y 2027 solo aparecen en los sueldos bajos:</p>
+<div class="tblw"><table>
+<thead><tr><th>Sueldo mensual</th><th>ISR según tarifa</th><th>Retención 2026</th><th>Retención enero 2027</th><th>Retención desde febrero 2027</th></tr></thead>
+<tbody>
+<tr><td>8.000,00</td><td>511,42</td><td>0,00</td><td>0,00</td><td>0,00</td></tr><tr><td>10.000,00</td><td>729,02</td><td>193,37</td><td>0,00 (salario mínimo)</td><td>0,00 (salario mínimo)</td></tr><tr><td>11.000,00</td><td>837,82</td><td>302,17</td><td>202,32</td><td>202,44</td></tr><tr><td>12.000,00</td><td>946,62</td><td>946,62</td><td>311,12</td><td>311,24</td></tr><tr><td>12.699,39</td><td>1.027,90</td><td>1.027,90</td><td>392,40</td><td>392,52</td></tr><tr><td>13.000,00</td><td>1.076,00</td><td>1.076,00</td><td>1.076,00</td><td>1.076,00</td></tr><tr><td>15.000,00</td><td>1.402,82</td><td>1.402,82</td><td>1.402,82</td><td>1.402,82</td></tr><tr><td>30.000,00</td><td>4.519,65</td><td>4.519,65</td><td>4.519,65</td><td>4.519,65</td></tr>
+</tbody></table></div>
+<p>El mayor cambio está justo por encima del antiguo límite: con 12.000 pesos al mes en 2026 no había subsidio y te retenían 946,62 pesos; en 2027 te retienen unos 311 pesos, más de 635 pesos menos cada mes. Ojo con el salto del límite: con 12.699,39 pesos la retención es de 392,40, y con 13.000 pesos ya es de 1076, porque al pasar del límite se pierde el subsidio completo. Con 10.000 pesos al mes ya no hay retención porque es menos que el salario mínimo de 2027.</p>
+<h2>Tabla ISR 2027 quincenal</h2>
+<p>Se aplica a lo que cobras en la quincena (15 días); el patrón no calcula el mes y lo divide entre dos:</p>
+<div class="tblw"><table>
+<thead><tr><th>Límite inferior</th><th>Límite superior</th><th>Cuota fija</th><th>% sobre el excedente</th></tr></thead>
+<tbody>
+<tr><td>0,01</td><td>416,70</td><td>0,00</td><td>1,92 %</td></tr><tr><td>416,71</td><td>3.537,15</td><td>7,95</td><td>6,4 %</td></tr><tr><td>3.537,16</td><td>6.216,15</td><td>207,75</td><td>10,88 %</td></tr><tr><td>6.216,16</td><td>7.225,95</td><td>499,20</td><td>16 %</td></tr><tr><td>7.225,96</td><td>8.651,40</td><td>660,75</td><td>17,92 %</td></tr><tr><td>8.651,41</td><td>17.448,75</td><td>916,20</td><td>21,36 %</td></tr><tr><td>17.448,76</td><td>27.501,60</td><td>2.795,25</td><td>23,52 %</td></tr><tr><td>27.501,61</td><td>52.505,25</td><td>5.159,70</td><td>30 %</td></tr><tr><td>52.505,26</td><td>70.006,95</td><td>12.660,75</td><td>32 %</td></tr><tr><td>70.006,96</td><td>210.020,70</td><td>18.261,30</td><td>34 %</td></tr><tr><td>210.020,71</td><td>En adelante</td><td>65.866,05</td><td>35 %</td></tr>
+</tbody></table></div>
+<p>Con 7500 pesos por quincena (15.000 al mes), el ISR es de 709,86 pesos por quincena, sin subsidio. Con 6000 pesos por quincena (unos 12.160 al mes), la tarifa da 475,71 pesos y, restando 313,51 de subsidio, la retención es de 162,20 pesos.</p>
+<h2>Tabla ISR 2027 semanal</h2>
+<p>Para quien cobra cada semana (7 días), con los mismos porcentajes:</p>
+<div class="tblw"><table>
+<thead><tr><th>Límite inferior</th><th>Límite superior</th><th>Cuota fija</th><th>% sobre el excedente</th></tr></thead>
+<tbody>
+<tr><td>0,01</td><td>194,46</td><td>0,00</td><td>1,92 %</td></tr><tr><td>194,47</td><td>1.650,67</td><td>3,71</td><td>6,4 %</td></tr><tr><td>1.650,68</td><td>2.900,87</td><td>96,95</td><td>10,88 %</td></tr><tr><td>2.900,88</td><td>3.372,11</td><td>232,96</td><td>16 %</td></tr><tr><td>3.372,12</td><td>4.037,32</td><td>308,35</td><td>17,92 %</td></tr><tr><td>4.037,33</td><td>8.142,75</td><td>427,56</td><td>21,36 %</td></tr><tr><td>8.142,76</td><td>12.834,08</td><td>1.304,45</td><td>23,52 %</td></tr><tr><td>12.834,09</td><td>24.502,45</td><td>2.407,86</td><td>30 %</td></tr><tr><td>24.502,46</td><td>32.669,91</td><td>5.908,35</td><td>32 %</td></tr><tr><td>32.669,92</td><td>98.009,66</td><td>8.521,94</td><td>34 %</td></tr><tr><td>98.009,67</td><td>En adelante</td><td>30.737,49</td><td>35 %</td></tr>
+</tbody></table></div>
+<h2>Tabla ISR 2027 anual</h2>
+<p>Tarifa del artículo 152 para el ejercicio 2027. La usa el patrón en el cálculo anual de diciembre de 2027 y tú en la declaración anual de abril de 2028. Para la declaración de abril de 2027, la de los ingresos de 2026, vale la <a href="/guias/tabla-isr-2026/">tabla ISR 2026</a>, que tiene las mismas cifras:</p>
+<div class="tblw"><table>
+<thead><tr><th>Límite inferior</th><th>Límite superior</th><th>Cuota fija</th><th>% sobre el excedente</th></tr></thead>
+<tbody>
+<tr><td>0,01</td><td>10.135,11</td><td>0,00</td><td>1,92 %</td></tr><tr><td>10.135,12</td><td>86.022,11</td><td>194,59</td><td>6,4 %</td></tr><tr><td>86.022,12</td><td>151.176,19</td><td>5.051,37</td><td>10,88 %</td></tr><tr><td>151.176,20</td><td>175.735,66</td><td>12.140,13</td><td>16 %</td></tr><tr><td>175.735,67</td><td>210.403,69</td><td>16.069,64</td><td>17,92 %</td></tr><tr><td>210.403,70</td><td>424.353,97</td><td>22.282,14</td><td>21,36 %</td></tr><tr><td>424.353,98</td><td>668.840,14</td><td>67.981,92</td><td>23,52 %</td></tr><tr><td>668.840,15</td><td>1.276.925,98</td><td>125.485,07</td><td>30 %</td></tr><tr><td>1.276.925,99</td><td>1.702.567,97</td><td>307.910,81</td><td>32 %</td></tr><tr><td>1.702.567,98</td><td>5.107.703,92</td><td>444.116,23</td><td>34 %</td></tr><tr><td>5.107.703,93</td><td>En adelante</td><td>1.601.862,46</td><td>35 %</td></tr>
+</tbody></table></div>
+<h2>Tabla RESICO 2027</h2>
+<p>En el Régimen Simplificado de Confianza las personas físicas no usan la tarifa progresiva: pagan una tasa fija sobre lo cobrado sin IVA. En 2027 las tasas no cambian, pero la reforma a la Ley del ISR publicada en el DOF el 13 de noviembre de 2026 sube el tope del régimen de 3,5 a 5 millones de pesos al año:</p>
+<div class="tblw"><table>
+<thead><tr><th>Ingresos del mes hasta</th><th>Ingresos del año hasta</th><th>Tasa</th></tr></thead>
+<tbody>
+<tr><td>25.000,00</td><td>300.000,00</td><td>1,00 %</td></tr><tr><td>50.000,00</td><td>600.000,00</td><td>1,10 %</td></tr><tr><td>83.333,33</td><td>1.000.000,00</td><td>1,50 %</td></tr><tr><td>208.333,33</td><td>2.500.000,00</td><td>2,00 %</td></tr><tr><td>5.000.000,00</td><td>5.000.000,00</td><td>2,50 %</td></tr>
+</tbody></table></div>
+<p>La tasa de la fila se aplica a todo lo cobrado: con 60.000 pesos en el mes, el 1,50 %, 900 pesos. Puedes calcularlo con la <a href="/resico-mexico/">calculadora RESICO</a>.</p>
+<h2>¿Por qué no cambió la tabla en 2027?</h2>
+<p>El artículo 152 de la Ley del ISR solo obliga a actualizar las tarifas cuando la inflación acumulada desde la última actualización supera el 10 %. La última fue la de 2026, así que para 2027 el SAT repitió las mismas cifras. Por eso, si tu sueldo no cambia y ganas más de 12.699,39 pesos, tu retención de ISR en 2027 es la misma que en 2026; si te suben el sueldo, la calculadora te dice cuánto más te retienen.</p>
+<h2>Calcula tu caso</h2>
+<p>Con la <a href="/isr-mensual-mexico/">calculadora de ISR</a> eliges mensual, quincenal o semanal y ves tu fila y el subsidio de 2027. Para el neto con las cuotas del IMSS, usa la <a href="/sueldo-neto-mexico/">calculadora de sueldo neto</a>; para el recibo con faltas y horas extra, la <a href="/nomina-mexico/">calculadora de nómina</a>, y si cobras como asimilado, la <a href="/asimilados-salarios-mexico/">calculadora de asimilados a salarios</a>, que no lleva subsidio.</p>
+<p><small>Fuentes: <a href="https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2027/rmf/anexos/Anexo8_RMF2027_DOF-29122026.pdf" rel="noopener">SAT, Anexo 8 de la Resolución Miscelánea Fiscal para 2027 (DOF 29/12/2026)</a>, tarifas mensual, quincenal, semanal y anual; <a href="https://sidof.segob.gob.mx/notas/docFuente/5809124" rel="noopener">Decreto por el que se modifica el diverso que otorga el subsidio para el empleo (SIDOF, Secretaría de Gobernación)</a>; <a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf" rel="noopener">Ley del ISR, artículos 96, 113-E, 113-F y 152 (Cámara de Diputados)</a>; <a href="https://sidof.segob.gob.mx/notas/getNewsletter/13-11-2026/Matutina/330805" rel="noopener">Decreto de reforma a la Ley del ISR, DOF 13/11/2026</a>; <a href="https://www.gob.mx/presidencia/prensa/salario-minimo-acumula-alza-historica-de-173-en-terminos-reales-en-2027-sera-de-348-12-pesos-el-general-y-462-91-en-frontera-presidenta" rel="noopener">salario mínimo 2027 (Presidencia de la República)</a>. Revisado en enero de 2027. No es asesoría fiscal.</small></p>
+"""},
+ {
   "slug": "tabla-isr-2026",
   "calc": "isr-mensual-mexico",
   "title": "Tabla ISR 2026: mensual, anual, quincenal, semanal y RESICO",
@@ -323,6 +390,7 @@ GUIDES = [
   "h1": "Tabla ISR 2026: tarifas mensual, anual, quincenal, semanal y RESICO",
   "intro": "La tabla ISR 2026 tiene 11 filas con porcentajes del 1,92 % al 35 %: buscas la fila de tu sueldo, aplicas el porcentaje a lo que pasa del límite inferior y sumas la cuota fija. Con 15.000 pesos al mes, el ISR es de 1402,82 pesos.",
   "body": """
+<p><b>Ya está la tabla de 2027:</b> el SAT la publicó el 29 de diciembre de 2026 con las mismas cifras; cambia el subsidio para el empleo. Consulta la <a href="/guias/tabla-isr-2027/">tabla ISR 2027</a>. Esta página sigue valiendo para tu declaración anual de abril de 2027, la de los ingresos de 2026.</p>
 <h2>Tabla ISR 2026 mensual</h2>
 <p>Es la tarifa del artículo 96 de la Ley del ISR para los pagos mensuales, publicada por el SAT en el Anexo 8 de la Resolución Miscelánea Fiscal para 2026 (Diario Oficial del 28 de diciembre de 2025). Las cantidades son pesos:</p>
 <div class="tblw"><table>

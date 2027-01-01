@@ -1163,7 +1163,8 @@ TOP = ["sueldo-neto-espana", "plazo-fijo-argentina", "interes-compuesto", "prest
        "iva-espana", "prima-antiguedad-mexico", "finiquito-mexico", "iva-mexico", "cetes-mexico", "aguinaldo-mexico", "pension-jubilacion-espana",
        # 19/12/2026, Keyword Planner México: "calculadora isr" 22.200, "tabla isr 2026" 14.800, "calculadora prima vacacional" 5.400,
        # "calculadora de sueldo neto" 3.600 al mes; ya salen en posiciones 4-12 y tenían pocos enlaces internos.
-       "isr-mensual-mexico", "guias/tabla-isr-2026", "vacaciones-mexico", "sueldo-neto-mexico",
+       # 01/01/2027: la guía de 2027 sustituye a la de 2026 en TOP ("tabla isr 2026" 14.800/mes; "tabla isr 2027" 30 y subiendo con el año nuevo).
+       "isr-mensual-mexico", "guias/tabla-isr-2027", "vacaciones-mexico", "sueldo-neto-mexico",
        # 20/12/2026, Keyword Planner España: "smi 2026" 60.500 al mes y "smi 2027" 3.600 antes de que entre en vigor.
        "guias/smi-2027",
        # 28/12/2026, Keyword Planner España: "calendario laboral 2027" 14.800 al mes, "festivos 2027" 6.600, "puentes 2027" 880.
