@@ -6,7 +6,7 @@
  "title": "Cálculo de nómina México {año}: semanal, quincenal o mensual",
  "desc": "Haz el cálculo de nómina semanal, quincenal o mensual en México: faltas, horas extra, ISR con subsidio e IMSS de {año}. Recibo desglosado y gratis.",
  "h1": "Cálculo de nómina (México)",
- "intro": "El cálculo de nómina es: sueldo de los días pagados + horas extra + otras percepciones − ISR (ya con el subsidio para el empleo) − cuota obrera del IMSS = neto a pagar. Con 15.000 pesos al mes, la quincena completa deja 6592,58 pesos netos. Elige si te pagan por semana, quincena o mes, anota tus faltas y tus horas extra, y obtienes el recibo desglosado con las tarifas de 2026.",
+ "intro": "El cálculo de nómina es: sueldo de los días pagados + horas extra + otras percepciones − ISR (ya con el subsidio para el empleo) − cuota obrera del IMSS = neto a pagar. Con 15.000 pesos al mes, la quincena completa deja 6592,58 pesos netos. Elige si te pagan por semana, quincena o mes, anota tus faltas y tus horas extra, y obtienes el recibo desglosado con las tarifas de 2027 y el subsidio para el empleo nuevo.",
  "art": [
   [
    "Qué es el recibo de nómina (CFDI) y qué debe traer",
@@ -14,7 +14,7 @@
   ],
   [
    "Nómina semanal, quincenal o mensual: qué cambia",
-   "La Ley Federal del Trabajo (artículo 88) obliga a pagar cada semana a quien hace trabajo material y permite pagar cada quince días al resto; la nómina mensual es habitual en puestos de confianza. El salario diario es el sueldo mensual entre 30, y se multiplica por 7, 15 o 30 días. Lo que cambia de verdad es el ISR: se usa la tarifa del mismo periodo (semanal, quincenal o mensual del Anexo 8 de la Resolución Miscelánea Fiscal), y el subsidio para el empleo se reparte por días, 535,65 pesos entre 30,4 por cada día. Por eso dos quincenas o cuatro semanas no dan exactamente el mismo neto que un mes; la diferencia la ajusta el patrón en el cálculo anual. La gráfica compara los tres periodos con tu mismo sueldo."
+   "La Ley Federal del Trabajo (artículo 88) obliga a pagar cada semana a quien hace trabajo material y permite pagar cada quince días al resto; la nómina mensual es habitual en puestos de confianza. El salario diario es el sueldo mensual entre 30, y se multiplica por 7, 15 o 30 días. Lo que cambia de verdad es el ISR: se usa la tarifa del mismo periodo (semanal, quincenal o mensual del Anexo 8 de la Resolución Miscelánea Fiscal), y el subsidio para el empleo se reparte por días: en 2027, 635,38 pesos al mes entre 30,4 por cada día (635,50 en enero), para ingresos de hasta 12.699,39 pesos al mes. Por eso dos quincenas o cuatro semanas no dan exactamente el mismo neto que un mes; la diferencia la ajusta el patrón en el cálculo anual. La gráfica compara los tres periodos con tu mismo sueldo."
   ],
   [
    "Faltas, séptimo día y horas extra en la nómina",
@@ -85,7 +85,7 @@
    "https://www.gob.mx/presidencia/prensa/salario-minimo-acumula-alza-historica-de-173-en-terminos-reales-en-2027-sera-de-348-12-pesos-el-general-y-462-91-en-frontera-presidenta"
   ]
  ],
- "vigente": "diciembre de 2026"
+ "vigente": "enero de 2027"
 }
 PAGE*/
 {id:'nomina-mexico',name:'Cálculo de nómina (México)',desc:'Recibo de nómina semanal, quincenal o mensual: sueldo, faltas, horas extra, ISR con subsidio, IMSS y neto a pagar.',
@@ -101,7 +101,7 @@ PAGE*/
   const TM=[[0.01,0,1.92],[844.6,16.22,6.4],[7168.52,420.95,10.88],[12598.03,1011.68,16],[14644.65,1339.14,17.92],[17533.65,1856.84,21.36],[35362.84,5665.16,23.52],[55736.69,10457.09,30],[106410.51,25659.23,32],[141880.67,37009.69,34],[425642,133488.54,35]];
   const TQ=[[0.01,0,1.92],[416.71,7.95,6.4],[3537.16,207.75,10.88],[6216.16,499.2,16],[7225.96,660.75,17.92],[8651.41,916.2,21.36],[17448.76,2795.25,23.52],[27501.61,5159.7,30],[52505.26,12660.75,32],[70006.96,18261.3,34],[210020.71,65866.05,35]];
   const TS=[[0.01,0,1.92],[194.47,3.71,6.4],[1650.68,96.95,10.88],[2900.88,232.96,16],[3372.12,308.35,17.92],[4037.33,427.56,21.36],[8142.76,1304.45,23.52],[12834.09,2407.86,30],[24502.46,5908.35,32],[32669.92,8521.94,34],[98009.67,30737.49,35]];
-  const Y=new Date().getFullYear(),UMA=117.31,SUB=535.65,LSUB=11492.66,MIN=Y>=2027?348.12:315.04,LIM=Y<2028?9:Y===2028?10:Y===2029?11:12;
+  const _d=new Date(),Y=_d.getFullYear(),UMA=117.31,SUB=Y>=2027?(Y===2027&&_d.getMonth()===0?635.5:635.38):535.65,LSUB=Y>=2027?12699.39:11492.66,MIN=Y>=2027?348.12:315.04,LIM=Y<2028?9:Y===2028?10:Y===2029?11:12;
   const vac=y=>y<=5?12+2*(y-1):20+2*Math.floor((y-1)/5),a=Math.max(0,Math.floor(v.a||0)),fi=1+(15+vac(a+1)*0.25)/365;
   const tar=(T,x)=>{if(x<=0)return 0;let r=T[0];for(const t of T)if(x>=t[0])r=t;return r[1]+(x-r[0])*r[2]/100};
   const s=Math.max(0,v.s||0),sd=s/30,hr=sd/8,mini=sd>0&&sd<=MIN+0.005;
@@ -111,7 +111,7 @@ PAGE*/
    const dob=Math.min(h,LIM),tri=Math.max(0,h-LIM),pD=dob*hr*2*sem,pT=tri*hr*3*sem,he=pD+pT;
    const heEx=mini?he:Math.min(he*0.5,5*UMA*sem),heGr=he-heEx;
    const grav=Math.max(0,sueldo-desF+heGr+o),perc=sueldo-desF+he+o;
-   const isrT=tar(T,grav),mes=perc/D*30.4,sub=mes<=LSUB?(p===3?SUB:Math.min(SUB,SUB/30.4*D)):0;
+   const isrT=tar(T,grav),mes=p===3?perc:perc/D*30.4,sub=mes<=LSUB?(p===3?SUB:Math.min(SUB,SUB/30.4*D)):0;
    const sinIsr=mini&&o===0,isr=sinIsr?0:Math.max(0,isrT-sub),subA=sinIsr?0:Math.min(sub,isrT);
    const sbc=Math.min(sd*fi,25*UMA),imss=mini?0:dI*(sbc*0.02375+Math.max(0,sbc-3*UMA)*0.004);
    const ded=isr+imss+n;return{D,f,sueldo,desF,dob,tri,pD,pT,he,heEx,grav,perc,isrT,subA,isr,sbc,imss,ded,neto:perc-ded}};
@@ -128,4 +128,4 @@ PAGE*/
    stats:[['Total de percepciones',fm2(r.perc)],[`Sueldo del periodo (${r.D-r.f} de ${r.D} días pagados)`,fm2(r.sueldo-r.desF)],['Horas extra',fm2(r.he)],['Parte exenta de las horas extra',fm2(r.heEx)],['Base gravable de ISR',fm2(r.grav)],['ISR retenido (ya con subsidio)',fm2(r.isr)],['Subsidio para el empleo aplicado',fm2(r.subA)],['Cuota obrera del IMSS',fm2(r.imss)],['Total de deducciones',fm2(r.ded)],['Salario diario / integrado (SBC)',`${fm2(sd)} / ${fm2(r.sbc)}`]],
    chart:{L,A,B,an:'Neto del periodo',bn:'Deducciones'},
    head:['Concepto','Percepciones','Deducciones'],rows,
-   note:`Tarifa ${p===1?'semanal':p===2?'quincenal':'mensual'} del Anexo 8 de la RMF 2026 (art. 96 LISR) y subsidio para el empleo de 535,65 pesos al mes (proporcional por días) si el ingreso mensual no pasa de 11.492,66. Horas extra con jornada diurna de 8 horas: ${LIM} por semana al doble y el resto al triple (arts. 66 y 68 LFT); exenta la mitad hasta 5 UMA por semana, o todo si ganas el salario mínimo. IMSS: 2,375 % del salario base de cotización más 0,40 % de lo que excede de 3 UMA, por ${p===3?'30,4':r.D} días; las faltas pueden cambiar los días cotizados. Con el salario mínimo (${nn(MIN)} pesos diarios) no hay retención de ISR y la cuota obrera la paga el patrón.`}}}
+   note:`Tarifa ${p===1?'semanal':p===2?'quincenal':'mensual'} del Anexo 8 de la RMF ${Y>=2027?'2027 (igual a la de 2026)':'2026'} (art. 96 LISR) y subsidio para el empleo de ${fm2(SUB)} al mes (proporcional por días) si el ingreso mensual no pasa de ${fm2(LSUB)}. Horas extra con jornada diurna de 8 horas: ${LIM} por semana al doble y el resto al triple (arts. 66 y 68 LFT); exenta la mitad hasta 5 UMA por semana, o todo si ganas el salario mínimo. IMSS: 2,375 % del salario base de cotización más 0,40 % de lo que excede de 3 UMA, por ${p===3?'30,4':r.D} días; las faltas pueden cambiar los días cotizados. Con el salario mínimo (${nn(MIN)} pesos diarios) no hay retención de ISR y la cuota obrera la paga el patrón.`}}}

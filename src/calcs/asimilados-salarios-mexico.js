@@ -48,7 +48,7 @@
   ],
   [
    "¿Ya está la tabla de ISR de 2027?",
-   "Al 24 de diciembre de 2026 el SAT aún no ha publicado en el Diario Oficial el Anexo 8 de la Resolución Miscelánea Fiscal para 2027; mientras tanto la calculadora usa la tarifa de 2026. La tarifa solo se actualiza cuando la inflación acumulada desde la última actualización pasa del 10 %."
+   "Sí. El SAT la publicó en el Anexo 8 de la Resolución Miscelánea Fiscal para 2027 (Diario Oficial del 29 de diciembre de 2026) y sus cifras son las mismas que las de 2026, así que la retención de un asimilado no cambia. Lo que sí cambia en 2027 es el subsidio para el empleo de los asalariados, que sigue sin aplicarse a los asimilados. La tarifa solo se actualiza cuando la inflación acumulada desde la última actualización pasa del 10 %."
   ]
  ],
  "fuentes": [
@@ -57,19 +57,19 @@
    "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
   ],
   [
-   "Anexo 8 de la RMF 2026: tarifas mensual, quincenal y semanal del artículo 96 (SAT)",
-   "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo-8-RMF-2026_DOF-28122025.pdf"
+   "Anexo 8 de la RMF 2027: tarifas mensual, quincenal y semanal del artículo 96, DOF 29/12/2026 (SAT)",
+   "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2027/rmf/anexos/Anexo8_RMF2027_DOF-29122026.pdf"
   ],
   [
    "Decreto que otorga el subsidio para el empleo: solo artículo 94, primer párrafo y fracción I (DOF 1/5/2024)",
    "https://dof.gob.mx/nota_detalle_popup.php?codigo=5725287"
   ],
   [
-   "Decreto que modifica el subsidio para el empleo para 2026 (DOF 31/12/2025)",
-   "https://dof.gob.mx/nota_detalle.php?codigo=5777649&fecha=31/12/2025"
+   "Decreto que modifica el subsidio para el empleo para 2027: 17,13 % de la UMA y límite de 12.699,39 pesos (SIDOF, Secretaría de Gobernación)",
+   "https://sidof.segob.gob.mx/notas/docFuente/5809124"
   ]
  ],
- "vigente": "diciembre de 2026"
+ "vigente": "enero de 2027"
 }
 PAGE*/
 {id:'asimilados-salarios-mexico',name:'Asimilados a salarios (México)',desc:'ISR que te retienen como asimilado a salarios y lo que recibes, o el bruto que necesitas para un neto.',
@@ -80,14 +80,14 @@ PAGE*/
   const TS=[[0.01,194.46,0,1.92],[194.47,1650.67,3.71,6.4],[1650.68,2900.87,96.95,10.88],[2900.88,3372.11,232.96,16],[3372.12,4037.32,308.35,17.92],[4037.33,8142.75,427.56,21.36],[8142.76,12834.08,1304.45,23.52],[12834.09,24502.45,2407.86,30],[24502.46,32669.91,5908.35,32],[32669.92,98009.66,8521.94,34],[98009.67,Infinity,30737.49,35]];
   const r2=x=>Math.round(x*100)/100,dd=Math.round(v.d)||30,dias=dd<=10?7:dd<=22?15:30,T=dias===7?TS:dias===15?TQ:TM;
   const per=dias===7?'semanal':dias===15?'quincenal':'mensual',npag=dias===7?52:dias===15?24:12,cons=Math.round(v.c)>=1;
-  const SUB=535.65,LIM=11492.66,tasa=x=>String(x).replace('.',',')+' %';
+  const _d=new Date(),_y=_d.getFullYear(),SUB=_y>=2027?(_y===2027&&_d.getMonth()===0?635.5:635.38):535.65,LIM=_y>=2027?12699.39:11492.66,tasa=x=>String(x).replace('.',',')+' %';
   const fila=s=>{let i=0;for(let k=0;k<T.length;k++)if(s>=T[k][0])i=k;return i};
   const tar=s=>{if(s<=0)return 0;const t=T[fila(s)];return r2(t[2]+(s-t[0])*t[3]/100)};
   const ret=s=>{const a=tar(s);return cons?Math.max(a,r2(s*0.35)):a};
   const q0=Math.max(0,v.s||0),inv=v.m>=0.5;let s=q0;
   if(inv&&q0>0){let lo=q0,hi=q0*2+1000;for(let k=0;k<90;k++){const mid=(lo+hi)/2;if(mid-ret(mid)<q0)lo=mid;else hi=mid}s=r2(hi)}
   const i=fila(s),t=T[i],isr=tar(s),R=ret(s),neto=s-R,exc=s>0?s-t[0]:0;
-  const mes=s/dias*30.4,sub=mes<=LIM&&s>0?Math.min(isr,dias===30?SUB:SUB/30.4*dias):0;
+  const mes=dias===30?s:s/dias*30.4,sub=mes<=LIM&&s>0?Math.min(isr,dias===30?SUB:SUB/30.4*dias):0;
   const L=[],A=[],B=[],rows=[];
   const base=[5000,10000,15000,20000,30000,50000,100000].map(x=>r2(dias===30?x:dias===15?x/2:x*12/52));
   for(const m of [...new Set(base.concat(s>0?[s]:[]))].sort((a,b)=>a-b)){const q=ret(m);L.push(fm(m));A.push(m-q);B.push(q);rows.push([fm2(m)+(m===s?' ← tu pago':''),fm2(q),fm2(m-q),m>0?pc(q/m):'0 %'])}
@@ -99,4 +99,4 @@ PAGE*/
   return{big:inv?fm2(s):fm2(neto),bigl:inv?`Pago bruto ${per} que necesitas para recibir ${fm2(q0)}`:`Lo que recibes como asimilado (pago ${per})`,
    stats:st,chart:{L,A,B,an:'Lo que recibes',bn:'ISR retenido'},
    head:['Pago bruto','ISR retenido','Lo que recibes','Tasa efectiva'],rows,
-   note:`Tarifa ${per} 2026 del artículo 96 de la LISR (Anexo 8 de la RMF 2026). La tarifa de 2027 aún no se ha publicado en el DOF; mientras tanto se usa la de 2026. Con 7 días se usa la tarifa semanal, con 15 la quincenal y con 30 la mensual. Sin subsidio para el empleo (el decreto solo lo da a salarios y a la fracción I del artículo 94) y sin cuotas del IMSS. ${cons?'Con el mínimo del 35 % para consejeros, administradores, comisarios y gerentes generales sin relación de trabajo. ':''}No incluye impuestos locales ni deducciones personales de la declaración anual.`}}}
+   note:`Tarifa ${per} ${_y>=2027?'2027 del artículo 96 de la LISR (Anexo 8 de la RMF 2027, igual a la de 2026).':'2026 del artículo 96 de la LISR (Anexo 8 de la RMF 2026).'} Con 7 días se usa la tarifa semanal, con 15 la quincenal y con 30 la mensual. Sin subsidio para el empleo (el decreto solo lo da a salarios y a la fracción I del artículo 94) y sin cuotas del IMSS. ${cons?'Con el mínimo del 35 % para consejeros, administradores, comisarios y gerentes generales sin relación de trabajo. ':''}No incluye impuestos locales ni deducciones personales de la declaración anual.`}}}
