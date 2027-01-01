@@ -510,10 +510,11 @@ PAGES = {
    ("¿Un VAN negativo significa que pierdo dinero?", "No necesariamente. Significa que la inversión rinde menos que la tasa de descuento que has puesto. Puedes recuperar todo lo invertido y aun así tener un VAN negativo, porque habrías ganado más en la alternativa."),
   ]},
  "leasing": {
-  "title": "Calculadora leasing: cuota, opción de compra, IVA y amortización",
-  "desc": "Calculadora de leasing gratis: cuota prepagable o pospagable, valor residual u opción de compra, IVA, cuadro por años y comparación con un préstamo.",
+  "busqueda": "simulador leasing",
+  "title": "Simulador leasing: cuota, opción de compra, IVA y cuadro",
+  "desc": "Simulador de leasing mobiliario o inmobiliario gratis: calcula la cuota prepagable o pospagable, la opción de compra, el IVA y el cuadro de amortización por años.",
   "h1": "Calculadora de leasing",
-  "intro": "Un leasing de 30.000 € a 60 meses con un TIN del 6 % y una opción de compra del 10 % tiene una cuota de 534,31 € al mes sin IVA, 646,52 € con un IVA del 21 %, si las cuotas son prepagables. Escribe el valor del bien, la entrada, el tipo, el plazo y el valor residual para ver la cuota con y sin IVA, lo que pagas en total, los intereses año a año y cuánto te costaría lo mismo con un préstamo normal.",
+  "intro": "Con este simulador de leasing, un leasing de 30.000 € a 60 meses con un TIN del 6 % y una opción de compra del 10 % tiene una cuota de 534,31 € al mes sin IVA, 646,52 € con un IVA del 21 %, si las cuotas son prepagables. Escribe el valor del bien, la entrada, el tipo, el plazo y el valor residual para ver la cuota con y sin IVA, lo que pagas en total, los intereses año a año y cuánto te costaría lo mismo con un préstamo normal.",
   "art": [
    ("¿Cómo se calcula la cuota de un leasing?",
     "El leasing financiero es un préstamo disfrazado de alquiler: la entidad compra el bien, tú lo usas a cambio de una cuota mensual y al final puedes quedártelo pagando el valor residual. La cuota se obtiene igual que la de un préstamo francés, pero descontando antes el valor actual de esa opción de compra: cuota = (importe financiado − valor residual / (1 + i)^n) / factor de la renta, con i el TIN dividido entre 12 y n el número de cuotas. El factor es (1 − (1 + i)^−n) / i si pagas a final de mes y ese mismo número multiplicado por (1 + i) si pagas por adelantado."),
@@ -534,6 +535,7 @@ PAGES = {
    ("¿Por qué el leasing paga más intereses que un préstamo al mismo tipo?", "Porque el valor residual no se devuelve hasta el último mes y genera intereses todo el plazo. En el ejemplo, la opción de compra del 10 % añade 432,93 € de intereses frente a un leasing sin valor residual; pagar por adelantado ahorra una parte y la diferencia con el préstamo queda en 259,80 €. Si pones el valor residual a 0 y las cuotas prepagables, el leasing sale incluso algo más barato que el préstamo."),
    ("¿La entrada de un leasing lleva IVA?", "Sí, la entrada o cuota inicial es un pago más al arrendador y lleva el mismo IVA que las cuotas. La calculadora la resta del importe financiado y la suma en el total del primer año de la tabla."),
    ("¿Qué pasa si no ejerzo la opción de compra?", "Devuelves el bien al final del contrato y no pagas el valor residual. En ese caso tu coste total son la entrada y las cuotas; mira en tu contrato si hay penalización o gastos por devolverlo."),
+   ("¿Sirve para un leasing inmobiliario o mobiliario?", "Sí: la cuenta de la cuota es la misma para una furgoneta, una máquina o un local. En un leasing inmobiliario cambian las cifras: plazos largos (10, 15 o 20 años), opción de compra que suele ser una cuota más y el IVA del local en cada cuota. Por ejemplo, 200.000 € a 15 años (180 cuotas prepagables) al 4 % con una opción de compra igual a una cuota (un 0,734 % del valor) salen a unos 1.468,5 € al mes sin IVA; escríbelo en la calculadora con tus datos y verás el cuadro de amortización año a año. En el Impuesto sobre Sociedades, el régimen especial del leasing exige una duración mínima de 2 años en bienes muebles y de 10 en inmuebles (artículo 106 de la Ley 27/2014)."),
    ("¿Un particular puede hacer un leasing?", "Lo habitual es que el leasing se ofrezca a empresas y autónomos para bienes que usan en su trabajo, porque su ventaja está en el tratamiento fiscal de las cuotas. Un particular suele elegir un préstamo o un renting, aunque la cuenta de la cuota es la misma."),
   ]},
  "regla-del-72": {

@@ -6,7 +6,7 @@
  "title": "Calculadora de horas extras Colombia {año}: recargos y festivos",
  "desc": "Calcula tus horas extras y recargos en Colombia: extra diurna 25 %, nocturna 75 %, nocturno 35 % y dominical o festivo 90 %, con la jornada de 42 horas.",
  "h1": "Calculadora de horas extras y recargos (Colombia)",
- "intro": "En Colombia la hora extra diurna se paga con un recargo del 25 % y la nocturna con uno del 75 % sobre tu hora ordinaria, que desde el 15 de julio de 2026 se obtiene dividiendo el salario entre 210 horas, por la jornada de 42 horas semanales. Trabajar de noche, desde las 7:00 p. m., suma un 35 %, y el domingo o festivo, un 90 % hasta el 30 de junio de 2027 y un 100 % a partir del 1 de julio de 2027. Con el salario mínimo de 2026 (1.750.905 pesos), la hora ordinaria vale 8.338 pesos y la extra diurna, 10.422. Esta calculadora de horas extras suma todos los recargos del mes, también los combinados, y muestra cuánto cobrarías con el dominical al 100 %. El salario mínimo de 2027 (1.927.746 pesos) lo fijó el Decreto 1985 del 23 de diciembre de 2026 y rige desde el 1 de enero: hasta entonces el valor por defecto es el de 2026 y puedes cambiarlo.",
+ "intro": "En Colombia la hora extra diurna se paga con un recargo del 25 % y la nocturna con uno del 75 % sobre tu hora ordinaria, que desde el 15 de julio de 2026 se obtiene dividiendo el salario entre 210 horas, por la jornada de 42 horas semanales. Con el salario mínimo de 2027 (1.927.746 pesos, Decreto 1985 de 2026), la hora ordinaria vale 9.180 pesos, la extra diurna 11.475 y la extra nocturna 16.065. Trabajar de noche, desde las 7:00 p. m., suma un 35 %, y el domingo o festivo, un 90 % hasta el 30 de junio de 2027 y un 100 % a partir del 1 de julio de 2027. Esta calculadora de horas extras suma todos los recargos del mes, también los combinados, y muestra cuánto cobrarías con el dominical al 100 %.",
  "art": [
   [
    "¿Cuánto vale tu hora ordinaria con la jornada de 42 horas?",
@@ -26,13 +26,17 @@
   ],
   [
    "Ejemplo práctico",
-   "Con el salario mínimo de 2026, 1.750.905 pesos, y 210 horas al mes, la hora ordinaria vale 8.338 pesos. En un mes con 10 horas extra diurnas (104.221 pesos a 10.422 cada una), 4 extra nocturnas (58.364 pesos a 14.591) y 8 horas de tu turno hechas un festivo (60.031 pesos de recargo del 90 %), cobras 222.615 pesos más, y el mes queda en 1.973.520 antes de aportes. Con el recargo dominical del 100 % que rige desde julio de 2027, el mismo mes daría 229.285 pesos de extras y recargos."
+   "Con el salario mínimo de 2027, 1.927.746 pesos, y 210 horas al mes, la hora ordinaria vale 9.180 pesos. En un mes con 10 horas extra diurnas (114.747 pesos a 11.475 cada una), 4 extra nocturnas (64.258 pesos a 16.065) y 8 horas de tu turno hechas un festivo (66.094 pesos de recargo del 90 %), cobras 245.099 pesos más, y el mes queda en 2.172.845 antes de aportes. Con el recargo dominical del 100 % que rige desde el 1 de julio de 2027, el mismo mes daría 252.443 pesos de extras y recargos. Con el mínimo de 2026 (1.750.905 pesos) esas mismas horas sumaban 222.615 pesos."
   ]
  ],
  "faq": [
   [
    "¿Cuánto vale una hora extra con el salario mínimo?",
-   "Con el de 2026 y la jornada de 42 horas, la diurna vale 10.422 pesos y la nocturna, 14.591. Con el mínimo de 2027 que fijó el Decreto 1985 de 2026, 1.927.746 pesos, serán 11.475 y 16.065."
+   "En 2027, con el mínimo de 1.927.746 pesos y la jornada de 42 horas, la diurna vale 11.475 pesos y la nocturna, 16.065. En 2026 eran 10.422 y 14.591."
+  ],
+  [
+   "¿Cuánto está la hora extra en Colombia en 2027?",
+   "Depende de tu salario: es tu salario mensual entre 210, más un 25 % si es diurna o un 75 % si es nocturna. Con el salario mínimo, 11.475 pesos la diurna y 16.065 la nocturna; con 3.000.000 de salario, 17.857 y 25.000."
   ],
   [
    "¿Desde qué hora se paga recargo nocturno?",
@@ -40,15 +44,11 @@
   ],
   [
    "¿Cuánto me pagan por trabajar un domingo o festivo?",
-   "Un 90 % más por hora hasta el 30 de junio de 2027 y un 100 % desde el 1 de julio de 2027. Ocho horas de tu turno en festivo con el salario mínimo de 2026 son 60.031 pesos de recargo, y 66.701 con el 100 %."
+   "Un 90 % más por hora hasta el 30 de junio de 2027 y un 100 % desde el 1 de julio de 2027. Ocho horas de tu turno en festivo con el salario mínimo de 2027 son 66.094 pesos de recargo, y 73.438 con el 100 %."
   ],
   [
    "¿La hora extra nocturna lleva también el 35 % nocturno?",
    "No. El 75 % ya incluye la noche: los recargos del artículo 168 no se suman entre sí. Lo que sí se suma es el recargo dominical o festivo."
-  ],
-  [
-   "¿Cuántas horas extra puedo trabajar?",
-   "Como máximo 2 al día y 12 a la semana."
   ],
   [
    "¿Por qué mi hora sale dividiendo entre 210 y no entre 240?",
@@ -85,11 +85,11 @@
    "https://www.unidadsolidaria.gov.co/Prensa/Noticias-Incremento-salario-minimo-2027"
   ]
  ],
- "vigente": "diciembre de 2026"
+ "vigente": "enero de 2027"
 }
 PAGE*/
 {id:'horas-extra-colombia',name:'Horas extras y recargos (Colombia)',desc:'Valor de tus horas extras diurnas y nocturnas, recargo nocturno y dominical o festivo, con la jornada de 42 horas y la Ley 2466 de 2025.',
- f:[['s','Salario mensual',1750905,'$','Salario básico, sin auxilio de transporte. 1.750.905 es el mínimo de 2026; el de 2027, 1.927.746, rige desde el 1 de enero.'],
+ f:[['s','Salario mensual',1927746,'$','Salario básico, sin auxilio de transporte. 1.927.746 es el mínimo de 2027 (1.750.905 en 2026).'],
   ['hm','Horas al mes de tu jornada',210,'horas','210 con la jornada de 42 horas semanales (42 ÷ 6 × 30), vigente desde el 15 de julio de 2026. Si tu contrato tiene menos horas, pon las tuyas.'],
   ['ed','Horas extra diurnas (6:00 a. m. a 7:00 p. m.)',10,'horas','Horas trabajadas más allá de tu jornada, de lunes a sábado, en el mes.'],
   ['en','Horas extra nocturnas (7:00 p. m. a 6:00 a. m.)',4,'horas','Horas fuera de tu jornada en horario nocturno, de lunes a sábado.'],

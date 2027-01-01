@@ -4,7 +4,7 @@
  "tema": "aguinaldo",
  "busqueda": "calculadora aguinaldo",
  "title": "Calculadora de aguinaldo México {año}: completo y proporcional",
- "desc": "Calcula tu aguinaldo 2026 en México: 15 días de salario como mínimo, proporcional si no trabajaste todo el año, parte exenta de ISR (30 UMA) y aguinaldo neto.",
+ "desc": "Calcula tu aguinaldo en México: 15 días de salario como mínimo, proporcional si no trabajaste todo el año, parte exenta de ISR (30 UMA) y aguinaldo neto.",
  "h1": "Calculadora de aguinaldo (México)",
  "intro": "El aguinaldo en México es de al menos 15 días de salario y se paga antes del 20 de diciembre; hasta 3519,30 pesos (30 UMA en 2026) están libres de ISR. Escribe tu sueldo mensual y los días que trabajaste este año: verás tu aguinaldo bruto, cuánto ISR te pueden retener y cuánto te llega neto.",
  "art": [

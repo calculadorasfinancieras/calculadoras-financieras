@@ -22,7 +22,7 @@
   ],
   [
    "Valor del día y de la hora en 2027",
-   "El día de salario mínimo vale 64.258,20 pesos (el mensual entre 30). Para la hora se divide entre 210, porque desde el 15 de julio de 2026 la jornada máxima es de 42 horas semanales (Ley 2101 de 2021): 9179,74 pesos. La hora extra diurna vale 11.474,68 pesos (25 % más) y la nocturna 16.064,55 (75 % más). Trabajar un domingo o festivo lleva un recargo del 90 % sobre la hora ordinaria hasta el 14 de julio de 2027 y del 100 % desde el 15 de julio de 2027, según la Ley 2466 de 2025. La tabla de resultados compara cada valor con el de 2026."
+   "El día de salario mínimo vale 64.258,20 pesos (el mensual entre 30). Para la hora se divide entre 210, porque desde el 15 de julio de 2026 la jornada máxima es de 42 horas semanales (Ley 2101 de 2021): 9179,74 pesos. La hora extra diurna vale 11.474,68 pesos (25 % más) y la nocturna 16.064,55 (75 % más). Trabajar un domingo o festivo lleva un recargo del 90 % sobre la hora ordinaria hasta el 30 de junio de 2027 y del 100 % desde el 1 de julio de 2027, según la Ley 2466 de 2025. La tabla de resultados compara cada valor con el de 2026."
   ],
   [
    "Ejemplo práctico",
@@ -104,7 +104,7 @@ PAGE*/
    const base=sal+aux,eS=ex?0:sal*0.085,eP=sal*0.12,eA=sal*arl,eC=sal*0.04,eSI=ex?0:sal*0.05,pri=base/12,ces=base/12,ic=ces*0.12,vac=sal*15/360;
    const seg=eS+eP+eA,par=eC+eSI,pres=pri+ces+ic+vac,costo=base+seg+par+pres;return{sal,aux,salud,pen,neto,eS,eP,eA,eC,eSI,pri,ces,ic,vac,seg,par,pres,costo}};
   const r=calc(SM,AX),r0=calc(SM0,AX0),mes=SM*n,hora=mes/H,dia=mes/30;
-  const rows=[['Salario mínimo mensual',SM0,SM],['Auxilio de transporte',AX0,AX],['Salario diario (mínimo ÷ 30)',SM0/30,SM/30],['Hora ordinaria (jornada de 42 horas, 210 al mes)',SM0/H,SM/H],['Hora extra diurna (+25 %)',SM0/H*1.25,SM/H*1.25],['Hora extra nocturna (+75 %)',SM0/H*1.75,SM/H*1.75],['Recargo por hora dominical o festiva (90 %)',SM0/H*0.9,SM/H*0.9],['Quincena neta con auxilio (1 mínimo)',(SM0*0.92+AX0)/2,(SM*0.92+AX)/2],['Costo mensual para la empresa (1 mínimo, exonerada, riesgo I)',null,null]];
+  const rows=[['Salario mínimo mensual',SM0,SM],['Auxilio de transporte',AX0,AX],['Salario diario (mínimo ÷ 30)',SM0/30,SM/30],['Hora ordinaria (jornada de 42 horas, 210 al mes)',SM0/H,SM/H],['Hora extra diurna (+25 %)',SM0/H*1.25,SM/H*1.25],['Hora extra nocturna (+75 %)',SM0/H*1.75,SM/H*1.75],['Recargo por hora dominical o festiva (90 %; 100 % desde el 1/7/2027)',SM0/H*0.9,SM/H*0.9],['Quincena neta con auxilio (1 mínimo)',(SM0*0.92+AX0)/2,(SM*0.92+AX)/2],['Costo mensual para la empresa (1 mínimo, exonerada, riesgo I)',null,null]];
   const c1=(sm,ax)=>{const s=sm,b=s+ax;return b+s*0.12+s*0.00522+s*0.04+b/12*2+b/12*0.12+s*15/360};
   rows[8][1]=c1(SM0,AX0);rows[8][2]=c1(SM,AX);
   const nn=String(Math.round(n*100)/100).replace('.',',');

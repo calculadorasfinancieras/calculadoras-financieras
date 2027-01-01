@@ -4,7 +4,7 @@
  "tema": "sueldo-neto",
  "busqueda": "calculadora salario neto peru",
  "title": "Calculadora salario neto Perú {año}: AFP, ONP y quinta",
- "desc": "Calcula tu salario neto en Perú con la UIT de {año}: ONP o AFP, quinta categoría, asignación familiar y gratificaciones. También de neto a bruto. Gratis.",
+ "desc": "Calcula tu salario neto en Perú con la UIT 2027 de 5700 soles: ONP o AFP, quinta categoría, asignación familiar y gratificaciones. También de neto a bruto.",
  "h1": "Calculadora de salario neto (Perú)",
  "intro": "Con esta calculadora de salario neto de Perú, una remuneración de 4000 soles en la ONP deja 3367,87 soles netos en un mes normal de 2027: se descuentan 520 de pensión y unos 112 de renta de quinta categoría, ya con la UIT de 2027 (5700 soles). Escribe tu remuneración, la asignación familiar si te corresponde y tu descuento de pensión: verás el neto del mes, la gratificación de julio y diciembre, el neto del año y el EsSalud que paga tu empleador. Si sabes el neto que quieres cobrar, la calculadora te da la remuneración bruta que lo deja.",
  "art": [
