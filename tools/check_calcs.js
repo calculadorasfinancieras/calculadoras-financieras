@@ -108,7 +108,7 @@ for (const id of mids) {
   const m = metas[id], kw = normKw(m.busqueda);
   if (!kw) { warnings.push(`${id}: falta "busqueda" (frase objetivo con más búsquedas) en PAGE`); continue; }
   const words = kw.split(' ').filter((w) => w.length > 2 && !['de', 'del', 'la', 'el', 'los', 'las', 'en', 'para', 'con'].includes(w));
-  const inT = (t) => words.every((w) => normKw(t).includes(w));
+  const inT = (t) => words.every((w) => normKw(String(t || '').replace('{año}', String(new Date().getFullYear()))).includes(w));
   if (!inT(m.title)) warnings.push(`${id}: el title no contiene la búsqueda objetivo "${m.busqueda}"`);
   if (!inT(m.h1) && !inT(m.intro)) warnings.push(`${id}: ni el h1 ni la intro contienen la búsqueda objetivo "${m.busqueda}"`);
 }
