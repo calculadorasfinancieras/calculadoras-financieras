@@ -559,6 +559,32 @@
    "nos_faltaba": "Tributación en el IRPF de cada grado",
    "les_falta": "Calculadora con base reguladora estimada por contingencia, mínimas con cónyuge y límite de ingresos, complemento de gran incapacidad e indemnización a tanto alzado por edad",
    "hecho": "Resultado nuevo 'IRPF' (absoluta y gran incapacidad exentas hasta la pensión máxima, total tributa) y pregunta frecuente; fuente Agencia Tributaria (rentas exentas art. 7). KP ES 'calculadora incapacidad permanente' 320/mes"
+  },
+  {
+   "id": "salario-diario-mexico",
+   "fecha": "2027-01-01",
+   "busqueda": "cuanto es un salario minimo diario",
+   "competidores": [
+    "https://blog.alegra.com/mexico/salario-minimo-2027/",
+    "https://www.elcontribuyente.mx/2026/12/es-oficial-publican-el-nuevo-salario-minimo-2027-asi-quedara/",
+    "https://www.chilango.com/noticias/salario-minimo-2027-cuanto-aumentara-y-cuanto-se-pagara-en-mexico/"
+   ],
+   "nos_faltaba": "Tabla del salario mínimo 2027 por día, semana, quincena y mes en las dos zonas, con la comparación con 2026, y la respuesta directa arriba",
+   "les_falta": "Semana, quincena y hora; uno da 10.588,65 y 14.080,18 al mes cuando 348,12 × 30,4 = 10.582,85 y 462,91 × 30,4 = 14.072,46 (ventaja nuestra: cifras exactas); ninguno calcula con tu sueldo",
+   "hecho": "Intro con el mínimo diario 2027 de las dos zonas, apartado nuevo con la tabla por periodos y 2026 frente a 2027, pregunta frecuente con la búsqueda tal cual y dos resultados nuevos en la calculadora (mínimo de tu zona por día/semana/quincena y por mes de 30 y 30,4 días); vigente enero de 2027. GSC 28d: posición 25,8"
+  },
+  {
+   "id": "sueldo-neto-autonomo-espana",
+   "fecha": "2027-01-01",
+   "busqueda": "calculadora sueldo neto autonomo",
+   "competidores": [
+    "https://www.infoautonomos.com/calculadoras/calcula-sueldo-neto-autonomo/",
+    "https://taxfix.com/es-es/calculadoras/calculadora-de-sueldo-neto-de-autonomo/",
+    "https://www.holded.com/es/herramientas/calculadoras-cuota-autonomos"
+   ],
+   "nos_faltaba": "Cálculo con cifras mensuales y mínimo por hijos en el IRPF",
+   "les_falta": "Retención del 15 %/7 % o modelo 130 y si la renta sale a pagar o a devolver; cuota por tramos calculada sola; tabla por niveles de facturación",
+   "hecho": "Campos nuevos: periodo (anual o mensual), hijos menores de 25 y reparto del mínimo (entero o a medias), con el art. 58 de la Ley del IRPF (BOE); 2 preguntas frecuentes nuevas con cifras calculadas. GSC 28d: posición 83 con 13 impresiones"
   }
  ]
 }
