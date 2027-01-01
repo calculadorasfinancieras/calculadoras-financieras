@@ -47,8 +47,12 @@
    "Porque la retención del 15 % de tus facturas es mayor que tu tipo efectivo. Con 36.000 euros de facturación y 6000 de gastos, el IRPF real es del 17,92 % del rendimiento neto, pero te retienen el 15 % de toda la facturación."
   ],
   [
-   "¿La cuota de autónomos se resta antes del IRPF?",
-   "Sí. Es un gasto deducible de la actividad, así que baja el rendimiento neto sobre el que pagas el impuesto."
+   "¿Puedo calcular el neto con lo que facturo al mes?",
+   "Sí: pon 1 en el campo de periodo y escribe la facturación y los gastos de un mes. La calculadora los pasa a un año, porque la cuota se fija por el rendimiento anual previsto y el IRPF se calcula sobre el año."
+  ],
+  [
+   "¿Cuánto baja el IRPF de un autónomo con hijos?",
+   "Cada hijo menor de 25 que vive contigo suma al mínimo personal 2400 euros el primero, 2700 el segundo, 4000 el tercero y 4500 los siguientes (artículo 58 de la Ley del IRPF), repartidos a medias si los dos progenitores declaran. Con 36.000 euros facturados y 6000 de gastos, dos hijos a medias bajan el IRPF de 4287,97 a 3803,47 euros al año; si aplicas el mínimo entero, a 3318,97."
   ]
  ],
  "fuentes": [
@@ -71,6 +75,10 @@
   [
    "Bases y tipos de cotización 2026: tablas de autónomos (Seguridad Social)",
    "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/CotizacionRecaudacionTrabajadores/36537?changeLanguage=es"
+  ],
+  [
+   "Ley 35/2006 del IRPF, artículos 57 y 58: mínimo personal y por descendientes (BOE)",
+   "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764"
   ]
  ],
  "vigente": "diciembre de 2026"
@@ -81,19 +89,23 @@ PAGE*/
   ['g','Gastos deducibles al año',6000,'$','Sin IVA y sin la cuota de autónomos: alquiler del local, material, gestoría, suministros…'],
   ['c','Cuota de autónomos al mes (0 = calcularla)',0,'$','Pon lo que pagas si ya lo sabes (por ejemplo, la tarifa plana). Con 0 se calcula la mínima de tu tramo de 2026.'],
   ['r','Tus facturas llevan retención de IRPF: 1 sí, 0 no',1,'','1 si eres profesional y facturas a empresas u otros autónomos. 0 si vendes a particulares y presentas el modelo 130.'],
-  ['n','Nuevo autónomo con retención del 7 %: 1 sí, 0 no',0,'','1 si es el año en que empezaste o uno de los dos siguientes y lo indicas en tus facturas.']],
+  ['n','Nuevo autónomo con retención del 7 %: 1 sí, 0 no',0,'','1 si es el año en que empezaste o uno de los dos siguientes y lo indicas en tus facturas.'],
+  ['per','Facturación y gastos son: 0 anuales, 1 mensuales',0,'','Pon 1 si prefieres escribir lo de un mes: la calculadora lo multiplica por 12. La cuota siempre es al mes.'],
+  ['h','Hijos menores de 25 que viven contigo',0,'','Dan el mínimo por descendientes del IRPF: 2400 € el primero, 2700 el segundo, 4000 el tercero y 4500 cada uno de los siguientes.'],
+  ['hm','El mínimo por hijos lo aplicas: 1 entero, 2 a medias con el otro progenitor',2,'','Si los dos progenitores hacen la declaración, cada uno aplica la mitad (2). Si solo declaras tú o tienes la custodia en exclusiva, 1.']],
  run(v){const T=[[670,653.59],[900,718.95],[1166.7,849.67],[1300,950.98],[1500,960.78],[1700,960.78],[1850,1143.79],[2030,1209.15],[2330,1274.51],[2760,1356.21],[3190,1437.91],[3620,1519.61],[4050,1601.31],[6000,1732.03],[Infinity,1928.1]];
-  const ret=Math.round(v.r)===1,nuevo=Math.round(v.n)===1,tr=nuevo?.07:.15,cm=Math.max(0,v.c);
+  const ret=Math.round(v.r)===1,nuevo=Math.round(v.n)===1,tr=nuevo?.07:.15,mul=Math.round(v.per)===1?12:1,cm=Math.max(0,v.c);
+  const nh=Math.min(10,Math.max(0,Math.round(v.h||0))),MD=[2400,2700,4000,4500],mdes=Array.from({length:nh},(_,j)=>MD[Math.min(3,j)]).reduce((a,b)=>a+b,0)*(Math.round(v.hm)===1?1:0.5),MIN=5550+mdes;
   const esc=x=>{let c=0,prev=0;for(const[l,r]of[[12450,.19],[20200,.24],[35200,.30],[60000,.37],[300000,.45],[Infinity,.47]]){if(x>prev)c+=(Math.min(x,l)-prev)*r;prev=l}return c};
   const cuotaTramo=(I,G)=>{const rc=Math.max(0,(I-G)*.93/12),k=T.findIndex((t,j)=>j===2?rc<t[0]:rc<=t[0]);return{rc,k,c:T[k][1]*.315}};
   const calc=(I,G,cuotaMes)=>{const cu=cuotaMes*12,prev=I-G-cu,dj=prev>0?Math.min(2000,prev*.05):0,rn=prev-dj,base=Math.max(0,rn);
-   const irpf=Math.max(0,esc(base)-esc(5550)),pac=ret?I*tr:base*.20,neto=I-G-cu-irpf;
+   const irpf=Math.max(0,esc(base)-esc(Math.min(base,MIN))),pac=ret?I*tr:base*.20,neto=I-G-cu-irpf;
    return{cu,prev,dj,rn,irpf,pac,neto,tipo:base>0?irpf/base:0,dif:irpf-pac}};
-  const I=Math.max(0,v.i),G=Math.max(0,v.g),ct=cuotaTramo(I,G),cuMes=cm>0?cm:ct.c,q=calc(I,G,cuMes);
+  const I=Math.max(0,v.i)*mul,G=Math.max(0,v.g)*mul,ct=cuotaTramo(I,G),cuMes=cm>0?cm:ct.c,q=calc(I,G,cuMes);
   const nom=j=>j<3?`reducido ${j+1}`:`general ${j-2}`,tp=x=>`${(x*100).toFixed(2).replace('.',',')} %`,ratio=I>0?Math.min(1,G/I):0;
   const L=[],A=[],B=[],rows=[];
   for(const x of [15000,20000,25000,30000,40000,50000,60000,80000,100000]){const g=x*ratio,c=calc(x,g,cuotaTramo(x,g).c);L.push(fm(x));A.push(Math.max(0,c.neto)/12);B.push((c.cu+c.irpf)/12);rows.push([fm(x),c.cu,c.irpf,c.neto/12,tp(c.tipo)])}
   return{big:fm2(q.neto/12),bigl:'Tu sueldo neto de autónomo al mes (12 meses)',
    stats:[['Rendimiento neto (base del IRPF)',fm2(q.rn)],[cm>0?'Cuota de autónomos al año (la tuya)':`Cuota de autónomos al año (tramo ${nom(ct.k)}, ${fm2(ct.c)} al mes)`,fm2(q.cu)],['Gastos de difícil justificación (5 %, máx. 2000 €)',fm2(q.dj)],['IRPF anual estimado',fm2(q.irpf)],['Tipo efectivo de IRPF',tp(q.tipo)],['Sueldo neto al año',fm2(q.neto)],[ret?`Retenciones en tus facturas (${nuevo?'7':'15'} %)`:'Pagos a cuenta del modelo 130 (20 %)',fm2(q.pac)],[q.dif>=0?'Te toca pagar en la renta':'Te devuelven en la renta',fm2(Math.abs(q.dif))]],
    chart:{L,A,B,an:'Neto al mes',bn:'Cuota + IRPF al mes'},head:['Facturación anual','Cuota de autónomos','IRPF','Neto al mes','Tipo efectivo'],rows,
-   note:`Estimación directa simplificada, año completo y sin otros ingresos. Rendimiento neto = facturación − gastos − cuota − 5 % de gastos de difícil justificación (máximo 2000 €). IRPF con la escala general estatal más una autonómica tipo (19 %, 24 %, 30 %, 37 %, 45 % y 47 %) y el mínimo personal de 5550 €, sin mínimos por hijos, ascendientes ni discapacidad: cada comunidad autónoma tiene su propia escala, así que el resultado es orientativo. No aplica las reducciones del artículo 32.2 de la Ley del IRPF (autónomos dependientes, rentas de menos de 12.000 €) ni la reducción por inicio de actividad. ${ret?`Supone que todas tus facturas llevan retención del ${nuevo?'7':'15'} %; con un 70 % o más de ingresos con retención no presentas el modelo 130.`:'El modelo 130 se calcula como el 20 % del rendimiento neto acumulado; no incluye las minoraciones por rendimientos bajos ni por vivienda.'} La tabla calcula la cuota por tramos de 2026 y mantiene la misma proporción de gastos.`}}}
+   note:`Estimación directa simplificada, año completo y sin otros ingresos. Rendimiento neto = facturación − gastos − cuota − 5 % de gastos de difícil justificación (máximo 2000 €). IRPF con la escala general estatal más una autonómica tipo (19 %, 24 %, 30 %, 37 %, 45 % y 47 %) y el mínimo personal de 5550 €${mdes>0?` más ${fm(mdes)} de mínimo por ${nh} ${nh===1?'hijo':'hijos'}${Math.round(v.hm)===1?'':' (la mitad, repartido con el otro progenitor)'}`:''}, sin mínimos por ascendientes, edad ni discapacidad: cada comunidad autónoma tiene su propia escala, así que el resultado es orientativo. No aplica las reducciones del artículo 32.2 de la Ley del IRPF (autónomos dependientes, rentas de menos de 12.000 €) ni la reducción por inicio de actividad. ${ret?`Supone que todas tus facturas llevan retención del ${nuevo?'7':'15'} %; con un 70 % o más de ingresos con retención no presentas el modelo 130.`:'El modelo 130 se calcula como el 20 % del rendimiento neto acumulado; no incluye las minoraciones por rendimientos bajos ni por vivienda.'} La tabla calcula la cuota por tramos de 2026 y mantiene la misma proporción de gastos.`}}}

@@ -6,7 +6,7 @@
  "title": "Calculadora de salario diario {año} (México): mensual ÷ 30",
  "desc": "Calcula tu salario diario dividiendo entre 30, 15 o 7 como manda la LFT, tu pago por hora con la jornada de 2027 y cuánto te deben por los días trabajados.",
  "h1": "Calculadora de salario diario (México)",
- "intro": "El salario diario se calcula dividiendo el sueldo mensual entre 30, el quincenal entre 15 y el semanal entre 7, como dice el artículo 89 de la Ley Federal del Trabajo: con 15.000 pesos al mes ganas 500 pesos diarios. Escribe lo que cobras y cada cuánto te pagan, y verás tu salario por día, por hora con la jornada máxima de 46 horas de 2027, lo que te deben por los días trabajados y cuántas veces ganas el salario mínimo de 2027.",
+ "intro": "El salario diario se calcula dividiendo el sueldo mensual entre 30, el quincenal entre 15 y el semanal entre 7, como dice el artículo 89 de la Ley Federal del Trabajo: con 15.000 pesos al mes ganas 500 pesos diarios. El salario mínimo diario de 2027 es de 348,12 pesos en la zona general y de 462,91 en la Zona Libre de la Frontera Norte. Escribe lo que cobras y cada cuánto te pagan, y verás tu salario por día, por hora con la jornada máxima de 46 horas de 2027, lo que te deben por los días trabajados y cuántas veces ganas el salario mínimo de 2027.",
  "art": [
   [
    "Por qué se divide entre 30 y no entre 30,4",
@@ -21,6 +21,10 @@
    "El salario diario que calcula esta página es el salario por cuota diaria: lo que ganas por día sin prestaciones. Es la base del aguinaldo (15 días como mínimo) y de las vacaciones. El salario diario integrado (SDI) le suma la parte diaria del aguinaldo, la prima vacacional y otras prestaciones fijas, y es el que usan el IMSS para tus cuotas y la LFT para la indemnización por despido. Con las prestaciones mínimas de ley el SDI del primer año es el salario diario × 1,0493. Si ganas una parte variable (comisiones, bonos), la ley usa el promedio de los últimos 30 días trabajados."
   ],
   [
+   "Cuánto es el salario mínimo de 2027 por día, semana, quincena y mes",
+   "Desde el 1 de enero de 2027 el salario mínimo general es de 348,12 pesos diarios (315,04 en 2026, un 10,5 % más) y el de la Zona Libre de la Frontera Norte, de 462,91 (440,87 en 2026, un 5 % más). Multiplicado por los días de cada periodo, en la zona general son 2436,84 pesos a la semana, 5221,80 a la quincena, 10.443,60 por un mes de 30 días y 10.582,85 de promedio mensual con 30,4 días; en la frontera, 3240,37 a la semana, 6943,65 a la quincena, 13.887,30 por 30 días y 14.072,46 con 30,4 días. El promedio de 30,4 días (365 entre 12) es el que usan el IMSS y muchas nóminas para el mes; el de 30 días es el que usa la ley para pasar de mensual a diario. Si tu sueldo dividido entre los días del periodo da menos que esos 348,12 pesos, tu patrón tiene que subirlo; la calculadora te avisa. Aunque te paguen por hora, el artículo 83 de la LFT dice que lo que cobres por día no puede ser menor que lo que corresponde a una jornada diaria."
+  ],
+  [
    "Ejemplo práctico",
    "Ganas 15.000 pesos al mes: tu salario diario es de 15.000 ÷ 30 = 500 pesos. A la semana son 3500 pesos (500 × 7) y a la quincena, 7500. Si en 2027 trabajas la jornada máxima de 46 horas, tu hora vale 3500 ÷ 46 = 76,09 pesos; con las 48 horas de 2026 valía 72,92. Si renuncias el día 12 del mes y te deben esos 12 días, te corresponden 6000 pesos de salario. Ganas 1,44 veces el salario mínimo general de 2027 (348,12 pesos diarios)."
   ]
@@ -29,6 +33,10 @@
   [
    "¿Cómo saco mi salario diario?",
    "Divide tu sueldo mensual entre 30, el quincenal entre 15, el catorcenal entre 14 o el semanal entre 7. Con 12.000 pesos al mes son 400 pesos diarios."
+  ],
+  [
+   "¿Cuánto es un salario mínimo diario, semanal y mensual en 2027?",
+   "348,12 pesos al día, 2436,84 a la semana, 5221,80 a la quincena y 10.582,85 al mes de promedio (30,4 días) en la zona general. En la frontera norte, 462,91 al día, 3240,37 a la semana y 14.072,46 al mes."
   ],
   [
    "¿Cuál es el salario mínimo diario en 2027?",
@@ -61,7 +69,7 @@
    "https://sidof.segob.gob.mx/notas/docFuente/5808309"
   ]
  ],
- "vigente": "diciembre de 2026"
+ "vigente": "enero de 2027"
 }
 PAGE*/
 {id:'salario-diario-mexico',name:'Salario diario (México)',desc:'Calcula tu salario diario a partir del mensual, quincenal, catorcenal o semanal, tu pago por hora y lo que te deben por días trabajados.',
@@ -77,7 +85,7 @@ PAGE*/
   if(sd<MIN&&S>0)nota+=`Tu salario diario es menor que el mínimo de 2027 de tu zona (${n2(MIN)} pesos): desde el 1 de enero de 2027 te deben pagar al menos ${fm2(MIN*DIV)} por ${NOM}. `;
   nota+='El pago por hora reparte lo que ganas en la semana (7 días, con el de descanso pagado) entre tus horas. SDI mínimo del primer año con prestaciones de ley: salario diario × 1,0493 (15 días de aguinaldo y 12 de vacaciones con prima del 25 %).';
   return{big:fm2(sd),bigl:'Tu salario diario',
-   stats:[['Salario por hora',fm2(hora)],['Por hora con 48 h (2026)',fm2(h48)],['Por hora con 46 h (2027)',fm2(h46)],['Salario semanal',fm2(sem)],['Salario quincenal',fm2(sd*15)],['Salario mensual (30 días)',fm2(sd*30)],[dd>0?`Te deben por ${dd} días trabajados`:'Días trabajados',dd>0?fm2(sd*dd):'—'],['Veces el salario mínimo de 2027',`${n2(veces)} veces`],['SDI mínimo del primer año',fm2(sd*1.0493)]],
+   stats:[['Salario por hora',fm2(hora)],['Por hora con 48 h (2026)',fm2(h48)],['Por hora con 46 h (2027)',fm2(h46)],['Salario semanal',fm2(sem)],['Salario quincenal',fm2(sd*15)],['Salario mensual (30 días)',fm2(sd*30)],[dd>0?`Te deben por ${dd} días trabajados`:'Días trabajados',dd>0?fm2(sd*dd):'—'],['Veces el salario mínimo de 2027',`${n2(veces)} veces`],[`Salario mínimo 2027 ${z===2?'frontera norte':'zona general'}: día / semana / quincena`,`${fm2(MIN)} / ${fm2(MIN*7)} / ${fm2(MIN*15)}`],['Salario mínimo 2027 al mes (30 días / 30,4 días)',`${fm2(MIN*30)} / ${fm2(MIN*30.4)}`],['SDI mínimo del primer año',fm2(sd*1.0493)]],
    chart:{L,A,B,an:'Hora con 48 horas',bn:'Lo que sube la hora con la jornada menor'},
    head:['Periodo','Importe','Cómo se calcula'],rows,
    note:nota}}}
