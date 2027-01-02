@@ -1,5 +1,5 @@
 {
- "actualizada": "2027-01-01",
+ "actualizada": "2027-01-02",
  "cola": [
   {
    "id": "iva-espana",
@@ -1984,8 +1984,10 @@
    "tema": "Jubilación ISSSTE décimo transitorio",
    "prioridad": 96,
    "motivo": "KP MX 31/12/2026: \"calculadora para jubilación issste décimo transitorio\" 480/mes",
-   "estado": "pendiente",
-   "nota": "Verificar en la Ley del ISSSTE (diputados.gob.mx) la tabla de edades por año, el sueldo básico y el tope de la pensión (salario mínimo o UMA, con jurisprudencia de la SCJN) antes de construir"
+   "estado": "hecha",
+   "nota": "Publicada 02/01/2027 con las edades del Acuerdo 14.1392.2025 (DOF) y las tres modalidades; cesantía 40 % + 2 puntos por año desde 65.",
+   "fecha": "2027-01-02",
+   "busquedas_mes": 480
   },
   {
    "id": "pension-neta-irpf-espana",
@@ -2106,6 +2108,54 @@
    "estado": "pendiente",
    "motivo": "Cambio de año: a 01/01/2027 la orden de cotización de 2027 no está en el BOE (la de 2026 salió el 31/03/2026); sueldo-neto-espana y cuota-autonomos-espana usan bases provisionales o de 2026",
    "nota": "Revisar el BOE en cada tanda; también el algoritmo de retenciones 2027 de la AEAT (pension-neta-irpf-espana depende de él)"
+  },
+  {
+   "id": "revisar-ley-2646-colombia",
+   "pais": "co",
+   "tema": "Cambio de año: ley de financiamiento 2026 (salud por rangos, renta exenta 630 UVT, IVA de celulares y licores)",
+   "prioridad": 112,
+   "motivo": "Cambio de año: la ley de financiamiento sancionada el 24/12/2026 cambia desde 2027 aportes a salud, retención y algunas tarifas de IVA; sueldo-neto-colombia, salario-minimo-colombia e iva-colombia llevan un aviso",
+   "estado": "pendiente",
+   "nota": "02/01/2027: texto oficial no localizado en dominios .gov.co (solo en webs privadas); UVT 2027 de 55.673 solo en el proyecto de la DIAN. Revisar Función Pública, Senado o DIAN en cada tanda."
+  },
+  {
+   "id": "revisar-igv-peru-2027",
+   "pais": "pe",
+   "tema": "Cambio de año: IGV 15 % + IPM 3 % y tasa MYPE de restaurantes 2027",
+   "prioridad": 94,
+   "motivo": "Cambio de año: igv-peru aún reparte 15,5 % + 2,5 % (2026) y la tasa MYPE de 2026",
+   "estado": "pendiente",
+   "nota": "Verificar en El Peruano la Ley 32387 y la Ley 32219 para 2027 antes de tocar la calculadora."
+  },
+  {
+   "id": "titulo-prima-vacacional-mexico",
+   "pais": "mx",
+   "tema": "Mejora: 'calculadora prima vacacional' en vacaciones-mexico",
+   "prioridad": 99,
+   "motivo": "KP MX 02/01/2027: 'calculadora prima vacacional' 5400/mes; vacaciones-mexico usa 'calcular prima vacacional'. Revisado por la competencia el 21/12: tocar desde el 04/01/2027",
+   "estado": "pendiente",
+   "busquedas_mes": 5400,
+   "nota": "Es mejora de página existente, no calculadora nueva."
+  },
+  {
+   "id": "finiquito-renuncia-mexico-titulo",
+   "pais": "mx",
+   "tema": "Mejora: 'calculadora de finiquito por renuncia' en finiquito-mexico",
+   "prioridad": 84,
+   "motivo": "KP MX 02/01/2027: 'calculadora de finiquito por renuncia' 880/mes; finiquito-mexico ya cubre la renuncia",
+   "estado": "pendiente",
+   "busquedas_mes": 880,
+   "nota": "Mejora de título y preguntas, no página nueva (sería duplicada)."
+  },
+  {
+   "id": "utilidad-margen-mexico",
+   "pais": "",
+   "tema": "Mejora: 'calculadora de utilidad' y 'precio de venta' en margen-de-beneficio",
+   "prioridad": 82,
+   "motivo": "KP MX 02/01/2027: 'calculadora de utilidad' 1000/mes, 'calculadora precio de venta' 320",
+   "estado": "pendiente",
+   "busquedas_mes": 1000,
+   "nota": "Revisar si margen-de-beneficio responde a esas búsquedas (título, campo de precio de venta)."
   }
  ]
 }

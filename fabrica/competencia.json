@@ -585,6 +585,32 @@
    "nos_faltaba": "Cálculo con cifras mensuales y mínimo por hijos en el IRPF",
    "les_falta": "Retención del 15 %/7 % o modelo 130 y si la renta sale a pagar o a devolver; cuota por tramos calculada sola; tabla por niveles de facturación",
    "hecho": "Campos nuevos: periodo (anual o mensual), hijos menores de 25 y reparto del mínimo (entero o a medias), con el art. 58 de la Ley del IRPF (BOE); 2 preguntas frecuentes nuevas con cifras calculadas. GSC 28d: posición 83 con 13 impresiones"
+  },
+  {
+   "id": "impuestos-federales-estados-unidos",
+   "fecha": "2027-01-02",
+   "busqueda": "calculadora de taxes",
+   "competidores": [
+    "https://yourincomecalculator.com/us/es/calculators/tax-refund",
+    "https://miniwebtool.com/es/estimador-de-devolucion-de-impuestos/",
+    "https://ttlc.intuit.com/turbotax-support/es-us/help-article/tax-refund/hay-alguna-forma-de-obtener-un-calculo-aproximado/L8tSfmcpp_US_es_US"
+   ],
+   "nos_faltaba": "Deducciones nuevas por propinas, horas extra y mayores de 65; EITC e intereses u otros ingresos (pendientes)",
+   "les_falta": "Deducciones del Anexo 1-A, cifras de 2027, pago trimestral orientativo y comparación entre años",
+   "hecho": "Campos de propinas, prima de horas extra y personas de 65+, con límites y reducción por AGI del Anexo 1-A (IRS) y el ahorro en impuestos; apartado y pregunta nuevos con caso de mesero. GSC 28d: 17 impresiones, posición 78"
+  },
+  {
+   "id": "cuotas-imss-mexico",
+   "fecha": "2027-01-02",
+   "busqueda": "calculadora imss",
+   "competidores": [
+    "https://www.buk.mx/recursos/calculadora/calculadora-de-cuotas-imss",
+    "https://hacecuentas.com/mx/calculadora-cuotas-imss-obrero-patron",
+    "https://www.elcontribuyente.mx/indicadores/cuotas-imss/"
+   ],
+   "nos_faltaba": "Calcular desde el sueldo (sin conocer el SDI); faltas e incapacidades (pendiente)",
+   "les_falta": "Tabla de cesantía y vejez de 2027 y comparación con 2026, zona frontera, caso de salario mínimo con cuota obrera a cargo del patrón, pago mensual y bimestral por separado",
+   "hecho": "Tasas de 2027 por defecto, campos opcionales de sueldo mensual y antigüedad para sacar el SDI con el factor de integración de ley (LFT arts. 76, 80 y 87); ejemplo y pregunta del mínimo recalculados con 2027. GSC 28d: 31 impresiones, posición 86"
   }
  ]
 }
