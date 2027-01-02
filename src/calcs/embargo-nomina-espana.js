@@ -73,7 +73,7 @@
    "https://serviciostelematicosext.hacienda.gob.es/TEAC/DYCTEA/criterio.aspx?id=00%2F01068%2F2025%2F00%2F0%2F1"
   ]
  ],
- "vigente": "diciembre de 2026"
+ "vigente": "enero de 2027"
 }
 PAGE*/
 {id:'embargo-nomina-espana',name:'Embargo de nómina (España)',desc:'Qué parte de tu sueldo neto te pueden embargar y cuánto tienen que dejarte con el SMI de 2026 y 2027.',

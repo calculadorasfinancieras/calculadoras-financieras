@@ -76,7 +76,7 @@
   ],
   [
    "¿Hay alguna rebaja temporal del IVA en 2026?",
-   "En 2026 hubo una rebaja temporal del IVA de la energía entre marzo y junio. A diciembre de 2026 rigen los tipos ordinarios del 21 %, 10 % y 4 %."
+   "En 2026 hubo una rebaja temporal del IVA de la energía entre marzo y junio. En enero de 2027 siguen los tipos ordinarios de los artículos 90 y 91 de la Ley del IVA: 21 %, 10 % y 4 %."
   ],
   [
    "¿Cuánto cobro en una factura de autónomo con IVA y retención?",
@@ -101,7 +101,7 @@
    "https://sede.agenciatributaria.gob.es/static_files/Sede/Programas_ayuda/Retenciones/2026/CUADRO_TIPOS_RETENCION_IRPF_2026.pdf"
   ]
  ],
- "vigente": "diciembre de 2026"
+ "vigente": "enero de 2027"
 }
 PAGE*/
 {id:'iva-espana',name:'IVA (España)',desc:'Suma el IVA a un precio o desglosa el IVA incluido, con los tipos del 21 %, 10 % y 4 %.',

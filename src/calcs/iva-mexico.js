@@ -22,7 +22,7 @@
   ],
   [
    "¿Hasta cuándo se aplica el 8 % en la frontera?",
-   "El 8 % no está en la Ley del IVA: es un estímulo fiscal temporal que se renueva por decreto. El último decreto publicado en el DOF, a finales de 2025, lo mantiene en las regiones fronterizas norte y sur hasta el 31 de diciembre de 2026. No es automático: solo lo aplican los contribuyentes de esas regiones que cumplen los requisitos del decreto y se inscriben en el padrón de beneficiarios del SAT. Antes de facturar en 2027 con el 8 %, comprueba en el DOF que se ha publicado la prórroga."
+   "El 8 % no está en la Ley del IVA: es un estímulo fiscal temporal que se renueva por decreto. El decreto firmado el 23 de diciembre de 2026 lo prorroga en las regiones fronterizas norte y sur hasta el 31 de diciembre de 2027; el anterior, de finales de 2025, llegaba al 31 de diciembre de 2026. No es automático: solo lo aplican los contribuyentes de esas regiones que cumplen los requisitos del decreto y se inscriben en el padrón de beneficiarios del SAT. Antes de facturar en 2027 con el 8 %, comprueba en el DOF que se ha publicado la prórroga."
   ],
   [
    "Ejemplo práctico",
@@ -81,11 +81,15 @@
    "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIVA.pdf"
   ],
   [
-   "Decreto que prorroga los estímulos fiscales de las regiones fronterizas norte y sur hasta el 31 de diciembre de 2026 (DOF)",
+   "Decreto que prorroga los estímulos fiscales de las regiones fronterizas norte y sur hasta el 31 de diciembre de 2027 (SIDOF, Secretaría de Gobernación)",
+   "https://sidof.segob.gob.mx/notas/docFuente/5809123"
+  ],
+  [
+   "Decreto que prorrogó los estímulos fiscales de las regiones fronterizas hasta el 31 de diciembre de 2026 (DOF)",
    "https://dof.gob.mx/nota_detalle_popup.php?codigo=5777697"
   ]
  ],
- "vigente": "diciembre de 2026"
+ "vigente": "enero de 2027"
 }
 PAGE*/
 {id:'iva-mexico',name:'IVA (México)',desc:'Agrega el 16 % de IVA a un precio o desglosa el IVA que ya incluye, con el cálculo paso a paso.',
