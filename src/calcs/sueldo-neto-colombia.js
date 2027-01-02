@@ -6,7 +6,7 @@
  "title": "Calculadora de salario neto Colombia {año}: aportes y retención",
  "desc": "Calcula tu salario neto mensual en Colombia: salud 4 %, pensión 4 %, Fondo de Solidaridad Pensional y retención en la fuente con la UVT de {año}.",
  "h1": "Calculadora de salario neto (Colombia)",
- "intro": "Escribe tu salario mensual: verás los aportes a salud y pensión, el Fondo de Solidaridad Pensional, la retención en la fuente y el salario neto que recibes, con el auxilio de transporte si te corresponde. Cambio de año: el Gobierno expidió el 23 de diciembre de 2026 los decretos 1985 y 1986, que fijan desde el 1 de enero de 2027 el salario mínimo en 1.927.746 pesos y el auxilio de transporte en 294.254, las cifras acordadas el 15 de diciembre. Hasta el 31 de diciembre rigen las de 2026 (1.750.905 y 249.095 pesos), que son las que usa la calculadora. La UVT de 2027 está en proyecto de resolución de la DIAN (55.673 pesos); hasta que sea definitiva se usa la de 2026, 52.374, y puedes cambiarla en su campo.",
+ "intro": "Escribe tu salario mensual: verás los aportes a salud y pensión, el Fondo de Solidaridad Pensional, la retención en la fuente y el salario neto que recibes, con el auxilio de transporte si te corresponde. La calculadora usa el salario mínimo de 2027, 1.927.746 pesos, y el auxilio de transporte de 294.254 (decretos 1985 y 1986 del 23 de diciembre de 2026). Aviso de cambio de año: la ley de financiamiento sancionada en diciembre de 2026 cambia desde 2027 los aportes a salud y la retención en la fuente; hasta que podamos comprobar su texto en una fuente oficial, los descuentos se calculan con las reglas de 2026 (4 % de salud y tabla del artículo 383) y la UVT de 52.374 pesos, que puedes cambiar en su campo (la DIAN propuso 55.673 para 2027).",
  "art": [
   [
    "¿Qué se descuenta del salario en Colombia?",
@@ -18,11 +18,11 @@
   ],
   [
    "¿Cuándo se paga auxilio de transporte?",
-   "Quienes ganan hasta dos salarios mínimos (3.501.810 pesos en 2026) reciben además un auxilio de transporte de 249.095 pesos al mes. No es salario para los aportes a salud y pensión, pero sí cuenta para liquidar la prima y las cesantías. La calculadora lo suma al neto cuando corresponde."
+   "Quienes ganan hasta dos salarios mínimos (3.855.492 pesos en 2027) reciben además un auxilio de transporte de 294.254 pesos al mes (249.095 en 2026). No es salario para los aportes a salud y pensión, pero sí cuenta para liquidar la prima y las cesantías. La calculadora lo suma al neto cuando corresponde."
   ],
   [
    "¿Qué cambia en 2027?",
-   "El 23 de diciembre de 2026 se expidieron los decretos del salario mínimo (1.927.746 pesos) y del auxilio de transporte (294.254) de 2027: desde el 1 de enero cambian con ellos el límite de dos mínimos para el auxilio (3.855.492 pesos) y el de cuatro mínimos para el Fondo de Solidaridad (7.710.984). Quedan dos cosas pendientes. La DIAN publicó el 25 de noviembre el proyecto de resolución con la UVT de 2027, 55.673 pesos, que sube un 6,3 % los tramos de retención. Y el Congreso tramita un proyecto de ley que cambiaría la tabla de retención y el tope de la renta exenta. La reforma pensional (Ley 2381 de 2024) tampoco está en vigor, así que se aplica la escala del Fondo de Solidaridad de la Ley 797 de 2003. Actualizaremos la calculadora en cuanto cada norma sea oficial."
+   "El 23 de diciembre de 2026 se expidieron los decretos del salario mínimo (1.927.746 pesos) y del auxilio de transporte (294.254) de 2027: desde el 1 de enero cambian con ellos el límite de dos mínimos para el auxilio (3.855.492 pesos) y el de cuatro mínimos para el Fondo de Solidaridad (7.710.984). Quedan dos cosas pendientes. La DIAN publicó el 25 de noviembre el proyecto de resolución con la UVT de 2027, 55.673 pesos, que sube un 6,3 % los tramos de retención. Y la ley de financiamiento sancionada a finales de diciembre cambia, según lo aprobado por el Congreso, los aportes a salud de los salarios más altos, el tope de la renta exenta y la retención: la calculadora la incorporará cuando su texto esté publicado en una fuente oficial. La reforma pensional (Ley 2381 de 2024) tampoco está en vigor, así que se aplica la escala del Fondo de Solidaridad de la Ley 797 de 2003. Actualizaremos la calculadora en cuanto cada norma sea oficial."
   ],
   [
    "Ejemplo práctico",
@@ -36,7 +36,7 @@
   ],
   [
    "¿Desde qué salario se aporta al Fondo de Solidaridad Pensional?",
-   "Desde 4 salarios mínimos, es decir, 7.003.620 pesos en 2026."
+   "Desde 4 salarios mínimos, es decir, 7.710.984 pesos en 2027 (7.003.620 en 2026)."
   ],
   [
    "¿Desde cuánto se paga retención en la fuente en 2026?",
@@ -94,7 +94,7 @@
 PAGE*/
 {id:'sueldo-neto-colombia',name:'Salario neto (Colombia)',desc:'Calcula tu salario neto mensual: aportes a salud y pensión, Fondo de Solidaridad Pensional y retención en la fuente.',
  f:[['s','Salario mensual',5000000,'$','Salario básico mensual, antes de descuentos, sin el auxilio de transporte.'],['uvt','Valor de la UVT',52374,'$','52.374 pesos en 2026. La DIAN propone 55.673 para 2027: cámbialo cuando la resolución sea definitiva.']],
- run(v){const SM=1750905,AUX=249095,UVT=Math.max(1,v.uvt||52374);
+ run(v){const SM=1927746,AUX=294254,UVT=Math.max(1,v.uvt||52374);
   const ret=x=>x<=95?0:x<=150?(x-95)*.19:x<=360?(x-150)*.28+10:x<=640?(x-360)*.33+69:x<=945?(x-640)*.35+162:x<=2300?(x-945)*.37+268:(x-2300)*.39+770;
   const calc=s=>{const aux=s>0&&s<=2*SM?AUX:0,ibc=Math.min(s,25*SM),k=ibc/SM;
    const fs=k>=20?.02:k>=19?.018:k>=18?.016:k>=17?.014:k>=16?.012:k>=4?.01:0;

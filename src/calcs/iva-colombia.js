@@ -59,8 +59,8 @@
    "52.374 pesos, según la Resolución DIAN 000238 de 2025. Algunos límites del IVA, como el de las motos eléctricas excluidas, se expresan en UVT."
   ],
   [
-   "¿Va a cambiar el IVA en 2027?",
-   "En diciembre de 2026 el Congreso tramita un proyecto de ley que propone cambios en el IVA de algunos productos. Mientras no se apruebe, rigen las tarifas del 19 % y el 5 %; si cambian, actualizaremos la calculadora."
+   "¿Cambia el IVA en 2027?",
+   "La tarifa general sigue siendo del 19 % y la reducida del 5 %. La ley de financiamiento sancionada a finales de diciembre de 2026 cambia, según lo aprobado por el Congreso, la tarifa de algunos productos concretos (por ejemplo, licores, y celulares y computadores de bajo precio que hoy están excluidos). Revisaremos la lista de bienes de esta página en cuanto el texto esté publicado en una fuente oficial; para calcular el IVA de un producto, comprueba en tu factura qué tarifa te aplican."
   ]
  ],
  "fuentes": [

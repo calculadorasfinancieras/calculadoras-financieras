@@ -6,7 +6,7 @@
  "title": "Calculadora de liquidación laboral Colombia {año}: con despido",
  "desc": "Calcula tu liquidación laboral en Colombia con tus fechas: cesantías, intereses, prima, vacaciones e indemnización por despido sin justa causa. Gratis.",
  "h1": "Calculadora de liquidación laboral (Colombia)",
- "intro": "Al terminar un contrato en Colombia te deben las cesantías, sus intereses del 12 %, la prima y las vacaciones no disfrutadas, renuncies o te despidan; si el despido es sin justa causa, además, la indemnización del artículo 64: con contrato indefinido y menos de 10 salarios mínimos, 30 días de salario por el primer año y 20 por cada año siguiente. Con un salario de 2.500.000 pesos, del 1 de marzo de 2023 al 15 de diciembre de 2026, la liquidación es de 6.437.108 pesos por renuncia y de 13.589.886 por despido sin justa causa. Esta calculadora de liquidación cuenta los días con tus fechas de ingreso y retiro (meses de 30 días), suma el auxilio de transporte donde corresponde y calcula también la indemnización de los contratos a término fijo y por obra. Usa el salario mínimo de 2026 (1.750.905 pesos) y el auxilio de 249.095: el mínimo de 2027 (1.927.746, Decreto 1985 del 23 de diciembre de 2026) rige desde el 1 de enero.",
+ "intro": "Al terminar un contrato en Colombia te deben las cesantías, sus intereses del 12 %, la prima y las vacaciones no disfrutadas, renuncies o te despidan; si el despido es sin justa causa, además, la indemnización del artículo 64: con contrato indefinido y menos de 10 salarios mínimos, 30 días de salario por el primer año y 20 por cada año siguiente. Con un salario de 2.500.000 pesos, del 1 de marzo de 2023 al 15 de diciembre de 2026, la liquidación es de 6.437.108 pesos por renuncia y de 13.589.886 por despido sin justa causa. Esta calculadora de liquidación cuenta los días con tus fechas de ingreso y retiro (meses de 30 días), suma el auxilio de transporte donde corresponde y calcula también la indemnización de los contratos a término fijo y por obra. Si te retiras en 2027, la calculadora usa el salario mínimo de 2027 (1.927.746 pesos, Decreto 1985 del 23 de diciembre de 2026) para el tope del auxilio y la escala de la indemnización; pon en el campo de auxilio el de tu nómina (294.254 pesos en 2027, 249.095 en 2026).",
  "art": [
   [
    "¿Qué incluye la liquidación de un contrato de trabajo?",
@@ -14,11 +14,11 @@
   ],
   [
    "¿Cómo se calcula cada concepto?",
-   "Todo se cuenta con el año comercial de 360 días y meses de 30. Cesantías: (salario + auxilio de transporte) × días trabajados en el año ÷ 360. Intereses: cesantías × días × 12 % ÷ 360. Prima: (salario + auxilio) × días del semestre ÷ 360. Vacaciones: salario × días trabajados ÷ 720, que equivale a 15 días hábiles por año pagados a salario diario, menos los días que ya disfrutaste o te pagaron. El auxilio de transporte se suma en cesantías y prima porque la Ley 1 de 1963 lo incorpora al salario para liquidar prestaciones, pero no en vacaciones ni en la indemnización, que se calculan con el salario ordinario. Solo lo recibe quien gana hasta dos salarios mínimos (3.501.810 pesos en 2026)."
+   "Todo se cuenta con el año comercial de 360 días y meses de 30. Cesantías: (salario + auxilio de transporte) × días trabajados en el año ÷ 360. Intereses: cesantías × días × 12 % ÷ 360. Prima: (salario + auxilio) × días del semestre ÷ 360. Vacaciones: salario × días trabajados ÷ 720, que equivale a 15 días hábiles por año pagados a salario diario, menos los días que ya disfrutaste o te pagaron. El auxilio de transporte se suma en cesantías y prima porque la Ley 1 de 1963 lo incorpora al salario para liquidar prestaciones, pero no en vacaciones ni en la indemnización, que se calculan con el salario ordinario. Solo lo recibe quien gana hasta dos salarios mínimos: 3.855.492 pesos en 2027 (3.501.810 en 2026)."
   ],
   [
    "¿Cuánto es la indemnización por despido sin justa causa?",
-   "Depende del contrato. A término indefinido, con salario de menos de 10 salarios mínimos (17.509.050 pesos en 2026): 30 días de salario si llevas un año o menos y 20 días más por cada año adicional, en proporción por fracción. Con 10 salarios mínimos o más: 20 días por el primer año y 15 por cada año siguiente. A término fijo: los salarios del tiempo que faltaba para el vencimiento. Por obra o labor: el tiempo que faltaba para terminarla, con un mínimo de 15 días. Si te despiden durante el periodo de prueba, no hay indemnización. La reforma laboral (Ley 2466 de 2025) no cambió estas tablas, pero limitó los contratos a término fijo a un máximo de cuatro años. Si cumplías 10 años de servicio el 27 de diciembre de 2002, se aplica la tabla anterior de la Ley 50 de 1990, que esta calculadora no incluye."
+   "Depende del contrato. A término indefinido, con salario de menos de 10 salarios mínimos (19.277.460 pesos en 2027 y 17.509.050 en 2026): 30 días de salario si llevas un año o menos y 20 días más por cada año adicional, en proporción por fracción. Con 10 salarios mínimos o más: 20 días por el primer año y 15 por cada año siguiente. A término fijo: los salarios del tiempo que faltaba para el vencimiento. Por obra o labor: el tiempo que faltaba para terminarla, con un mínimo de 15 días. Si te despiden durante el periodo de prueba, no hay indemnización. La reforma laboral (Ley 2466 de 2025) no cambió estas tablas, pero limitó los contratos a término fijo a un máximo de cuatro años. Si cumplías 10 años de servicio el 27 de diciembre de 2002, se aplica la tabla anterior de la Ley 50 de 1990, que esta calculadora no incluye."
   ],
   [
    "¿Y si no me pagan la liquidación a tiempo?",
@@ -101,7 +101,7 @@
    "https://www.unidadsolidaria.gov.co/Prensa/Noticias-Incremento-salario-minimo-2027"
   ]
  ],
- "vigente": "diciembre de 2026"
+ "vigente": "enero de 2027"
 }
 PAGE*/
 {id:'liquidacion-colombia',name:'Liquidación laboral (Colombia)',desc:'Liquidación de tu contrato con tus fechas: cesantías, intereses, prima, vacaciones pendientes e indemnización por despido sin justa causa.',
@@ -111,10 +111,10 @@ PAGE*/
   ['c','Motivo: 0 renuncia, justa causa o fin del plazo; 1 despido sin justa causa (indefinido); 2 despido sin justa causa (término fijo); 3 despido sin justa causa (obra o labor)',1,'','Solo el despido sin justa causa da indemnización. El mutuo acuerdo y el vencimiento del plazo pactado van en 0.'],
   ['df','Días que faltaban para terminar el contrato fijo o la obra',0,'días','Solo con las opciones 2 y 3: desde el despido hasta la fecha de vencimiento pactada. En obra o labor se pagan como mínimo 15.'],
   ['vd','Días de vacaciones ya disfrutados o pagados',30,'días','Todos los de este contrato, en días hábiles. 0 si nunca saliste a vacaciones.'],
-  ['a','Auxilio de transporte mensual',249095,'$','249.095 en 2026. Solo cuenta si ganas hasta dos salarios mínimos; pon 0 si no te lo pagan.'],
+  ['a','Auxilio de transporte mensual',249095,'$','294.254 en 2027 y 249.095 en 2026: pon el del año de tu retiro. Solo cuenta si ganas hasta dos salarios mínimos; pon 0 si no te lo pagan.'],
   ['sp','Días de salario sin pagar',0,'días','Días trabajados del último periodo que aún no te pagaron. 0 si ya te pagaron hasta el retiro.'],
   ['si','¿Salario integral? 1 sí, 0 no',0,'','Con salario integral no hay cesantías, intereses ni prima aparte.']],
- run(v){const SM=1750905,R=Math.round,cl=(x,a,b)=>Math.min(b,Math.max(a,x));
+ run(v){const SM=Math.round(v.yr)>=2027?1927746:1750905,R=Math.round,cl=(x,a,b)=>Math.min(b,Math.max(a,x));
   const s=Math.max(0,v.s),c=cl(R(v.c)||0,0,3),df=Math.max(0,v.df||0),vd=Math.max(0,v.vd||0),sp=cl(v.sp||0,0,60),integ=R(v.si)>=1;
   const fd=(d,m,y)=>{d=cl(R(d)||1,1,31);m=cl(R(m)||1,1,12);y=R(y)||2026;const lf=m===2&&d>=(y%4===0&&(y%100!==0||y%400===0)?29:28);return{d:lf?30:Math.min(30,d),m,y}};
   const n360=(a,b)=>(b.y-a.y)*360+(b.m-a.m)*30+(b.d-a.d)+1;
@@ -138,4 +138,4 @@ PAGE*/
    stats:[['Cesantías',fm(ces)],['Intereses de cesantías',fm(int)],['Prima de servicios',fm(pri)],[`Vacaciones (${n(vPend)} días pendientes)`,fm(vac)],sp?['Salario pendiente',fm(sal)]:['Salario pendiente','0'],['Indemnización por despido',c===0?'No aplica':fm(ind)],['Liquidación sin indemnización',fm(prest)],['Si fuera despido sin justa causa (indefinido)',fm(prest+(tot?sd*dInd(1):0))],['Tiempo de servicio',`${n(tot,0)} ${tot===1?'día':'días'} (${n(anios)} años)`],['Sanción por cada día de retraso en el pago (art. 65)',fm(sd)]],
    chart:{L,A,B,an:'Prestaciones, vacaciones y salario',bn:'Indemnización'},
    head:['Concepto','Cálculo','Valor'],rows,
-   note:`Días con meses de 30 (año de 360): ${n(dA)} en ${F.y} y ${n(dS)} en el semestre. Base de cesantías y prima: salario + auxilio de transporte${aux?` (${n(aux,0)})`:' (sin auxilio: ganas más de 2 salarios mínimos, no lo recibes o tienes salario integral)'}; vacaciones e indemnización con el salario ordinario. Indemnización de contrato indefinido: ${p1} días por el primer año y ${pn} por cada año siguiente (${alto?'10 salarios mínimos o más':'menos de 10 salarios mínimos'}). Supone que las cesantías de años anteriores ya están en el fondo y que la prima del semestre anterior ya se pagó. Cifras de 2026: salario mínimo de 1.750.905 pesos; el de 2027 (1.927.746 acordado) aún no lo hemos podido verificar en el texto oficial del decreto.${err}`}}}
+   note:`Días con meses de 30 (año de 360): ${n(dA)} en ${F.y} y ${n(dS)} en el semestre. Base de cesantías y prima: salario + auxilio de transporte${aux?` (${n(aux,0)})`:' (sin auxilio: ganas más de 2 salarios mínimos, no lo recibes o tienes salario integral)'}; vacaciones e indemnización con el salario ordinario. Indemnización de contrato indefinido: ${p1} días por el primer año y ${pn} por cada año siguiente (${alto?'10 salarios mínimos o más':'menos de 10 salarios mínimos'}). Supone que las cesantías de años anteriores ya están en el fondo y que la prima del semestre anterior ya se pagó. Salario mínimo del año de retiro: ${n(SM,0)} pesos (1.927.746 en 2027 según el Decreto 1985 de 2026; 1.750.905 en 2026).${err}`}}}
