@@ -3,8 +3,8 @@
  "pais": "es",
  "tema": "revision-hipoteca",
  "busqueda": "simulador revisión hipoteca",
- "title": "Simulador revisión hipoteca {año}: tu cuota nueva con el euríbor",
- "desc": "Simulador de revisión de hipoteca variable: pon el capital pendiente, el euríbor y tu diferencial y mira la cuota nueva, cuánto sube o baja al mes y al año.",
+ "title": "Simulador revisión hipoteca {año}: calcula tu nueva cuota",
+ "desc": "Calcula la nueva cuota de tu hipoteca variable en la revisión: capital pendiente, euríbor y diferencial. Con el euríbor oficial de noviembre de 2026 (3,314 %).",
  "h1": "Simulador de revisión de hipoteca con el euríbor",
  "intro": "Con el euríbor oficial de noviembre de 2026, un 3,314 %, una hipoteca de 150.000 € pendientes a 20 años con un diferencial del 0,90 % pasa a pagar 925,97 € al mes, 85,26 € más que con el 2,217 % de un año antes. Este simulador de revisión de hipoteca calcula tu cuota nueva con tu capital pendiente, el plazo que te queda y el euríbor del mes que diga tu escritura, y compara varios escenarios.",
  "art": [

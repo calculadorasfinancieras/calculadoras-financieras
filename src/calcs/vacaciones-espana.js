@@ -2,11 +2,11 @@
 {
  "pais": "es",
  "tema": "vacaciones",
- "busqueda": "calculadora vacaciones",
- "title": "Calculadora de vacaciones {año}: días que te corresponden",
- "desc": "Calcula cuántos días de vacaciones te corresponden en España por los meses trabajados, en días naturales y laborables, y cuánto te pagan si no los disfrutas.",
+ "busqueda": "calculadora dias de vacaciones",
+ "title": "Calculadora días de vacaciones {año}: naturales y laborables",
+ "desc": "Calcula los días de vacaciones que te tocan en España: 2,5 naturales por mes trabajado, cuántos laborables son y cuánto te pagan si no los disfrutas.",
  "h1": "Calculadora de vacaciones en España",
- "intro": "En España te corresponden al menos 30 días naturales de vacaciones por año trabajado, 2,5 días por mes. Con 6 meses son 15 días naturales, unos 11 laborables. Escribe tus meses trabajados y los días que ya has cogido: la calculadora de vacaciones te dice cuántos te quedan y cuánto valen si tu contrato termina.",
+ "intro": "En España te corresponden al menos 30 días naturales de vacaciones por año trabajado, 2,5 días por mes. Con 6 meses son 15 días naturales, unos 11 laborables. Escribe tus meses trabajados y los días que ya has cogido: esta calculadora de días de vacaciones te dice cuántos te quedan y cuánto valen si tu contrato termina.",
  "art": [
   [
    "¿Cuántos días de vacaciones me corresponden?",

@@ -4,7 +4,7 @@
  "tema": "tarjeta-credito",
  "busqueda": "calculadora de intereses tarjeta de credito",
  "title": "Calculadora de intereses tarjeta de crédito {año} (México)",
- "desc": "Calcula los intereses de tu tarjeta de crédito con IVA, el pago mínimo según la regla de Banxico y cuántos meses tardas pagando solo el mínimo o un pago fijo.",
+ "desc": "Calcula el interés mensual de tu tarjeta de crédito con IVA (20.000 pesos al 53,5 % anual: 1034,34 al mes), el pago mínimo de Banxico y el plazo para pagarla.",
  "h1": "Calculadora de intereses de tarjeta de crédito (México)",
  "intro": "Con esta calculadora de intereses de tarjeta de crédito sabes lo que te cobran cada mes: con un saldo de 20.000 pesos y una tasa anual del 53,5 % pagas 891,67 pesos de intereses más 142,67 de IVA en un periodo de 30 días. Además calcula tu pago mínimo con la regla del Banco de México (1334,34 pesos en ese caso) y te dice cuántos meses y cuántos intereses te cuesta pagar solo el mínimo frente a un pago fijo.",
  "art": [
