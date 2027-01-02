@@ -1239,6 +1239,9 @@ RELACIONADAS_PAIS = [
     ("nomina-mexico", "sueldo-neto-mexico"), ("nomina-mexico", "isr-mensual-mexico"), ("nomina-mexico", "horas-extra-mexico"),
     ("pension-imss-ley-73-mexico", "modalidad-40-mexico"), ("pension-imss-ley-73-mexico", "salario-diario-integrado-mexico"),
     ("modalidad-40-mexico", "salario-diario-integrado-mexico"),
+    # 02/01/2027: jubilación ISSSTE décimo transitorio junto a las pensiones del IMSS y la Afore
+    ("issste-decimo-transitorio-mexico", "pension-imss-ley-73-mexico"), ("issste-decimo-transitorio-mexico", "calculadora-afore-mexico"),
+    ("issste-decimo-transitorio-mexico", "pension-ley-97-mexico"), ("indemnizacion-despido-espana", "finiquito-espana"), ("indemnizacion-despido-espana", "paro-espana"),
     ("jubilacion-anticipada-espana", "pension-jubilacion-espana"), ("pension-viudedad-espana", "pension-jubilacion-espana"),
     ("pension-viudedad-espana", "jubilacion-anticipada-espana"), ("baja-laboral-espana", "sueldo-neto-espana"),
     ("baja-laboral-espana", "finiquito-espana"), ("revision-hipoteca-espana", "tae-espana"),
